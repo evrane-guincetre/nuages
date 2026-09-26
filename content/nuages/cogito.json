@@ -84,6 +84,7 @@
     { "mot": "syllogisme", "definition": "Raisonnement en trois temps : deux prémisses et une conclusion (ex. : tout homme est mortel ; Socrate est un homme ; donc Socrate est mortel)." }
   ],
   "epoque": "XVIIe siècle",
+  "dates": { "debut": 1637 },
   "region": "France",
   "themes": ["connaissance", "esprit", "métaphysique"],
   "tags": ["France", "Descartes", "doute", "connaissance", "rationalisme"],

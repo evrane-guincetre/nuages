@@ -1,0 +1,60 @@
+"use client";
+
+import Link from "next/link";
+import type { GroupeCategories } from "@/lib/categories";
+import { useHydrate, useNuages } from "@/lib/store";
+
+export function Barre({ valeur, total, teinte }: { valeur: number; total: number; teinte?: string }) {
+  const pct = total ? Math.round((valeur / total) * 100) : 0;
+  return (
+    <div className="h-1.5 overflow-hidden rounded-full bg-black/5 dark:bg-white/10" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}>
+      <div
+        className="h-full rounded-full transition-[width] duration-700"
+        style={{ width: `${pct}%`, background: teinte ?? "linear-gradient(90deg,#7dd3fc,#fcd34d)" }}
+      />
+    </div>
+  );
+}
+
+// Toutes les catégories avec le nombre de nuages, le nombre de lus et une barre
+export default function ListeCategories({ groupes }: { groupes: GroupeCategories[] }) {
+  const pret = useHydrate();
+  const lectures = useNuages((s) => s.lectures);
+
+  return (
+    <div className="flex flex-col gap-10">
+      {groupes.map((g) => (
+        <section key={g.titre}>
+          <h2 className="mb-3 font-serif text-2xl">{g.titre}</h2>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {g.items.map((c) => {
+              const lus = pret ? c.ids.filter((id) => lectures[id]).length : 0;
+              const vide = c.ids.length === 0;
+              return (
+                <Link
+                  key={c.slug}
+                  href={`/categories/${c.slug}/`}
+                  className={`verre flex flex-col gap-2 rounded-3xl p-4 transition hover:-translate-y-0.5 ${vide ? "opacity-55" : ""}`}
+                >
+                  <span className="flex items-baseline justify-between gap-3">
+                    <span className="flex items-center gap-2 font-serif text-lg">
+                      {c.teinte && <span className="h-2.5 w-2.5 rounded-full" style={{ background: c.teinte }} />}
+                      {c.label}
+                    </span>
+                    <span className="shrink-0 text-xs text-[var(--encre-douce)] tabular-nums">
+                      {lus} / {c.ids.length} lu{lus > 1 ? "s" : ""}
+                    </span>
+                  </span>
+                  <Barre valeur={lus} total={c.ids.length} teinte={c.teinte} />
+                  <span className="text-xs text-[var(--encre-douce)]">
+                    {vide ? "Bientôt" : `${c.ids.length} nuage${c.ids.length > 1 ? "s" : ""}`}
+                  </span>
+                </Link>
+              );
+            })}
+          </div>
+        </section>
+      ))}
+    </div>
+  );
+}

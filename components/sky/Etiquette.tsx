@@ -55,6 +55,7 @@ export default function Etiquette({
       } ${grand ? "py-1.5 pl-1.5 pr-5" : "py-1 pl-1 pr-3.5"}`}
       style={{
         touchAction: "none",
+        pointerEvents: "auto",
         boxShadow: actif
           ? `0 0 0 2px ${info.teinte}66, var(--ombre)`
           : statut.revoir

@@ -4,6 +4,8 @@ import { scriptCiel } from "@/lib/ciel";
 import HorlogeCiel from "@/components/ui/HorlogeCiel";
 import Confettis from "@/components/ui/Confettis";
 import Annonce from "@/components/ui/Annonce";
+import Navigation from "@/components/ui/Navigation";
+import ServiceWorker from "@/components/ui/ServiceWorker";
 import "./globals.css";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
@@ -24,6 +26,8 @@ export const metadata: Metadata = {
   title: { default: "Nuages", template: "%s · Nuages" },
   description: "Chaque jour, un nuage de culture générale et de philosophie à explorer.",
   applicationName: "Nuages",
+  appleWebApp: { capable: true, title: "Nuages", statusBarStyle: "default" },
+  icons: { apple: "/icons/apple-touch-icon.png" },
 };
 
 export const viewport: Viewport = {
@@ -48,6 +52,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <div className="etoiles" aria-hidden />
         <HorlogeCiel />
         {children}
+        <Navigation />
+        <ServiceWorker />
         <Confettis />
         <Annonce />
       </body>

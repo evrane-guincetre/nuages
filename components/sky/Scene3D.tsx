@@ -36,7 +36,11 @@ type Props = {
 };
 
 export default function Scene3D(props: Props) {
+  // Calque qui reçoit les étiquettes HTML. Il nous appartient : quand la scène se
+  // ferme, drei peut y retirer ses éléments sans erreur (« removeChild »).
+  const calqueRef = useRef<HTMLDivElement>(null!);
   return (
+    <>
     <Canvas
       flat
       dpr={[1, 1.5]}
@@ -45,8 +49,10 @@ export default function Scene3D(props: Props) {
       frameloop={props.reduit ? "demand" : "always"}
       style={{ position: "absolute", inset: 0 }}
     >
-      <Contenu {...props} />
+      <Contenu {...props} calqueRef={calqueRef} />
     </Canvas>
+    <div ref={calqueRef} className="pointer-events-none absolute inset-0 overflow-hidden" />
+    </>
   );
 }
 
@@ -65,7 +71,20 @@ function couleurDe(ciel: string, el: ElementCiel): THREE.Color {
   return c;
 }
 
-function Contenu({ elements, graine, couleurCiel, reduit, envol, glisseRef, onChoisir, onSurvol, onMenu, onAppui, onLent }: Props) {
+function Contenu({
+  elements,
+  graine,
+  couleurCiel,
+  reduit,
+  envol,
+  glisseRef,
+  onChoisir,
+  onSurvol,
+  onMenu,
+  onAppui,
+  onLent,
+  calqueRef,
+}: Props & { calqueRef: MutableRefObject<HTMLDivElement> }) {
   const { size, invalidate } = useThree();
   const portrait = size.width < size.height;
   const etatsRef = useRef(new Map<string, EtatNuage>());
@@ -133,7 +152,7 @@ function Contenu({ elements, graine, couleurCiel, reduit, envol, glisseRef, onCh
       </Suspense>
       {/* Le tout premier <Html> monté dans la scène reste vide (effet de bord de drei
           au premier rendu du Canvas) : celui-ci, invisible, absorbe ce défaut. */}
-      <Html>
+      <Html portal={calqueRef}>
         <span hidden />
       </Html>
       {elements.map((el) => (
@@ -146,6 +165,7 @@ function Contenu({ elements, graine, couleurCiel, reduit, envol, glisseRef, onCh
           onSurvol={onSurvol}
           onMenu={onMenu}
           onAppui={onAppui}
+          calqueRef={calqueRef}
         />
       ))}
     </>
@@ -163,8 +183,10 @@ function ZoneNuage({
   onSurvol,
   onMenu,
   onAppui,
+  calqueRef,
 }: {
   element: ElementCiel;
+  calqueRef: MutableRefObject<HTMLDivElement>;
   etatsRef: MutableRefObject<Map<string, EtatNuage>>;
   glisseRef: MutableRefObject<Glisse>;
   onChoisir: (id: string) => void;
@@ -259,7 +281,7 @@ function ZoneNuage({
         <sphereGeometry args={[1, 16, 12]} />
         <meshBasicMaterial colorWrite={false} depthWrite={false} />
       </mesh>
-      <Html center position={[0, grand ? -0.6 : -0.35, 1.5]} zIndexRange={[grand ? 30 : 20, 0]}>
+      <Html portal={calqueRef} center position={[0, grand ? -0.6 : -0.35, 1.5]} zIndexRange={[grand ? 30 : 20, 0]}>
         <Etiquette
           nuage={n}
           grand={grand}

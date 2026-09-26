@@ -1,19 +1,22 @@
 "use client";
 
-import { useCallback } from "react";
+import { useCallback, useEffect, useRef } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import type { Nuage, NuageResume } from "@/content/schema";
-import { TYPE_INFO, dateFr } from "@/lib/types";
-import { serie, useNuages } from "@/lib/store";
+import { TYPE_INFO, dateCourte, dateFr } from "@/lib/types";
+import { serie, useHydrate, useNuages } from "@/lib/store";
+import { texteParle } from "@/lib/voix";
 import { lancerConfettis } from "@/components/ui/Confettis";
+import FondBrume from "@/components/ui/FondBrume";
 import { GlossaireProvider } from "./Glossaire";
 import ImageNuage from "./ImageNuage";
 import Minute from "./Minute";
 import PlusLoin from "./PlusLoin";
 import Quiz from "./Quiz";
 import Video from "./Video";
-import Partager from "./Partager";
+import MenuLecture from "./MenuLecture";
+import NotesLecture from "./NotesLecture";
 
 const apparait = {
   initial: { opacity: 0, y: 24 },
@@ -21,6 +24,9 @@ const apparait = {
   viewport: { once: true, margin: "-40px" },
   transition: { duration: 0.6, ease: "easeOut" },
 } as const;
+
+// Temps passé sur la page (visible) avant de compter une lecture
+const TEMPS_LECTURE = 20_000;
 
 export default function Lecture({
   nuage,
@@ -34,11 +40,17 @@ export default function Lecture({
   sources: React.ReactNode;
 }) {
   const info = TYPE_INFO[nuage.type];
+  const pret = useHydrate();
   const enregistrerLecture = useNuages((s) => s.enregistrerLecture);
   const enregistrerQuiz = useNuages((s) => s.enregistrerQuiz);
   const lecture = useNuages((s) => s.lectures[nuage.id]);
+  const favori = useNuages((s) => s.favoris.includes(nuage.id));
+  const compteRef = useRef(false);
 
+  // Une lecture est comptée une seule fois par visite
   const lire = useCallback(() => {
+    if (compteRef.current) return;
+    compteRef.current = true;
     const { nouveauJour } = enregistrerLecture(nuage.id);
     if (nouveauJour) {
       const n = serie(useNuages.getState().jours);
@@ -46,11 +58,32 @@ export default function Lecture({
     }
   }, [enregistrerLecture, nuage.id]);
 
+  // …après 20 secondes passées sur la page (onglet visible)
+  useEffect(() => {
+    let cumul = 0;
+    let depuis = document.visibilityState === "visible" ? Date.now() : 0;
+    const tic = setInterval(() => {
+      if (document.visibilityState === "visible" && depuis) {
+        cumul += Date.now() - depuis;
+        depuis = Date.now();
+        if (cumul >= TEMPS_LECTURE) {
+          lire();
+          clearInterval(tic);
+        }
+      } else depuis = document.visibilityState === "visible" ? Date.now() : 0;
+    }, 1000);
+    return () => clearInterval(tic);
+  }, [lire]);
+
   const quizFini = (score: number, total: number) => {
     lire();
     enregistrerQuiz(nuage.id, score, total);
     if (score === total) lancerConfettis("Quiz réussi !");
   };
+
+  const texteAudio = texteParle(
+    [nuage.titre, nuage.minute, ...nuage.approfondissement.flatMap((s) => [s.intertitre, s.texte])].join("\n")
+  );
 
   return (
     <GlossaireProvider entrees={nuage.glossaire}>
@@ -65,17 +98,17 @@ export default function Lecture({
       />
       <FondBrume />
 
-      <nav className="sticky top-0 z-30 flex items-center justify-between px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-3 sm:px-6">
+      <nav className="sticky top-0 z-30 flex items-center gap-2 px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-3 sm:px-6 md:pt-4">
         <Link
           href="/"
           className="verre rounded-full px-4 py-2 text-sm font-medium text-[var(--encre)] transition hover:brightness-105"
         >
           ← Le ciel
         </Link>
-        <Partager titre={nuage.titre} />
+        <MenuLecture id={nuage.id} titre={nuage.titre} texteAudio={texteAudio} />
       </nav>
 
-      <main className="mx-auto -mt-16 max-w-3xl px-3 pb-24 sm:px-6">
+      <main className="mx-auto -mt-16 max-w-3xl px-3 sm:px-6" style={{ paddingBottom: "calc(var(--barre-bas) + 4rem)" }}>
         {/* En-tête visuel */}
         <motion.header
           initial={{ opacity: 0, scale: 0.97 }}
@@ -92,17 +125,29 @@ export default function Lecture({
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
           <div className="absolute inset-x-0 bottom-0 p-6 text-white sm:p-10">
-            <span
-              className="inline-block rounded-full px-3 py-1 text-[11px] font-semibold tracking-wider text-slate-900 uppercase"
-              style={{ background: info.teinte }}
-            >
-              {info.label}
+            <span className="flex flex-wrap items-center gap-2">
+              <span
+                className="inline-block rounded-full px-3 py-1 text-[11px] font-semibold tracking-wider text-slate-900 uppercase"
+                style={{ background: info.teinte }}
+              >
+                {info.label}
+              </span>
+              {pret && lecture && (
+                <span className="rounded-full bg-amber-200/95 px-3 py-1 text-[11px] font-semibold text-amber-950">
+                  ✓ Lu le {dateCourte(lecture.derniere)}
+                  {lecture.fois > 1 ? ` · ${lecture.fois} lectures` : ""}
+                </span>
+              )}
+              {pret && favori && (
+                <span className="text-lg" title="Favori">
+                  ★
+                </span>
+              )}
             </span>
             <h1 className="mt-3 font-serif text-4xl leading-[1.05] sm:text-6xl">{nuage.titre}</h1>
             <p className="mt-3 max-w-xl font-serif text-lg text-white/90 italic sm:text-xl">{nuage.accroche}</p>
             <p className="mt-4 text-xs text-white/75">
               1 min · + {minutesPlusLoin} min pour aller plus loin · {nuage.epoque}
-              {lecture ? " · ✓ déjà lu" : ""}
             </p>
           </div>
         </motion.header>
@@ -125,6 +170,8 @@ export default function Lecture({
           <motion.div {...apparait}>
             <Quiz questions={nuage.quiz} onTermine={quizFini} />
           </motion.div>
+
+          <motion.div {...apparait}>{pret && <NotesLecture id={nuage.id} />}</motion.div>
 
           {lies.length > 0 && (
             <motion.section {...apparait} aria-labelledby="titre-lies">
@@ -155,7 +202,9 @@ export default function Lecture({
             </motion.section>
           )}
 
-          <motion.div {...apparait}>{sources}</motion.div>
+          <motion.div {...apparait} id="sources" className="scroll-mt-20">
+            {sources}
+          </motion.div>
 
           <p className="text-center text-xs text-[var(--encre-douce)]">
             Nuage vérifié le {dateFr(nuage.verifie_le)}
@@ -163,32 +212,5 @@ export default function Lecture({
         </div>
       </main>
     </GlossaireProvider>
-  );
-}
-
-// Nuages flous qui dérivent derrière la page
-function FondBrume() {
-  const brumes = [
-    { l: "-10%", t: "8%", w: "60vw", d: "70s" },
-    { l: "55%", t: "22%", w: "55vw", d: "85s" },
-    { l: "10%", t: "55%", w: "70vw", d: "95s" },
-    { l: "60%", t: "75%", w: "50vw", d: "80s" },
-  ];
-  return (
-    <div className="pointer-events-none fixed inset-0 -z-[1] overflow-hidden" aria-hidden>
-      {brumes.map((b, i) => (
-        <div
-          key={i}
-          className="brume"
-          style={{
-            left: b.l,
-            top: b.t,
-            width: b.w,
-            height: `calc(${b.w} * 0.45)`,
-            ["--duree" as string]: b.d,
-          }}
-        />
-      ))}
-    </div>
   );
 }

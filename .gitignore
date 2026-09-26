@@ -44,3 +44,6 @@ next-env.d.ts
 Prompt.txt
 
 .vercel
+
+# généré à chaque build
+public/sw.js

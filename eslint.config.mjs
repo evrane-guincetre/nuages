@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Généré à chaque build
+    "public/sw.js",
   ]),
 ]);
 

@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "image": "tsx scripts/image.ts"
+    "image": "tsx scripts/image.ts",
+    "prebuild": "tsx scripts/sw.ts",
+    "icones": "tsx scripts/icones.ts"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

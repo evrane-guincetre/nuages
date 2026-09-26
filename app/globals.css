@@ -77,19 +77,21 @@ body {
     radial-gradient(1px 1px at 6% 88%, #fff 50%, transparent 51%),
     radial-gradient(1px 1px at 46% 82%, #fff 50%, transparent 51%);
   background-size: 340px 340px;
-  animation: scintille 6s ease-in-out infinite alternate;
 }
 
+/* Scintillement seulement la nuit, et sur l'opacité (peu coûteux pour le téléphone) */
 .nuit .etoiles {
   opacity: 0.9;
+  animation: scintille 6s ease-in-out infinite alternate;
+  will-change: opacity;
 }
 
 @keyframes scintille {
   from {
-    filter: brightness(0.7);
+    opacity: 0.6;
   }
   to {
-    filter: brightness(1.2);
+    opacity: 1;
   }
 }
 
@@ -105,6 +107,7 @@ body {
   );
   filter: blur(18px);
   animation: derive var(--duree, 60s) ease-in-out infinite alternate;
+  will-change: transform; /* flou calculé une fois, puis simplement déplacé */
 }
 
 .nuit .brume {
@@ -200,6 +203,7 @@ body {
 /* Nuages de la version 2D */
 .flotte {
   animation: flotte 7s ease-in-out infinite alternate;
+  will-change: transform;
 }
 
 @keyframes flotte {
