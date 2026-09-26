@@ -1,0 +1,115 @@
+{
+  "id": "caverne-de-platon",
+  "ordre": 2,
+  "type": "experience",
+  "titre": "La caverne de Platon",
+  "accroche": "Et si tout ce que nous prenons pour la réalité n'était qu'un théâtre d'ombres ?",
+  "image": {
+    "src": "/images/caverne-de-platon/gravure",
+    "alt": "Gravure de Jan Saenredam (1604) représentant la caverne de Platon : des prisonniers regardent des ombres projetées sur une paroi",
+    "legende": "La Caverne de Platon, gravure de Jan Saenredam d'après Cornelis van Haarlem, 1604 (National Gallery of Art)",
+    "credit": "Jan Saenredam, d'après Cornelis van Haarlem",
+    "licence": "CC0 (domaine public)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.fr",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Jan_Pietersz_Saenredam_after_Cornelis_Cornelisz_van_Haarlem,_Plato%27s_Cave,_1604,_NGA_62542.jpg",
+    "largeur": 960,
+    "hauteur": 720
+  },
+  "minute": "Imagine des hommes enchaînés dans une demeure souterraine, une caverne, le dos tourné à l'entrée. Derrière eux, au loin et en hauteur, brûle un feu. Entre le feu et les prisonniers, des gens passent le long d'un petit mur en portant des objets : des figures d'hommes et d'animaux, en pierre ou en bois. Les prisonniers ne voient que les ombres de ces objets sur la paroi. Pour eux, ces ombres sont la réalité.\n\nUn jour, l'un d'eux est libéré. Il se retourne, voit le feu, puis monte vers la sortie. La lumière lui fait mal aux yeux. Peu à peu, il distingue les choses, et finalement le soleil lui-même.\n\nS'il redescendait pour libérer ses anciens compagnons, ceux-ci pourraient aller jusqu'à le tuer.\n\nCette histoire ouvre le livre VII de *La République* de Platon. Elle illustre le passage de l'ignorance à la connaissance. « Ils nous ressemblent », dit Socrate : nous aussi, nous prenons souvent des apparences pour la vérité.",
+  "approfondissement": [
+    {
+      "intertitre": "Le récit, pas à pas",
+      "texte": "Dans *La République*, c'est Socrate qui raconte, et son interlocuteur s'appelle Glaucon. Le passage se trouve au début du livre VII (514a-517c dans la numérotation habituelle).\n\nLa scène est construite avec soin. Les prisonniers sont attachés de telle façon qu'ils ne peuvent regarder que la paroi du fond. La lumière vient d'« un feu allumé au loin sur une hauteur », qui « brille derrière eux ». Entre ce feu et eux, des porteurs font défiler des figures d'hommes et d'animaux, un peu comme un spectacle de marionnettes.\n\nGlaucon s'étonne : « Voilà un étrange tableau et d'étranges prisonniers. » Socrate répond simplement : « Ils nous ressemblent. » Toute la force de l'allégorie tient dans cette réponse : la caverne, c'est notre condition ordinaire."
+    },
+    {
+      "intertitre": "Que signifie chaque élément ?",
+      "texte": "Platon oppose deux mondes. La caverne représente le [[monde sensible]], celui que nous percevons par nos sens et qui n'offre que des apparences. Le monde extérieur, baigné de lumière, représente le [[monde intelligible]], celui des [[Idées]], que l'on saisit par la pensée. Le trajet du prisonnier libéré, des ombres jusqu'au soleil, représente l'éducation du philosophe : le passage de l'ignorance à la connaissance des Idées.\n\nLe soleil, enfin, symbolise l'[[Idée du Bien]]. Pour Platon, c'est elle qui rend toutes choses connaissables, comme le soleil rend les choses visibles. Elle se trouve « aux dernières limites du monde intelligible » et on ne l'aperçoit « qu'avec peine ».\n\nL'allégorie prolonge deux images qui la précèdent de peu : l'analogie du Soleil et celle de la Ligne, qui découpe la réalité en domaine visible et domaine intelligible.",
+      "image": {
+        "src": "/images/caverne-de-platon/platon",
+        "alt": "Buste de Platon, copie romaine d'après Silanion, musées du Capitole, Rome",
+        "legende": "Buste de Platon, copie romaine d'après Silanion, musées du Capitole",
+        "credit": "Photo : Marie-Lan Nguyen",
+        "licence": "CC BY 2.5",
+        "licence_url": "https://creativecommons.org/licenses/by/2.5",
+        "url_source": "https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.jpg",
+        "largeur": 960,
+        "hauteur": 1440
+      }
+    },
+    {
+      "intertitre": "Éduquer, c'est tourner le regard",
+      "texte": "Le chemin du prisonnier est douloureux : la lumière l'éblouit, il doit s'habituer. Pour Platon, apprendre n'est pas facile ni immédiat.\n\nSurtout, l'éducation ne consiste pas à remplir une tête vide. Chacun possède déjà la capacité de connaître ; encore faut-il la diriger dans la bonne direction. L'éducation est donc un art de la conversion du regard : détourner l'âme des ombres pour l'orienter vers ce qui est vraiment.",
+      "citation": {
+        "texte": "L'éducation est l'art de tourner cet organe même.",
+        "auteur": "Platon",
+        "reference": "La République, livre VII (trad. Émile Chambry)"
+      }
+    },
+    {
+      "intertitre": "Pourquoi redescendre ?",
+      "texte": "Celui qui a vu le soleil n'a plus envie de retourner dans l'obscurité. Pourtant, Platon estime que les philosophes doivent être contraints de redescendre dans la caverne, c'est-à-dire dans la cité, pour la gouverner.\n\nLe retour est risqué. Celui qui veut délivrer les autres et les conduire vers la lumière dérange ceux qui préfèrent leurs ombres. Platon va jusqu'à écrire que, s'ils pouvaient le saisir, ils le tueraient. Difficile de ne pas penser à Socrate, le maître de Platon, condamné à mort par Athènes."
+    }
+  ],
+  "video": {
+    "youtube_id": "N519gbEXbbw",
+    "titre": "PLATON - L'allégorie de la caverne",
+    "chaine": "Le Précepteur",
+    "duree": "47 min",
+    "url": "https://www.youtube.com/watch?v=N519gbEXbbw",
+    "verifie_le": "2026-09-26"
+  },
+  "quiz": [
+    {
+      "question": "Que voient les prisonniers sur la paroi de la caverne ?",
+      "choix": ["Des reflets dans l'eau", "Les ombres d'objets portés derrière eux", "Des peintures rupestres", "Le soleil"],
+      "reponse": 1,
+      "explication": "Un feu, derrière eux, projette sur la paroi les ombres des figures portées le long d'un petit mur."
+    },
+    {
+      "question": "Que symbolise le soleil dans l'allégorie ?",
+      "choix": ["Le roi de la cité", "L'Idée du Bien", "Le feu de la caverne", "Les dieux de l'Olympe"],
+      "reponse": 1,
+      "explication": "Le soleil représente l'Idée du Bien, qui rend toutes choses connaissables comme le soleil les rend visibles."
+    },
+    {
+      "question": "Vrai ou faux : pour Platon, éduquer, c'est remplir une tête vide.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 1,
+      "explication": "Faux : l'éducation est « l'art de tourner » le regard de l'âme vers ce qui est vrai."
+    }
+  ],
+  "glossaire": [
+    { "mot": "monde sensible", "definition": "Chez Platon, le monde que nous percevons par les sens : changeant, fait d'apparences." },
+    { "mot": "monde intelligible", "definition": "Chez Platon, le monde que l'on connaît par la pensée seule : celui des Idées, stables et vraies." },
+    { "mot": "Idées", "definition": "Chez Platon, les modèles parfaits et éternels des choses (l'Idée du beau, du juste…). On dit aussi « Formes »." },
+    { "mot": "Idée du Bien", "definition": "Chez Platon, l'Idée la plus haute, qui rend toutes les autres connaissables, comme le soleil rend les choses visibles." }
+  ],
+  "epoque": "Antiquité",
+  "region": "Grèce",
+  "tags": ["Grèce antique", "Platon", "connaissance", "éducation", "politique"],
+  "lies": ["socrate", "cogito"],
+  "sources": [
+    {
+      "titre": "Plato: The Republic",
+      "url": "https://iep.utm.edu/republic/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-26",
+      "sert_a": "emplacement du passage (livre VII, 514a-517c), Glaucon, symbolique du soleil et de l'Idée du Bien, éducation comme conversion, retour obligé des philosophes, lien avec le Soleil et la Ligne"
+    },
+    {
+      "titre": "La République (trad. Chambry) / Livre VII",
+      "url": "https://fr.wikisource.org/wiki/La_R%C3%A9publique_(trad._Chambry)/Livre_VII",
+      "site": "Wikisource (texte de Platon)",
+      "consulte_le": "2026-09-26",
+      "sert_a": "détails du récit (feu, mur, figures) et citations exactes"
+    },
+    {
+      "titre": "Plato's Ethics and Politics in The Republic",
+      "url": "https://plato.stanford.edu/entries/plato-ethics-politics/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-26",
+      "sert_a": "place de l'Idée du Bien derrière les images du Soleil, de la Ligne et de la Caverne"
+    }
+  ],
+  "verifie_le": "2026-09-26"
+}

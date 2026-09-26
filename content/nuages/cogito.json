@@ -1,0 +1,114 @@
+{
+  "id": "cogito",
+  "ordre": 5,
+  "type": "citation",
+  "titre": "« Je pense, donc je suis »",
+  "accroche": "La phrase la plus célèbre de la philosophie française est née d'un doute radical.",
+  "image": {
+    "src": "/images/cogito/descartes",
+    "alt": "Portrait de René Descartes, d'après Frans Hals : homme aux cheveux longs, moustache fine, col blanc",
+    "legende": "Portrait de René Descartes, d'après Frans Hals",
+    "credit": "D'après Frans Hals",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg",
+    "largeur": 817,
+    "hauteur": 1000
+  },
+  "minute": "En 1637, René Descartes publie sans nom d'auteur le *Discours de la méthode*. Il y cherche une vérité absolument certaine, sur laquelle bâtir toute la connaissance.\n\nPour la trouver, il décide de douter de tout ce qui peut être mis en doute. Nos sens nous trompent parfois. Et toutes les pensées que nous avons éveillés peuvent aussi nous venir en dormant : comment être sûr de ne pas rêver ? Descartes fait donc comme si tout ce qu'il croyait n'était pas plus vrai que ses songes.\n\nMais au moment même où il doute, il pense. Et s'il pense, il faut bien qu'il soit quelque chose. D'où la formule : « je pense, donc je suis ». Cette vérité est, écrit-il, « si ferme et si assurée » que les suppositions les plus extravagantes des [[sceptiques]] ne peuvent pas l'ébranler. Il en fait « le premier principe de la philosophie ».\n\nLa version latine, *[[cogito]], ergo sum*, n'apparaît qu'en 1644, dans les *Principes de la philosophie*.",
+  "approfondissement": [
+    {
+      "intertitre": "Descartes en quelques dates",
+      "texte": "René Descartes naît le 31 mars 1596 à La Haye, en Touraine. Vers 1606-1607, il entre au collège jésuite de La Flèche, tout juste fondé.\n\nÀ la fin de 1628, il s'installe aux Provinces-Unies (les Pays-Bas actuels), où il passe l'essentiel de sa vie. Il y publie en 1637 le *Discours de la méthode*, suivi de trois essais scientifiques : la *Dioptrique*, les *Météores* et la *Géométrie*. Viennent ensuite les *Méditations* (1641, en latin), les *Principes de la philosophie* (1644, en latin, traduits en français en 1647) et *Les Passions de l'âme* (1649).\n\nInvité par la reine Christine de Suède, il part pour Stockholm, où il meurt le 11 février 1650.",
+      "image": {
+        "src": "/images/cogito/discours-1637",
+        "alt": "Page de titre de la première édition du Discours de la méthode, 1637",
+        "legende": "Page de titre de la première édition du Discours de la méthode, 1637 (BnF, Gallica)",
+        "credit": "Numérisation BnF / Gallica",
+        "licence": "Domaine public",
+        "url_source": "https://commons.wikimedia.org/wiki/File:Page_de_titre_de_la_premi%C3%A8re_%C3%A9dition_du_discours_de_la_m%C3%A9thode.jpg",
+        "largeur": 960,
+        "hauteur": 1296
+      }
+    },
+    {
+      "intertitre": "Le doute méthodique",
+      "texte": "Le [[doute méthodique]] n'est pas un doute de sceptique qui abandonne toute recherche. C'est un outil : on rejette provisoirement tout ce qui n'est pas absolument certain, pour voir si quelque chose résiste.\n\nDescartes procède par étapes, chaque argument allant plus loin que le précédent. D'abord les sens, qui nous trompent parfois. Puis le rêve : toute expérience que je crois vivre éveillé, je pourrais aussi la vivre en dormant. Enfin, dans les *Méditations*, une hypothèse vertigineuse : un [[malin génie]] tout-puissant pourrait me tromper même sur les mathématiques.\n\nAu bout de ce doute, une seule chose tient : moi qui doute, je pense, donc j'existe.",
+      "citation": {
+        "texte": "Je pense, donc je suis.",
+        "auteur": "René Descartes",
+        "reference": "Discours de la méthode, quatrième partie (1637)"
+      }
+    },
+    {
+      "intertitre": "« Je suis, j'existe »",
+      "texte": "Détail surprenant : la célèbre formule « je pense, donc je suis » n'apparaît pas telle quelle dans les *Méditations*. Dans la deuxième méditation, Descartes écrit plutôt que la proposition « je suis, j'existe » est nécessairement vraie chaque fois qu'il la prononce ou la conçoit dans son esprit.\n\nPourquoi cette nuance ? Parce que le « donc » laisse croire à un raisonnement en plusieurs étapes, un [[syllogisme]]. Or, dans ses réponses aux objections publiées avec les *Méditations*, Descartes explique que cette vérité est reconnue « par une simple intuition de l'esprit ». Les commentateurs discutent encore de ce point : Descartes refuse-t-il toute forme de déduction, ou seulement la forme du syllogisme ?"
+    },
+    {
+      "intertitre": "Une première pierre",
+      "texte": "Pour Descartes, le cogito est le point fixe à partir duquel reconstruire tout le savoir. Il en tire une conséquence : je suis certain d'être une « chose qui pense ».\n\nSa méthode s'inspire des mathématiques. Il admirait les longues chaînes de raisonnements simples des géomètres et supposait que toutes les connaissances humaines s'enchaînent de la même façon. Trouver une première vérité indubitable, puis avancer pas à pas : voilà son projet."
+    }
+  ],
+  "video": {
+    "youtube_id": "OjKY5Okx9wQ",
+    "titre": "DESCARTES - Je pense donc je suis",
+    "chaine": "Le Précepteur",
+    "duree": "26 min",
+    "url": "https://www.youtube.com/watch?v=OjKY5Okx9wQ",
+    "verifie_le": "2026-09-26"
+  },
+  "quiz": [
+    {
+      "question": "Dans quel livre la phrase « je pense, donc je suis » apparaît-elle en français ?",
+      "choix": ["Les Méditations", "Le Discours de la méthode", "Les Passions de l'âme", "La Géométrie"],
+      "reponse": 1,
+      "explication": "Dans le Discours de la méthode (1637), quatrième partie. La version latine apparaît en 1644 dans les Principes."
+    },
+    {
+      "question": "Pourquoi Descartes doute-t-il même de ce qu'il perçoit ?",
+      "choix": ["Parce qu'il avait une mauvaise vue", "Parce que les pensées de la veille peuvent aussi venir en rêve", "Parce que l'Église le lui demandait", "Parce qu'il refusait toute science"],
+      "reponse": 1,
+      "explication": "Les mêmes pensées que nous avons éveillés peuvent nous venir en dormant : on ne peut donc pas s'y fier sans examen."
+    },
+    {
+      "question": "Quelle formule Descartes emploie-t-il dans la deuxième méditation ?",
+      "choix": ["« Je doute, donc je suis »", "« Je suis, j'existe »", "« Je rêve, donc je suis »", "« Je sens, donc je suis »"],
+      "reponse": 1,
+      "explication": "Dans les Méditations, il écrit que la proposition « je suis, j'existe » est nécessairement vraie chaque fois qu'il la conçoit."
+    }
+  ],
+  "glossaire": [
+    { "mot": "cogito", "definition": "« Je pense » en latin ; désigne la première certitude de Descartes : je pense, donc je suis." },
+    { "mot": "sceptiques", "definition": "Philosophes qui doutent qu'on puisse atteindre une connaissance certaine." },
+    { "mot": "doute méthodique", "definition": "Doute volontaire et provisoire, utilisé comme méthode pour trouver une vérité certaine." },
+    { "mot": "malin génie", "definition": "Hypothèse de Descartes : un être tout-puissant et trompeur qui nous ferait nous tromper sur tout." },
+    { "mot": "syllogisme", "definition": "Raisonnement en trois temps : deux prémisses et une conclusion (ex. : tout homme est mortel ; Socrate est un homme ; donc Socrate est mortel)." }
+  ],
+  "epoque": "XVIIe siècle",
+  "region": "France",
+  "tags": ["France", "Descartes", "doute", "connaissance", "rationalisme"],
+  "lies": ["caverne-de-platon", "socrate"],
+  "sources": [
+    {
+      "titre": "René Descartes",
+      "url": "https://plato.stanford.edu/entries/descartes/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-26",
+      "sert_a": "dates de naissance et de mort, La Flèche, installation aux Provinces-Unies, dates de publication des œuvres, reine Christine"
+    },
+    {
+      "titre": "Descartes' Epistemology",
+      "url": "https://plato.stanford.edu/entries/descartes-epistemology/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-26",
+      "sert_a": "étapes du doute (sens, rêve, malin génie), « je suis, j'existe », intuition ou inférence, « chose qui pense », modèle des géomètres"
+    },
+    {
+      "titre": "Discours de la méthode (éd. Cousin) / Quatrième partie",
+      "url": "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_(%C3%A9d._Cousin)/Quatri%C3%A8me_partie",
+      "site": "Wikisource (texte de Descartes)",
+      "consulte_le": "2026-09-26",
+      "sert_a": "citations exactes : « je pense, donc je suis », « si ferme et si assurée », « premier principe de la philosophie », argument du rêve"
+    }
+  ],
+  "verifie_le": "2026-09-26"
+}

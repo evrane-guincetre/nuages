@@ -1,0 +1,101 @@
+{
+  "id": "tao",
+  "ordre": 4,
+  "type": "concept",
+  "titre": "Le Tao, la Voie",
+  "accroche": "Une Voie que les mots ne peuvent pas dire, et une sagesse qui préfère l'eau à la force.",
+  "image": {
+    "src": "/images/tao/laozi-buffle",
+    "alt": "Laozi chevauchant un buffle, peinture de Zhang Lu (dynastie Ming), musée national du Palais, Taipei",
+    "legende": "Laozi chevauchant un buffle, Zhang Lu, dynastie Ming (musée national du Palais, Taipei)",
+    "credit": "Zhang Lu",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Zhang_Lu-Laozi_Riding_an_Ox.jpg",
+    "largeur": 926,
+    "hauteur": 1688
+  },
+  "minute": "Le Tao (on écrit aussi Dao) signifie « la Voie ». C'est l'idée centrale du *Tao Te King* (ou *Daodejing*), un court livre chinois d'environ 5 000 caractères, divisé en 81 chapitres.\n\nLe livre est attribué à Lao-tseu (Laozi), dont le nom veut dire « Vieux Maître ». Selon l'historien chinois Sima Qian, il aurait été archiviste à la cour des Zhou. Quittant la Chine par une passe de l'ouest, il aurait confié au gardien de la frontière, Yin Xi, un livre en deux parties. Beaucoup de spécialistes pensent aujourd'hui que ce personnage est légendaire.\n\nLe Tao est le principe de toutes choses, mais il échappe aux sens et aux mots. La première phrase du livre le dit : « La voie qui peut être exprimée par la parole n'est pas la Voie éternelle. »\n\nPour vivre en accord avec le Tao, le sage pratique le [[wu wei]], le « non-agir » : agir sans forcer et sans calcul égoïste. Son modèle est l'eau, qui fait du bien à tous les êtres sans lutter.",
+  "approfondissement": [
+    {
+      "intertitre": "Lao-tseu, entre histoire et légende",
+      "texte": "Tout ce que la tradition raconte sur Lao-tseu vient d'une courte biographie écrite par Sima Qian dans ses *Mémoires historiques* (*Shiji*). Il y porte le nom de famille Li et le prénom Er. Confucius serait venu le consulter et, de retour auprès de ses disciples, l'aurait comparé à un puissant dragon.\n\nLes historiens sont prudents. Pour certains, Lao-tseu n'a jamais existé. Et les spécialistes des textes voient dans le *Tao Te King* un recueil de passages plus courts, rassemblés et organisés, plutôt que l'œuvre d'une seule main. Des ensembles de sentences ont sans doute été mis par écrit à partir de la seconde moitié du Ve siècle avant notre ère, avant que le livre ne prenne une forme assez stable au IIIe siècle."
+    },
+    {
+      "intertitre": "Des manuscrits sortis de terre",
+      "texte": "Au XXe siècle, l'archéologie a renouvelé notre connaissance du texte. En 1973, à Mawangdui, près de Changsha, on découvre deux manuscrits du *Laozi* sur soie, dans une tombe scellée en 168 avant notre ère. Surprise : les deux grandes parties y sont dans l'ordre inverse de celui des éditions habituelles.\n\nEn 1993, une tombe de Guodian, dans la province du Hubei, livre des lattes de bambou inscrites, datées d'environ 300 avant notre ère. Elles contiennent environ 2 000 caractères qui correspondent au *Laozi*, soit bien plus d'un siècle avant les manuscrits de Mawangdui."
+    },
+    {
+      "intertitre": "Dao et De",
+      "texte": "Le titre *Tao Te King* signifie à peu près « Livre de la Voie et de la Vertu ». Dans la version courante, les chapitres 1 à 37 forment le livre de la Voie (*Dao*), et les chapitres 38 à 81 celui de la Vertu (*De*).\n\nLe **Dao** est sans forme et sans figure : on ne peut ni le voir, ni l'entendre, ni vraiment le nommer. Le **De** est ce que chaque être reçoit du Dao : une force, une puissance authentique, plus qu'une vertu au sens moral.\n\nUne autre notion importante est le [[ziran]], le « naturel » : le Dao n'est modelé sur rien d'autre que lui-même, et le sage imite cette spontanéité."
+    },
+    {
+      "intertitre": "Le non-agir et la leçon de l'eau",
+      "texte": "Le [[wu wei]] ne veut pas dire rester immobile. C'est une action libérée du désir égoïste, qui suit le cours naturel des choses au lieu de le forcer.\n\nLe livre aime les images de la douceur. L'eau revient souvent (par exemple aux chapitres 8 et 78) : elle cède, elle prend la place la plus basse, et elle incarne pourtant une force profonde. Autre image : le [[bois brut]], simple et non travaillé, symbole d'une vie authentique, sans artifice.\n\nLe sage, dit encore le chapitre 8, « ne lutte contre personne ; c'est pourquoi il ne reçoit aucune marque de blâme ».",
+      "citation": {
+        "texte": "L'homme d'une vertu supérieure est comme l'eau. L'eau excelle à faire du bien aux êtres et ne lutte point.",
+        "auteur": "Lao-tseu",
+        "reference": "Tao Te King, chapitre 8 (trad. Stanislas Julien, 1842)"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que signifie le mot « Tao » ?",
+      "choix": ["La Force", "La Voie", "Le Ciel", "Le Maître"],
+      "reponse": 1,
+      "explication": "Tao (ou Dao) signifie « la Voie »."
+    },
+    {
+      "question": "Le « non-agir » (wu wei) consiste-t-il à ne rien faire du tout ?",
+      "choix": ["Oui, il faut rester immobile", "Non, il s'agit d'agir sans forcer ni chercher son intérêt"],
+      "reponse": 1,
+      "explication": "Le wu wei n'est pas l'inaction totale : c'est une action libérée du désir égoïste, en accord avec le cours des choses."
+    },
+    {
+      "question": "À quoi le chapitre 8 compare-t-il l'homme d'une vertu supérieure ?",
+      "choix": ["À une montagne", "À l'eau", "Au feu", "À un vieil arbre"],
+      "reponse": 1,
+      "explication": "« L'homme d'une vertu supérieure est comme l'eau » : elle fait du bien aux êtres et ne lutte point."
+    }
+  ],
+  "glossaire": [
+    { "mot": "wu wei", "definition": "« Non-agir » : agir sans forcer, sans désir égoïste, en suivant le cours naturel des choses." },
+    { "mot": "ziran", "definition": "« Naturel », « spontané » : ce qui est ainsi de soi-même, sans modèle extérieur." },
+    { "mot": "bois brut", "definition": "En chinois pu : le bloc de bois non taillé, image de la simplicité et de l'authenticité." }
+  ],
+  "epoque": "Antiquité",
+  "region": "Chine",
+  "tags": ["Chine", "taoïsme", "sagesse", "philosophies orientales"],
+  "lies": ["bateau-de-thesee", "socrate"],
+  "sources": [
+    {
+      "titre": "Laozi",
+      "url": "https://plato.stanford.edu/entries/laozi/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-26",
+      "sert_a": "biographie de Sima Qian, doutes sur l'existence de Laozi, datation du texte, manuscrits de Mawangdui et Guodian, parties Dao et De, wuwei, ziran, eau, bois brut"
+    },
+    {
+      "titre": "Laozi",
+      "url": "https://iep.utm.edu/laozi/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-26",
+      "sert_a": "sens du nom « Vieux Maître », rencontre avec Confucius (le dragon), départ vers l'ouest, 81 chapitres et environ 5 000 caractères, recueil de plusieurs mains"
+    },
+    {
+      "titre": "Tao Te King (Stanislas Julien) / Chapitre 01",
+      "url": "https://fr.wikisource.org/wiki/Tao_Te_King_(Stanislas_Julien)/Chapitre_01",
+      "site": "Wikisource (traduction de 1842)",
+      "consulte_le": "2026-09-26",
+      "sert_a": "citation de la première phrase"
+    },
+    {
+      "titre": "Tao Te King (Stanislas Julien) / Chapitre 08",
+      "url": "https://fr.wikisource.org/wiki/Tao_Te_King_(Stanislas_Julien)/Chapitre_08",
+      "site": "Wikisource (traduction de 1842)",
+      "consulte_le": "2026-09-26",
+      "sert_a": "citation sur l'eau"
+    }
+  ],
+  "verifie_le": "2026-09-26"
+}

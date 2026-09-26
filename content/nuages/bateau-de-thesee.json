@@ -1,0 +1,113 @@
+{
+  "id": "bateau-de-thesee",
+  "ordre": 3,
+  "type": "experience",
+  "titre": "Le bateau de Thésée",
+  "accroche": "Si l'on remplace une à une toutes les planches d'un bateau, est-ce encore le même bateau ?",
+  "image": {
+    "src": "/images/bateau-de-thesee/trireme",
+    "alt": "L'Olympias, reconstitution moderne d'une trière athénienne, à quai en Grèce",
+    "legende": "L'Olympias, reconstitution moderne d'une trière athénienne (ce n'est pas le bateau de Thésée)",
+    "credit": "George E. Koronaios",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:The_trireme_Olympias_on_23_February_2019.jpg",
+    "largeur": 960,
+    "hauteur": 640
+  },
+  "minute": "Selon la légende, le héros Thésée revint sain et sauf à Athènes avec les jeunes gens qu'il avait accompagnés, à bord d'une galère à trente rames. Les Athéniens conservèrent ce navire pendant des siècles, jusqu'à l'époque de Démétrios de Phalère. Pour l'entretenir, ils retiraient de temps en temps les vieilles planches et les remplaçaient par des neuves.\n\nL'écrivain grec Plutarque raconte que ce bateau devint un exemple célèbre chez les philosophes : les uns disaient qu'il restait le même, les autres que ce n'était plus le même navire.\n\nLa question semble simple, mais elle ne l'est pas. Si l'on change une planche, c'est toujours le même bateau. Et dix ? Et toutes ? À quel moment cesse-t-il d'être « le bateau de Thésée » ?\n\nAu XVIIe siècle, le philosophe anglais Thomas Hobbes complique l'énigme : et si quelqu'un récupérait toutes les vieilles planches pour remonter le navire d'origine ? Lequel des deux serait le vrai ?\n\nDerrière ce casse-tête se cache une grande question : qu'est-ce qui fait qu'une chose reste la même au fil du temps ?",
+  "approfondissement": [
+    {
+      "intertitre": "Ce que raconte Plutarque",
+      "texte": "L'histoire vient de la *Vie de Thésée* de Plutarque (chapitre 23). Il y décrit le navire à trente rames sur lequel Thésée était revenu à Athènes. Les Athéniens le conservaient avec soin, en remplaçant régulièrement le bois abîmé par du bois neuf.\n\nPlutarque ajoute que ce bateau servait d'illustration aux philosophes dans une question très discutée : celle de la « croissance », c'est-à-dire du changement. Une chose qui change sans cesse de matière reste-t-elle la même chose ?\n\nL'expérience de pensée était née : pas besoin de laboratoire, il suffit d'imaginer le cas et de chercher une réponse cohérente.",
+      "image": {
+        "src": "/images/bateau-de-thesee/thesee-minotaure",
+        "alt": "Thésée et le Minotaure, décor peint au centre d'une coupe grecque à figures rouges, British Museum",
+        "legende": "Thésée et le Minotaure, coupe attique à figures rouges (British Museum)",
+        "credit": "Photo : Marie-Lan Nguyen",
+        "licence": "CC BY 2.5",
+        "licence_url": "https://creativecommons.org/licenses/by/2.5",
+        "url_source": "https://commons.wikimedia.org/wiki/File:Theseus_Minotaur_BM_Vase_E84.jpg",
+        "largeur": 960,
+        "hauteur": 960
+      },
+      "citation": {
+        "texte": "Les uns déclaraient qu'il restait le même, les autres que ce n'était pas le même navire.",
+        "auteur": "Plutarque",
+        "reference": "Vie de Thésée, 23 (traduction libre)"
+      }
+    },
+    {
+      "intertitre": "Le coup de théâtre de Hobbes",
+      "texte": "Dans son traité *De Corpore*, publié en 1655, Thomas Hobbes ajoute un rebondissement. Imaginons qu'un gardien ramasse toutes les planches d'origine, au fur et à mesure qu'on les retire, puis les réassemble dans le même ordre.\n\nNous voilà avec deux bateaux : l'un exposé à Athènes, fait de planches neuves, l'autre chez le gardien, fait des planches d'origine. Lequel est le bateau de Thésée ?\n\nCertains diront : celui d'Athènes, car un bateau peut survivre au remplacement progressif de ses pièces. D'autres diront : celui du gardien, car un objet peut survivre au fait d'être démonté puis remonté. Les deux arguments semblent convaincants… mais ensemble, ils voudraient dire que le bateau existe deux fois !\n\nEt si l'on remonte le fil de l'histoire, la conclusion est encore plus étrange : dès le départ, il y aurait eu deux bateaux de Thésée au même endroit et au même moment."
+    },
+    {
+      "intertitre": "Quelques réponses des philosophes",
+      "texte": "Les philosophes ont proposé plusieurs solutions.\n\n**L'essentialisme méréologique** : un objet est défini par ses parties exactes. Dès qu'on change une planche, ce n'est plus le même bateau. C'est radical, mais cohérent.\n\n**Le [[quadridimensionnalisme]]** : un objet s'étend dans le temps comme une route s'étend dans l'espace. Le bateau a des « parties temporelles » différentes à différents moments, comme une route a des tronçons différents.\n\n**La coïncidence** : avant la séparation, deux bateaux distincts occupaient le même endroit au même moment.\n\n**Le déflationnisme** : il n'y a pas de fait caché à découvrir. Tout dépend de la manière dont nous choisissons d'utiliser le mot « même »."
+    },
+    {
+      "intertitre": "Et nous, dans tout ça ?",
+      "texte": "Le bateau de Thésée ne parle pas seulement de bateaux. Il pose la question de l'[[identité]] à travers le temps, qui vaut pour les objets, les villes, les institutions… et les personnes.\n\nEs-tu la même personne que l'enfant que tu étais ? Ton corps a changé, tes idées aussi. Qu'est-ce qui fait alors que c'est toujours « toi » ? Ce petit navire antique ouvre ainsi l'une des plus grandes questions de la philosophie."
+    }
+  ],
+  "video": {
+    "youtube_id": "PWud6qbSwug",
+    "titre": "#filosofix : « Le bateau de Thésée » (Français)",
+    "chaine": "SRF Kultur Sternstunden (télévision publique suisse)",
+    "duree": "3 min",
+    "url": "https://www.youtube.com/watch?v=PWud6qbSwug",
+    "verifie_le": "2026-09-26"
+  },
+  "quiz": [
+    {
+      "question": "Quel auteur antique raconte que les Athéniens conservaient le navire de Thésée ?",
+      "choix": ["Homère", "Plutarque", "Hobbes", "Aristote"],
+      "reponse": 1,
+      "explication": "C'est Plutarque, dans sa Vie de Thésée (chapitre 23)."
+    },
+    {
+      "question": "Qu'ajoute Thomas Hobbes à l'énigme ?",
+      "choix": ["Le bateau fait naufrage", "Un gardien remonte un second bateau avec les vieilles planches", "Thésée revient réclamer son bateau", "On repeint entièrement le bateau"],
+      "reponse": 1,
+      "explication": "Avec les planches d'origine réassemblées, on obtient deux bateaux candidats au titre de « bateau de Thésée »."
+    },
+    {
+      "question": "Pour l'essentialisme méréologique, le bateau aux planches neuves est-il encore celui de Thésée ?",
+      "choix": ["Oui", "Non"],
+      "reponse": 1,
+      "explication": "Non : pour cette position, un objet ne survit pas à la perte d'une seule de ses parties."
+    }
+  ],
+  "glossaire": [
+    { "mot": "quadridimensionnalisme", "definition": "Théorie selon laquelle les objets s'étendent dans le temps comme dans l'espace, et ont des « parties temporelles »." },
+    { "mot": "identité", "definition": "Fait d'être une seule et même chose. Ici : ce qui fait qu'une chose reste la même malgré le changement." }
+  ],
+  "epoque": "Antiquité",
+  "region": "Grèce",
+  "tags": ["Grèce antique", "identité", "métaphysique", "paradoxe"],
+  "lies": ["caverne-de-platon", "cogito"],
+  "sources": [
+    {
+      "titre": "Plutarch, Life of Theseus (trad. B. Perrin, 1914)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Theseus*.html",
+      "site": "LacusCurtius, Université de Chicago",
+      "consulte_le": "2026-09-26",
+      "sert_a": "récit d'origine : navire à trente rames, conservation jusqu'à Démétrios de Phalère, planches remplacées, débat des philosophes"
+    },
+    {
+      "titre": "Material Constitution",
+      "url": "https://plato.stanford.edu/entries/material-constitution/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-26",
+      "sert_a": "version de Hobbes (le gardien et les deux bateaux), formulation de l'énigme, principales réponses philosophiques"
+    },
+    {
+      "titre": "Thomas Hobbes",
+      "url": "https://plato.stanford.edu/entries/hobbes/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-26",
+      "sert_a": "date de publication du De Corpore (1655)"
+    }
+  ],
+  "verifie_le": "2026-09-26"
+}

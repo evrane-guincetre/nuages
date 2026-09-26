@@ -1,0 +1,123 @@
+{
+  "id": "socrate",
+  "ordre": 1,
+  "type": "philosophe",
+  "titre": "Socrate",
+  "accroche": "Le philosophe qui n'a rien écrit, qui disait ne rien savoir… et qui a changé la philosophie pour toujours.",
+  "image": {
+    "src": "/images/socrate/mort-de-socrate",
+    "alt": "La Mort de Socrate, tableau de Jacques-Louis David (1787) : Socrate, entouré de ses disciples, tend la main vers la coupe de ciguë",
+    "legende": "La Mort de Socrate, Jacques-Louis David, 1787 (Metropolitan Museum of Art)",
+    "credit": "Jacques-Louis David",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg",
+    "largeur": 960,
+    "hauteur": 631
+  },
+  "minute": "Socrate naît à Athènes vers 469 av. J.-C. Son père, Sophronisque, est tailleur de pierre ; sa mère, Phénarète, sage-femme. Chose étonnante : il n'a jamais rien écrit. Tout ce que nous savons de lui vient d'autres auteurs, surtout son élève Platon, l'historien Xénophon et le poète comique Aristophane, qui se moque de lui dans sa pièce *Les Nuées*.\n\nSa façon de philosopher est unique. Il discute dans Athènes avec ceux qui se croient savants et les interroge : qu'est-ce que le courage ? qu'est-ce que la justice ? De question en question, ses interlocuteurs découvrent que leurs définitions ne tiennent pas. C'est la [[réfutation]]. Socrate, lui, affirme ne rien savoir d'important, et cette [[ignorance socratique]] fait sa force.\n\nEn 399 av. J.-C., trois citoyens l'accusent d'[[impiété]] et de corrompre la jeunesse. Condamné à mort, il boit la ciguë. Lors de son procès, il aurait déclaré qu'une vie sans examen ne vaut pas d'être vécue.",
+  "approfondissement": [
+    {
+      "intertitre": "Un philosophe sans livres",
+      "texte": "Socrate n'a laissé aucun texte. Pourtant, il fait partie de la poignée de penseurs qui ont transformé la façon même de concevoir la philosophie. Ce que nous savons de lui passe par trois témoins principaux : Aristophane, qui le caricature dans *Les Nuées* (vers 423 av. J.-C.) ; Xénophon, qui lui consacre plusieurs ouvrages ; et surtout Platon, qui en fait le personnage principal de ses dialogues.\n\nCes portraits ne concordent pas toujours. Les spécialistes parlent du « problème socratique » : toutes nos informations sont de seconde main, et la plupart sont vivement discutées. Il est donc difficile de séparer le Socrate historique du personnage littéraire.\n\nOn sait tout de même qu'il était citoyen d'Athènes, marié à Xanthippe, père de trois fils, et qu'il a combattu comme soldat à Potidée, à Délion et à Amphipolis. À Potidée, il sauva la vie du jeune Alcibiade, blessé.",
+      "image": {
+        "src": "/images/socrate/buste",
+        "alt": "Buste en marbre de Socrate, copie romaine d'un original grec, musée du Louvre",
+        "legende": "Buste de Socrate, copie romaine, musée du Louvre",
+        "credit": "Photo : Eric Gaba (Wikimedia Commons)",
+        "licence": "Domaine public",
+        "url_source": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg",
+        "largeur": 960,
+        "hauteur": 1280
+      }
+    },
+    {
+      "intertitre": "Accoucher les esprits",
+      "texte": "La méthode de Socrate consiste à examiner une affirmation ou une définition par une série de questions. Il ne transmet pas un savoir tout fait : il aide les autres à reconnaître par eux-mêmes ce qui est vrai.\n\nDans le *Théétète* de Platon, Socrate compare son travail à celui des sages-femmes, le métier de sa mère. Lui aussi aide à « accoucher », mais des âmes et non des corps. Son talent principal, dit-il, est de savoir si ce que l'esprit de son interlocuteur met au monde est vrai ou faux. On appelle cet art la [[maïeutique]].\n\nSocrate ne prétend pas posséder la vérité. Il affirme ne rien savoir d'important, veut écouter les autres… et garde pourtant toujours l'avantage dans la discussion. C'est ce qu'on appelle l'[[ironie socratique]].",
+      "citation": {
+        "texte": "Une vie sans examen ne vaut pas d'être vécue.",
+        "auteur": "Socrate, selon Platon",
+        "reference": "Apologie de Socrate, 38a"
+      }
+    },
+    {
+      "intertitre": "L'oracle et la voix intérieure",
+      "texte": "Un ami de Socrate, Chéréphon, alla consulter l'oracle d'Apollon à Delphes. L'oracle répondit que personne n'était plus sage que Socrate. Surpris, Socrate interpréta cette réponse ainsi : s'il est plus sage que les autres, c'est seulement parce qu'il a conscience de son ignorance. On résume souvent cette idée par la formule « je sais que je ne sais rien », qui ne figure pourtant pas mot pour mot chez Platon.\n\nSocrate disait aussi entendre un [[daimonion]], une voix intérieure qui l'empêchait de faire certaines choses, parfois sans importance, parfois graves.\n\nDeux idées lui sont souvent attribuées : « toute vertu est savoir » et « nul ne fait le mal volontairement ». Autrement dit, celui qui fait le mal se trompe sur ce qui est bon."
+    },
+    {
+      "intertitre": "Le procès de 399 av. J.-C.",
+      "texte": "Au printemps 399 av. J.-C., trois citoyens, Mélétos, Anytos et Lycon, accusent Socrate d'impiété, c'est-à-dire de ne pas honorer les dieux de la cité, et de corrompre la jeunesse. Il est reconnu coupable et condamné à mort.\n\nIl meurt en buvant la ciguë, un poison tiré d'une plante. Le peintre Jacques-Louis David a immortalisé cette scène en 1787 : Socrate continue de parler à ses amis en tendant la main vers la coupe.\n\nSa mort a profondément marqué Platon, qui a écrit l'*Apologie de Socrate*, sa version de la défense de son maître devant ses juges."
+    }
+  ],
+  "video": {
+    "youtube_id": "UvOPy_iay0w",
+    "titre": "-399, le procès de Socrate | Quand l'histoire fait dates",
+    "chaine": "ARTE",
+    "duree": "27 min",
+    "url": "https://www.youtube.com/watch?v=UvOPy_iay0w",
+    "verifie_le": "2026-09-26"
+  },
+  "quiz": [
+    {
+      "question": "Qu'a écrit Socrate ?",
+      "choix": ["Les Nuées", "L'Apologie de Socrate", "Rien du tout", "La République"],
+      "reponse": 2,
+      "explication": "Socrate n'a jamais rien écrit. Nous le connaissons par Platon, Xénophon et Aristophane (l'auteur des Nuées)."
+    },
+    {
+      "question": "À quel métier Socrate compare-t-il sa méthode dans le Théétète ?",
+      "choix": ["Tailleur de pierre", "Sage-femme", "Médecin", "Juge"],
+      "reponse": 1,
+      "explication": "Comme sa mère, sage-femme, il aide à « accoucher », mais des esprits : c'est la maïeutique."
+    },
+    {
+      "question": "De quoi Socrate est-il accusé en 399 av. J.-C. ?",
+      "choix": ["De trahison au profit de Sparte", "D'impiété et de corruption de la jeunesse", "D'avoir volé le trésor d'Athènes", "D'avoir insulté l'oracle de Delphes"],
+      "reponse": 1,
+      "explication": "Mélétos, Anytos et Lycon l'accusent de ne pas honorer les dieux de la cité et de corrompre la jeunesse."
+    }
+  ],
+  "glossaire": [
+    { "mot": "réfutation", "definition": "En grec elenchos : examen d'une affirmation par une série de questions, qui montre ses contradictions." },
+    { "mot": "ignorance socratique", "definition": "Attitude de Socrate qui affirme ne rien savoir d'important : il est conscient des limites de son savoir." },
+    { "mot": "impiété", "definition": "Manque de respect envers les dieux ; à Athènes, c'était un crime (en grec asebeia)." },
+    { "mot": "maïeutique", "definition": "« Art de l'accouchement » : méthode de Socrate qui aide l'autre à faire naître ses propres idées, puis vérifie si elles sont vraies." },
+    { "mot": "ironie socratique", "definition": "Manière de Socrate de se dire ignorant et de laisser parler les autres, pour mieux révéler leurs contradictions." },
+    { "mot": "daimonion", "definition": "Voix intérieure, d'origine divine selon Socrate, qui le détournait de certaines actions." }
+  ],
+  "epoque": "Antiquité",
+  "dates": { "debut": -469, "fin": -399 },
+  "region": "Grèce",
+  "tags": ["Grèce antique", "Athènes", "méthode", "éthique", "procès"],
+  "lies": ["caverne-de-platon", "cogito"],
+  "sources": [
+    {
+      "titre": "Socrates",
+      "url": "https://plato.stanford.edu/entries/socrates/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-26",
+      "sert_a": "dates, famille, campagnes militaires, procès (accusateurs, chefs d'accusation, ciguë), sources antiques, daimonion, ironie, problème socratique"
+    },
+    {
+      "titre": "Socrates",
+      "url": "https://iep.utm.edu/socrates/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-26",
+      "sert_a": "méthode par questions, oracle de Delphes, « toute vertu est savoir », « nul ne fait le mal volontairement », citation de l'Apologie 38a"
+    },
+    {
+      "titre": "Plato on Knowledge in the Theaetetus",
+      "url": "https://plato.stanford.edu/entries/plato-theaetetus/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-26",
+      "sert_a": "comparaison de Socrate avec une sage-femme (maïeutique)"
+    },
+    {
+      "titre": "Socrate",
+      "url": "https://fr.wikipedia.org/wiki/Socrate",
+      "site": "Wikipédia (en appui)",
+      "consulte_le": "2026-09-26",
+      "sert_a": "la formule « je sais que je ne sais rien » n'est pas littérale chez Platon"
+    }
+  ],
+  "verifie_le": "2026-09-26"
+}
