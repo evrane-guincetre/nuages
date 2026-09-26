@@ -1,0 +1,106 @@
+"use client";
+
+import { useEffect, useRef } from "react";
+import { motion } from "framer-motion";
+import type { NuageResume } from "@/content/schema";
+import { useNuages } from "@/lib/store";
+import { annoncer } from "@/components/ui/Annonce";
+import { partagerLien } from "@/lib/partage";
+
+// Menu d'un nuage de l'accueil (clic droit sur PC, appui long sur mobile)
+export default function MenuNuage({
+  nuage,
+  x,
+  y,
+  onOuvrir,
+  onFermer,
+}: {
+  nuage: NuageResume;
+  x: number;
+  y: number;
+  onOuvrir: () => void;
+  onFermer: () => void;
+}) {
+  const favori = useNuages((s) => s.favoris.includes(nuage.id));
+  const lu = useNuages((s) => !!s.lectures[nuage.id]);
+  const { basculerFavori, enregistrerLecture, masquer } = useNuages.getState();
+  const boite = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    boite.current?.querySelector("button")?.focus();
+    const touche = (e: KeyboardEvent) => e.key === "Escape" && onFermer();
+    window.addEventListener("keydown", touche);
+    return () => window.removeEventListener("keydown", touche);
+  }, [onFermer]);
+
+  // Garde le menu dans l'écran
+  const largeur = 250;
+  const gauche = Math.max(12, Math.min(x, (typeof window !== "undefined" ? innerWidth : 400) - largeur - 12));
+  const haut = Math.max(12, Math.min(y, (typeof window !== "undefined" ? innerHeight : 800) - 300));
+
+  const action = (f: () => void) => () => {
+    f();
+    onFermer();
+  };
+
+  const items: { label: string; icone: string; f: () => void }[] = [
+    { label: "Ouvrir", icone: "↗", f: onOuvrir },
+    {
+      label: favori ? "Retirer des favoris" : "Ajouter aux favoris",
+      icone: favori ? "★" : "☆",
+      f: () => {
+        basculerFavori(nuage.id);
+        annoncer(favori ? "Retiré des favoris" : "Ajouté aux favoris ★");
+      },
+    },
+    {
+      label: lu ? "Marquer comme relu" : "Marquer comme lu",
+      icone: "✓",
+      f: () => {
+        enregistrerLecture(nuage.id);
+        annoncer("Marqué comme lu ✓");
+      },
+    },
+    { label: "Partager le lien", icone: "⤴", f: () => partagerLien(nuage.titre, `/nuage/${nuage.id}/`) },
+    {
+      label: "Ne plus proposer ce sujet",
+      icone: "⊘",
+      f: () => {
+        masquer(nuage.id);
+        annoncer("Sujet masqué (à rétablir dans Réglages)");
+      },
+    },
+  ];
+
+  return (
+    <div className="fixed inset-0 z-[55]" onPointerDown={onFermer} onContextMenu={(e) => e.preventDefault()}>
+      <motion.div
+        ref={boite}
+        role="menu"
+        aria-label={`Actions pour ${nuage.titre}`}
+        initial={{ opacity: 0, scale: 0.94 }}
+        animate={{ opacity: 1, scale: 1 }}
+        transition={{ duration: 0.14 }}
+        onPointerDown={(e) => e.stopPropagation()}
+        className="verre absolute overflow-hidden rounded-2xl p-1.5"
+        style={{ left: gauche, top: haut, width: largeur, background: "var(--verre-fort)", transformOrigin: "top left" }}
+      >
+        <p className="truncate px-3 pt-2 pb-1.5 font-serif text-lg">{nuage.titre}</p>
+        {items.map((it) => (
+          <button
+            key={it.label}
+            type="button"
+            role="menuitem"
+            onClick={action(it.f)}
+            className="flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left text-sm text-[var(--encre)] hover:bg-white/50 focus:bg-white/50 focus:outline-none dark:hover:bg-white/10 dark:focus:bg-white/10"
+          >
+            <span className="w-4 text-center opacity-70" aria-hidden>
+              {it.icone}
+            </span>
+            {it.label}
+          </button>
+        ))}
+      </motion.div>
+    </div>
+  );
+}

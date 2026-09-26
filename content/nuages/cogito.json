@@ -85,6 +85,7 @@
   ],
   "epoque": "XVIIe siècle",
   "region": "France",
+  "themes": ["connaissance", "esprit", "métaphysique"],
   "tags": ["France", "Descartes", "doute", "connaissance", "rationalisme"],
   "lies": ["caverne-de-platon", "socrate"],
   "sources": [

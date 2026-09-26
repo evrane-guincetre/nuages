@@ -1,12 +1,13 @@
 "use client";
 
-import { useMemo, useRef, useState, type MutableRefObject } from "react";
+import { Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState, type MutableRefObject } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
-import { Cloud, Clouds, Html } from "@react-three/drei";
+import { Html } from "@react-three/drei";
 import * as THREE from "three";
 import type { NuageResume } from "@/content/schema";
 import { TYPE_INFO } from "@/lib/types";
-import Etiquette from "./Etiquette";
+import Etiquette, { type StatutNuage } from "./Etiquette";
+import Particules, { creerBouffees, type EtatNuage } from "./Particules";
 import { DISTANCE_CAMERA, disposer, type Point } from "./disposition";
 
 export type Glisse = {
@@ -15,13 +16,13 @@ export type Glisse = {
   vx: number;
   vy: number;
   actif: boolean;
-  bouge: boolean;
+  bouge: boolean; // vrai dès que le doigt ou la souris a dépassé le seuil : ce n'est plus un clic
 };
 
+export type ElementCiel = { n: NuageResume; grand: boolean; statut: StatutNuage };
+
 type Props = {
-  jour: NuageResume;
-  autres: NuageResume[];
-  lus: Set<string>;
+  elements: ElementCiel[]; // le nuage du jour en premier
   graine: number;
   couleurCiel: string;
   reduit: boolean;
@@ -29,11 +30,10 @@ type Props = {
   glisseRef: MutableRefObject<Glisse>;
   onChoisir: (id: string) => void;
   onSurvol: (id: string) => void;
+  onMenu: (id: string, x: number, y: number) => void;
+  onAppui: (id: string, x: number, y: number) => void;
   onLent: () => void;
 };
-
-const LIMITE_X = 7;
-const LIMITE_Y = 6;
 
 export default function Scene3D(props: Props) {
   return (
@@ -50,191 +50,230 @@ export default function Scene3D(props: Props) {
   );
 }
 
-function Contenu({
-  jour,
-  autres,
-  lus,
-  graine,
-  couleurCiel,
-  reduit,
-  envol,
-  glisseRef,
-  onChoisir,
-  onSurvol,
-  onLent,
-}: Props) {
-  const { size } = useThree();
+// Graine stable tirée de l'identifiant : un nuage garde toujours la même forme
+function graineDe(id: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < id.length; i++) h = Math.imul(h ^ id.charCodeAt(i), 16777619);
+  return h >>> 0;
+}
+
+function couleurDe(ciel: string, el: ElementCiel): THREE.Color {
+  const c = new THREE.Color(ciel);
+  c.lerp(new THREE.Color(TYPE_INFO[el.n.type].teinte), el.grand ? 0.1 : 0.16);
+  if (el.statut.revoir) c.lerp(new THREE.Color("#c4b5fd"), 0.35);
+  else if (el.statut.lu) c.lerp(new THREE.Color("#ffe19a"), 0.3);
+  return c;
+}
+
+function Contenu({ elements, graine, couleurCiel, reduit, envol, glisseRef, onChoisir, onSurvol, onMenu, onAppui, onLent }: Props) {
+  const { size, invalidate } = useThree();
   const portrait = size.width < size.height;
-  const positions = useMemo(
-    () => disposer(autres.length, portrait, graine),
-    [autres.length, portrait, graine]
+  const etatsRef = useRef(new Map<string, EtatNuage>());
+
+  // Positions calculées une seule fois par ciel (graine) et par orientation
+  const { points, limites } = useMemo(
+    () => disposer(elements.length - 1, portrait, graine),
+    [elements.length, portrait, graine]
   );
-  const tous = useMemo(
-    () => [
-      { n: jour, pos: [0, portrait ? 0 : 0.4, 0] as Point, grand: true },
-      ...autres.map((n, i) => ({ n, pos: positions[i], grand: false })),
-    ],
-    [jour, autres, positions, portrait]
-  );
-  const cible = envol ? tous.find((t) => t.n.id === envol)?.pos ?? null : null;
+  const cibles = useMemo(() => {
+    const m = new Map<string, Point>();
+    elements.forEach((el, i) => m.set(el.n.id, i === 0 ? [0, portrait ? 0 : 0.4, 0] : points[i - 1]));
+    return m;
+  }, [elements, points, portrait]);
+
+  // Synchronise les nuages animés avec la liste : les nouveaux arrivent du fond,
+  // ceux qui ne sont plus dans le ciel s'éloignent puis disparaissent.
+  useLayoutEffect(() => {
+    const etats = etatsRef.current;
+    elements.forEach((el, i) => {
+      const cible = new THREE.Vector3(...cibles.get(el.n.id)!);
+      const existant = etats.get(el.n.id);
+      if (existant) {
+        existant.cible.copy(cible);
+        existant.couleur.copy(couleurDe(couleurCiel, el));
+        existant.sortie = null;
+      } else {
+        const depart = cible.clone().multiplyScalar(1.4);
+        depart.z -= 14;
+        etats.set(el.n.id, {
+          id: el.n.id,
+          cible,
+          pos: depart,
+          centre: depart.clone(),
+          phase: i + 1,
+          apparition: 0,
+          sortie: null,
+          survol: 0,
+          survolCible: 0,
+          vibDebut: -10,
+          couleur: couleurDe(couleurCiel, el),
+          bouffees: creerBouffees(graineDe(el.n.id), el.grand),
+        });
+      }
+    });
+    const presents = new Set(elements.map((el) => el.n.id));
+    for (const e of etats.values()) {
+      if (!presents.has(e.id) && !e.sortie) {
+        const dir = new THREE.Vector3(e.pos.x || 0.5, e.pos.y || 0.3, 0).normalize();
+        dir.z = -0.8;
+        e.sortie = dir;
+      }
+    }
+    invalidate();
+  }, [elements, cibles, couleurCiel, invalidate]);
+
+  const cible = envol ? cibles.get(envol) ?? null : null;
 
   return (
     <>
-      <Camera portrait={portrait} glisseRef={glisseRef} cible={cible} reduit={reduit} />
+      <Camera portrait={portrait} glisseRef={glisseRef} cible={cible} reduit={reduit} limites={limites} />
       <SondeFps onLent={onLent} />
-      <Clouds material={THREE.MeshBasicMaterial} texture="/textures/cloud.png" limit={260}>
-        {tous.map((t, i) => (
-          <Nuage3D
-            key={`${t.n.id}-${graine}`}
-            nuage={t.n}
-            position={t.pos}
-            grand={t.grand}
-            index={i}
-            lu={lus.has(t.n.id)}
-            couleurCiel={couleurCiel}
-            reduit={reduit}
-            glisseRef={glisseRef}
-            onChoisir={onChoisir}
-            onSurvol={onSurvol}
-          />
-        ))}
-      </Clouds>
+      <Suspense fallback={null}>
+        <Particules etatsRef={etatsRef} reduit={reduit} />
+      </Suspense>
+      {/* Le tout premier <Html> monté dans la scène reste vide (effet de bord de drei
+          au premier rendu du Canvas) : celui-ci, invisible, absorbe ce défaut. */}
+      <Html>
+        <span hidden />
+      </Html>
+      {elements.map((el) => (
+        <ZoneNuage
+          key={el.n.id}
+          element={el}
+          etatsRef={etatsRef}
+          glisseRef={glisseRef}
+          onChoisir={onChoisir}
+          onSurvol={onSurvol}
+          onMenu={onMenu}
+          onAppui={onAppui}
+        />
+      ))}
     </>
   );
 }
 
-function Nuage3D({
-  nuage,
-  position,
-  grand,
-  index,
-  lu,
-  couleurCiel,
-  reduit,
+// Zone de clic et étiquette d'un nuage. La sphère invisible suit la dérive lente du
+// nuage mais jamais son grossissement ni sa vibration : sa taille ne change pas au
+// survol, la souris ne peut donc pas entrer et sortir en boucle.
+function ZoneNuage({
+  element,
+  etatsRef,
   glisseRef,
   onChoisir,
   onSurvol,
+  onMenu,
+  onAppui,
 }: {
-  nuage: NuageResume;
-  position: Point;
-  grand: boolean;
-  index: number;
-  lu: boolean;
-  couleurCiel: string;
-  reduit: boolean;
+  element: ElementCiel;
+  etatsRef: MutableRefObject<Map<string, EtatNuage>>;
   glisseRef: MutableRefObject<Glisse>;
   onChoisir: (id: string) => void;
   onSurvol: (id: string) => void;
+  onMenu: (id: string, x: number, y: number) => void;
+  onAppui: (id: string, x: number, y: number) => void;
 }) {
+  const { n, grand, statut } = element;
+  const id = n.id;
   const groupe = useRef<THREE.Group>(null);
-  const [survol, setSurvol] = useState(false);
-  const debutSurvol = useRef(0);
-  const apparition = useRef(0);
-  const { invalidate } = useThree();
+  const surSphereRef = useRef(false);
+  const surEtiquetteRef = useRef(false);
+  const minuteurRef = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  const [actif, setActif] = useState(false);
+  const { clock, invalidate } = useThree();
 
-  // Couleur : blanc du ciel + reflet de la teinte du type (+ doré si déjà lu)
-  const couleur = useMemo(() => {
-    const c = new THREE.Color(couleurCiel);
-    c.lerp(new THREE.Color(TYPE_INFO[nuage.type].teinte), grand ? 0.1 : 0.16);
-    if (lu) c.lerp(new THREE.Color("#ffe19a"), 0.3);
-    if (survol) c.lerp(new THREE.Color("#ffffff"), 0.45);
-    return `#${c.getHexString()}`;
-  }, [couleurCiel, nuage.type, grand, lu, survol]);
-
-  useFrame((state, delta) => {
-    const g = groupe.current;
-    if (!g) return;
-    const t = state.clock.elapsedTime;
-    apparition.current = Math.min(1, apparition.current + delta * (reduit ? 10 : 1.4));
-    const a = 1 - Math.pow(1 - apparition.current, 3);
-    const derive = reduit ? 0 : 1;
-    let vib = 0;
-    if (survol && !reduit) {
-      const dt = t - debutSurvol.current;
-      vib = Math.sin(dt * 38) * 0.05 * Math.exp(-dt * 5);
-    }
-    g.position.set(
-      position[0] + Math.sin(t * 0.06 + index * 1.7) * 0.45 * derive + vib,
-      position[1] + Math.sin(t * 0.22 + index) * 0.22 * derive,
-      position[2]
-    );
-    const echelle = (survol ? 1.09 : 1) * (0.6 + 0.4 * a);
-    g.scale.setScalar(THREE.MathUtils.damp(g.scale.x, echelle, 8, delta));
-    if (reduit && apparition.current < 1) invalidate();
+  useFrame(() => {
+    const e = etatsRef.current.get(id);
+    if (e && groupe.current) groupe.current.position.copy(e.centre);
   });
 
-  const changerSurvol = (v: boolean) => {
-    if (v && !survol) {
-      debutSurvol.current = performance.now() / 1000;
-      onSurvol(nuage.id);
+  useEffect(() => () => clearTimeout(minuteurRef.current), []);
+
+  // Survol = sphère OU étiquette. On attend un peu avant de dire « sorti ».
+  const majSurvol = () => {
+    const dedans = surSphereRef.current || surEtiquetteRef.current;
+    const e = etatsRef.current.get(id);
+    clearTimeout(minuteurRef.current);
+    if (dedans) {
+      if (e && e.survolCible !== 1) {
+        e.survolCible = 1;
+        e.vibDebut = clock.elapsedTime;
+        onSurvol(id);
+      }
+      setActif(true);
+      document.body.style.cursor = "pointer";
+      invalidate();
+    } else {
+      minuteurRef.current = setTimeout(() => {
+        if (surSphereRef.current || surEtiquetteRef.current) return;
+        const x = etatsRef.current.get(id);
+        if (x) x.survolCible = 0;
+        setActif(false);
+        document.body.style.cursor = "";
+        invalidate();
+      }, 140);
     }
-    setSurvol(v);
-    invalidate();
   };
 
   const choisir = () => {
     if (glisseRef.current.bouge) return;
-    changerSurvol(true);
-    onChoisir(nuage.id);
+    const e = etatsRef.current.get(id);
+    if (e) {
+      e.survolCible = 1;
+      e.vibDebut = clock.elapsedTime;
+    }
+    invalidate();
+    onChoisir(id);
   };
 
-  const b: [number, number, number] = grand ? [3, 0.9, 1] : [1.7, 0.55, 0.6];
+  const rayon: [number, number, number] = grand ? [4.4, 2.4, 1.6] : [2.5, 1.5, 1];
 
   return (
-    <group ref={groupe} scale={0.6}>
-      <Cloud
-        seed={index * 11 + 3}
-        segments={grand ? 26 : 14}
-        bounds={b}
-        volume={grand ? 4.2 : 2.5}
-        smallestVolume={0.4}
-        growth={grand ? 1.6 : 1.1}
-        speed={reduit ? 0 : 0.12}
-        fade={5}
-        opacity={lu ? 0.95 : 0.85}
-        color={couleur}
-      />
-      {grand && (
-        <Cloud
-          seed={99}
-          segments={10}
-          bounds={[4, 0.6, 0.8]}
-          volume={2.6}
-          position={[0, -1, -1]}
-          speed={reduit ? 0 : 0.08}
-          opacity={0.5}
-          fade={5}
-          color={couleur}
-        />
-      )}
-      {/* Zone cliquable invisible */}
+    <group ref={groupe}>
       <mesh
-        scale={[b[0] * 1.4, b[1] * 2.6, b[2] * 1.6]}
+        scale={rayon}
         onPointerOver={(e) => {
           e.stopPropagation();
-          if (e.pointerType === "mouse") changerSurvol(true);
-          document.body.style.cursor = "pointer";
+          if (e.pointerType !== "mouse") return;
+          surSphereRef.current = true;
+          majSurvol();
         }}
-        onPointerOut={() => {
-          changerSurvol(false);
-          document.body.style.cursor = "";
+        onPointerOut={(e) => {
+          if (e.pointerType !== "mouse") return;
+          surSphereRef.current = false;
+          majSurvol();
+        }}
+        onPointerDown={(e) => {
+          e.stopPropagation();
+          if (e.pointerType !== "mouse") onAppui(id, e.nativeEvent.clientX, e.nativeEvent.clientY);
         }}
         onClick={(e) => {
           e.stopPropagation();
           choisir();
         }}
+        onContextMenu={(e) => {
+          e.stopPropagation();
+          e.nativeEvent.preventDefault();
+          onMenu(id, e.nativeEvent.clientX, e.nativeEvent.clientY);
+        }}
       >
-        <sphereGeometry args={[1, 12, 8]} />
+        <sphereGeometry args={[1, 16, 12]} />
         <meshBasicMaterial colorWrite={false} depthWrite={false} />
       </mesh>
       <Html center position={[0, grand ? -0.6 : -0.35, 1.5]} zIndexRange={[grand ? 30 : 20, 0]}>
         <Etiquette
-          nuage={nuage}
+          nuage={n}
           grand={grand}
-          lu={lu}
-          actif={survol}
+          statut={statut}
+          actif={actif}
           onChoisir={choisir}
-          onSurvol={changerSurvol}
+          onSurvol={(v) => {
+            surEtiquetteRef.current = v;
+            majSurvol();
+          }}
+          onMenu={(x, y) => onMenu(id, x, y)}
+          onAppui={(e) => {
+            if (e.pointerType !== "mouse") onAppui(id, e.clientX, e.clientY);
+          }}
         />
       </Html>
     </group>
@@ -247,18 +286,21 @@ function Camera({
   glisseRef,
   cible,
   reduit,
+  limites,
 }: {
   portrait: boolean;
   glisseRef: MutableRefObject<Glisse>;
   cible: Point | null;
   reduit: boolean;
+  limites: { x: number; y: number };
 }) {
-  const regard = useRef(new THREE.Vector3());
+  const regardRef = useRef(new THREE.Vector3());
   const distance = portrait ? DISTANCE_CAMERA.portrait : DISTANCE_CAMERA.paysage;
 
   useFrame((state, delta) => {
     const camera = state.camera;
     const g = glisseRef.current;
+    const dt = Math.min(delta, 0.1);
     if (!g.actif) {
       g.x += g.vx;
       g.y += g.vy;
@@ -267,8 +309,8 @@ function Camera({
       if (Math.abs(g.vx) < 1e-4) g.vx = 0;
       if (Math.abs(g.vy) < 1e-4) g.vy = 0;
     }
-    g.x = THREE.MathUtils.clamp(g.x, -LIMITE_X, LIMITE_X);
-    g.y = THREE.MathUtils.clamp(g.y, -LIMITE_Y, LIMITE_Y);
+    g.x = THREE.MathUtils.clamp(g.x, -limites.x, limites.x);
+    g.y = THREE.MathUtils.clamp(g.y, -limites.y, limites.y);
 
     let px = g.x;
     let py = g.y;
@@ -286,25 +328,27 @@ function Camera({
       rz = cible[2];
       vitesse = 3.2;
     }
-    camera.position.x = THREE.MathUtils.damp(camera.position.x, px, vitesse, delta);
-    camera.position.y = THREE.MathUtils.damp(camera.position.y, py, vitesse, delta);
-    camera.position.z = THREE.MathUtils.damp(camera.position.z, pz, vitesse, delta);
-    regard.current.set(
-      THREE.MathUtils.damp(regard.current.x, rx, vitesse, delta),
-      THREE.MathUtils.damp(regard.current.y, ry, vitesse, delta),
-      THREE.MathUtils.damp(regard.current.z, rz, vitesse, delta)
+    camera.position.x = THREE.MathUtils.damp(camera.position.x, px, vitesse, dt);
+    camera.position.y = THREE.MathUtils.damp(camera.position.y, py, vitesse, dt);
+    camera.position.z = THREE.MathUtils.damp(camera.position.z, pz, vitesse, dt);
+    const r = regardRef.current;
+    r.set(
+      THREE.MathUtils.damp(r.x, rx, vitesse, dt),
+      THREE.MathUtils.damp(r.y, ry, vitesse, dt),
+      THREE.MathUtils.damp(r.z, rz, vitesse, dt)
     );
-    camera.lookAt(regard.current);
-    if (g.vx || g.vy || g.actif || Math.abs(camera.position.z - pz) > 0.01) state.invalidate();
+    camera.lookAt(r);
+    if (g.vx || g.vy || g.actif || Math.abs(camera.position.z - pz) > 0.01 || Math.abs(camera.position.x - px) > 0.01)
+      state.invalidate();
   });
   return null;
 }
 
 // Mesure les images par seconde au démarrage : trop lent -> version 2D
 function SondeFps({ onLent }: { onLent: () => void }) {
-  const mesure = useRef({ debut: 0, images: 0, fini: false });
+  const mesureRef = useRef({ debut: 0, images: 0, fini: false });
   useFrame((state) => {
-    const m = mesure.current;
+    const m = mesureRef.current;
     if (m.fini) return;
     const t = state.clock.elapsedTime;
     if (t < 0.8) return;

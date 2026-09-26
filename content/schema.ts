@@ -22,6 +22,23 @@ export const EPOQUES = [
   "Contemporain",
 ] as const;
 
+// Grands thèmes (menu Catégories)
+export const THEMES = [
+  "éthique",
+  "politique",
+  "métaphysique",
+  "connaissance",
+  "esthétique",
+  "logique",
+  "langage",
+  "esprit",
+  "religion",
+  "sciences",
+  "société",
+  "histoire",
+  "sagesse",
+] as const;
+
 const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "date au format AAAA-MM-JJ");
 
 export const imageSchema = z.object({
@@ -93,6 +110,7 @@ export const nuageSchema = z.object({
   // Pour la frise : années de début et de fin (négatives avant J.-C.)
   dates: z.object({ debut: z.number().int(), fin: z.number().int().optional() }).optional(),
   region: z.string().min(2),
+  themes: z.array(z.enum(THEMES)).min(1),
   tags: z.array(z.string()).min(1),
   lies: z.array(z.string()),
   sources: z.array(sourceSchema).min(2),
@@ -102,9 +120,11 @@ export const nuageSchema = z.object({
 export type Nuage = z.infer<typeof nuageSchema>;
 export type NuageImage = z.infer<typeof imageSchema>;
 export type NuageType = (typeof TYPES)[number];
+export type Theme = (typeof THEMES)[number];
+export type Epoque = (typeof EPOQUES)[number];
 
 // Version légère envoyée au navigateur pour le ciel et l'archive
 export type NuageResume = Pick<
   Nuage,
-  "id" | "ordre" | "type" | "titre" | "accroche" | "epoque" | "tags" | "region" | "dates"
+  "id" | "ordre" | "type" | "titre" | "accroche" | "epoque" | "tags" | "region" | "dates" | "themes"
 > & { vignette: string; alt: string };

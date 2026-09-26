@@ -65,6 +65,7 @@
   ],
   "epoque": "Antiquité",
   "region": "Chine",
+  "themes": ["sagesse", "métaphysique", "religion"],
   "tags": ["Chine", "taoïsme", "sagesse", "philosophies orientales"],
   "lies": ["bateau-de-thesee", "socrate"],
   "sources": [

@@ -40,6 +40,7 @@ export function toResume(n: Nuage): NuageResume {
     tags: n.tags,
     region: n.region,
     dates: n.dates,
+    themes: n.themes,
     vignette: `${n.image.src}-480.webp`,
     alt: n.image.alt,
   };

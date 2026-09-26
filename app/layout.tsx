@@ -3,6 +3,7 @@ import { Inter, Newsreader } from "next/font/google";
 import { scriptCiel } from "@/lib/ciel";
 import HorlogeCiel from "@/components/ui/HorlogeCiel";
 import Confettis from "@/components/ui/Confettis";
+import Annonce from "@/components/ui/Annonce";
 import "./globals.css";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
@@ -48,6 +49,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <HorlogeCiel />
         {children}
         <Confettis />
+        <Annonce />
       </body>
     </html>
   );

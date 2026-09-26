@@ -34,21 +34,21 @@ export default function Lecture({
   sources: React.ReactNode;
 }) {
   const info = TYPE_INFO[nuage.type];
-  const marquerLu = useNuages((s) => s.marquerLu);
+  const enregistrerLecture = useNuages((s) => s.enregistrerLecture);
   const enregistrerQuiz = useNuages((s) => s.enregistrerQuiz);
-  const lus = useNuages((s) => s.lus);
+  const lecture = useNuages((s) => s.lectures[nuage.id]);
 
   const lire = useCallback(() => {
-    const { nouveauJour } = marquerLu(nuage.id);
+    const { nouveauJour } = enregistrerLecture(nuage.id);
     if (nouveauJour) {
       const n = serie(useNuages.getState().jours);
       lancerConfettis(n > 1 ? `Série : ${n} jours d'affilée ☁︎` : "Premier nuage du jour ☁︎");
     }
-  }, [marquerLu, nuage.id]);
+  }, [enregistrerLecture, nuage.id]);
 
   const quizFini = (score: number, total: number) => {
-    enregistrerQuiz(nuage.id, score, total);
     lire();
+    enregistrerQuiz(nuage.id, score, total);
     if (score === total) lancerConfettis("Quiz réussi !");
   };
 
@@ -102,7 +102,7 @@ export default function Lecture({
             <p className="mt-3 max-w-xl font-serif text-lg text-white/90 italic sm:text-xl">{nuage.accroche}</p>
             <p className="mt-4 text-xs text-white/75">
               1 min · + {minutesPlusLoin} min pour aller plus loin · {nuage.epoque}
-              {lus[nuage.id] ? " · ✓ déjà lu" : ""}
+              {lecture ? " · ✓ déjà lu" : ""}
             </p>
           </div>
         </motion.header>

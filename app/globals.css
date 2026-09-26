@@ -9,6 +9,8 @@
 }
 
 :root {
+  /* Hauteur de la barre d'onglets du bas (téléphone seulement) */
+  --barre-bas: calc(4.25rem + env(safe-area-inset-bottom));
   --ciel-haut: #3f93e0;
   --ciel-milieu: #8cc7f2;
   --ciel-bas: #e6f4ff;
@@ -129,7 +131,7 @@ body {
 /* Texte de lecture */
 .lecture {
   font-family: var(--font-serif);
-  font-size: 1.2rem;
+  font-size: calc(1.2rem * var(--echelle-texte, 1));
   line-height: 1.72;
   font-optical-sizing: auto;
 }
@@ -148,8 +150,17 @@ body {
 
 @media (min-width: 768px) {
   .lecture {
-    font-size: 1.28rem;
+    font-size: calc(1.28rem * var(--echelle-texte, 1));
   }
+}
+
+/* Réglage « animations réduites » de l'appli */
+.calme *,
+.calme *::before,
+.calme *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -170,4 +181,32 @@ body {
 
 .nuit .teinte-texte {
   filter: brightness(1.25) saturate(1.1);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --barre-bas: 0px;
+  }
+}
+
+/* Étiquettes des nuages : pas de menu « copier l'image » sur appui long (iOS) */
+.etiquette,
+.etiquette img {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Nuages de la version 2D */
+.flotte {
+  animation: flotte 7s ease-in-out infinite alternate;
+}
+
+@keyframes flotte {
+  from {
+    transform: translateY(-6px);
+  }
+  to {
+    transform: translateY(6px);
+  }
 }

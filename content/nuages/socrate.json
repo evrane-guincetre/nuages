@@ -87,6 +87,7 @@
   "epoque": "Antiquité",
   "dates": { "debut": -469, "fin": -399 },
   "region": "Grèce",
+  "themes": ["éthique", "connaissance", "sagesse"],
   "tags": ["Grèce antique", "Athènes", "méthode", "éthique", "procès"],
   "lies": ["caverne-de-platon", "cogito"],
   "sources": [

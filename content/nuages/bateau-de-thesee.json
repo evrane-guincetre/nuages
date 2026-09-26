@@ -84,6 +84,7 @@
   ],
   "epoque": "Antiquité",
   "region": "Grèce",
+  "themes": ["métaphysique", "logique"],
   "tags": ["Grèce antique", "identité", "métaphysique", "paradoxe"],
   "lies": ["caverne-de-platon", "cogito"],
   "sources": [

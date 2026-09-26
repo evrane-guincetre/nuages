@@ -42,3 +42,5 @@ next-env.d.ts
 
 # cahier des charges personnel
 Prompt.txt
+
+.vercel

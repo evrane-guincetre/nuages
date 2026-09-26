@@ -86,6 +86,7 @@
   ],
   "epoque": "Antiquité",
   "region": "Grèce",
+  "themes": ["connaissance", "métaphysique", "politique"],
   "tags": ["Grèce antique", "Platon", "connaissance", "éducation", "politique"],
   "lies": ["socrate", "cogito"],
   "sources": [

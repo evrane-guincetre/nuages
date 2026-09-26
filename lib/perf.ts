@@ -1,6 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { useNuages } from "./store";
 
 type Capacites = { webgl: boolean; modeste: boolean };
 
@@ -38,10 +39,13 @@ function abonnerMouvement(f: () => void) {
   return () => mq.removeEventListener("change", f);
 }
 
+// Réglage du système OU réglage « animations réduites » de l'appli
 export function useMouvementReduit(): boolean {
-  return useSyncExternalStore(
+  const systeme = useSyncExternalStore(
     abonnerMouvement,
     () => window.matchMedia(REQUETE).matches,
     () => false
   );
+  const reglage = useNuages((s) => s.reglages.animations === "reduites");
+  return systeme || reglage;
 }
