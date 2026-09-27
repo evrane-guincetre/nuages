@@ -1,0 +1,135 @@
+{
+  "id": "la-bibliotheque-d-alexandrie",
+  "ordre": 24,
+  "type": "culture",
+  "titre": "La bibliothèque d'Alexandrie",
+  "accroche": "La plus célèbre bibliothèque de l'Antiquité a-t-elle vraiment brûlé ? L'histoire est moins spectaculaire, et plus instructive, que la légende.",
+  "image": {
+    "src": "/images/la-bibliotheque-d-alexandrie/corven",
+    "alt": "Gravure imaginaire d'une grande salle à colonnes remplie de rouleaux, où des savants en toge lisent et discutent",
+    "legende": "La grande bibliothèque d'Alexandrie telle qu'on l'imaginait au XIXe siècle (gravure d'O. Von Corven)",
+    "credit": "O. Von Corven",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Ancientlibraryalex.jpg",
+    "largeur": 960,
+    "hauteur": 976
+  },
+  "minute": "Au IIIe siècle av. J.-C., les rois grecs d'Égypte, les Ptolémées, veulent faire d'Alexandrie une ville capable de rivaliser avec Athènes. Ils y réunissent des savants et une immense collection de livres, écrits sur des rouleaux de papyrus.\n\nLa bibliothèque d'Alexandrie devient le symbole d'un rêve : rassembler tout le savoir du monde.\n\nMais que sait-on vraiment ? Étonnamment peu. Aucun texte antique ne raconte sa fondation. Les chiffres anciens, jusqu'à 700 000 rouleaux, sont sans doute très exagérés.\n\nEt sa destruction ? On accuse souvent Jules César, dont les soldats mettent le feu au port en 48 av. J.-C. D'autres suspects ont été désignés ensuite : des empereurs romains, des chrétiens, un calife arabe. ==Pour beaucoup d'historiens, il n'y a pas eu un seul grand incendie, mais une lente disparition.==\n\nLe papyrus s'abîme avec l'humidité et le temps. Sans argent ni volonté pour recopier les livres, une bibliothèque meurt d'elle-même.",
+  "approfondissement": [
+    {
+      "intertitre": "Une fondation mystérieuse",
+      "texte": "La tradition attribue la création de la bibliothèque au roi Ptolémée II, qui règne à partir de 284 av. J.-C. Mais d'autres récits font intervenir Démétrios de Phalère, un ancien élève d'Aristote réfugié à la cour de son père, Ptolémée Ier. Or Démétrios est tombé en disgrâce à l'avènement de Ptolémée II : il est donc difficile qu'il ait travaillé avec lui.\n\nLa bibliothèque était liée au [[Mouseion]], le « sanctuaire des Muses », une institution où vivaient et travaillaient des savants. Mais même le lien exact entre les deux reste mal connu.",
+      "saviez_vous": "Le médecin Galien raconte que les Ptolémées faisaient saisir les livres des navires de passage pour les copier. L'historien Roger Bagnall juge ces anecdotes célèbres probablement invraisemblables."
+    },
+    {
+      "intertitre": "Combien de livres ?",
+      "texte": "Les auteurs anciens donnent des chiffres vertigineux : 200 000, 400 000, voire 700 000 rouleaux. Mais ils se contredisent, et les nombres se déformaient facilement en étant recopiés.\n\nL'historien Roger Bagnall a fait le calcul. Tous les auteurs grecs connus jusqu'au IIIe siècle av. J.-C. n'auraient pas pu remplir autant de rouleaux, même en comptant largement. Le vrai nombre était sans doute bien plus faible, peut-être dix fois moins. Cela en faisait malgré tout une collection exceptionnelle pour l'Antiquité.\n\nLe savant Callimaque en tira un catalogue célèbre, les *[[Pinakes]]*, en 120 livres, qui classait les auteurs et les œuvres par genre."
+    },
+    {
+      "intertitre": "Qui l'a détruite ?",
+      "texte": "Roger Bagnall compare l'affaire à une enquête criminelle avec plusieurs suspects. Jules César d'abord : en 48 av. J.-C., ses troupes incendient les navires et les quais d'Alexandrie, et le philosophe Sénèque évoque 40 000 livres brûlés. Pourtant, une grande bibliothèque existe encore dans la ville à l'époque romaine : l'empereur Domitien y envoie des copistes.\n\nViennent ensuite les troubles du IIIe siècle de notre ère, notamment la reprise de la ville par l'empereur Aurélien vers 273, qui dévaste le quartier des palais. En 391, le Sérapéum, un temple qui abritait une autre bibliothèque, est détruit. Quant au récit d'un calife ordonnant de brûler les livres en 642, il apparaît des siècles plus tard et relève sûrement de la légende.",
+      "citation": {
+        "texte": "Un bâtiment intact rempli de livres en décomposition n'aurait rien changé.",
+        "auteur": "Roger Bagnall, historien",
+        "reference": "« Alexandria: Library of Dreams », 2002 (traduction libre)"
+      }
+    },
+    {
+      "intertitre": "Une disparition lente",
+      "texte": "Le papyrus est un bon matériau, mais le climat humide d'Alexandrie l'abîme. Un rouleau dure rarement plus de deux ou trois siècles. Pour survivre, une bibliothèque doit sans cesse recopier ses livres. Or rien n'indique que cela ait été fait à Alexandrie. Déjà en 145 av. J.-C., le roi Ptolémée VIII avait chassé la plupart des savants du Mouseion.\n\nL'héritage, lui, est bien réel. Les savants d'Alexandrie ont inventé l'art d'établir un texte correct : le texte d'Homère que nous lisons remonte à leur travail. Ératosthène y a posé les bases mathématiques de la géographie. Surtout, la bibliothèque a légué un idéal : celui d'une [[bibliothèque universelle]]. Aujourd'hui encore, une nouvelle grande bibliothèque construite à Alexandrie, la *Bibliotheca Alexandrina*, prolonge ce rêve."
+    }
+  ],
+  "video": {
+    "youtube_id": "-McJd8nRck4",
+    "titre": "Le savoir du monde a-t-il brûlé à Alexandrie ? | Est-il vrai que… ?",
+    "chaine": "ARTE",
+    "duree": "24 min",
+    "url": "https://www.youtube.com/watch?v=-McJd8nRck4",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Pourquoi les chiffres anciens (jusqu'à 700 000 rouleaux) sont-ils douteux ?",
+      "choix": [
+        "Parce que les Grecs ne savaient pas compter",
+        "Parce que tous les auteurs connus n'auraient pas pu écrire autant de rouleaux",
+        "Parce que la bibliothèque n'a jamais existé"
+      ],
+      "reponse": 1,
+      "explication": "Selon Roger Bagnall, la littérature grecque connue ne suffit pas à remplir autant de rouleaux : le vrai chiffre était sans doute dix fois plus faible."
+    },
+    {
+      "question": "Selon beaucoup d'historiens, comment la bibliothèque a-t-elle disparu ?",
+      "choix": [
+        "Dans un seul grand incendie allumé par César",
+        "Lentement, faute d'entretien et de copies",
+        "Sur l'ordre d'un calife en 642"
+      ],
+      "reponse": 1,
+      "explication": "Le papyrus s'abîme ; sans nouvelles copies ni moyens, la bibliothèque s'est éteinte peu à peu."
+    },
+    {
+      "question": "Comment s'appelait le catalogue rédigé par Callimaque ?",
+      "choix": [
+        "Les Pinakes",
+        "Le Mouseion",
+        "La Septante"
+      ],
+      "reponse": 0,
+      "explication": "Les Pinakes, en 120 livres, classaient les auteurs et les œuvres par genre."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "Mouseion",
+      "definition": "Le « sanctuaire des Muses » d'Alexandrie : une communauté de savants entretenue par les rois."
+    },
+    {
+      "mot": "Pinakes",
+      "definition": "Grand catalogue des auteurs et des œuvres grecques, rédigé par Callimaque à partir des livres d'Alexandrie."
+    },
+    {
+      "mot": "bibliothèque universelle",
+      "definition": "Idéal d'une bibliothèque qui rassemblerait tous les livres et tout le savoir du monde."
+    }
+  ],
+  "epoque": "Antiquité",
+  "dates": {
+    "debut": -284,
+    "fin": 391
+  },
+  "region": "Égypte",
+  "themes": [
+    "histoire",
+    "connaissance",
+    "société"
+  ],
+  "tags": [
+    "Alexandrie",
+    "livres",
+    "Égypte antique",
+    "légende"
+  ],
+  "lies": [
+    "aristote",
+    "le-scepticisme",
+    "la-democratie-athenienne"
+  ],
+  "sources": [
+    {
+      "titre": "Alexandria: Library of Dreams (Roger S. Bagnall, Proceedings of the American Philosophical Society, 2002)",
+      "url": "https://archive.nyu.edu/bitstream/2451/28263/2/D172-Alexandria%20Library%20of%20Dreams.pdf",
+      "site": "Faculty Digital Archive, NYU Libraries",
+      "consulte_le": "2026-09-27",
+      "sert_a": "absence de récit antique de la fondation, Ptolémée II et Démétrios de Phalère, rivalité avec Athènes, Mouseion, chiffres anciens (200 000 à 700 000) et calcul critique, anecdotes de Galien, expulsion des savants en 145 av. J.-C., Pinakes en 120 livres, suspects (César, Aurélien vers 273, Sérapéum en 391, calife en 642), copistes de Domitien, fragilité du papyrus, texte d'Homère, Ératosthène, idéal de bibliothèque universelle, nouvelle bibliothèque d'Alexandrie, citation finale"
+    },
+    {
+      "titre": "What really happened to the Library of Alexandria? These are the theories.",
+      "url": "https://www.nationalgeographic.com/history/article/who-burned-library-of-alexandria-egypt",
+      "site": "National Geographic",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Ptolémée Ier et Démétrios, ouverture sous Ptolémée II (284-246 av. J.-C.), incendie de 48 av. J.-C. et 40 000 rouleaux, expulsion des savants par Ptolémée VIII, Sérapéum en 391, récit du calife Omar tenu pour un mythe, déclin progressif"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

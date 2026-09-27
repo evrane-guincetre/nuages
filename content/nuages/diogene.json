@@ -1,0 +1,149 @@
+{
+  "id": "diogene",
+  "ordre": 16,
+  "type": "philosophe",
+  "titre": "Diogène le Cynique",
+  "accroche": "Il vivait dans une jarre, se moquait de Platon et envoya promener Alexandre le Grand.",
+  "image": {
+    "src": "/images/diogene/gerome",
+    "alt": "Diogène assis dans sa jarre, allumant sa lanterne, entouré de chiens, tableau de Jean-Léon Gérôme",
+    "legende": "Jean-Léon Gérôme, Diogène (Walters Art Museum, Baltimore)",
+    "credit": "Jean-Léon Gérôme",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Diogenes_-_Walters_37131.jpg",
+    "largeur": 960,
+    "hauteur": 705
+  },
+  "minute": "Diogène naît vers 404 av. J.-C. à Sinope. Il doit la quitter après une affaire de fausse monnaie, puis s'installe à Athènes.\n\nLà, il mène une vie volontairement pauvre. Il dort dans une grande jarre, mange ce qu'on lui donne, et se moque de toutes les conventions. On le surnomme « le chien » : c'est sans doute de là que vient le mot « [[cynique]] », du grec *kunikos*, « qui ressemble à un chien ».\n\nSon idée : vivre selon la nature et la raison, pas selon les usages de la société. Ce qui n'est pas honteux en privé, dit-il, ne devient pas honteux parce qu'on le fait en public.\n\nSes provocations sont restées célèbres. En plein jour, il se promène avec une lanterne allumée et dit : « Je cherche un homme. » Quand Alexandre le Grand lui propose de lui accorder ce qu'il veut, il répond : « Ôte-toi de mon soleil. »\n\n==Diogène n'a pas laissé de système : il a fait de sa propre vie une leçon de philosophie.==",
+  "approfondissement": [
+    {
+      "intertitre": "Un exilé devenu philosophe",
+      "texte": "Diogène quitte Sinope à cause d'un scandale lié à la monnaie de la cité. Les récits antiques ne sont pas d'accord : était-ce lui ou son père qui avait falsifié les pièces ? À Athènes, il aurait suivi l'enseignement d'Antisthène, un ancien compagnon de Socrate.\n\nIl choisit de vivre dans une jarre de terre cuite, un *pithos*. Selon la tradition, il en aurait eu l'idée en observant une souris, capable de vivre partout sans rien posséder. Pour Diogène, plus on a de besoins, moins on est libre.",
+      "saviez_vous": "Quand on lui demandait d'où il venait, Diogène répondait : « Je suis citoyen du monde. » C'est l'une des premières apparitions de l'idée de [[cosmopolite]]."
+    },
+    {
+      "intertitre": "Pourquoi « le chien » ?",
+      "texte": "Le surnom n'était pas un compliment, mais Diogène l'a revendiqué. Selon l'historien Diogène Laërce, il expliquait qu'il remue la queue devant ceux qui lui donnent quelque chose, aboie contre ceux qui refusent et mord les coquins.\n\nComme un chien, le cynique vit au grand jour, sans honte, en se contentant du nécessaire. Il refuse la politesse hypocrite et dit ce qu'il pense à tout le monde, y compris aux puissants. Cette liberté de parole est au cœur de sa philosophie.",
+      "citation": {
+        "texte": "Je suis citoyen du monde.",
+        "auteur": "Diogène, selon Diogène Laërce",
+        "reference": "Vies et doctrines des philosophes illustres, VI, 63 (traduction libre)"
+      }
+    },
+    {
+      "intertitre": "Des gestes plutôt que des livres",
+      "texte": "Diogène préfère agir que discuter. Un jour, Platon définit l'être humain comme « un animal bipède sans plumes ». Diogène plume alors un poulet, l'apporte à l'école de Platon et lance : « Voici l'homme de Platon ! » Platon, dit-on, l'appelait de son côté « un Socrate devenu fou ».\n\nLa lanterne allumée en plein jour est une autre de ses leçons en action : autour de lui, il ne trouve pas un seul « homme » digne de ce nom, c'est-à-dire vivant vraiment selon la raison."
+    },
+    {
+      "intertitre": "Esclave… et maître",
+      "texte": "La légende raconte que Diogène, capturé par des pirates, fut vendu comme esclave à Corinthe. Quand on lui demanda ce qu'il savait faire, il aurait répondu : « Gouverner des hommes. » Et il aurait fini par diriger la maison de celui qui l'avait acheté.\n\nDiogène meurt vers 323 av. J.-C., à un âge avancé. Son exemple a marqué d'autres écoles. Son disciple Cratès aura à son tour pour élève Zénon de Kition, le fondateur du stoïcisme, qui reprendra une partie de l'héritage cynique, comme l'idée de vivre en accord avec la nature. La femme de Cratès, Hipparchia, est la première femme philosophe cynique connue.\n\nTrois valeurs résument ce mode de vie : l'[[autarcie]], c'est-à-dire ne dépendre de personne ; l'entraînement, par une vie rude qui endurcit le corps et libère l'esprit ; et la liberté de parole, que Diogène appelait « la plus belle chose du monde »."
+    }
+  ],
+  "video": {
+    "youtube_id": "NiIPMcPA_0s",
+    "titre": "Le destin surprenant de Diogène de Sinope",
+    "chaine": "Cyrus North",
+    "duree": "14 min",
+    "url": "https://www.youtube.com/watch?v=NiIPMcPA_0s",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "D'où vient le mot « cynique » ?",
+      "choix": [
+        "D'un mot grec qui évoque le chien",
+        "Du nom d'une ville",
+        "D'un mot latin signifiant « méchant »"
+      ],
+      "reponse": 0,
+      "explication": "Diogène était surnommé « le chien » : « cynique » vient du grec kunikos, « qui ressemble à un chien »."
+    },
+    {
+      "question": "Que répond Diogène à Alexandre le Grand ?",
+      "choix": [
+        "« Donne-moi de l'or »",
+        "« Ôte-toi de mon soleil »",
+        "« Fais-moi ton conseiller »"
+      ],
+      "reponse": 1,
+      "explication": "À Alexandre qui lui propose ce qu'il veut, il demande seulement de ne plus lui cacher le soleil."
+    },
+    {
+      "question": "Comment Diogène se moque-t-il de la définition de l'homme par Platon ?",
+      "choix": [
+        "Avec une lanterne",
+        "Avec un poulet plumé",
+        "Avec une jarre"
+      ],
+      "reponse": 1,
+      "explication": "À la définition « bipède sans plumes », il répond en apportant un poulet plumé : « Voici l'homme de Platon ! »"
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "cynique",
+      "definition": "À l'origine, philosophe de l'école de Diogène (du grec kunikos, « qui ressemble à un chien ») : quelqu'un qui vit selon la nature et méprise les conventions."
+    },
+    {
+      "mot": "cosmopolite",
+      "definition": "Du grec kosmopolitès, « citoyen du monde » : qui se considère chez lui partout, au-delà de sa cité."
+    },
+    {
+      "mot": "autarcie",
+      "definition": "Le fait de se suffire à soi-même, sans dépendre des autres ni des conventions."
+    }
+  ],
+  "epoque": "Antiquité",
+  "dates": {
+    "debut": -404,
+    "fin": -323
+  },
+  "region": "Grèce",
+  "themes": [
+    "éthique",
+    "sagesse",
+    "société"
+  ],
+  "tags": [
+    "Grèce antique",
+    "cynisme",
+    "provocation",
+    "liberté"
+  ],
+  "lies": [
+    "platon",
+    "socrate",
+    "le-stoicisme"
+  ],
+  "sources": [
+    {
+      "titre": "Diogenes of Sinope",
+      "url": "https://iep.utm.edu/diogsino/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates, exil après l'affaire de la monnaie, Antisthène, la jarre et la souris, vivre selon la nature et la raison, honte en privé et en public, lanterne, poulet plumé, vente comme esclave à Corinthe, « Socrate devenu fou »"
+    },
+    {
+      "titre": "Lives of the Eminent Philosophers, Book VI (trad. R. D. Hicks)",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI",
+      "site": "Wikisource (texte de Diogène Laërce)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "réponse à Alexandre (§ 38), définition de Platon et poulet plumé (§ 40), lanterne (§ 41), explication du surnom de chien (§ 60), « citoyen du monde » (§ 63)"
+    },
+    {
+      "titre": "Stoicism",
+      "url": "https://iep.utm.edu/stoicism/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "influence du cynisme sur le stoïcisme"
+    },
+    {
+      "titre": "Cynics",
+      "url": "https://iep.utm.edu/cynics/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "origine du nom kunikos, Cratès, Hipparchia, Zénon élève de Cratès, autarcie, entraînement et liberté de parole"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

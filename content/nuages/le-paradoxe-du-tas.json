@@ -1,0 +1,135 @@
+{
+  "id": "le-paradoxe-du-tas",
+  "ordre": 22,
+  "type": "experience",
+  "titre": "Le paradoxe du tas",
+  "accroche": "Un grain de sable n'est pas un tas. Deux non plus. Alors, à partir de combien de grains a-t-on un tas ?",
+  "image": {
+    "src": "/images/le-paradoxe-du-tas/tas",
+    "alt": "Schéma : un caillou, puis deux, puis encore un, et ainsi de suite jusqu'à un énorme tas en forme de cône",
+    "legende": "Un caillou, plus un, plus un… jusqu'au tas géant : illustration du paradoxe",
+    "credit": "Hyacinth",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Sorites_paradox_heap.png",
+    "largeur": 960,
+    "hauteur": 531
+  },
+  "minute": "Prenez un grain de sable. Ce n'est pas un tas. Ajoutez-en un deuxième : toujours pas un tas. En fait, ajouter un seul grain ne semble jamais suffire à transformer ce qui n'est pas un tas en un tas.\n\nMais alors, en répétant ce raisonnement, on arrive à une conclusion absurde : même un million de grains ne feraient pas un tas !\n\nC'est le paradoxe du tas, qu'on appelle aussi paradoxe [[sorite]], du grec *sôros*, « le tas ». Il a été inventé au IVe siècle av. J.-C. par Eubulide de Milet, un philosophe grec amateur d'énigmes.\n\nLe problème ne concerne pas que le sable. Il touche tous les mots [[vagues]], ceux qui n'ont pas de frontière nette : « grand », « chauve », « enfant », « bleu »… ==Nous employons ces mots tous les jours sans difficulté, et pourtant personne ne sait dire où ils s'arrêtent.==\n\nOù est l'erreur ? Plus de 2 000 ans après, les philosophes en discutent encore.",
+  "approfondissement": [
+    {
+      "intertitre": "Un inventeur de casse-tête",
+      "texte": "Eubulide de Milet appartient à l'école de Mégare, fondée par Euclide de Mégare. L'historien Diogène Laërce lui attribue toute une série d'arguments posés sous forme de questions : le Menteur, le Voilé, le Cornu, le Tas et le Chauve.\n\nLe Chauve est une variante du Tas : un homme qui perd un seul cheveu ne devient pas chauve pour autant. Pourtant, cheveu après cheveu, il finira bien par l'être. À quel moment exactement ?",
+      "saviez_vous": "Eubulide passe aussi pour l'inventeur du paradoxe du Menteur : si quelqu'un dit « je mens », dit-il vrai ou faux ?"
+    },
+    {
+      "intertitre": "Une arme contre les certitudes",
+      "texte": "Dans l'Antiquité, le paradoxe devient une arme de discussion. Les sceptiques l'utilisent contre les stoïciens, qui affirment qu'on peut atteindre une connaissance certaine. Si l'on ne sait même pas dire quand commence un tas, comment prétendre tout savoir ?\n\nLe stoïcien Chrysippe propose une réponse prudente. Selon lui, on ne sait pas où commencent les cas douteux. Le plus raisonnable est donc de s'arrêter de répondre tant qu'on est encore en terrain sûr, avant d'arriver aux cas où l'on pourrait se tromper."
+    },
+    {
+      "intertitre": "Pourquoi est-ce si difficile ?",
+      "texte": "Le paradoxe repose sur une propriété des mots vagues que les philosophes appellent la [[tolérance]] : une toute petite différence ne change pas la façon dont on les applique. Si un homme de 1,90 m est grand, un homme de 1,899 m l'est aussi. Chaque étape paraît évidente ; c'est leur accumulation qui mène à l'absurde.\n\nOn peut refaire le raisonnement pas à pas, comme dans une marche forcée. On commence par une chose indiscutable, un seul grain n'est pas un tas, puis on est obligé d'accepter, étape après étape, ce qui était vrai juste avant. Où s'arrêter, et pourquoi là plutôt qu'un grain plus loin ?"
+    },
+    {
+      "intertitre": "Quelques solutions",
+      "texte": "Les philosophes d'aujourd'hui ont proposé plusieurs réponses. Pour les partisans de l'[[épistémicisme]], comme le philosophe Timothy Williamson, il existe bien une frontière précise entre « tas » et « pas un tas », mais nous ne pouvons pas savoir où elle se trouve.\n\nD'autres pensent que la vérité admet des degrés : la phrase « Jean est chauve » peut être plus ou moins vraie. C'est l'idée de la logique floue. D'autres encore estiment que ces mots sont simplement indécis : une phrase n'est vraie que si elle l'est quelle que soit la façon raisonnable de préciser le mot. Enfin, pour certains, la frontière se déplace selon le contexte de la conversation.\n\nAucune de ces réponses ne fait l'unanimité. Le paradoxe continue donc de poser une vraie question : comment un langage aussi flou peut-il fonctionner aussi bien ?"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que signifie le mot grec sôros, qui a donné « sorite » ?",
+      "choix": [
+        "Le sable",
+        "Le tas",
+        "Le paradoxe",
+        "Le grain"
+      ],
+      "reponse": 1,
+      "explication": "Sôros veut dire « tas » : le paradoxe sorite est le paradoxe du tas."
+    },
+    {
+      "question": "Qui a inventé le paradoxe du tas ?",
+      "choix": [
+        "Aristote",
+        "Eubulide de Milet",
+        "Chrysippe"
+      ],
+      "reponse": 1,
+      "explication": "Eubulide de Milet, philosophe de l'école de Mégare, au IVe siècle av. J.-C."
+    },
+    {
+      "question": "Selon l'épistémicisme, où est la frontière entre « tas » et « pas un tas » ?",
+      "choix": [
+        "Elle n'existe pas",
+        "Elle existe, mais nous ne pouvons pas savoir où elle se trouve",
+        "Elle est à mille grains exactement"
+      ],
+      "reponse": 1,
+      "explication": "Pour les épistémicistes, la frontière est précise mais cachée : notre ignorance est inévitable."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "sorite",
+      "definition": "Du grec sôros, « tas » : raisonnement par petites étapes qui mène d'une vérité évidente à une conclusion absurde."
+    },
+    {
+      "mot": "vagues",
+      "definition": "Se dit d'un mot sans frontière nette, qui laisse des cas douteux (« grand », « chauve », « enfant »)."
+    },
+    {
+      "mot": "tolérance",
+      "definition": "Propriété d'un mot vague : une très petite différence ne change pas son application."
+    },
+    {
+      "mot": "épistémicisme",
+      "definition": "Théorie selon laquelle les mots vagues ont des frontières précises, mais inconnaissables pour nous."
+    }
+  ],
+  "epoque": "Antiquité",
+  "dates": {
+    "debut": -350,
+    "fin": -350
+  },
+  "region": "Grèce",
+  "themes": [
+    "logique",
+    "langage",
+    "connaissance"
+  ],
+  "tags": [
+    "paradoxe",
+    "vague",
+    "logique",
+    "Grèce antique"
+  ],
+  "lies": [
+    "le-scepticisme",
+    "le-stoicisme",
+    "bateau-de-thesee"
+  ],
+  "sources": [
+    {
+      "titre": "Sorites Paradox",
+      "url": "https://plato.stanford.edu/entries/sorites-paradox/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Eubulide et l'école de Mégare au IVe siècle, sens de sôros, forme de l'argument, exemples de mots vagues, arme des sceptiques contre les stoïciens, tolérance, marche forcée, épistémicisme (Williamson), degrés de vérité, supervaluationnisme, contextualisme"
+    },
+    {
+      "titre": "Ancient Logic",
+      "url": "https://plato.stanford.edu/entries/logic-ancient/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Eubulide inventeur du Menteur et du Sorite, réponse de Chrysippe (s'arrêter de répondre en terrain sûr)"
+    },
+    {
+      "titre": "Lives of the Eminent Philosophers, Book II (trad. R. D. Hicks)",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_II",
+      "site": "Wikisource (texte de Diogène Laërce)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Eubulide de l'école d'Euclide, liste de ses arguments sous forme de questions : le Menteur, le Voilé, le Sorite, le Cornu, le Chauve (§ 108)"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

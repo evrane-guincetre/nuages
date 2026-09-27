@@ -1,0 +1,134 @@
+{
+  "id": "le-rasoir-d-ockham",
+  "ordre": 25,
+  "type": "concept",
+  "titre": "Le rasoir d'Ockham",
+  "accroche": "Entre deux explications, préférez la plus simple. Un conseil vieux de sept siècles… qu'Ockham n'a jamais formulé ainsi.",
+  "image": {
+    "src": "/images/le-rasoir-d-ockham/ockham",
+    "alt": "Croquis à la plume d'un moine en capuchon, dessiné dans la marge d'un manuscrit médiéval",
+    "legende": "Guillaume d'Ockham, croquis légendé « frater Occham iste » dans un manuscrit de sa Somme de logique (1341)",
+    "credit": "Auteur inconnu",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:William_of_Occam_-_Sketch_-_Frater_Occham_iste,_1341.jpg",
+    "largeur": 678,
+    "hauteur": 632
+  },
+  "minute": "Vous entendez du bruit au grenier. Est-ce un fantôme… ou le vent qui fait claquer une fenêtre ? Spontanément, on choisit l'explication la plus simple. C'est l'idée du « rasoir d'Ockham ».\n\nOn le résume souvent ainsi : il ne faut pas multiplier les êtres sans nécessité. Autrement dit, quand deux théories expliquent aussi bien les faits, mieux vaut celle qui suppose le moins de choses. Le « rasoir » sert à couper tout ce qui est inutile.\n\nLe principe porte le nom de Guillaume d'Ockham, un moine franciscain anglais du XIVe siècle. Pourtant, cette phrase célèbre ne se trouve nulle part dans ses œuvres ! L'idée, en revanche, est bien la sienne.\n\n==Attention : le rasoir n'est pas une preuve. Il indique quelle hypothèse examiner d'abord, pas laquelle est vraie.==\n\nLa nature n'est pas obligée d'être simple. Mais une explication qui ajoute des causes inutiles a peu de chances d'être la meilleure.",
+  "approfondissement": [
+    {
+      "intertitre": "Un moine contre le pape",
+      "texte": "Guillaume naît vers 1287 dans le village d'Ockham, dans le Surrey, en Angleterre. Très jeune, il entre chez les franciscains et étudie la théologie à Oxford. On le surnomme le « Vénérable Commençant », car il a commencé ses études de théologie sans jamais les terminer officiellement.\n\nEn 1324, il est convoqué à Avignon, où réside alors le pape, pour s'expliquer sur ses idées. Il s'y retrouve mêlé à une violente querelle entre les franciscains et le pape Jean XXII sur la pauvreté : le Christ et les apôtres possédaient-ils des biens ? En 1328, il s'enfuit avec quelques frères et trouve refuge auprès de l'empereur Louis de Bavière. Il passe la fin de sa vie à Munich, où il meurt vers 1347.",
+      "saviez_vous": "Le croquis ci-dessus, légendé « frater Occham iste » (« ce frère Ockham »), a été dessiné en 1341 dans un manuscrit de sa Somme de logique."
+    },
+    {
+      "intertitre": "Seules les choses individuelles existent",
+      "texte": "Ockham est aussi célèbre pour sa réponse à une grande question de la philosophie médiévale : les [[universaux]]. Quand on parle de « l'homme » ou de « la blancheur », désigne-t-on une réalité à part, qui existerait en plus de chaque homme ou de chaque chose blanche ?\n\nOckham répond non. Seules existent les choses individuelles : Pierre, Marie, ce mur blanc. « L'homme » en général n'est qu'un concept de notre esprit, un nom qui permet de regrouper des individus semblables. Cette position s'appelle le [[nominalisme]]. Contrairement à ce qu'on dit souvent, Ockham ne rejette pas les universaux au nom du rasoir : il juge les théories réalistes de son temps tout simplement incohérentes."
+    },
+    {
+      "intertitre": "Une idée bien plus ancienne",
+      "texte": "La préférence pour la simplicité est bien antérieure à Ockham. Aristote écrivait déjà qu'à égalité, la meilleure démonstration est celle qui part du plus petit nombre de principes. Au XIIIe siècle, Thomas d'Aquin note que la nature n'emploie pas deux instruments quand un seul suffit.\n\nChez Ockham, le principe n'est pas absolu. On peut admettre une chose de plus si l'on a une bonne raison de le faire : un raisonnement solide, l'expérience, ou, pour ce croyant, l'autorité de l'Écriture sainte. Son contemporain Walter Chatton lui oppose même un « anti-rasoir » : si trois choses ne suffisent pas à expliquer un fait, il faut en ajouter une quatrième.\n\nEn 1687, Isaac Newton fait de la simplicité la première de ses règles pour raisonner en physique, dans ses *Principes mathématiques*.",
+      "citation": {
+        "texte": "Il ne faut pas admettre plus de causes des choses naturelles que celles qui sont à la fois vraies et suffisantes pour en expliquer les apparences.",
+        "auteur": "Isaac Newton",
+        "reference": "Principes mathématiques de la philosophie naturelle, livre III, règle I (traduction libre)"
+      }
+    },
+    {
+      "intertitre": "Simple, mais vrai ?",
+      "texte": "Les philosophes distinguent deux sortes de simplicité. La [[parcimonie]] consiste à supposer le moins de sortes de choses possible dans le monde. L'élégance consiste à avoir une théorie courte, avec peu d'hypothèses.\n\nReste une question difficile : pourquoi la théorie la plus simple aurait-elle plus de chances d'être vraie ? Certains invoquent des raisons religieuses ou métaphysiques, d'autres la pratique réelle des scientifiques, d'autres encore les probabilités et les statistiques. Aucune de ces justifications ne fait l'unanimité.\n\nLe rasoir reste pourtant un outil précieux de l'esprit critique. Face à une affirmation extraordinaire, il invite à chercher d'abord des explications ordinaires."
+    }
+  ],
+  "video": {
+    "youtube_id": "JSALb3AsMJs",
+    "titre": "Le rasoir d'Ockham [Vite Fait]",
+    "chaine": "La Tronche en Biais",
+    "duree": "3 min",
+    "url": "https://www.youtube.com/watch?v=JSALb3AsMJs",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Que conseille le rasoir d'Ockham ?",
+      "choix": [
+        "Choisir l'explication la plus originale",
+        "Ne pas supposer plus de choses que nécessaire",
+        "Toujours douter de tout"
+      ],
+      "reponse": 1,
+      "explication": "À explication égale, on préfère celle qui suppose le moins d'éléments."
+    },
+    {
+      "question": "La phrase « Il ne faut pas multiplier les êtres sans nécessité » se trouve-t-elle dans les œuvres d'Ockham ?",
+      "choix": [
+        "Oui, c'est sa phrase la plus célèbre",
+        "Non, même si l'idée est bien la sienne"
+      ],
+      "reponse": 1,
+      "explication": "La formule célèbre n'apparaît nulle part dans ses textes, mais elle résume bien son souci de ne pas multiplier les entités."
+    },
+    {
+      "question": "Qu'affirme le nominalisme d'Ockham ?",
+      "choix": [
+        "Que seules les choses individuelles existent",
+        "Que les idées existent hors de notre esprit",
+        "Que les noms sont sacrés"
+      ],
+      "reponse": 0,
+      "explication": "Pour Ockham, « l'homme » en général n'est qu'un concept : seuls existent les individus."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "universaux",
+      "definition": "Les idées générales (l'homme, la blancheur) : existent-elles réellement, ou seulement dans notre esprit ?"
+    },
+    {
+      "mot": "nominalisme",
+      "definition": "Doctrine selon laquelle seules les choses individuelles existent ; les idées générales ne sont que des noms ou des concepts."
+    },
+    {
+      "mot": "parcimonie",
+      "definition": "Principe qui consiste à supposer le moins possible de sortes de choses pour expliquer les faits."
+    }
+  ],
+  "epoque": "Moyen Âge",
+  "dates": {
+    "debut": 1287,
+    "fin": 1347
+  },
+  "region": "Europe",
+  "themes": [
+    "logique",
+    "connaissance",
+    "sciences"
+  ],
+  "tags": [
+    "simplicité",
+    "esprit critique",
+    "Moyen Âge",
+    "nominalisme"
+  ],
+  "lies": [
+    "aristote",
+    "le-scepticisme",
+    "le-paradoxe-du-tas"
+  ],
+  "sources": [
+    {
+      "titre": "William of Ockham",
+      "url": "https://plato.stanford.edu/entries/ockham/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates, naissance à Ockham (Surrey), franciscain, Oxford, surnom de Venerabilis Inceptor, Avignon en 1324, querelle de la pauvreté avec Jean XXII, fuite de 1328 vers l'empereur, Munich, nominalisme, refus des universaux non fondé sur le rasoir mais sur l'incohérence des théories réalistes, formule célèbre absente de ses textes mais fidèle à sa pensée, conditions permettant d'admettre une entité (raison, expérience, Écriture)"
+    },
+    {
+      "titre": "Simplicity",
+      "url": "https://plato.stanford.edu/entries/simplicity/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "formulation traditionnelle, parcimonie et élégance, précédents d'Aristote et de Thomas d'Aquin, contre-principe de Walter Chatton, règle I de Newton (1687) et citation, trois types de justification et absence de consensus"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

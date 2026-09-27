@@ -1,0 +1,132 @@
+{
+  "id": "zhuangzi",
+  "ordre": 19,
+  "type": "philosophe",
+  "titre": "Zhuangzi et le rêve du papillon",
+  "accroche": "« Suis-je un homme qui a rêvé d'être un papillon, ou un papillon qui rêve d'être un homme ? »",
+  "image": {
+    "src": "/images/zhuangzi/papillon",
+    "alt": "Peinture chinoise : un sage endormi sous un arbre, un papillon voletant au-dessus de lui",
+    "legende": "Lu Zhi, Zhuangzi rêvant d'un papillon, milieu du XVIe siècle",
+    "credit": "Lu Zhi",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Dschuang-Dsi-Schmetterlingstraum-Zhuangzi-Butterfly-Dream.jpg",
+    "largeur": 960,
+    "hauteur": 974
+  },
+  "minute": "Zhuangzi, « Maître Zhuang », vit en Chine à la fin du IVe siècle av. J.-C. On sait peu de chose de sa vie. Il aurait été un modeste fonctionnaire dans son pays natal, Meng.\n\nSon nom est aussi celui d'un livre plein d'humour, de paradoxes et d'histoires étonnantes. L'une d'elles est devenue célèbre.\n\nUne nuit, Zhuangzi rêve qu'il est un papillon, qui voltige, content de son sort. Puis il se réveille : il est de nouveau Zhuangzi. Mais alors, qui est-il vraiment ? Un homme qui a rêvé d'être un papillon, ou un papillon qui rêve d'être un homme ?\n\n==Cette petite scène pose une grande question : comment être sûr que ce que nous vivons n'est pas un rêve ?==\n\nZhuangzi se méfie des certitudes. Ce qui est vrai ou bon dépend souvent du point de vue d'où l'on regarde. Plutôt que de s'accrocher à des règles figées, il invite à vivre avec souplesse, en accord avec la nature. On le range, avec Laozi, parmi les grandes figures du taoïsme.",
+  "approfondissement": [
+    {
+      "intertitre": "Un livre à plusieurs mains",
+      "texte": "Selon l'historien chinois Sima Qian, Zhuangzi est né à Meng, dans l'État de Song. Il est à peu près contemporain de Mencius, le grand disciple de Confucius, mais aucun texte ne rapporte de rencontre entre eux.\n\nLe livre qui porte son nom compte aujourd'hui 33 chapitres. C'est un éditeur, Guo Xiang, mort en 312 de notre ère, qui lui a donné cette forme, en réduisant une version plus ancienne de 52 chapitres. On le divise en trois parties : les chapitres « intérieurs » (1 à 7), traditionnellement attribués à Zhuangzi lui-même, puis les chapitres « extérieurs » et « mélangés », écrits par d'autres auteurs.",
+      "saviez_vous": "Dans le livre, on offre à Zhuangzi un poste de ministre. Il refuse : une tortue sacrée, dit-il, préférerait vivre en traînant sa queue dans la boue plutôt que de voir sa carapace honorée dans un temple."
+    },
+    {
+      "intertitre": "Tout dépend du point de vue",
+      "texte": "Zhuangzi aime montrer que nos jugements sont relatifs. Un homme couché dans la boue attrape un lumbago, alors qu'une anguille ne s'y porte nulle part mieux. Un homme perché dans un arbre est mal à l'aise, un singe s'y trouve parfaitement bien. Les plus grandes beautés font fuir les poissons et les oiseaux.\n\nCe [[perspectivisme]] vise les écoles de son temps, confucéens comme moïstes, qui prétendent chacune détenir la bonne règle de vie. Pour Zhuangzi, n'importe quelle chose peut être un « ceci » ou un « cela » selon l'endroit d'où l'on parle. Les spécialistes discutent encore : est-il relativiste, sceptique, ou simplement pragmatique ?",
+      "citation": {
+        "texte": "Qui suis-je, en réalité ? Un papillon qui rêve qu'il est Tchoang-tcheou, ou Tchoang-tcheou qui s'imagine qu'il fut papillon ?",
+        "auteur": "Zhuangzi",
+        "reference": "Chapitre 2 (trad. Léon Wieger, 1913)"
+      }
+    },
+    {
+      "intertitre": "Le boucher et son couteau",
+      "texte": "Une autre histoire met en scène un boucher qui découpe un bœuf devant son prince, sans effort, comme en mesure. Le prince admire son habileté. Le boucher explique : au début, il ne voyait que le bœuf. Avec l'expérience, il a appris à suivre les lignes naturelles de l'animal, et son couteau passe entre les os sans jamais forcer.\n\nUn débutant use un couteau par mois, un boucher médiocre un par an. Le sien sert depuis dix-neuf ans et n'est pas usé. Pour Zhuangzi, c'est l'image d'une action parfaite, qui accompagne le cours des choses au lieu de lutter contre lui : le *[[wuwei]]*, le « non-agir ».\n\nMême idée avec un arbre géant que personne n'abat, parce que son bois n'est bon à rien : les arbres utiles, eux, sont coupés jeunes. L'inutilité peut être une chance."
+    },
+    {
+      "intertitre": "Rire devant la mort ?",
+      "texte": "Quand la femme de Zhuangzi meurt, son ami Huizi vient le consoler. Il le trouve assis, en train de chanter en tapant sur une écuelle. Huizi est choqué. Zhuangzi explique qu'il a d'abord été touché, puis qu'il a réfléchi : la vie et la mort se suivent comme les quatre saisons. Pleurer, ce serait ne rien comprendre au destin.\n\nHuizi, le compagnon de discussion préféré de Zhuangzi, apparaît dans un autre dialogue célèbre. Sur un pont, Zhuangzi s'exclame : « Voyez comme les poissons sautent ! C'est là le plaisir des poissons. » Huizi objecte : « Vous n'êtes pas un poisson ; comment savez-vous ce qui est le plaisir des poissons ? » Et Zhuangzi répond : « Vous n'êtes pas moi ; comment savez-vous que je ne le sais pas ? »"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dans son rêve, en quoi Zhuangzi se transforme-t-il ?",
+      "choix": [
+        "En poisson",
+        "En papillon",
+        "En tortue",
+        "En oiseau"
+      ],
+      "reponse": 1,
+      "explication": "Zhuangzi rêve qu'il est un papillon, puis se demande au réveil lequel des deux rêve l'autre."
+    },
+    {
+      "question": "Pourquoi le couteau du boucher ne s'use-t-il pas ?",
+      "choix": [
+        "Il est en acier précieux",
+        "Le boucher suit les lignes naturelles du bœuf sans forcer",
+        "Le boucher l'aiguise chaque jour"
+      ],
+      "reponse": 1,
+      "explication": "Son couteau passe là où il peut passer : il accompagne la nature au lieu de lutter contre elle."
+    },
+    {
+      "question": "Que fait Zhuangzi à la mort de sa femme ?",
+      "choix": [
+        "Il pleure pendant des jours",
+        "Il chante en tapant sur une écuelle",
+        "Il quitte le pays"
+      ],
+      "reponse": 1,
+      "explication": "Pour lui, la vie et la mort se suivent comme les saisons : pleurer serait ne rien comprendre au destin."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "perspectivisme",
+      "definition": "Idée selon laquelle ce qui paraît vrai ou bon dépend du point de vue de celui qui juge."
+    },
+    {
+      "mot": "wuwei",
+      "definition": "Le « non-agir » du taoïsme : agir sans forcer, spontanément, en suivant le cours naturel des choses."
+    }
+  ],
+  "epoque": "Antiquité",
+  "dates": {
+    "debut": -369,
+    "fin": -298
+  },
+  "region": "Chine",
+  "themes": [
+    "sagesse",
+    "connaissance",
+    "métaphysique"
+  ],
+  "tags": [
+    "Chine ancienne",
+    "taoïsme",
+    "rêve",
+    "relativisme"
+  ],
+  "lies": [
+    "tao",
+    "confucius",
+    "le-scepticisme",
+    "cogito"
+  ],
+  "sources": [
+    {
+      "titre": "Zhuangzi",
+      "url": "https://plato.stanford.edu/entries/zhuangzi/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "fin du IVe siècle av. J.-C., Meng, fonctions modestes, 33 chapitres et Guo Xiang (mort en 312), chapitres intérieurs, perspectivisme (« ceci » et « cela »), critique des confucéens et des moïstes"
+    },
+    {
+      "titre": "Zhuangzi (Chuang-Tzu, 369—298 B.C.E.)",
+      "url": "https://iep.utm.edu/zhuangzi/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates 369-298, Sima Qian, Meng dans l'État de Song, contemporain de Mencius sans rencontre connue, 52 chapitres réduits à 33, trois parties, wuwei, débat relativisme / scepticisme / pragmatisme"
+    },
+    {
+      "titre": "Œuvre de Tchoang-tzeu (trad. Léon Wieger, 1913)",
+      "url": "https://fr.wikisource.org/wiki/%C5%92uvre_de_Tchoang-tzeu/Texte_entier",
+      "site": "Wikisource (texte de Zhuangzi)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "rêve du papillon et citation (chap. 2), exemples de l'anguille, du singe et des beautés (chap. 2), boucher et couteau de dix-neuf ans (chap. 3), arbre inutile (chap. 4), tortue et poste de ministre, plaisir des poissons (chap. « Nature et convention »), mort de sa femme (chap. « Joie parfaite »)"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

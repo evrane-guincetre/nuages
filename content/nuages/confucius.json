@@ -1,0 +1,152 @@
+{
+  "id": "confucius",
+  "ordre": 17,
+  "type": "philosophe",
+  "titre": "Confucius",
+  "accroche": "Un maître d'école chinois, il y a 2 500 ans, dont les leçons ont façonné l'Asie de l'Est pendant des siècles.",
+  "image": {
+    "src": "/images/confucius/portrait",
+    "alt": "Confucius debout en longue robe, les mains jointes, estampe noire d'après un portrait de l'époque Tang",
+    "legende": "Confucius, estampe d'après un portrait attribué au peintre Wu Daozi (époque Tang)",
+    "credit": "D'après Wu Daozi (estampe)",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Confucius_Tang_Dynasty,_black_print.jpg",
+    "largeur": 698,
+    "hauteur": 1417
+  },
+  "minute": "Confucius naît vers 551 av. J.-C. dans le petit État de Lu, en Chine. Son vrai nom est Kong Qiu. « Confucius » est la forme latine de Kong Fuzi, « Maître Kong », inventée bien plus tard par des missionnaires européens.\n\nIl occupe quelques postes modestes au service de l'État, puis voyage de cour en cour à la recherche d'un prince prêt à gouverner selon ses idées. Il n'en trouve pas. Il se consacre alors à l'enseignement et réunit de nombreux disciples.\n\nSon idée centrale : on devient meilleur en se cultivant soi-même. La vertu la plus haute est le *[[ren]]*, l'humanité, la bienveillance envers les autres. Elle s'exprime à travers les *[[li]]*, les rites et les règles de politesse.\n\nConfucius meurt en 479 av. J.-C. Ses disciples rassemblent ses paroles dans un livre, les *Entretiens*. ==Ses leçons deviendront la base de l'éducation et de l'État en Chine pendant plus de deux mille ans.==",
+  "approfondissement": [
+    {
+      "intertitre": "Un transmetteur plutôt qu'un inventeur",
+      "texte": "Confucius ne se présente pas comme un penseur original. Il se dit lui-même quelqu'un qui « transmet sans rien inventer ». Il veut préserver les traditions de la dynastie des Zhou, qu'il considère comme un âge d'or de l'ordre et de l'harmonie.\n\nNous le connaissons surtout par les *Entretiens*, en chinois *Lunyu*. Ce n'est pas un traité suivi, mais une collection de courtes paroles et de petites scènes, rassemblées par ses disciples après sa mort. On y voit le Maître répondre à des questions, corriger un élève, juger un homme politique. Des textes anciens, découverts récemment par les archéologues, sont venus compléter ce que l'on savait de sa pensée.",
+      "saviez_vous": "Le nom « Confucius » n'existe pas en chinois : c'est une latinisation de Kong Fuzi, « Maître Kong », due aux missionnaires jésuites."
+    },
+    {
+      "intertitre": "Devenir un homme de bien",
+      "texte": "L'idéal de Confucius est le *[[junzi]]*, souvent traduit par « l'homme de bien » : une personne qui se perfectionne sans cesse par l'étude et la réflexion sur elle-même. Pour y parvenir, il faut cultiver plusieurs vertus : l'humanité (*ren*), la droiture (*yi*), le respect des rites (*li*), la sagesse (*zhi*) et la fidélité à sa parole (*xin*).\n\nLes rites ne sont pas de simples formalités. Pour Confucius, un rite accompli avec un respect sincère transforme peu à peu le caractère et apprend à maîtriser ses désirs. Tout commence dans la famille, avec la [[piété filiale]], le respect dû aux parents : celui qui l'a appris saura respecter ses supérieurs. Les Entretiens le disent ainsi : il est rare qu'un fils respectueux envers ses parents soit porté à se révolter contre ceux qui sont au-dessus de lui.\n\nLe Maître résume aussi sa morale par une règle simple, fondée sur la réciprocité.",
+      "citation": {
+        "texte": "Ne faites pas à autrui ce que vous ne voulez pas qu'on vous fasse à vous-même.",
+        "auteur": "Confucius",
+        "reference": "Entretiens, XV, 23 (trad. Séraphin Couvreur, 1895)"
+      }
+    },
+    {
+      "intertitre": "Gouverner par l'exemple",
+      "texte": "Confucius pense que le bon dirigeant gouverne par sa vertu plutôt que par la force. Si l'on conduit le peuple par les lois et les châtiments, dit-il, les gens évitent de mal faire, mais sans avoir honte. Si on le guide par le bon exemple et les rites, ils ont honte de mal faire et deviennent vertueux.\n\nIl compare le souverain vertueux à l'étoile polaire, qui reste immobile pendant que les autres étoiles tournent autour d'elle. Il accueille des élèves de milieux variés, pour les préparer au service de l'État."
+    },
+    {
+      "intertitre": "Une influence immense",
+      "texte": "Sous la dynastie des Han, quelques siècles après sa mort, la pensée de Confucius devient la doctrine officielle de l'État chinois. Elle servira plus tard de base aux examens impériaux, qui recrutent les fonctionnaires, et marquera durablement l'éducation, la politique et la vie familiale en Chine et dans toute l'Asie de l'Est.\n\nLes *Entretiens* contiennent aussi une leçon sur le savoir qui rappelle Socrate : ne pas confondre ce que l'on sait et ce que l'on croit savoir.",
+      "saviez_vous": "Confucius résumait sa vie par étapes : « À quinze ans, je m'appliquais à l'étude de la sagesse » … jusqu'à soixante-dix ans, où il suivait son cœur sans transgresser aucune règle.",
+      "citation": {
+        "texte": "Ce qu'on sait, savoir qu'on le sait ; ce qu'on ne sait pas, savoir qu'on ne le sait pas : c'est savoir véritablement.",
+        "auteur": "Confucius",
+        "reference": "Entretiens, II, 17 (trad. Séraphin Couvreur, 1895)"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que signifie « Kong Fuzi », d'où vient le nom « Confucius » ?",
+      "choix": [
+        "Le sage de Lu",
+        "Maître Kong",
+        "L'homme de bien",
+        "Le voyageur"
+      ],
+      "reponse": 1,
+      "explication": "Kong Fuzi veut dire « Maître Kong » ; des missionnaires jésuites l'ont latinisé en « Confucius »."
+    },
+    {
+      "question": "Qui a rassemblé les Entretiens de Confucius ?",
+      "choix": [
+        "Confucius lui-même",
+        "Ses disciples, après sa mort",
+        "Un empereur Han"
+      ],
+      "reponse": 1,
+      "explication": "Les Entretiens sont une collection de paroles réunies par ses disciples après sa mort."
+    },
+    {
+      "question": "Selon Confucius, comment un bon dirigeant doit-il gouverner ?",
+      "choix": [
+        "Par la peur des châtiments",
+        "Par son exemple et les rites",
+        "Par la ruse"
+      ],
+      "reponse": 1,
+      "explication": "Guidé par le bon exemple et les rites, le peuple a honte de mal faire et devient vertueux."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "ren",
+      "definition": "Vertu centrale de Confucius : l'humanité, la bienveillance, la bonne manière de traiter autrui."
+    },
+    {
+      "mot": "li",
+      "definition": "Les rites : règles de politesse et cérémonies qui maintiennent l'ordre moral et social."
+    },
+    {
+      "mot": "junzi",
+      "definition": "« L'homme de bien » : celui qui se perfectionne par l'étude et la vertu."
+    },
+    {
+      "mot": "piété filiale",
+      "definition": "En chinois xiao : le respect et le dévouement dus aux parents."
+    }
+  ],
+  "epoque": "Antiquité",
+  "dates": {
+    "debut": -551,
+    "fin": -479
+  },
+  "region": "Chine",
+  "themes": [
+    "éthique",
+    "politique",
+    "sagesse"
+  ],
+  "tags": [
+    "Chine ancienne",
+    "confucianisme",
+    "vertu",
+    "rites"
+  ],
+  "lies": [
+    "socrate",
+    "zhuangzi",
+    "bouddha"
+  ],
+  "sources": [
+    {
+      "titre": "Confucius",
+      "url": "https://plato.stanford.edu/entries/confucius/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates, nom Kong Qiu, État de Lu, postes modestes et voyages, enseignement, Entretiens compilés par les disciples, cinq vertus, rites accomplis avec révérence, piété filiale et révolte (1.2), textes découverts récemment, doctrine officielle sous les Han"
+    },
+    {
+      "titre": "Confucius",
+      "url": "https://iep.utm.edu/confucius/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "latinisation de Kong Fuzi par les jésuites, ren, li, junzi, règle de réciprocité, gouverner par l'exemple, disciples de milieux variés, « transmettre sans innover », traditions des Zhou, examens impériaux"
+    },
+    {
+      "titre": "Les Quatre livres / Entretiens de Confucius / Chapitre II",
+      "url": "https://fr.wikisource.org/wiki/Les_Quatre_livres/Entretiens_de_Confucius/02",
+      "site": "Wikisource (trad. Séraphin Couvreur, 1895)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "étoile polaire (II, 1), lois et châtiments contre exemple et rites (II, 3), étapes de la vie (II, 4), citation sur le savoir (II, 17)"
+    },
+    {
+      "titre": "Les Quatre livres / Entretiens de Confucius / Chapitre XV",
+      "url": "https://fr.wikisource.org/wiki/Les_Quatre_livres/Entretiens_de_Confucius/15",
+      "site": "Wikisource (trad. Séraphin Couvreur, 1895)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "citation « Ne faites pas à autrui… » (XV, 23)"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

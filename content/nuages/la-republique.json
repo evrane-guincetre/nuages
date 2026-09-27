@@ -1,0 +1,133 @@
+{
+  "id": "la-republique",
+  "ordre": 21,
+  "type": "livre",
+  "titre": "La République de Platon",
+  "accroche": "Imaginer la cité idéale pour comprendre ce qu'est une âme juste : le pari du livre le plus célèbre de Platon.",
+  "image": {
+    "src": "/images/la-republique/manuscrit",
+    "alt": "Page manuscrite en grec ancien, début de La République de Platon, écriture serrée sur deux colonnes",
+    "legende": "Début de La République dans un manuscrit byzantin copié vers 900 (Bibliothèque nationale de France, grec 1807)",
+    "credit": "Manuscrit grec 1807, BnF (fac-similé Henri Omont, 1908)",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Politeia_beginning._Codex_Parisinus_graecus_1807.jpg",
+    "largeur": 960,
+    "hauteur": 1391
+  },
+  "minute": "*La République* est un long dialogue de Platon, en dix livres. Son personnage principal est Socrate, qui discute avec plusieurs Athéniens, dont Glaucon et Adimante, les frères de Platon.\n\nTout part de deux questions : qu'est-ce que la [[justice]] ? Et l'homme juste est-il plus heureux que l'injuste ?\n\nPour y répondre, Socrate a une idée : la justice sera plus facile à voir en grand, dans une cité, que dans une seule personne. Il imagine donc une cité idéale.\n\nDans cette cité, chacun fait ce pour quoi il est fait : les uns produisent, d'autres défendent la cité, et les plus sages gouvernent. De la même façon, l'âme humaine a trois parties : la raison, le cœur et les désirs. ==Être juste, c'est quand chaque partie joue son rôle, avec la raison aux commandes.==\n\nLe livre contient aussi l'une des images les plus célèbres de la philosophie : l'allégorie de la caverne.",
+  "approfondissement": [
+    {
+      "intertitre": "Une fête au Pirée",
+      "texte": "La conversation se déroule au Pirée, le port d'Athènes, pendant une fête en l'honneur de Bendis, une déesse venue de Thrace. On y rencontre le vieux Céphale, son fils Polémarque, et surtout le sophiste Thrasymaque, qui soutient une thèse provocante : la justice n'est que ce qui est avantageux au plus fort.\n\nAu livre II, Glaucon relance le débat avec l'histoire de l'anneau de Gygès, un berger qui découvre un anneau rendant invisible. Qui resterait juste, demande-t-il, s'il était sûr de ne jamais être vu ? Socrate va consacrer le reste de l'ouvrage à montrer que la justice vaut mieux que l'injustice, pour elle-même.",
+      "saviez_vous": "Dans le dialogue, Socrate avoue avoir hésité longtemps avant d'énoncer l'idée des rois-philosophes : il la compare à une « vague terrible » qui risque de le submerger sous le ridicule."
+    },
+    {
+      "intertitre": "La cité idéale",
+      "texte": "La cité imaginée par Socrate, qu'on appelle parfois la *Kallipolis*, « la belle cité », comprend trois groupes : les producteurs (paysans, artisans), les guerriers, et les gouvernants.\n\nPour que chacun accepte sa place, Socrate propose une fiction : un mythe selon lequel le dieu a mêlé de l'or à l'âme des gouvernants, de l'argent à celle des guerriers, du fer et du bronze à celle des paysans et des artisans. Mais ce n'est pas une caste fermée : d'une génération à l'autre, l'or peut devenir argent, et l'argent se changer en or. Les magistrats doivent donc surveiller le métal de chaque enfant.\n\nPlus étonnant pour l'époque : Socrate affirme que certaines femmes ont, comme certains hommes, la nature d'un gardien. Elles doivent donc recevoir la même éducation et pouvoir partager la garde de la cité.",
+      "citation": {
+        "texte": "Tant que les philosophes ne seront pas rois, ou que ceux qu'on appelle aujourd'hui rois et souverains ne seront pas vraiment et sérieusement philosophes […], il n'est point […] de remède aux maux qui désolent les États.",
+        "auteur": "Platon",
+        "reference": "La République, livre V (trad. Victor Cousin)"
+      }
+    },
+    {
+      "intertitre": "Du meilleur au pire des régimes",
+      "texte": "Pour Platon, seuls ceux qui aiment la sagesse, les [[philosophes-rois]], devraient gouverner, parce qu'ils connaissent le vrai et le bien. L'allégorie de la caverne, au début du livre VII, montre le long chemin qui mène de l'ignorance à la connaissance.\n\nAux livres VIII et IX, Socrate décrit comment une cité se dégrade, en quatre étapes : la [[timocratie]], gouvernement de ceux qui recherchent l'honneur ; l'oligarchie, pouvoir des riches ; la démocratie ; et enfin la tyrannie, la pire de toutes. À chaque régime correspond un type d'homme, de plus en plus déséquilibré."
+    },
+    {
+      "intertitre": "Poètes et mythe d'Er",
+      "texte": "Le dernier livre revient sur un sujet qui choque souvent les lecteurs : Socrate refuse d'accueillir dans la cité la poésie purement imitative, qu'il compare à un poison pour l'esprit de ceux qui n'ont pas l'antidote, c'est-à-dire la capacité de la juger pour ce qu'elle est.\n\nL'ouvrage se termine par un mythe. Er, un homme tué dans une bataille, revient à la vie sur son bûcher et raconte ce qu'il a vu dans l'au-delà. Les âmes y choisissent elles-mêmes leur prochaine vie, avant de boire l'eau d'un fleuve qui leur fait tout oublier. « On est responsable de son choix », leur rappelle-t-on. Le choix d'une vie juste est la dernière leçon du livre."
+    }
+  ],
+  "video": {
+    "youtube_id": "PBIRcLeaDCM",
+    "titre": "PLATON - Le problème de la démocratie",
+    "chaine": "Le Précepteur",
+    "duree": "48 min",
+    "url": "https://www.youtube.com/watch?v=PBIRcLeaDCM",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Pourquoi Socrate imagine-t-il une cité idéale ?",
+      "choix": [
+        "Pour fonder une vraie colonie",
+        "Parce que la justice est plus facile à voir en grand, dans une cité",
+        "Pour se moquer d'Athènes"
+      ],
+      "reponse": 1,
+      "explication": "La cité sert d'image agrandie de l'âme : on y cherche la justice pour mieux la comprendre en chacun."
+    },
+    {
+      "question": "Dans le mythe des métaux, quel métal est mêlé à l'âme des gouvernants ?",
+      "choix": [
+        "Le bronze",
+        "L'argent",
+        "L'or",
+        "Le fer"
+      ],
+      "reponse": 2,
+      "explication": "L'or pour les gouvernants, l'argent pour les guerriers, le fer et le bronze pour les paysans et artisans."
+    },
+    {
+      "question": "Selon Platon, quel est le pire des régimes ?",
+      "choix": [
+        "La démocratie",
+        "L'oligarchie",
+        "La tyrannie"
+      ],
+      "reponse": 2,
+      "explication": "La tyrannie est la dernière étape de la dégradation des cités, après la timocratie, l'oligarchie et la démocratie."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "justice",
+      "definition": "Chez Platon, l'harmonie de la cité ou de l'âme, quand chaque partie fait ce qui lui revient."
+    },
+    {
+      "mot": "philosophes-rois",
+      "definition": "Gouvernants idéaux de Platon : ceux qui aiment la sagesse et connaissent le bien."
+    },
+    {
+      "mot": "timocratie",
+      "definition": "Chez Platon, gouvernement de ceux qui recherchent l'honneur et la gloire militaire."
+    }
+  ],
+  "epoque": "Antiquité",
+  "region": "Grèce",
+  "themes": [
+    "politique",
+    "éthique",
+    "connaissance"
+  ],
+  "tags": [
+    "Grèce antique",
+    "Platon",
+    "cité idéale",
+    "justice"
+  ],
+  "lies": [
+    "platon",
+    "caverne-de-platon",
+    "qu-est-ce-que-la-justice",
+    "la-democratie-athenienne"
+  ],
+  "sources": [
+    {
+      "titre": "Plato: The Republic",
+      "url": "https://iep.utm.edu/republic/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dix livres, deux questions centrales, personnages, fête de Bendis au Pirée, analogie cité-âme, Kallipolis, trois parties de l'âme, justice comme équilibre, philosophes-rois, quatre régimes dégradés et types d'hommes"
+    },
+    {
+      "titre": "La République (trad. Victor Cousin), livres I, II, III, V, VII et X",
+      "url": "https://fr.wikisource.org/wiki/La_R%C3%A9publique_(trad._Cousin)",
+      "site": "Wikisource (texte de Platon)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Glaucon et Adimante frères de Platon (note du livre I), thèse de Thrasymaque (I), anneau de Gygès (II), mythe des métaux (III), femmes gardiennes, citation des philosophes rois et « vague terrible » (V), caverne au début du livre VII, poésie imitative comme poison, mythe d'Er, « on est responsable de son choix », fleuve qui fait perdre la mémoire (X)"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

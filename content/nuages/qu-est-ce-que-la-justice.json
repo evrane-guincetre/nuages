@@ -1,0 +1,143 @@
+{
+  "id": "qu-est-ce-que-la-justice",
+  "ordre": 23,
+  "type": "question",
+  "titre": "Qu'est-ce que la justice ?",
+  "accroche": "Donner la même chose à tout le monde, ou à chacun ce qu'il mérite ? La question divise depuis 2 500 ans.",
+  "image": {
+    "src": "/images/qu-est-ce-que-la-justice/justitia",
+    "alt": "Statue de la Justice dans une niche : une femme tient une épée dorée levée dans une main et une balance dorée dans l'autre",
+    "legende": "La Justice, avec son épée et sa balance, sur la façade de l'hôtel de ville d'Anvers",
+    "credit": "Photo : belgianchocolate",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Justitia_at_the_Antwerp_city_hall.jpg",
+    "largeur": 960,
+    "hauteur": 1280
+  },
+  "minute": "Une définition très ancienne vient du droit romain : la justice, c'est « la volonté constante et perpétuelle de rendre à chacun son dû ». Mais que doit-on, au juste, à chacun ?\n\nPremière difficulté : la justice n'est pas la générosité. Ce qui est juste est ce qui est dû, ce qu'on peut réclamer, pas une faveur.\n\nDeuxième idée : l'[[impartialité]]. Si deux situations se ressemblent sur ce qui compte, il faut les traiter de la même façon.\n\nReste la question la plus disputée : faut-il partager de manière strictement égale, ou selon le mérite, ou selon les besoins ? Le philosophe grec Aristote répond déjà que la justice n'est pas toujours l'égalité parfaite : elle peut être une égalité proportionnelle.\n\n==Et si la justice n'était qu'un mot commode pour les puissants ?== C'est l'objection que Platon met dans la bouche du sophiste Thrasymaque, et à laquelle les philosophes n'ont cessé de répondre.",
+  "approfondissement": [
+    {
+      "intertitre": "La loi du plus fort ?",
+      "texte": "Dans *La République* de Platon, le sophiste Thrasymaque soutient que la justice n'est que ce qui avantage le plus fort : ceux qui gouvernent font des lois à leur profit et appellent « juste » le fait de leur obéir.\n\nGlaucon pousse plus loin avec l'histoire de l'anneau de Gygès, qui rend invisible. Si l'on pouvait commettre les pires injustices sans jamais être vu, resterait-on juste ? Pour Socrate, oui, car la justice est une harmonie intérieure : chaque partie de l'âme fait son travail sans empiéter sur celui des autres."
+    },
+    {
+      "intertitre": "Les meilleures flûtes aux meilleurs flûtistes",
+      "texte": "Aristote distingue deux formes de justice. La justice [[distributive]] partage les biens et les charges entre les membres d'une communauté. Elle suit une égalité proportionnelle : à chacun selon ce qui le rend digne de recevoir.\n\nIl donne un exemple resté célèbre. Si l'on distribue des flûtes à des musiciens, il ne faut pas donner les meilleures aux plus nobles ou aux plus beaux, car cela ne les rend pas meilleurs musiciens. La meilleure flûte doit revenir à celui qui sait le mieux en jouer.\n\nLa justice [[corrective]], elle, sert à rétablir l'équilibre quand il a été rompu entre deux personnes, par exemple après un vol ou un dommage.",
+      "saviez_vous": "La statue de la Justice porte souvent une épée et une balance. Celle de l'hôtel de ville d'Anvers, en photo, n'a pas de bandeau sur les yeux."
+    },
+    {
+      "intertitre": "Des royaumes de brigands",
+      "texte": "Au Ve siècle, le penseur chrétien Augustin pose une question radicale : sans la justice, qu'est-ce qui distingue un État d'une bande de voleurs ? Une bande de brigands a elle aussi un chef, des règles et un partage du butin. Si elle grandit et conquiert des villes, on finit par l'appeler un royaume.\n\nIl raconte l'histoire d'un pirate capturé par Alexandre le Grand. Le roi lui demande pourquoi il trouble la mer. Réponse du pirate : parce que j'ai un petit navire, on m'appelle pirate ; toi, avec une grande flotte, on t'appelle conquérant.",
+      "citation": {
+        "texte": "Que sont les empires sans la justice, sinon de grandes réunions de brigands ?",
+        "auteur": "Augustin",
+        "reference": "La Cité de Dieu, livre IV, chapitre 4"
+      }
+    },
+    {
+      "intertitre": "Une invention humaine ?",
+      "texte": "Au XVIIe siècle, Thomas Hobbes lie la justice aux accords entre les hommes : l'injustice, c'est ne pas respecter une convention qu'on a passée. Au siècle suivant, David Hume voit dans la justice une vertu artificielle, mais pas arbitraire : les hommes l'ont construite pour pouvoir coopérer, en fonction de leurs besoins.\n\nAu XXe siècle, John Rawls propose de penser la justice comme [[équité]]. Pour choisir des règles justes, il faudrait les fixer sans savoir quelle place on occupera dans la société, derrière un « voile d'ignorance ».\n\nAujourd'hui, les débats portent aussi sur des questions nouvelles : la justice entre les peuples du monde entier, ou même envers les animaux."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Selon la définition du droit romain, la justice consiste à…",
+      "choix": [
+        "Donner la même chose à tous",
+        "Rendre à chacun son dû",
+        "Obéir au plus fort"
+      ],
+      "reponse": 1,
+      "explication": "C'est « la volonté constante et perpétuelle de rendre à chacun son dû »."
+    },
+    {
+      "question": "Pour Aristote, à qui faut-il donner la meilleure flûte ?",
+      "choix": [
+        "Au plus noble",
+        "Au plus riche",
+        "À celui qui en joue le mieux"
+      ],
+      "reponse": 2,
+      "explication": "La noblesse ou la beauté ne rendent pas meilleur musicien : l'instrument doit aller au meilleur flûtiste."
+    },
+    {
+      "question": "Que soutient Thrasymaque dans La République ?",
+      "choix": [
+        "Que la justice est l'intérêt du plus fort",
+        "Que la justice vient des dieux",
+        "Que la justice est l'harmonie de l'âme"
+      ],
+      "reponse": 0,
+      "explication": "Pour Thrasymaque, la justice n'est que ce qui avantage ceux qui gouvernent."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "impartialité",
+      "definition": "Le fait de traiter de la même manière des cas semblables, sans favoriser personne."
+    },
+    {
+      "mot": "distributive",
+      "definition": "Se dit de la justice qui partage des biens ou des charges entre les membres d'une communauté."
+    },
+    {
+      "mot": "corrective",
+      "definition": "Se dit de la justice qui répare un tort entre deux personnes et rétablit l'équilibre."
+    },
+    {
+      "mot": "équité",
+      "definition": "Justice tenant compte de la situation de chacun ; chez Rawls, des règles choisies de façon impartiale."
+    }
+  ],
+  "epoque": "Antiquité",
+  "region": "Monde",
+  "themes": [
+    "politique",
+    "éthique",
+    "société"
+  ],
+  "tags": [
+    "justice",
+    "égalité",
+    "mérite",
+    "droit"
+  ],
+  "lies": [
+    "la-republique",
+    "aristote",
+    "le-dilemme-du-tramway",
+    "la-democratie-athenienne"
+  ],
+  "sources": [
+    {
+      "titre": "Justice",
+      "url": "https://plato.stanford.edu/entries/justice/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "définition des Institutes de Justinien, justice comme dû et non charité, impartialité (cas semblables traités de la même façon), justice corrective et distributive, questions actuelles (animaux, justice à l'échelle mondiale)"
+    },
+    {
+      "titre": "Western Theories of Justice",
+      "url": "https://iep.utm.edu/justwest/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Thrasymaque, anneau de Gygès, justice comme harmonie de l'âme, justice distributive et proportionnelle, justice corrective, Augustin, Hobbes et la convention, Hume et la vertu artificielle, Rawls (voile d'ignorance, justice comme équité)"
+    },
+    {
+      "titre": "La Politique, livre III (trad. Jules Barthélemy-Saint-Hilaire, 1874)",
+      "url": "https://fr.wikisource.org/wiki/La_Politique/Livre_III",
+      "site": "Wikisource (texte d'Aristote)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "exemple des flûtes à distribuer aux meilleurs flûtistes"
+    },
+    {
+      "titre": "La Cité de Dieu, livre IV",
+      "url": "https://fr.wikisource.org/wiki/La_Cit%C3%A9_de_Dieu_(Augustin)/Livre_IV",
+      "site": "Wikisource (texte d'Augustin, éd. Raulx, 1869)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "citation sur les empires sans justice, bande de brigands devenue royaume, anecdote du pirate et d'Alexandre (chap. 4)"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

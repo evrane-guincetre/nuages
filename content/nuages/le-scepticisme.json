@@ -1,0 +1,136 @@
+{
+  "id": "le-scepticisme",
+  "ordre": 20,
+  "type": "courant",
+  "titre": "Le scepticisme",
+  "accroche": "Et si, pour être tranquille, il fallait arrêter de vouloir tout trancher ?",
+  "image": {
+    "src": "/images/le-scepticisme/pyrrhon",
+    "alt": "Portrait gravé de Pyrrhon d'Élis, en buste, dans un médaillon",
+    "legende": "Pyrrhon d'Élis, gravure de l'Histoire de la philosophie de Thomas Stanley (XVIIe siècle)",
+    "credit": "Thomas Stanley, The History of Philosophy",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Pyrrho_in_Thomas_Stanley_History_of_Philosophy.jpg",
+    "largeur": 900,
+    "hauteur": 1380
+  },
+  "minute": "Aujourd'hui, être sceptique, c'est douter. Mais en grec, le *skeptikos* est d'abord celui qui examine, qui cherche. Le scepticisme antique est une manière de chercher sans jamais s'arrêter à une certitude.\n\nSon fondateur est Pyrrhon d'Élis, un Grec du IVe siècle av. J.-C. qui n'a rien écrit : on le connaît par ses disciples. Pour lui, les choses sont indéterminées : aucune n'est plus ceci que cela.\n\nLa méthode sceptique est simple. Sur chaque question, on oppose des arguments de même force. Comme aucun ne l'emporte, on suspend son jugement : c'est l'[[épochè]].\n\nLe plus surprenant, c'est ce qui arrive alors. En renonçant à trancher, le sceptique trouve la tranquillité de l'esprit, l'[[ataraxie]]. ==Ce qui trouble l'esprit, ce n'est pas le doute, mais l'attachement à des certitudes.==\n\nMais peut-on vivre sans rien croire ? Les sceptiques répondent qu'on peut se laisser guider par ce qui nous apparaît, par la nature et par les coutumes.",
+  "approfondissement": [
+    {
+      "intertitre": "Pyrrhon, le sage impassible",
+      "texte": "Pyrrhon naît à Élis, en Grèce, vers 365-360 av. J.-C. Il est d'abord un peintre pauvre et inconnu. Il devient ensuite philosophe et accompagne Anaxarque dans ses voyages, jusqu'en Inde, où il rencontre des sages que les Grecs appellent les « gymnosophistes ».\n\nL'historien Diogène Laërce raconte sur lui des anecdotes étonnantes. Il ne prenait aucune précaution face aux charrettes, aux précipices ou aux chiens, et ses amis devaient le suivre pour le protéger. Un autre témoin, Énésidème, affirme au contraire que seule sa philosophie reposait sur la suspension du jugement, et qu'il restait prudent dans la vie de tous les jours.\n\nSa cité l'estimait tant qu'elle en fit son grand prêtre et, en son honneur, exempta d'impôts tous les philosophes. Il mourut presque nonagénaire. Il n'a rien écrit : on le connaît surtout par son disciple Timon.",
+      "saviez_vous": "Pendant une tempête, alors que tous les passagers du bateau paniquaient, Pyrrhon leur montra un petit cochon qui continuait de manger : voilà, dit-il, le calme que doit garder le sage."
+    },
+    {
+      "intertitre": "Le sceptique chez Platon",
+      "texte": "Le scepticisme prend une deuxième forme dans une école inattendue : l'Académie fondée par Platon. Au IIIe siècle av. J.-C., son directeur Arcésilas renoue avec le Socrate qui interroge et réfute. Il s'attaque surtout aux stoïciens, qui prétendent posséder un critère sûr de la vérité.\n\nUn siècle plus tard, Carnéade propose une solution pour agir sans certitude : se fier au « persuasif », à ce qui paraît le plus convaincant, tout en suspendant son jugement sur les grandes questions théoriques. On parle alors de [[scepticisme académique]], pour le distinguer du pyrrhonisme."
+    },
+    {
+      "intertitre": "L'éponge d'Apelle",
+      "texte": "Notre principale source sur le scepticisme antique est Sextus Empiricus, qui vit au IIe ou au IIIe siècle de notre ère. Son surnom vient de l'école médicale « empirique », à laquelle il appartenait. Dans ses *Esquisses pyrrhoniennes*, il définit le scepticisme comme une capacité : celle d'opposer, de toutes les manières possibles, les choses qui apparaissent et celles que l'on pense.\n\nPour expliquer comment vient la tranquillité, il raconte une histoire. Le peintre Apelle voulait représenter l'écume d'un cheval, mais n'y arrivait pas. Découragé, il jeta sur son tableau l'éponge pleine de couleurs qu'il tenait à la main. L'éponge laissa une trace qui ressemblait parfaitement à l'écume ! De même, le sceptique cherche la vérité, ne la trouve pas, suspend son jugement… et la tranquillité arrive, sans qu'il l'ait visée.",
+      "citation": {
+        "texte": "Rien n'est en soi plus ceci que cela.",
+        "auteur": "Pyrrhon, selon Diogène Laërce",
+        "reference": "Vies et doctrines des philosophes illustres, IX, 61 (traduction libre)"
+      }
+    },
+    {
+      "intertitre": "Vivre sans certitudes ?",
+      "texte": "On a souvent reproché aux sceptiques de ne pas pouvoir agir : si l'on ne croit à rien, pourquoi manger, marcher ou éviter un danger ? Sextus répond que le sceptique suit quatre guides, sans avoir besoin de les tenir pour vrais : la nature, qui nous permet de percevoir et de penser ; les besoins du corps, comme la faim qui pousse à manger ; les lois et les coutumes de son pays ; et enfin les savoir-faire qu'il a appris.\n\nLe sceptique ne dit donc pas « rien n'est vrai ». Il dit seulement : « pour l'instant, je ne sais pas », et continue de chercher."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que signifie le mot grec skeptikos ?",
+      "choix": [
+        "Celui qui nie tout",
+        "Celui qui examine, qui cherche",
+        "Celui qui se moque"
+      ],
+      "reponse": 1,
+      "explication": "Le sceptique est d'abord un chercheur, qui examine sans conclure trop vite."
+    },
+    {
+      "question": "Comment appelle-t-on la suspension du jugement ?",
+      "choix": [
+        "L'ataraxie",
+        "L'épochè",
+        "L'eudaimonia",
+        "L'aporie"
+      ],
+      "reponse": 1,
+      "explication": "L'épochè est la suspension du jugement ; l'ataraxie, la tranquillité qui la suit."
+    },
+    {
+      "question": "Que montre l'histoire de l'éponge du peintre Apelle ?",
+      "choix": [
+        "Que l'art est inutile",
+        "Que la tranquillité arrive sans qu'on la vise, en suspendant son jugement",
+        "Qu'il faut toujours finir ce qu'on commence"
+      ],
+      "reponse": 1,
+      "explication": "Comme l'éponge réussit l'écume par hasard, le sceptique trouve la paix en renonçant à trancher."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "épochè",
+      "definition": "Mot grec pour la suspension du jugement : ne rien affirmer ni nier quand les arguments se valent."
+    },
+    {
+      "mot": "ataraxie",
+      "definition": "Absence de trouble : la tranquillité de l'esprit recherchée par plusieurs écoles antiques."
+    },
+    {
+      "mot": "scepticisme académique",
+      "definition": "Forme de scepticisme développée dans l'Académie de Platon par Arcésilas puis Carnéade."
+    }
+  ],
+  "epoque": "Antiquité",
+  "dates": {
+    "debut": -360,
+    "fin": 210
+  },
+  "region": "Grèce",
+  "themes": [
+    "connaissance",
+    "sagesse",
+    "logique"
+  ],
+  "tags": [
+    "Grèce antique",
+    "doute",
+    "Pyrrhon",
+    "tranquillité"
+  ],
+  "lies": [
+    "socrate",
+    "le-stoicisme",
+    "zhuangzi",
+    "epicure"
+  ],
+  "sources": [
+    {
+      "titre": "Ancient Skepticism",
+      "url": "https://plato.stanford.edu/entries/skepticism-ancient/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "sens de skeptikos, dates de Pyrrhon, il n'a rien écrit, Timon, choses indéterminées, épochè et ataraxie, Arcésilas et le Socrate examinateur, critique du critère stoïcien, Carnéade et le persuasif, objection de l'inaction et réponse par les apparences"
+    },
+    {
+      "titre": "Sextus Empiricus",
+      "url": "https://plato.stanford.edu/entries/sextus-empiricus/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates de Sextus, école médicale empirique, définition du scepticisme comme capacité d'opposer, histoire d'Apelle et de l'éponge, quatre guides de la vie sceptique"
+    },
+    {
+      "titre": "Lives of the Eminent Philosophers, Book IX (trad. R. D. Hicks)",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX",
+      "site": "Wikisource (texte de Diogène Laërce)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Pyrrhon peintre, voyage avec Anaxarque, gymnosophistes, « rien n'est plus ceci que cela » (§ 61), charrettes, précipices et chiens, avis contraire d'Énésidème, presque nonagénaire (§ 62), grand prêtre et exemption d'impôts (§ 64), cochon pendant la tempête (§ 68)"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

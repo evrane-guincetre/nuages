@@ -1,0 +1,156 @@
+{
+  "id": "bouddha",
+  "ordre": 18,
+  "type": "philosophe",
+  "titre": "Le Bouddha",
+  "accroche": "Un prince quitte son palais après avoir découvert la vieillesse, la maladie et la mort. Il cherche une issue à la souffrance.",
+  "image": {
+    "src": "/images/bouddha/gandhara",
+    "alt": "Statue de pierre du Bouddha debout, vêtu d'une robe aux plis profonds, art du Gandhara",
+    "legende": "Le Bouddha dans l'art gréco-bouddhique du Gandhara, Ier siècle (Musée national de Tokyo)",
+    "credit": "Photo : World Imaging",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Gandhara_Buddha_(tnm).jpeg",
+    "largeur": 960,
+    "hauteur": 1591
+  },
+  "minute": "Siddhartha Gautama naît à Lumbini, dans l'actuel Népal. C'est un prince, fils d'une famille royale du clan des Shakya. Les historiens ne sont pas d'accord sur ses dates : on les situe aujourd'hui plutôt au Ve siècle av. J.-C.\n\nSelon la tradition, il grandit à l'abri de toute souffrance. Un jour, hors du palais, il voit pour la première fois un vieillard, un malade et un mort. Il comprend que personne n'y échappe. À 29 ans, il quitte tout pour chercher une solution.\n\nAprès des années de privations extrêmes, il choisit une [[voie du milieu]], entre le luxe et la mortification. Assis sous un arbre, il médite et atteint l'Éveil. Il devient le Bouddha : « l'Éveillé ».\n\n==Son enseignement tient en quatre vérités : la souffrance existe, elle a une cause, elle peut cesser, et un chemin mène à cette cessation.==\n\nIl enseigne ensuite pendant 45 ans, jusqu'à sa mort.",
+  "approfondissement": [
+    {
+      "intertitre": "Du palais à la route",
+      "texte": "Le jeune Siddhartha vit dans le luxe. Il se marie et a un enfant. La tradition raconte qu'en sortant de l'enceinte royale, il fait quatre rencontres : un vieillard, un malade, un cadavre, puis un moine errant. Les trois premières lui révèlent que la vieillesse, la maladie et la mort attendent tous les êtres humains. La quatrième lui montre une autre façon de vivre.\n\nIl abandonne alors sa vie protégée pour devenir un chercheur sans foyer. Il étudie d'abord auprès de maîtres religieux, sans trouver de réponse. Puis il pratique pendant six ans une [[ascèse]] extrême : jeûnes, privations, discipline très dure. Cela ne le libère pas non plus de la souffrance.",
+      "saviez_vous": "Un pilier dressé à Lumbini par l'empereur indien Ashoka, en 249 av. J.-C., porte une inscription qui désigne le lieu comme celui de la naissance du Bouddha."
+    },
+    {
+      "intertitre": "L'Éveil sous l'arbre",
+      "texte": "Siddhartha renonce à l'ascèse, sans revenir pour autant au confort de sa jeunesse. Assis sous un arbre, qu'on appellera plus tard l'arbre de l'Éveil (la *bodhi*), il médite profondément sur son expérience de la vie. Il atteint alors l'Éveil et devient le Bouddha.\n\nCe lieu, Bodh-Gaya, dans l'est de l'Inde, est l'un des quatre grands lieux saints liés à sa vie. L'empereur Ashoka y fait construire un premier temple dès le IIIe siècle av. J.-C. L'arbre qui y pousse aujourd'hui passe pour un descendant direct de l'arbre d'origine."
+    },
+    {
+      "intertitre": "Le premier sermon",
+      "texte": "Près de Bénarès (Varanasi), dans un parc aux gazelles, le Bouddha s'adresse à cinq moines qui avaient pratiqué l'ascèse avec lui. Il leur explique qu'il faut éviter deux extrêmes : se livrer aux plaisirs des sens, et se torturer soi-même.\n\nIl expose ensuite les quatre nobles vérités. Tout d'abord, la souffrance est partout : la naissance, la vieillesse, la mort, ne pas obtenir ce que l'on désire. Ensuite, elle naît de la soif, le désir avide. Elle peut cesser si l'on renonce à cette soif. Enfin, un chemin y mène : le [[noble chemin octuple]], fait de huit pratiques « justes », comme la parole juste, l'action juste ou l'attention juste."
+    },
+    {
+      "intertitre": "Pas de « moi » permanent",
+      "texte": "L'une des idées les plus surprenantes du Bouddha est qu'il n'existe pas de moi permanent. Ce que nous appelons « je » n'est qu'un assemblage de cinq éléments qui changent sans cesse : le corps, les sensations, les perceptions, les tendances mentales et la conscience. Croire à un « je » et à un « mien » est, selon lui, à la racine de la souffrance.\n\nLe [[nirvana]] n'est pas un paradis lointain : c'est l'état où cessent l'avidité, l'aversion et l'illusion, et il peut être atteint dès cette vie.\n\nLe Bouddha refuse aussi de répondre à certaines questions, par exemple : que devient l'Éveillé après la mort ? Y répondre n'aide pas à se libérer. Il compare celui qui exige une réponse à un blessé qui refuse qu'on le soigne tant qu'on ne lui a pas dit qui a tiré la flèche et de quel bois elle est faite."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que signifie le mot « Bouddha » ?",
+      "choix": [
+        "Le prince",
+        "L'Éveillé",
+        "Le moine",
+        "Le voyageur"
+      ],
+      "reponse": 1,
+      "explication": "« Bouddha » signifie « l'Éveillé » : celui qui a atteint l'Éveil."
+    },
+    {
+      "question": "Quelles sont les trois premières rencontres qui bouleversent Siddhartha ?",
+      "choix": [
+        "Un roi, un soldat, un marchand",
+        "Un vieillard, un malade, un mort",
+        "Un enfant, un moine, un sage"
+      ],
+      "reponse": 1,
+      "explication": "Elles lui révèlent la vieillesse, la maladie et la mort, qui attendent tous les êtres humains."
+    },
+    {
+      "question": "Qu'est-ce que la « voie du milieu » ?",
+      "choix": [
+        "Un chemin entre le luxe et la mortification",
+        "Un pèlerinage au centre de l'Inde",
+        "Un compromis politique"
+      ],
+      "reponse": 0,
+      "explication": "Le Bouddha rejette à la fois les plaisirs des sens et l'ascèse extrême."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "voie du milieu",
+      "definition": "Chemin enseigné par le Bouddha, qui évite deux extrêmes : la recherche des plaisirs et la mortification."
+    },
+    {
+      "mot": "ascèse",
+      "definition": "Discipline de vie faite de privations volontaires (jeûne, inconfort) pour progresser spirituellement."
+    },
+    {
+      "mot": "noble chemin octuple",
+      "definition": "Les huit pratiques qui mènent à la fin de la souffrance : vue, intention, parole, action, moyens d'existence, effort, attention et concentration « justes »."
+    },
+    {
+      "mot": "nirvana",
+      "definition": "Dans le bouddhisme, la fin de la souffrance : l'état où cessent l'avidité, l'aversion et l'illusion."
+    }
+  ],
+  "epoque": "Antiquité",
+  "dates": {
+    "debut": -490,
+    "fin": -410
+  },
+  "region": "Inde",
+  "themes": [
+    "sagesse",
+    "religion",
+    "esprit"
+  ],
+  "tags": [
+    "bouddhisme",
+    "Inde ancienne",
+    "souffrance",
+    "méditation"
+  ],
+  "lies": [
+    "confucius",
+    "zhuangzi",
+    "le-stoicisme",
+    "qu-est-ce-que-le-bonheur"
+  ],
+  "sources": [
+    {
+      "titre": "Buddha",
+      "url": "https://iep.utm.edu/buddha/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "nom, prince du clan Shakya, naissance à Lumbini, départ à 29 ans, 45 ans d'enseignement, cinq agrégats, nirvana atteint dès cette vie et fin de l'avidité, de l'aversion et de l'illusion"
+    },
+    {
+      "titre": "Buddha",
+      "url": "https://plato.stanford.edu/entries/buddha/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates discutées (mort vers 405 av. J.-C.), formulation des quatre nobles vérités, absence de moi, « je » et « mien », questions sans réponse et parabole de la flèche"
+    },
+    {
+      "titre": "The Buddha (Religions)",
+      "url": "https://www.bbc.co.uk/religion/religions/buddhism/history/history.shtml",
+      "site": "BBC (page archivée)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "« Bouddha » = l'Éveillé, dates discutées (recherches récentes : vers 490-410 av. J.-C.), mariage et enfant, rencontre du vieillard, du malade, du mort et du moine, maîtres religieux, six ans d'ascèse, voie du milieu, Éveil sous l'arbre de la bodhi"
+    },
+    {
+      "titre": "Dhammacakkappavattana Sutta : mettre en mouvement la roue du Dhamma (trad. anglaise Thanissaro Bhikkhu)",
+      "url": "https://www.accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html",
+      "site": "Access to Insight (texte du canon bouddhique)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "premier sermon au parc aux gazelles près de Varanasi, cinq moines, deux extrêmes, quatre nobles vérités, noble chemin octuple"
+    },
+    {
+      "titre": "Mahabodhi Temple Complex at Bodh Gaya",
+      "url": "https://whc.unesco.org/en/list/1056/",
+      "site": "UNESCO, Centre du patrimoine mondial",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Bodh-Gaya lieu de l'Éveil et l'un des quatre lieux saints, premier temple d'Ashoka au IIIe siècle av. J.-C., arbre descendant de l'arbre d'origine"
+    },
+    {
+      "titre": "Lumbini, the Birthplace of the Lord Buddha",
+      "url": "https://whc.unesco.org/en/list/666/",
+      "site": "UNESCO, Centre du patrimoine mondial",
+      "consulte_le": "2026-09-27",
+      "sert_a": "naissance à Lumbini, pilier d'Ashoka de 249 av. J.-C. et son inscription"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}
