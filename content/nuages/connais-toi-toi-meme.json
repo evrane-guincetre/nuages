@@ -1,0 +1,145 @@
+{
+  "id": "connais-toi-toi-meme",
+  "ordre": 13,
+  "type": "citation",
+  "titre": "« Connais-toi toi-même »",
+  "accroche": "On l'attribue souvent à Socrate. Elle était pourtant gravée sur un temple bien avant lui.",
+  "image": {
+    "src": "/images/connais-toi-toi-meme/delphes",
+    "alt": "Colonnes du temple d'Apollon à Delphes",
+    "legende": "Les colonnes du temple d'Apollon à Delphes, où la maxime était inscrite",
+    "credit": "Photo : Bernard Gagnon",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Temple_of_Apollo_in_Delphi_-_columns_01.jpg",
+    "largeur": 960,
+    "hauteur": 686
+  },
+  "minute": "« Connais-toi toi-même » : trois mots parmi les plus célèbres de la philosophie. En grec, *[[gnôthi seauton]]*.\n\nOn les prête souvent à Socrate, mais ils ne viennent pas de lui. Ils étaient inscrits dans le temple d'Apollon à Delphes, le sanctuaire où les Grecs venaient consulter l'oracle. Selon la tradition, rapportée par Platon puis par l'auteur grec Pausanias, ce sont les [[Sept Sages]] de la Grèce qui les y auraient fait graver, avec une autre maxime : « Rien de trop ».\n\nSocrate a fait de cette inscription une véritable règle de vie. Dans un dialogue de Platon, il explique qu'il n'a pas le temps d'étudier les vieilles légendes : il en est encore à essayer de se connaître lui-même !\n\n==Se connaître, c'est d'abord reconnaître ses limites : savoir ce qu'on ignore.== C'est aussi chercher ce qu'on est vraiment, derrière les apparences. Cette question traverse toute l'histoire de la philosophie, jusqu'à aujourd'hui.",
+  "approfondissement": [
+    {
+      "intertitre": "Une inscription au temple d'Apollon",
+      "texte": "Le sanctuaire de Delphes abritait l'oracle d'Apollon, que les Grecs venaient consulter.\n\nDans sa *Description de la Grèce*, Pausanias décrit l'avant du temple : on y trouvait des maximes utiles à la vie des hommes, gravées par ceux que les Grecs considéraient comme des sages. Parmi elles, les célèbres « Connais-toi toi-même » et « Rien de trop ».\n\nPlaton, lui, cite déjà les noms de ces sages dans son dialogue *Protagoras* : Thalès de Milet, Pittacos de Mytilène, Bias de Priène, Solon d'Athènes, Cléobule de Lindos, Myson de Khéné et Chilon de Lacédémone.",
+      "citation": {
+        "texte": "Ils firent graver sur le temple de Delphes ces maximes qui sont dans toutes les bouches : « Connais-toi toi-même » et « Rien de trop ».",
+        "auteur": "Platon",
+        "reference": "Protagoras (trad. Émile Chambry)"
+      }
+    },
+    {
+      "intertitre": "Un salut du dieu",
+      "texte": "Que voulait dire cette inscription ? Dans le dialogue *Charmide*, Platon fait parler Critias, qui propose une interprétation originale. Pour lui, ces mots sont un salut que le dieu adresse à ceux qui entrent dans son temple, à la place du « Réjouis-toi » que les Grecs se disaient d'ordinaire.\n\nEt ce salut aurait un sens caché : « Connais-toi toi-même » voudrait dire « Sois sage », c'est-à-dire mesuré, maître de toi.\n\nCette lecture rapproche la connaissance de soi de la mesure, un peu comme la maxime voisine : « Rien de trop ».",
+      "saviez_vous": "Selon le personnage de Critias, chez Platon, « Connais-toi toi-même » et « Sois sage », c'est la même chose : le dieu le dirait simplement de façon un peu énigmatique, comme un devin."
+    },
+    {
+      "intertitre": "Socrate prend la maxime au sérieux",
+      "texte": "Dans le *Phèdre*, Socrate se promène avec un jeune ami qui l'interroge sur une vieille légende. Socrate répond qu'il n'a pas le loisir de vérifier toutes ces histoires, car il cherche encore à accomplir le précepte de Delphes : se connaître lui-même.\n\nAvec humour, il se demande s'il est un monstre plus compliqué et plus furieux que Typhon, créature terrifiante de la mythologie, ou un être plus doux et plus simple.\n\nPour Socrate, le point de départ de toute sagesse est là : examiner sa propre vie, ses opinions et ses certitudes, avant de prétendre savoir quoi que ce soit sur le monde.",
+      "citation": {
+        "texte": "J'en suis encore à accomplir le précepte de l'oracle de Delphes, Connais-toi toi-même.",
+        "auteur": "Socrate, selon Platon",
+        "reference": "Phèdre, 230a (trad. Victor Cousin)"
+      }
+    },
+    {
+      "intertitre": "Une question qui ne s'arrête pas",
+      "texte": "La maxime de Delphes n'a jamais cessé d'inspirer les philosophes, mais la manière de poser la question a changé.\n\nÀ l'époque moderne, Descartes place la connaissance de soi au point de départ de tout savoir : tant que je fais attention à mes propres pensées, je peux savoir avec certitude que je pense, et donc que j'existe. Depuis lui, la plupart des philosophes estiment que se connaître soi-même est très différent de connaître le monde extérieur : j'ai un accès direct à mes pensées, que je n'ai pas aux choses qui m'entourent.\n\nD'autres, plus tard, en douteront : nous connaissons-nous vraiment mieux que nous connaissons les autres ? La vieille inscription de Delphes continue donc de nous interroger."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Où la maxime « Connais-toi toi-même » était-elle inscrite ?",
+      "choix": [
+        "Sur l'Acropole d'Athènes",
+        "Au temple d'Apollon à Delphes",
+        "Dans l'école de Platon",
+        "Sur la tombe de Socrate"
+      ],
+      "reponse": 1,
+      "explication": "Elle était gravée dans le temple d'Apollon à Delphes, selon Platon et Pausanias."
+    },
+    {
+      "question": "Quelle autre maxime accompagnait « Connais-toi toi-même » ?",
+      "choix": [
+        "« Rien de trop »",
+        "« Carpe diem »",
+        "« Je pense, donc je suis »"
+      ],
+      "reponse": 0,
+      "explication": "Les Sept Sages auraient fait graver « Connais-toi toi-même » et « Rien de trop »."
+    },
+    {
+      "question": "Vrai ou faux : Socrate est l'inventeur de la formule.",
+      "choix": [
+        "Vrai",
+        "Faux"
+      ],
+      "reponse": 1,
+      "explication": "Faux : la maxime existait déjà à Delphes ; Socrate en a fait une règle de vie."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "gnôthi seauton",
+      "definition": "« Connais-toi toi-même » en grec ancien."
+    },
+    {
+      "mot": "Sept Sages",
+      "definition": "Groupe de sages grecs archaïques (dont Thalès et Solon) auxquels la tradition attribue les maximes de Delphes."
+    }
+  ],
+  "epoque": "Antiquité",
+  "region": "Grèce",
+  "themes": [
+    "connaissance",
+    "sagesse"
+  ],
+  "tags": [
+    "Grèce antique",
+    "Delphes",
+    "Socrate",
+    "maxime"
+  ],
+  "lies": [
+    "socrate",
+    "platon",
+    "cogito"
+  ],
+  "sources": [
+    {
+      "titre": "Pausanias, Description of Greece, 10.24 (trad. W. H. S. Jones)",
+      "url": "https://www.theoi.com/Text/Pausanias10B.html",
+      "site": "Theoi Classical Texts Library",
+      "consulte_le": "2026-09-27",
+      "sert_a": "maximes « Connais-toi toi-même » et « Rien de trop » inscrites à l'avant du temple de Delphes par les sages"
+    },
+    {
+      "titre": "Protagoras (trad. Chambry)",
+      "url": "https://fr.wikisource.org/wiki/Protagoras_(trad._Chambry)",
+      "site": "Wikisource (texte de Platon)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "noms des Sept Sages, citation sur les maximes gravées à Delphes"
+    },
+    {
+      "titre": "Charmide (trad. Chambry)",
+      "url": "https://fr.wikisource.org/wiki/Charmide_(trad._Chambry)",
+      "site": "Wikisource (texte de Platon)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "interprétation de Critias : un salut du dieu, « Connais-toi toi-même » équivaut à « Sois sage »"
+    },
+    {
+      "titre": "Phèdre (Platon, trad. Cousin)",
+      "url": "https://fr.wikisource.org/wiki/Ph%C3%A8dre_(Platon,_trad._Cousin)",
+      "site": "Wikisource (texte de Platon)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Socrate cherche encore à se connaître lui-même, comparaison avec Typhon, citation"
+    },
+    {
+      "titre": "Self-Knowledge",
+      "url": "https://plato.stanford.edu/entries/self-knowledge/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Descartes et la connaissance de soi comme point de départ, différence entre connaissance de soi et connaissance du monde extérieur"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

@@ -1,0 +1,150 @@
+{
+  "id": "la-democratie-athenienne",
+  "ordre": 14,
+  "type": "culture",
+  "titre": "La démocratie athénienne",
+  "accroche": "Des citoyens tirés au sort, une assemblée en plein air, un vote à main levée : la démocratie a commencé ainsi, il y a 2 500 ans.",
+  "image": {
+    "src": "/images/la-democratie-athenienne/pericles",
+    "alt": "Périclès s'adressant aux Athéniens, gravure du Rijksmuseum",
+    "legende": "Périclès s'adressant aux Athéniens (gravure, Rijksmuseum d'Amsterdam)",
+    "credit": "Rijksmuseum",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.fr",
+    "url_source": "https://commons.wikimedia.org/wiki/File:PericlesFuneralOrationRijksmuseum.jpg",
+    "largeur": 960,
+    "hauteur": 775
+  },
+  "minute": "De 508 à 322 av. J.-C., pendant près de deux siècles, la cité d'Athènes vit sous un gouvernement que les Grecs appellent la démocratie : le pouvoir du *dèmos*, le peuple.\n\nConcrètement, les grandes décisions sont prises par l'[[Assemblée]], qui se réunit en plein air, sur la colline de la Pnyx. Chaque citoyen peut y venir, y parler et voter, souvent à main levée.\n\nLe gouvernement de tous les jours est confié à un Conseil de 500 citoyens. Ils ne sont pas élus : ils sont [[tirés au sort]], pour un an. ==Pour les Athéniens, le tirage au sort donne à chacun la même chance de gouverner.==\n\nMais attention : cette démocratie est réservée à une minorité. Sont citoyens les hommes d'au moins dix-huit ans, libres et nés de parents athéniens. Les femmes, les esclaves et les étrangers n'ont pas le droit de voter.\n\nMalgré ces limites, Athènes a inventé une idée qui nous parle encore : le peuple peut se gouverner lui-même.",
+  "approfondissement": [
+    {
+      "intertitre": "Qui est citoyen ?",
+      "texte": "À dix-huit ans, un jeune Athénien se présente devant les responsables de son dème, sa circonscription. Il doit prouver qu'il n'est pas esclave, que ses parents sont athéniens et qu'il a bien l'âge requis. Il est alors inscrit sur la liste de l'Assemblée.\n\nCe [[dèmos]], l'ensemble des citoyens, repose sur trois grandes institutions : l'Assemblée du peuple, le Conseil des 500 et les tribunaux populaires. Les magistrats, comme les archontes ou les généraux, sont surtout leurs serviteurs.",
+      "saviez_vous": "Le président des présidents du Conseil était tiré au sort pour une nuit et un jour seulement, et ne pouvait jamais exercer cette charge une seconde fois."
+    },
+    {
+      "intertitre": "L'Assemblée sur la Pnyx",
+      "texte": "L'Assemblée se tient traditionnellement au sommet de la Pnyx, un espace à ciel ouvert. Le temps qu'il fait compte donc : certaines élections ne peuvent avoir lieu qu'avec de bons présages météorologiques !\n\nCombien de citoyens venaient ? L'historien Thucydide affirme que, pendant la guerre du Péloponnèse, on dépassait rarement 5 000 personnes. Pour certaines décisions importantes, comme accorder la citoyenneté à un étranger, il fallait au moins 6 000 votants, à bulletin secret.\n\nLa plupart des votes, même très graves, se faisaient pourtant à main levée.",
+      "image": {
+        "src": "/images/la-democratie-athenienne/pnyx",
+        "alt": "La colline de la Pnyx, où se réunissait l'assemblée des citoyens d'Athènes",
+        "legende": "La colline de la Pnyx, lieu de réunion de l'Assemblée athénienne",
+        "credit": "Photo : Peulle",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url_source": "https://commons.wikimedia.org/wiki/File:Pnyx_seen_from_Acropolis_in_2017_(2).jpg",
+        "largeur": 960,
+        "hauteur": 627
+      }
+    },
+    {
+      "intertitre": "Gouverner à tour de rôle",
+      "texte": "Le Conseil des 500 est le gouvernement permanent d'Athènes : 50 citoyens pour chacune des dix [[tribus]], désignés par tirage au sort et qui siègent un an. L'ordre dans lequel chaque groupe préside est lui aussi tiré au sort.\n\nPour que les pauvres puissent participer, la cité paie les citoyens qui assistent à l'Assemblée. Le philosophe Aristote y voit même la marque des États les plus démocratiques. La preuve : en 411 av. J.-C., quand un groupe d'Athéniens renverse brièvement la démocratie, l'une de ses premières mesures est d'interdire toute rémunération pour les activités politiques.\n\nAu siècle suivant, l'orateur Démosthène va plus loin : s'il n'y avait plus d'argent dans le trésor pour payer la présence à l'Assemblée, affirme-t-il, ce serait tout simplement la fin de la démocratie. Participer à la vie de la cité demande du temps, et les plus modestes ne peuvent pas se permettre de perdre une journée de travail."
+    },
+    {
+      "intertitre": "Écarter les ambitieux",
+      "texte": "Selon Aristote, c'est Clisthène, le grand réformateur de 508 av. J.-C., qui crée la loi sur l'[[ostracisme]] : un vote permettant de bannir un citoyen jugé dangereux pour la cité. Elle est appliquée pour la première fois après la victoire de Marathon, contre un parent de l'ancien tyran Pisistrate.\n\nCette démocratie prend fin en 322 av. J.-C., sous la domination macédonienne. Mais les idées qu'elle a inventées, comme la participation directe des citoyens ou le tirage au sort, nourrissent encore aujourd'hui les débats sur la démocratie."
+    }
+  ],
+  "video": {
+    "youtube_id": "8--k_gV0P5k",
+    "titre": "Les vraies origines de la démocratie | Est-il vrai que… ?",
+    "chaine": "ARTE",
+    "duree": "24 min",
+    "url": "https://www.youtube.com/watch?v=8--k_gV0P5k",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Comment étaient désignés les membres du Conseil des 500 ?",
+      "choix": [
+        "Élus par l'Assemblée",
+        "Tirés au sort",
+        "Nommés par les généraux",
+        "Choisis parmi les plus riches"
+      ],
+      "reponse": 1,
+      "explication": "Ils étaient tirés au sort pour un an, 50 par tribu."
+    },
+    {
+      "question": "Où se réunissait l'Assemblée des citoyens ?",
+      "choix": [
+        "Dans un palais",
+        "Sur la colline de la Pnyx",
+        "Au temple de Delphes"
+      ],
+      "reponse": 1,
+      "explication": "L'Assemblée se tenait en plein air, au sommet de la Pnyx."
+    },
+    {
+      "question": "Vrai ou faux : les femmes pouvaient voter à l'Assemblée d'Athènes.",
+      "choix": [
+        "Vrai",
+        "Faux"
+      ],
+      "reponse": 1,
+      "explication": "Faux : seuls les hommes libres de plus de 18 ans, nés de parents athéniens, étaient citoyens."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "Assemblée",
+      "definition": "L'ekklèsia : réunion de tous les citoyens d'Athènes, qui vote les grandes décisions de la cité."
+    },
+    {
+      "mot": "tirés au sort",
+      "definition": "Désignés par une loterie plutôt que par une élection : à Athènes, c'était le cas de la plupart des charges publiques."
+    },
+    {
+      "mot": "dèmos",
+      "definition": "En grec, le peuple : à Athènes, l'ensemble des citoyens. C'est la racine du mot « démocratie »."
+    },
+    {
+      "mot": "tribus",
+      "definition": "Les dix groupes entre lesquels étaient répartis les citoyens athéniens."
+    },
+    {
+      "mot": "ostracisme",
+      "definition": "Vote par lequel les Athéniens pouvaient bannir un citoyen jugé dangereux pour la cité."
+    }
+  ],
+  "epoque": "Antiquité",
+  "dates": {
+    "debut": -508,
+    "fin": -322
+  },
+  "region": "Grèce",
+  "themes": [
+    "politique",
+    "histoire",
+    "société"
+  ],
+  "tags": [
+    "Grèce antique",
+    "Athènes",
+    "démocratie",
+    "tirage au sort"
+  ],
+  "lies": [
+    "socrate",
+    "platon",
+    "aristote"
+  ],
+  "sources": [
+    {
+      "titre": "Athenian Democracy: a brief overview (Christopher W. Blackwell)",
+      "url": "https://generales.uprrp.edu/humanidades/wp-content/uploads/sites/5/2018/09/AthenianDemocracy.ABriefOverview.pdf",
+      "site": "Dēmos: Classical Athenian Democracy (The Stoa), copie de l'Université de Porto Rico",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates 508-322, inscription des citoyens à 18 ans, trois piliers de la démocratie, Assemblée sur la Pnyx, présences (5 000, quorum de 6 000), vote à main levée, Conseil des 500 tiré au sort, président pour une nuit et un jour, paiement des citoyens, oligarchie de 411"
+    },
+    {
+      "titre": "Aristotle, Athenian Constitution, 22",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Aristot.+Ath.+Pol.+22",
+      "site": "Perseus Digital Library (Tufts University)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "loi sur l'ostracisme créée par Clisthène, premier usage après Marathon contre un parent de Pisistrate"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

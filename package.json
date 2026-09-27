@@ -9,7 +9,9 @@
     "lint": "eslint",
     "image": "tsx scripts/image.ts",
     "prebuild": "tsx scripts/sw.ts",
-    "logo": "tsx scripts/logo.ts"
+    "logo": "tsx scripts/logo.ts",
+    "check-content": "tsx scripts/check-content.ts",
+    "recap-lot": "tsx scripts/recap-lot.ts"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

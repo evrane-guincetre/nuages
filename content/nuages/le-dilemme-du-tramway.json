@@ -1,0 +1,102 @@
+{
+  "id": "le-dilemme-du-tramway",
+  "ordre": 12,
+  "type": "experience",
+  "titre": "Le dilemme du tramway",
+  "accroche": "Un tramway fou, cinq vies, un levier. Et si vous deviez choisir ?",
+  "image": {
+    "src": "/images/le-dilemme-du-tramway/schema",
+    "alt": "Schéma du dilemme du tramway : un tramway fonce vers cinq personnes ; un aiguillage peut le dévier vers une seule",
+    "legende": "Le dilemme du tramway en dessin : dévier ou non le tramway ?",
+    "credit": "Jonas Kubilius",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.fr",
+    "url_source": "https://commons.wikimedia.org/wiki/File:The_trolley_problem.svg",
+    "largeur": 960,
+    "hauteur": 437
+  },
+  "minute": "Un tramway sans freins fonce sur une voie où travaillent cinq ouvriers. Vous êtes à côté d'un aiguillage. Si vous tirez le levier, le tramway part sur une autre voie… où se trouve un seul ouvrier. Tirez-vous le levier ?\n\nLa plupart des gens répondent oui : mieux vaut une victime que cinq.\n\nChangeons maintenant l'histoire. Cette fois, vous êtes sur une passerelle au-dessus de la voie. À côté de vous se tient un homme très corpulent. Si vous le poussez, son corps arrêtera le tramway et sauvera les cinq ouvriers. Le poussez-vous ?\n\nCette fois, presque tout le monde refuse. ==Pourtant, le calcul est le même : une vie contre cinq.==\n\nCette [[expérience de pensée]] a été imaginée en 1967 par Philippa Foot, philosophe à Oxford, puis développée par Judith Jarvis Thomson. Elle pose une question redoutable : est-ce seulement le résultat qui compte, ou aussi la manière dont on agit ?",
+  "approfondissement": [
+    {
+      "intertitre": "Un conducteur de tramway en 1967",
+      "texte": "Le dilemme apparaît dans un article de Philippa Foot, philosophe à Oxford, publié en 1967 : « Le problème de l'avortement et la doctrine du double effet ». Dans sa version d'origine, c'est le conducteur lui-même qui peut seulement faire passer son tramway fou d'une voie étroite à une autre : cinq hommes travaillent sur l'une, un seul sur l'autre.\n\nFoot s'en sert pour réfléchir à une vieille idée morale, la [[doctrine du double effet]] : il y aurait une différence entre causer un mal volontairement et le causer comme effet secondaire d'une bonne action.",
+      "saviez_vous": "L'expression « problème du tramway » (*trolley problem*) n'est pas de Philippa Foot : c'est Judith Jarvis Thomson qui l'a baptisé ainsi, dans un article de 1976."
+    },
+    {
+      "intertitre": "La passerelle de Judith Jarvis Thomson",
+      "texte": "Judith Jarvis Thomson reprend le problème en 1976, puis dans un nouvel article en 1985. Elle invente plusieurs variantes, dont la plus célèbre est celle de la passerelle et de l'homme corpulent.\n\nLes deux cas donnent le même résultat : une personne meurt, cinq sont sauvées. Et pourtant, nos intuitions s'opposent. La plupart des gens actionneraient le levier, mais très peu accepteraient de pousser l'homme du haut de la passerelle.\n\nPourquoi ? Philippa Foot proposait de distinguer les [[devoirs négatifs]] (ne pas nuire) et les devoirs positifs (porter secours) : ne pas nuire serait plus important qu'aider. Thomson propose une autre explication : dévier une menace déjà existante vers un plus petit groupe n'est pas la même chose que créer une menace nouvelle contre quelqu'un."
+    },
+    {
+      "intertitre": "Raison contre émotion ?",
+      "texte": "Des chercheurs ont aussi étudié ce que ces choix déclenchent en nous. Selon eux, la version du levier mobiliserait surtout notre raisonnement « calculateur », tandis que celle de la passerelle réveillerait nos émotions : pousser quelqu'un de ses propres mains nous paraît beaucoup plus grave.\n\nCela ne tranche pas pour autant la question morale. Qu'est-ce qui a raison : le calcul ou le malaise que nous ressentons ? Pour certains philosophes, ce problème n'a pas de solution définitive, et que sa vraie valeur est de nous obliger à réfléchir à nos principes."
+    },
+    {
+      "intertitre": "Des voitures sans conducteur",
+      "texte": "Le dilemme n'est plus seulement un jeu d'esprit. Les voitures autonomes devront peut-être, un jour, « choisir » qui protéger en cas d'accident inévitable.\n\nEn 2018, des chercheurs du MIT publient dans la revue *Nature* les résultats de la « [[Moral Machine]] », un jeu en ligne proposant ce genre de dilemmes. Près de 40 millions de décisions ont été recueillies auprès de plus de 2 millions de participants, dans 233 pays et territoires. Partout, on préfère épargner les humains plutôt que les animaux, le plus grand nombre plutôt que le plus petit, et les jeunes plutôt que les personnes âgées, avec des différences selon les régions du monde."
+    }
+  ],
+  "video": {
+    "youtube_id": "Ydr-WWpcT70",
+    "titre": "#filosofix : « Le tramway » (Français)",
+    "chaine": "SRF Kultur Sternstunden (télévision publique suisse)",
+    "duree": "2 min",
+    "url": "https://www.youtube.com/watch?v=Ydr-WWpcT70",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Qui a imaginé le dilemme du tramway en 1967 ?",
+      "choix": ["Judith Jarvis Thomson", "Philippa Foot", "Emmanuel Kant", "John Rawls"],
+      "reponse": 1,
+      "explication": "Philippa Foot le propose en 1967 ; Judith Jarvis Thomson le développe ensuite et lui donne son nom."
+    },
+    {
+      "question": "Que répondent la plupart des gens dans la version de la passerelle ?",
+      "choix": ["Ils poussent l'homme", "Ils refusent de le pousser", "Ils ne savent pas"],
+      "reponse": 1,
+      "explication": "Très peu accepteraient de pousser l'homme, alors que la plupart actionneraient le levier."
+    },
+    {
+      "question": "Quelle préférence la Moral Machine a-t-elle trouvée presque partout ?",
+      "choix": ["Épargner les animaux avant les humains", "Épargner le plus grand nombre", "Épargner les personnes âgées avant les jeunes"],
+      "reponse": 1,
+      "explication": "Les participants préfèrent épargner les humains, le plus grand nombre et les plus jeunes."
+    }
+  ],
+  "glossaire": [
+    { "mot": "expérience de pensée", "definition": "Situation imaginaire qu'on examine par le raisonnement pour tester une idée ou une intuition." },
+    { "mot": "doctrine du double effet", "definition": "Idée selon laquelle causer un mal comme effet secondaire d'une bonne action n'est pas aussi grave que le causer volontairement." },
+    { "mot": "devoirs négatifs", "definition": "Devoirs de ne pas faire quelque chose (ne pas nuire), par opposition aux devoirs positifs (aider, porter secours)." },
+    { "mot": "Moral Machine", "definition": "Jeu en ligne du MIT qui a recueilli, dans le monde entier, les choix des gens face à des dilemmes de voitures autonomes." }
+  ],
+  "epoque": "XXe siècle",
+  "dates": { "debut": 1967 },
+  "region": "Royaume-Uni et États-Unis",
+  "themes": ["éthique"],
+  "tags": ["morale", "dilemme", "conséquences", "voitures autonomes"],
+  "lies": ["bateau-de-thesee", "le-libre-arbitre", "qu-est-ce-que-le-bonheur"],
+  "sources": [
+    {
+      "titre": "Could There Be A Solution To The Trolley Problem?",
+      "url": "https://philosophynow.org/issues/116/Could_There_Be_A_Solution_To_The_Trolley_Problem",
+      "site": "Philosophy Now",
+      "consulte_le": "2026-09-27",
+      "sert_a": "article de Philippa Foot (1967) et son cas d'origine, variante de la passerelle par Thomson (1976), réponses habituelles, devoirs négatifs et positifs, explication de Thomson, absence de solution définitive"
+    },
+    {
+      "titre": "The trolley dilemma: would you kill one person to save five?",
+      "url": "https://theconversation.com/the-trolley-dilemma-would-you-kill-one-person-to-save-five-57111",
+      "site": "The Conversation (Laura D'Olimpio, 2016)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "cas du levier et de la passerelle, écart entre les réponses, raisonnement contre émotion, reprise par Thomson en 1985"
+    },
+    {
+      "titre": "How should autonomous vehicles be programmed?",
+      "url": "https://news.mit.edu/2018/how-autonomous-vehicles-programmed-1024",
+      "site": "MIT News",
+      "consulte_le": "2026-09-27",
+      "sert_a": "expérience Moral Machine publiée dans Nature en 2018 : nombre de décisions, de participants et de pays, préférences principales, différences régionales"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

@@ -1,0 +1,94 @@
+# Ajouter des nuages
+
+Chaque nuage est un fichier JSON dans `content/nuages/<id>.json`. Le format exact est décrit (et vérifié) dans `content/schema.ts`. Le plus simple est de copier un nuage existant et de le modifier.
+
+## Règles de vérification (obligatoires)
+
+- **Au moins 2 sources fiables et indépendantes** par nuage, hors Wikipédia : Stanford Encyclopedia of Philosophy (plato.stanford.edu), Internet Encyclopedia of Philosophy (iep.utm.edu), textes originaux (Wikisource, Perseus, LacusCurtius), BnF, sites universitaires, musées, éditeurs, presse reconnue. Wikipédia seulement en appui.
+- **Chaque source a vraiment été ouverte** et le lien fonctionne. On n'invente jamais une source ni un lien.
+- **Chaque affirmation est confirmée** par au moins une source. Sinon, on la retire.
+- Pour chaque source, le champ `sert_a` dit ce qu'elle a servi à vérifier (dates, résumé, citation…).
+- **Citations courtes et attribuées**, jamais de longs passages recopiés.
+- **Les réponses du quiz se trouvent dans le texte** du nuage.
+- **Images** : Wikimedia Commons uniquement, licence libre ou domaine public, avec auteur et licence (le script `npm run image` s'en charge).
+- **Vidéo** (facultative) : seulement si elle est fiable, en français ou sous-titrée, et correspond vraiment au sujet. Sinon, pas de champ `video`.
+- `verifie_le` et `consulte_le` : la date du jour de la vérification (AAAA-MM-JJ).
+
+## Contenu d'un nuage
+
+| Champ | Contenu |
+|---|---|
+| `id` | identifiant en minuscules avec tirets (`le-rasoir-d-ockham`), identique au nom du fichier |
+| `ordre` | place dans le calendrier du nuage du jour (1, 2, 3…) : un nouveau nuage se met à la suite |
+| `type` | `philosophe`, `concept`, `question`, `livre`, `courant`, `experience`, `citation` ou `culture` |
+| `titre`, `accroche` | titre court et une phrase qui donne envie (200 caractères max) |
+| `image` | bloc produit par `npm run image` (voir plus bas) |
+| `minute` | texte « 1 minute » : **150 à 180 mots**, simple et clair |
+| `approfondissement` | « Aller plus loin » : **400 à 800 mots** en tout, en 3 ou 4 sections (`intertitre`, `texte`, et en option `image`, `citation`, `saviez_vous`) |
+| `video` | facultatif : `youtube_id`, `titre`, `chaine`, `duree`, `url`, `verifie_le` |
+| `quiz` | 2 ou 3 questions : `question`, `choix` (2 à 4), `reponse` (numéro du bon choix, en commençant à 0), `explication` |
+| `glossaire` | mots-clés et leur définition |
+| `epoque` | `Antiquité`, `Moyen Âge`, `Renaissance`, `XVIIe siècle`, `Lumières`, `XIXe siècle`, `XXe siècle` ou `Contemporain` |
+| `dates` | pour la frise : `{ "debut": -427, "fin": -347 }` (années négatives avant J.-C.) |
+| `region`, `themes`, `tags` | lieu, grands thèmes (liste fixe dans `content/schema.ts`) et mots-clés libres |
+| `lies` | 2 à 4 identifiants d'autres nuages |
+| `sources` | `titre`, `url`, `site`, `consulte_le`, `sert_a` |
+| `verifie_le` | date de vérification |
+
+Dans les textes (Markdown) :
+- `*italique*` et `**gras**` ;
+- `[[mot]]` ou `[[texte affiché|mot du glossaire]]` : mot-clé cliquable (il doit exister dans `glossaire`) ;
+- `==phrase clé==` : phrase surlignée (une ou deux par nuage, pas plus).
+
+## Ajouter une image
+
+```bash
+npm run image -- <id-du-nuage> <nom-court> "File:Nom du fichier sur Commons.jpg" "texte alternatif"
+```
+
+Le script vérifie la licence, crée les fichiers WebP en 480, 960 et 1600 px dans `public/images/<id>/`, et affiche le bloc `image` à coller dans le JSON (relis le champ `credit` : Commons indique parfois l'auteur de l'œuvre et non le photographe).
+
+## Vérifier avant de publier
+
+```bash
+npm run check-content              # tout, y compris les liens en ligne
+npm run check-content -- --rapide  # sans les vérifications réseau
+```
+
+Le script contrôle : le format, les longueurs de texte, les 2 sources minimum (hors Wikipédia), les liens qui répondent, les images et leurs crédits, les vidéos, le quiz, le glossaire, les nuages liés et les doublons. Il faut **0 erreur** avant de publier. Les avertissements sont à relire à la main (par exemple un site qui refuse les robots).
+
+Ensuite : `npm run build` puis un commit sur `main`.
+
+## Garder une trace des sources
+
+Pour chaque lot, un récapitulatif (titres créés et sources de chacun) est enregistré dans `content/sources-lots/lot-XX.md`.
+
+## Prompt prêt à l'emploi pour Claude Code
+
+Copie ce texte dans Claude Code, dans le dossier du projet, en changeant la liste des sujets :
+
+```
+Ajoute un lot de nuages à l'appli « Nuages » (dossier content/nuages/).
+
+Sujets du lot : [liste de 10 sujets, avec leur type].
+
+Avant de commencer :
+- lis 2 nuages existants pour respecter exactement le format, le ton et la longueur ;
+- relis AJOUTER-DU-CONTENU.md et applique toutes les règles de vérification ;
+- vérifie qu'aucun sujet n'existe déjà (sinon propose un sujet proche).
+
+Pour chaque nuage :
+- fais une vraie recherche web : au moins 2 sources fiables hors Wikipédia, réellement
+  ouvertes, et ne garde que les affirmations confirmées par ces sources ;
+- texte « 1 minute » de 150 à 180 mots, « Aller plus loin » de 400 à 800 mots en sections,
+  un encadré « Le saviez-vous ? » vérifié, des mots du glossaire, une ou deux phrases
+  surlignées, un quiz de 2 ou 3 questions dont les réponses sont dans le texte ;
+- au moins une image Wikimedia Commons avec npm run image ;
+- une vidéo YouTube seulement si elle est fiable et en français (vérifie qu'elle existe) ;
+- 2 à 4 nuages liés existants, les sources à la fin avec ce que chacune a vérifié ;
+- un champ « ordre » à la suite des nuages existants.
+
+À la fin du lot : lance npm run check-content et corrige toutes les erreurs, enregistre
+un récapitulatif (titres + sources) dans content/sources-lots/lot-XX.md, montre-le-moi,
+puis fais un commit « Ajout lot XX ».
+```

@@ -1,0 +1,123 @@
+{
+  "id": "platon",
+  "ordre": 6,
+  "type": "philosophe",
+  "titre": "Platon",
+  "accroche": "L'élève de Socrate qui a inventé l'école de philosophie… et un monde d'Idées plus réel que le nôtre.",
+  "image": {
+    "src": "/images/platon/buste",
+    "alt": "Buste de Platon, copie romaine, musées du Vatican",
+    "legende": "Buste de Platon, copie romaine (musées du Vatican)",
+    "credit": "Sculpteur inconnu (copie romaine)",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Plato_Pio-Clemetino_Inv305.jpg",
+    "largeur": 960,
+    "hauteur": 1457
+  },
+  "minute": "Platon naît à Athènes vers 428 av. J.-C., dans une famille de haut rang. Jeune homme, il suit Socrate. La condamnation à mort de son maître, en 399 av. J.-C., le bouleverse : il quitte Athènes pendant plusieurs années.\n\nVers 387 av. J.-C., il fonde l'[[Académie]], une école installée près d'un bois sacré dédié au héros Académos.\n\nPlaton écrit des [[dialogues]] : des conversations où Socrate interroge ses amis. Lui-même ne parle jamais en son propre nom. Il tente aussi, sans succès, de conseiller les tyrans de Syracuse, en Sicile.\n\nSon idée la plus célèbre : derrière les choses changeantes que nous voyons, il existe des [[Idées]] éternelles et parfaites, comme le Beau ou le Bien. On ne les voit pas avec les yeux : on les saisit par la raison. ==Pour Platon, le vrai savoir consiste à s'élever des apparences jusqu'à ces Idées.==\n\nIl meurt vers 348 av. J.-C., à plus de quatre-vingts ans. Son élève le plus célèbre s'appelle Aristote.",
+  "approfondissement": [
+    {
+      "intertitre": "Un aristocrate devenu philosophe",
+      "texte": "Platon appartient à une famille athénienne influente, et une carrière politique semblait l'attendre. Sa rencontre avec Socrate change tout. Après l'exécution de son maître, il s'éloigne d'Athènes, puis revient pour y fonder son école, l'Académie, à un peu plus d'un kilomètre et demi des remparts de la ville.\n\nIl tente aussi de mettre ses idées en pratique. À Syracuse, en Sicile, il essaie par deux fois de faire des tyrans Denys Ier puis Denys II des souverains philosophes. Ces voyages sont des échecs, et parfois dangereux pour lui.",
+      "saviez_vous": "Son vrai nom aurait été Aristoclès. « Platon » serait un surnom, peut-être tiré du grec *platos*, « large », à cause de sa carrure ou de l'ampleur de son esprit.",
+      "image": {
+        "src": "/images/platon/ecole-d-athenes",
+        "alt": "Platon et Aristote au centre de L'École d'Athènes de Raphaël",
+        "legende": "Platon (à gauche) et Aristote, détail de L'École d'Athènes de Raphaël (1509-1511)",
+        "credit": "Raphaël",
+        "licence": "Domaine public",
+        "url_source": "https://commons.wikimedia.org/wiki/File:Sanzio_01_Plato_Aristotle.jpg",
+        "largeur": 804,
+        "hauteur": 1052
+      }
+    },
+    {
+      "intertitre": "Écrire sans jamais dire « je »",
+      "texte": "Platon aurait pu écrire des traités, comme le feront plus tard beaucoup de philosophes. Il choisit une autre forme : le dialogue. Dans presque tous ses textes, c'est Socrate qui mène la discussion, et Platon ne s'adresse jamais directement au lecteur.\n\nLes spécialistes rangent souvent ses œuvres en trois périodes. Les premiers dialogues montrent surtout Socrate qui réfute ses interlocuteurs. Ceux du milieu, comme *La République*, exposent la théorie des Idées. Les derniers, comme *Les Lois*, affinent la méthode et reviennent à la politique.\n\nMais attention : Platon n'est pas un simple secrétaire de Socrate. Il se sert de lui comme d'un personnage pour penser à sa manière."
+    },
+    {
+      "intertitre": "Le monde des Idées",
+      "texte": "Tout ce que nous voyons change : une fleur fane, une personne vieillit, un beau paysage disparaît avec la lumière. Pour Platon, il doit pourtant exister quelque chose de stable, sans quoi nous ne pourrions rien connaître.\n\nIl imagine donc des réalités éternelles et immuables, les Idées (on dit aussi les « Formes ») : le Beau en soi, le Bien en soi, l'Égalité en soi… Les choses belles de notre monde ne sont belles que parce qu'elles « participent » un peu du Beau. On ne voit pas les Idées avec les yeux : on les saisit par la raison.\n\nC'est tout le sens de l'[[allégorie|allégorie de la caverne]] racontée dans *La République* : sortir des ombres pour aller vers la lumière de la vérité.",
+      "citation": {
+        "texte": "Ils nous ressemblent.",
+        "auteur": "Socrate, à propos des prisonniers de la caverne",
+        "reference": "Platon, La République, livre VII"
+      }
+    },
+    {
+      "intertitre": "Penser la cité",
+      "texte": "Platon s'intéresse aussi à la politique. Dans *La République* puis dans *Les Lois*, il cherche comment organiser une cité juste. Sa réponse la plus célèbre est aussi la plus audacieuse : il faudrait que les philosophes gouvernent, ou que les gouvernants deviennent philosophes.\n\nSon école, l'Académie, forme pendant vingt ans un jeune homme venu de Macédoine, Aristote, qui deviendra à son tour l'un des plus grands penseurs de l'histoire… et l'un des critiques les plus sérieux de la théorie des Idées."
+    }
+  ],
+  "video": {
+    "youtube_id": "vUA2O-qp5Qc",
+    "titre": "PLATON - Monde sensible et monde intelligible",
+    "chaine": "Le Précepteur à l'essentiel",
+    "duree": "13 min",
+    "url": "https://www.youtube.com/watch?v=vUA2O-qp5Qc",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Comment s'appelle l'école fondée par Platon vers 387 av. J.-C. ?",
+      "choix": ["Le Lycée", "L'Académie", "Le Jardin", "Le Portique"],
+      "reponse": 1,
+      "explication": "L'Académie tire son nom du bois sacré dédié au héros Académos, près duquel elle était installée."
+    },
+    {
+      "question": "Qui mène la discussion dans presque tous les dialogues de Platon ?",
+      "choix": ["Platon lui-même", "Aristote", "Socrate", "Homère"],
+      "reponse": 2,
+      "explication": "Socrate est le personnage principal ; Platon ne parle jamais en son propre nom."
+    },
+    {
+      "question": "Pour Platon, comment connaît-on les Idées ?",
+      "choix": ["Par les yeux", "Par la raison", "Par les rêves"],
+      "reponse": 1,
+      "explication": "Les Idées sont éternelles et immuables : on ne les voit pas, on les saisit par la raison."
+    }
+  ],
+  "glossaire": [
+    { "mot": "Académie", "definition": "École fondée par Platon à Athènes vers 387 av. J.-C., près du bois sacré du héros Académos." },
+    { "mot": "dialogues", "definition": "Œuvres de Platon écrites sous forme de conversations, le plus souvent menées par Socrate." },
+    { "mot": "Idées", "definition": "Chez Platon, réalités éternelles et parfaites (le Beau, le Bien…) dont les choses sensibles ne sont que des copies. On dit aussi « Formes »." },
+    { "mot": "allégorie de la caverne", "definition": "Récit de La République où des prisonniers prennent des ombres pour la réalité : une image du chemin vers la vérité." }
+  ],
+  "epoque": "Antiquité",
+  "dates": { "debut": -428, "fin": -348 },
+  "region": "Grèce",
+  "themes": ["métaphysique", "connaissance", "politique"],
+  "tags": ["Grèce antique", "Athènes", "Idées", "Académie"],
+  "lies": ["socrate", "caverne-de-platon", "aristote"],
+  "sources": [
+    {
+      "titre": "Plato",
+      "url": "https://plato.stanford.edu/entries/plato/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "famille de haut rang, place de Socrate dans les dialogues, Platon ne parle jamais en son nom, Idées éternelles et immuables, La République et Les Lois, Aristote élève de Platon"
+    },
+    {
+      "titre": "Plato",
+      "url": "https://iep.utm.edu/plato/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates de naissance et de mort, nom d'Aristoclès et surnom « large », fondation de l'Académie vers 387 et son emplacement, voyages à Syracuse, trois périodes des dialogues"
+    },
+    {
+      "titre": "Plato: The Republic",
+      "url": "https://iep.utm.edu/republic/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "les philosophes appelés à gouverner la cité, allégorie de la caverne"
+    },
+    {
+      "titre": "Aristotle",
+      "url": "https://plato.stanford.edu/entries/aristotle/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Aristote à l'Académie de ses 17 ans jusqu'à la mort de Platon, critique de la théorie des Idées"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

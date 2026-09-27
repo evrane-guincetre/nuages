@@ -1,0 +1,120 @@
+{
+  "id": "le-stoicisme",
+  "ordre": 10,
+  "type": "courant",
+  "titre": "Le stoïcisme",
+  "accroche": "Ne pas s'agiter pour ce qui ne dépend pas de nous : une sagesse née sous un portique d'Athènes il y a 2 300 ans.",
+  "image": {
+    "src": "/images/le-stoicisme/zenon",
+    "alt": "Buste de Zénon de Kition, fondateur du stoïcisme, collection Farnèse, Naples",
+    "legende": "Buste de Zénon de Kition (collection Farnèse, musée archéologique de Naples)",
+    "credit": "Photo : Yair Haklai",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Zeno_of_Citium_bust,_Farnese_collection_(Naples).jpg",
+    "largeur": 834,
+    "hauteur": 1607
+  },
+  "minute": "Vers 300 av. J.-C., un philosophe nommé Zénon de Kition enseigne à Athènes sous un portique décoré de peintures : la *Stoa Poikilè*. C'est de ce « portique » (*stoa*) que vient le mot stoïcisme.\n\nLe message des stoïciens est exigeant : ==la seule chose vraiment bonne, c'est la vertu.== La santé, la richesse ou la réputation ne sont ni bonnes ni mauvaises en elles-mêmes : ce sont des « [[indifférents]] ». Le sage cherche à vivre en accord avec la nature et avec la raison.\n\nLes émotions qui nous emportent, comme la peur ou la colère, viennent selon eux de jugements faux. Changer notre jugement, c'est donc changer notre émotion.\n\nPlusieurs siècles plus tard, à Rome, trois grandes figures font vivre cette pensée : Sénèque, un conseiller de l'empereur ; Épictète, un ancien esclave ; et Marc Aurèle, un empereur. Épictète la résume en une phrase : il y a des choses qui dépendent de nous, et d'autres qui n'en dépendent pas.",
+  "approfondissement": [
+    {
+      "intertitre": "Une école sous un portique",
+      "texte": "Le stoïcisme ne naît pas dans un bâtiment fermé, mais dans un lieu public : la Stoa Poikilè, le « Portique peint », une galerie ornée de peintures murales à Athènes. Zénon y réunit ses disciples vers 300 av. J.-C.\n\nAprès lui, l'école est dirigée par Cléanthe, puis par [[Chrysippe]], qui la mène d'environ 230 à 206 av. J.-C. Chrysippe met la doctrine en ordre de façon si complète qu'un auteur antique a pu écrire : sans Chrysippe, il n'y aurait pas eu de Portique.",
+      "saviez_vous": "Les stoïciens comparaient la philosophie à un œuf : la logique en est la coquille, l'éthique le blanc, et la physique (l'étude de la nature) le jaune, au centre."
+    },
+    {
+      "intertitre": "Ce qui dépend de nous",
+      "texte": "La leçon la plus célèbre du stoïcisme vient d'Épictète. Dans le *Manuel*, où son élève Arrien a rassemblé son enseignement, il distingue ce qui dépend de nous (nos pensées, nos décisions, nos désirs) et ce qui n'en dépend pas (notre corps, nos biens, notre réputation, le pouvoir).\n\nLa sagesse consiste à mettre toute notre énergie dans ce qui dépend de nous, et à accueillir le reste avec calme. Un examen raté, un train en retard, une critique : on ne choisit pas l'événement, mais on choisit ce qu'on en pense.",
+      "citation": {
+        "texte": "Ce qui trouble les hommes, ce ne sont pas les choses elles-mêmes, mais les opinions qu'ils se font d'elles.",
+        "auteur": "Épictète",
+        "reference": "Manuel, V (trad. Henri Joly)"
+      }
+    },
+    {
+      "intertitre": "Vertu, indifférents et émotions",
+      "texte": "Pour les stoïciens, seule la vertu suffit à être heureux. Mais ils ne méprisent pas pour autant la santé ou l'argent : ce sont des « indifférents préférables », utiles pour agir, sans être indispensables au bonheur.\n\nQuant aux émotions, les stoïciens ne demandent pas de devenir froids comme la pierre. Ils distinguent les [[passions]] destructrices, comme la peur ou le désir excessif, qui viennent de jugements erronés, et des émotions saines, qui naissent d'un raisonnement juste. Le sage vise l'[[apatheia]] : être libéré des passions, pas de toute sensibilité."
+    },
+    {
+      "intertitre": "Une sagesse pour aujourd'hui",
+      "texte": "À l'époque romaine, Sénèque, Épictète et Marc Aurèle mettent surtout l'accent sur la manière de vivre au quotidien, plus que sur la théorie. C'est sans doute pour cela que leurs textes se lisent encore si facilement.\n\nLeurs vies sont très différentes. Sénèque, né à Cordoue vers l'an 1 av. J.-C., est le précepteur du jeune Néron, puis l'un de ses conseillers ; accusé d'avoir pris part à un complot contre l'empereur, il est contraint de se donner la mort en 65. Épictète, né vers 55 en Phrygie, arrive enfant à Rome comme esclave d'un riche affranchi, Épaphrodite, avant de devenir l'un des grands maîtres stoïciens du IIe siècle.\n\nAujourd'hui, le stoïcisme connaît un vrai retour. On lui trouve des points communs avec les thérapies cognitives et comportementales, qui aident elles aussi à repérer et à corriger les pensées qui nous font souffrir."
+    }
+  ],
+  "video": {
+    "youtube_id": "kiDRr1Ud22I",
+    "titre": "LE STOÏCISME - Vaincre nos émotions",
+    "chaine": "Le Précepteur",
+    "duree": "38 min",
+    "url": "https://www.youtube.com/watch?v=kiDRr1Ud22I",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "D'où vient le mot « stoïcisme » ?",
+      "choix": ["D'un philosophe nommé Stoïkos", "Du portique (stoa) où enseignait Zénon", "D'un mot grec signifiant « calme »"],
+      "reponse": 1,
+      "explication": "Zénon enseignait sous la Stoa Poikilè, le « Portique peint » d'Athènes."
+    },
+    {
+      "question": "Pour les stoïciens, qu'est-ce qui est vraiment bon ?",
+      "choix": ["La santé", "La richesse", "La vertu", "La réputation"],
+      "reponse": 2,
+      "explication": "Seule la vertu est bonne ; la santé ou la richesse sont des « indifférents »."
+    },
+    {
+      "question": "Lequel de ces philosophes était un ancien esclave ?",
+      "choix": ["Sénèque", "Épictète", "Marc Aurèle"],
+      "reponse": 1,
+      "explication": "Épictète, auteur du Manuel, était un ancien esclave ; Marc Aurèle était empereur."
+    }
+  ],
+  "glossaire": [
+    { "mot": "indifférents", "definition": "Chez les stoïciens, ce qui n'est ni bon ni mauvais en soi (santé, richesse, réputation…), par opposition à la vertu." },
+    { "mot": "Chrysippe", "definition": "Troisième chef de l'école stoïcienne (vers 230-206 av. J.-C.), qui en a organisé toute la doctrine." },
+    { "mot": "passions", "definition": "Chez les stoïciens, émotions excessives (peur, désir démesuré…) nées d'un jugement faux et désobéissant à la raison." },
+    { "mot": "apatheia", "definition": "État du sage libéré des passions ; ce n'est pas l'absence de toute sensibilité." }
+  ],
+  "epoque": "Antiquité",
+  "region": "Grèce et Rome",
+  "themes": ["éthique", "sagesse"],
+  "tags": ["Grèce antique", "Rome", "vertu", "émotions", "Épictète"],
+  "lies": ["pensees-pour-moi-meme", "epicure", "qu-est-ce-que-le-bonheur"],
+  "sources": [
+    {
+      "titre": "Stoicism",
+      "url": "https://plato.stanford.edu/entries/stoicism/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "fondation par Zénon vers 300 av. J.-C. sous la Stoa Poikilè, succession Cléanthe puis Chrysippe (230-206), image de l'œuf, vertu seul bien, indifférents, vivre en accord avec la nature, passions comme jugements faux, apatheia, stoïciens romains"
+    },
+    {
+      "titre": "Stoicism",
+      "url": "https://iep.utm.edu/stoicism/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "indifférents préférables, distinction entre passions et émotions saines, phrase « sans Chrysippe, pas de Portique », accent pratique des stoïciens romains, lien avec les thérapies cognitives"
+    },
+    {
+      "titre": "Manuel d'Épictète (trad. Joly) / Texte entier",
+      "url": "https://fr.wikisource.org/wiki/Manuel_d%E2%80%99%C3%89pict%C3%A8te_(trad._Joly)/Texte_entier",
+      "site": "Wikisource (texte d'Épictète)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "ce qui dépend de nous et ce qui n'en dépend pas (chapitre I), citation du chapitre V"
+    },
+    {
+      "titre": "Epictetus",
+      "url": "https://iep.utm.edu/epictetu/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Épictète ancien esclave, Manuel rédigé par son élève Arrien"
+    },
+    {
+      "titre": "Seneca",
+      "url": "https://plato.stanford.edu/entries/seneca/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Sénèque précepteur puis conseiller de l'empereur Néron"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

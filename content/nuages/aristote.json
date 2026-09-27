@@ -1,0 +1,100 @@
+{
+  "id": "aristote",
+  "ordre": 7,
+  "type": "philosophe",
+  "titre": "Aristote",
+  "accroche": "Logique, biologie, morale, politique : l'élève de Platon a voulu tout comprendre, en partant du monde réel.",
+  "image": {
+    "src": "/images/aristote/buste",
+    "alt": "Buste d'Aristote, copie romaine d'après Lysippe, Palazzo Altemps, Rome",
+    "legende": "Buste d'Aristote, copie romaine d'après un bronze de Lysippe (Palazzo Altemps, Rome)",
+    "credit": "D'après Lysippe (copie romaine)",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+    "largeur": 960,
+    "hauteur": 1285
+  },
+  "minute": "Aristote naît en 384 av. J.-C. à Stagire, dans le nord de la Grèce. À dix-sept ans, il entre à l'Académie de Platon, à Athènes, et y reste vingt ans, jusqu'à la mort de son maître.\n\nEn 343 av. J.-C., le roi de Macédoine lui confie l'éducation de son fils de treize ans : le futur Alexandre le Grand. De retour à Athènes, Aristote fonde sa propre école, le [[Lycée]], en 335 av. J.-C.\n\nSa curiosité est immense. Il écrit sur la logique, la morale, la politique, la rhétorique, la poésie… et il étudie les animaux comme un véritable biologiste.\n\nContrairement à Platon, il ne cherche pas la vérité dans un monde d'Idées séparé : il part de ce que l'on observe. ==Pour lui, le but de la vie humaine est le bonheur, qu'on atteint en agissant selon la vertu.==\n\nIl invente aussi la première logique formelle, le [[syllogisme]]. Il meurt en 322 av. J.-C. à Chalcis.",
+  "approfondissement": [
+    {
+      "intertitre": "De l'Académie au Lycée",
+      "texte": "Aristote arrive à Athènes à dix-sept ans et reste lié à l'Académie jusqu'à la mort de Platon, en 347 av. J.-C. Quelques années plus tard, il part en Macédoine pour instruire le jeune Alexandre.\n\nEn 335 av. J.-C., il ouvre son école dans un lieu d'exercice public consacré à Apollon Lykeios : c'est le Lycée. Ses disciples seront appelés les [[péripatéticiens]].\n\nSes recherches couvrent presque tout le savoir de son temps : la logique, la métaphysique, l'étude de l'esprit, la morale, la politique, l'art et la rhétorique, mais aussi des domaines que nous rangeons aujourd'hui dans les sciences, comme la biologie, qu'il pratique en observant les êtres vivants.\n\nAprès la mort d'Alexandre, en 323 av. J.-C., Aristote quitte Athènes pour Chalcis, où il meurt l'année suivante.",
+      "saviez_vous": "Les textes d'Aristote qui nous sont parvenus ressemblent à des notes de cours : des brouillons repris et corrigés au fil de ses recherches, plutôt que des livres destinés au public."
+    },
+    {
+      "intertitre": "Tout expliquer : les quatre causes",
+      "texte": "Pour comprendre une chose, dit Aristote, il faut répondre à quatre questions. De quoi est-elle faite ? Quelle est sa forme ? Qu'est-ce qui l'a produite ? À quoi sert-elle ? Ce sont les quatre [[causes]] : matérielle, formelle, efficiente et finale.\n\nPrenons une statue : elle est faite de bronze (matière), elle représente un athlète (forme), un sculpteur l'a fabriquée (cause efficiente), et elle a été faite pour honorer quelqu'un (fin).\n\nAristote critique aussi son maître. Là où Platon imaginait un Bien unique et universel, commun à toutes les choses bonnes, lui pense que « bon » ne se dit pas de la même façon dans tous les cas."
+    },
+    {
+      "intertitre": "Une vie heureuse, une vie vertueuse",
+      "texte": "En morale, la notion centrale est l'[[eudaimonia]], qu'on traduit par « bonheur » ou « épanouissement ». Ce n'est pas une émotion passagère : c'est une manière de vivre, faite d'actions accomplies selon la vertu.\n\nEt qu'est-ce qu'une vertu ? Un juste milieu entre deux excès. Le courage, par exemple, se tient entre la lâcheté (trop peu) et la témérité (trop).\n\nEnfin, l'être humain ne peut pas s'épanouir seul. Aristote le dit d'une formule célèbre : l'homme est un « animal politique ». La cité existe par nature, parce que nous avons besoin des autres pour bien vivre.",
+      "citation": {
+        "texte": "L'homme est un animal politique.",
+        "auteur": "Aristote",
+        "reference": "Les Politiques"
+      }
+    },
+    {
+      "intertitre": "L'inventeur de la logique",
+      "texte": "Aristote met au point le premier système formel de logique : une méthode pour savoir si un raisonnement est valide, quel que soit son sujet. Son outil principal est le syllogisme.\n\nL'exemple le plus connu : « Tous les hommes sont mortels ; Socrate est un homme ; donc Socrate est mortel. » Si les deux premières phrases sont vraies, la conclusion l'est forcément.\n\nCette logique restera sans rivale pendant des siècles."
+    }
+  ],
+  "video": {
+    "youtube_id": "T7raDzYcb5Y",
+    "titre": "ARISTOTE - Pourquoi vivons-nous en société ?",
+    "chaine": "Le Précepteur à l'essentiel",
+    "duree": "10 min",
+    "url": "https://www.youtube.com/watch?v=T7raDzYcb5Y",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "De quel futur roi Aristote a-t-il été le précepteur ?",
+      "choix": ["Périclès", "Alexandre le Grand", "Jules César", "Marc Aurèle"],
+      "reponse": 1,
+      "explication": "En 343 av. J.-C., il devient le précepteur du fils du roi de Macédoine, le futur Alexandre le Grand."
+    },
+    {
+      "question": "Pour Aristote, entre quels excès se situe le courage ?",
+      "choix": ["La peur et la colère", "La lâcheté et la témérité", "La prudence et la sagesse"],
+      "reponse": 1,
+      "explication": "Chaque vertu est un juste milieu : le courage se tient entre la lâcheté et la témérité."
+    },
+    {
+      "question": "Comment s'appelle l'école fondée par Aristote ?",
+      "choix": ["L'Académie", "Le Jardin", "Le Lycée"],
+      "reponse": 2,
+      "explication": "Il fonde le Lycée en 335 av. J.-C., dans un lieu consacré à Apollon Lykeios."
+    }
+  ],
+  "glossaire": [
+    { "mot": "Lycée", "definition": "École fondée par Aristote à Athènes en 335 av. J.-C., dans un lieu consacré à Apollon Lykeios." },
+    { "mot": "syllogisme", "definition": "Raisonnement en trois temps (deux prémisses, une conclusion) dont la conclusion découle nécessairement des prémisses." },
+    { "mot": "péripatéticiens", "definition": "Nom donné aux disciples d'Aristote et à son école, le Lycée." },
+    { "mot": "causes", "definition": "Chez Aristote, les quatre explications d'une chose : sa matière, sa forme, ce qui l'a produite et sa fin." },
+    { "mot": "eudaimonia", "definition": "Mot grec pour le bonheur ou l'épanouissement : une vie réussie, faite d'actions conformes à la vertu." }
+  ],
+  "epoque": "Antiquité",
+  "dates": { "debut": -384, "fin": -322 },
+  "region": "Grèce",
+  "themes": ["logique", "éthique", "politique", "sciences"],
+  "tags": ["Grèce antique", "Lycée", "vertu", "logique"],
+  "lies": ["platon", "socrate", "qu-est-ce-que-le-bonheur"],
+  "sources": [
+    {
+      "titre": "Aristotle",
+      "url": "https://plato.stanford.edu/entries/aristotle/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "naissance à Stagire, Académie jusqu'en 347, précepteur d'Alexandre en 343, fondation du Lycée en 335, départ d'Athènes et mort à Chalcis, disciplines étudiées, textes proches de notes de cours, critique du Bien de Platon, quatre causes, première logique formelle"
+    },
+    {
+      "titre": "Aristotle",
+      "url": "https://iep.utm.edu/aristotle/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates, péripatéticiens, eudaimonia, vertu comme juste milieu (courage entre lâcheté et témérité), animal politique, exemple du syllogisme"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

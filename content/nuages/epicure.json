@@ -1,0 +1,107 @@
+{
+  "id": "epicure",
+  "ordre": 8,
+  "type": "philosophe",
+  "titre": "Épicure",
+  "accroche": "On le croit amateur de festins. Il enseignait en réalité une vie simple, entre amis, sans peur de la mort.",
+  "image": {
+    "src": "/images/epicure/buste",
+    "alt": "Buste d'Épicure, copie romaine, Palazzo Massimo, Rome",
+    "legende": "Buste d'Épicure, copie romaine (Palazzo Massimo, Rome)",
+    "credit": "Sculpteur inconnu (copie romaine)",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Epicurus_Massimo_Inv197306.jpg",
+    "largeur": 960,
+    "hauteur": 1361
+  },
+  "minute": "Épicure naît en 341 av. J.-C. et grandit sur l'île de Samos. À dix-huit ans, il s'installe à Athènes. Vers 306 av. J.-C., il y achète une propriété, le [[Jardin]], où il vit et enseigne avec ses amis jusqu'à sa mort, vers 270 av. J.-C.\n\nSon idée centrale surprend : le but de la vie, c'est le plaisir. Mais pas n'importe lequel ! ==Pour Épicure, le vrai plaisir, c'est de ne pas souffrir dans son corps et de ne pas être troublé dans son esprit.== Ce calme intérieur s'appelle l'[[ataraxie]].\n\nPour y parvenir, il faut trier ses désirs. Manger, boire, avoir un toit et des amis : voilà l'essentiel. La richesse, la gloire ou le rêve de ne jamais mourir sont des désirs vides, qui rendent malheureux.\n\nIl faut aussi se libérer de deux grandes peurs : celle des dieux, qui ne s'occupent pas des humains, et celle de la mort, qui, dit-il, n'est « rien » pour nous.",
+  "approfondissement": [
+    {
+      "intertitre": "Le Jardin, une école de l'amitié",
+      "texte": "Le Jardin n'est pas seulement une école : c'est une communauté où l'on met en pratique l'enseignement d'Épicure. On y vit simplement, on y discute, et l'amitié y tient une place essentielle.\n\nAprès la mort du maître, des communautés épicuriennes se forment dans tout le monde grec, puis à Rome. Au Ier siècle av. J.-C., le poète latin [[Lucrèce]] transmet l'essentiel de cette pensée dans un long poème, *De la nature des choses*.",
+      "saviez_vous": "Pour un spécialiste, il serait moins trompeur d'appeler Épicure un « tranquilliste » qu'un « hédoniste » : ce qu'il cherchait avant tout, c'était la tranquillité."
+    },
+    {
+      "intertitre": "Deux sortes de plaisir",
+      "texte": "Épicure distingue deux types de plaisir. Les premiers sont des plaisirs « en mouvement » : manger quand on a faim, boire quand on a soif. Ils sont agréables, mais passagers. Les seconds sont des plaisirs « stables » : l'état de calme et de contentement qui suit, quand plus rien ne manque.\n\nC'est ce second plaisir qui compte le plus. Le sage ne court donc pas après des sensations toujours plus fortes : il cherche l'absence de douleur (l'[[aponie]]) et l'absence de trouble (l'ataraxie).\n\nD'où son conseil de modération. On n'a pas besoin de refuser un bon repas s'il se présente, mais devenir dépendant du luxe finit par rendre malheureux."
+    },
+    {
+      "intertitre": "Trier ses désirs",
+      "texte": "Épicure classe les désirs en trois familles. Les désirs naturels et nécessaires, comme se nourrir, s'abriter ou avoir des amis, sont faciles à satisfaire. Les désirs naturels mais non nécessaires, comme les plats raffinés, ne sont pas mauvais, mais on peut s'en passer. Enfin, les désirs vides, comme la richesse, la célébrité ou l'immortalité, n'ont pas de limite : on n'est jamais rassasié, donc jamais tranquille.\n\nDans sa *Lettre à Ménécée*, il le résume ainsi : « parmi nos désirs les uns sont naturels, les autres vains […], et parmi les désirs naturels, les uns sont nécessaires et les autres naturels seulement ».\n\nUne vie heureuse est une vie où l'on sait se contenter de peu."
+    },
+    {
+      "intertitre": "La mort n'est rien pour nous",
+      "texte": "Beaucoup de nos angoisses viennent de la peur de la mort. Épicure répond par un raisonnement très simple : tant que nous existons, la mort n'est pas là ; et quand la mort est là, nous n'existons plus. Elle ne peut donc jamais nous atteindre. Loin d'être triste, cette idée libère : elle permet de profiter de la vie présente au lieu de la gâcher par l'angoisse ou le rêve de l'immortalité.\n\nQuant aux dieux, ils existent, mais ne s'intéressent pas aux affaires humaines. Inutile de craindre leur punition. Pour appuyer cette idée, Épicure reprend la théorie des [[atomes]] de Démocrite : tout ce qui existe est fait d'atomes qui se déplacent dans le vide, et les phénomènes naturels s'expliquent sans intervention divine.",
+      "citation": {
+        "texte": "Prends l'habitude de penser que la mort n'est rien relativement à nous.",
+        "auteur": "Épicure",
+        "reference": "Lettre à Ménécée (trad. Octave Hamelin)"
+      }
+    }
+  ],
+  "video": {
+    "youtube_id": "9o5vk08IqTQ",
+    "titre": "ÉPICURE - Le bonheur n'est pas là où vous le pensez",
+    "chaine": "Le Précepteur à l'essentiel",
+    "duree": "16 min",
+    "url": "https://www.youtube.com/watch?v=9o5vk08IqTQ",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Pour Épicure, qu'est-ce que le vrai plaisir ?",
+      "choix": ["Les festins et le luxe", "L'absence de douleur et de trouble", "La gloire", "La richesse"],
+      "reponse": 1,
+      "explication": "Le vrai plaisir est de ne pas souffrir dans son corps et de ne pas être troublé dans son esprit : c'est l'ataraxie."
+    },
+    {
+      "question": "Dans quelle famille Épicure range-t-il le désir de célébrité ?",
+      "choix": ["Naturel et nécessaire", "Naturel mais non nécessaire", "Désir vide"],
+      "reponse": 2,
+      "explication": "La richesse, la gloire et l'immortalité sont des désirs vides : ils n'ont pas de limite."
+    },
+    {
+      "question": "Vrai ou faux : pour Épicure, les dieux punissent les humains.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 1,
+      "explication": "Faux : les dieux existent mais ne s'occupent pas des affaires humaines."
+    }
+  ],
+  "glossaire": [
+    { "mot": "Jardin", "definition": "Propriété achetée par Épicure à Athènes vers 306 av. J.-C., où il vivait et enseignait avec ses amis ; par extension, son école." },
+    { "mot": "ataraxie", "definition": "Absence de trouble de l'âme : la tranquillité d'esprit, but de la vie selon Épicure." },
+    { "mot": "aponie", "definition": "Absence de douleur physique." },
+    { "mot": "Lucrèce", "definition": "Poète latin du Ier siècle av. J.-C., disciple d'Épicure, auteur de De la nature des choses." },
+    { "mot": "atomes", "definition": "Chez Démocrite et Épicure, particules minuscules et insécables dont tout est fait, et qui se déplacent dans le vide." }
+  ],
+  "epoque": "Antiquité",
+  "dates": { "debut": -341, "fin": -270 },
+  "region": "Grèce",
+  "themes": ["éthique", "sagesse"],
+  "tags": ["Grèce antique", "plaisir", "bonheur", "mort", "amitié"],
+  "lies": ["le-stoicisme", "qu-est-ce-que-le-bonheur", "aristote"],
+  "sources": [
+    {
+      "titre": "Epicurus",
+      "url": "https://plato.stanford.edu/entries/epicurus/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates, Samos, arrivée à Athènes, achat du Jardin, plaisir comme absence de douleur et de trouble, plaisirs en mouvement et stables, trois familles de désirs, argument sur la mort, dieux indifférents, atomisme, Lucrèce"
+    },
+    {
+      "titre": "Epicurus",
+      "url": "https://iep.utm.edu/epicur/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "fondation du Jardin vers 306, communautés épicuriennes, conseil de modération, ataraxie, « tranquilliste » plutôt qu'« hédoniste », raisonnement sur la mort"
+    },
+    {
+      "titre": "Lettre à Ménécée (traduction O. Hamelin)",
+      "url": "https://fr.wikisource.org/w/index.php?title=Lettre_%C3%A0_M%C3%A9n%C3%A9c%C3%A9e_%28traduction_O._Hamelin%29",
+      "site": "Wikisource (texte d'Épicure)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "citation sur la mort, classement des désirs"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

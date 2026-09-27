@@ -1,0 +1,142 @@
+{
+  "id": "le-libre-arbitre",
+  "ordre": 15,
+  "type": "concept",
+  "titre": "Le libre arbitre",
+  "accroche": "Quand vous choisissez, auriez-vous vraiment pu faire autrement ?",
+  "image": {
+    "src": "/images/le-libre-arbitre/erasme",
+    "alt": "Portrait d'Érasme écrivant, par Hans Holbein le Jeune, musée du Louvre",
+    "legende": "Érasme, défenseur du libre arbitre face à Luther, peint par Hans Holbein le Jeune (musée du Louvre)",
+    "credit": "Hans Holbein le Jeune",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_d._J._-_Erasmus_-_Louvre.jpg",
+    "largeur": 960,
+    "hauteur": 1271
+  },
+  "minute": "Le libre arbitre, c'est la capacité de choisir soi-même ce qu'on fait. Avoir son libre arbitre, c'est être la vraie source de ses actes, et pouvoir, au moment de décider, faire autrement.\n\nCette idée paraît évidente. Pourtant, elle pose un gros problème. Si tout ce qui arrive dans l'univers est entièrement causé par ce qui s'est passé avant et par les lois de la nature, alors nos décisions aussi. C'est ce qu'on appelle le [[déterminisme]]. Dans ce cas, sommes-nous encore libres ?\n\nLes philosophes se divisent. Pour les uns, liberté et déterminisme peuvent aller ensemble : on est libre quand on agit selon sa volonté, sans être empêché. Pour d'autres, il faut que l'avenir ne soit pas écrit d'avance pour que nous soyons libres. D'autres enfin concluent que le libre arbitre est une illusion.\n\n==L'enjeu est énorme : sans libre arbitre, peut-on encore blâmer ou féliciter quelqu'un pour ce qu'il a fait ?==",
+  "approfondissement": [
+    {
+      "intertitre": "Deux conditions pour être libre",
+      "texte": "Les philosophes retiennent en général deux conditions. D'abord, pouvoir faire autrement : au moment de choisir, plusieurs chemins sont réellement ouverts. Ensuite, être la source de son action : c'est bien moi, et pas une force extérieure, qui décide.\n\nCette question n'est pas seulement théorique. Elle est liée à la [[responsabilité morale]] : on ne peut justement blâmer ou féliciter quelqu'un que si ce qu'il a fait dépendait vraiment de lui, sans contrainte ni manipulation."
+    },
+    {
+      "intertitre": "Une longue histoire",
+      "texte": "Au IVe et au Ve siècle, [[Augustin]] voit dans la volonté un pouvoir qui se détermine lui-même. Au XIIIe siècle, Thomas d'Aquin, qui rapproche Aristote et la théologie chrétienne, définit la volonté comme un « désir rationnel ».\n\nEn 1524, l'humaniste Érasme publie un petit traité poliment adressé à Luther, *Du libre arbitre* : nier la liberté humaine, dit-il, ruinerait les bases morales de nos actions. Luther lui répond l'année suivante par *Du serf arbitre* : pour lui, l'homme n'est sauvé que par la foi et la grâce de Dieu, pas par ses propres choix. Il reproche à Érasme de tout comparer sans jamais rien affirmer.",
+      "saviez_vous": "Le titre de la réponse de Luther, *Du serf arbitre*, s'oppose mot pour mot à celui d'Érasme : une volonté « serve », c'est-à-dire esclave, contre une volonté libre."
+    },
+    {
+      "intertitre": "Libres, même si tout est déterminé ?",
+      "texte": "Au XVIIe siècle, Thomas Hobbes propose une réponse restée célèbre : être libre, c'est simplement ne pas rencontrer d'obstacle extérieur. Un homme libre peut faire ce qu'il veut. Peu importe que sa volonté elle-même ait des causes. Le philosophe David Hume défend une idée proche : pour lui, la liberté est le pouvoir d'agir ou de ne pas agir selon ce que décide la volonté. On appelle cette position le [[compatibilisme]].\n\nLes incompatibilistes répondent que cela ne suffit pas. Si tout mon passé et les lois de la nature fixent déjà ma décision, je n'ai jamais vraiment pu faire autrement. Parmi eux, les libertariens (rien à voir avec la politique) pensent que nous sommes libres et que l'avenir n'est donc pas entièrement déterminé ; les déterministes durs pensent au contraire que tout est déterminé et que le libre arbitre n'existe pas."
+    },
+    {
+      "intertitre": "Le neurochirurgien de Frankfurt",
+      "texte": "Le philosophe Harry Frankfurt imagine une [[expérience de pensée]] troublante. Un neurochirurgien surveille secrètement le cerveau d'une personne qui s'apprête à voter. Si elle s'apprêtait à choisir le « mauvais » candidat, il interviendrait pour la faire changer d'avis. Mais la personne choisit d'elle-même le candidat voulu, et le chirurgien n'intervient pas.\n\nCette personne ne pouvait pas faire autrement. Pourtant, n'est-elle pas responsable de son vote ? Pour Frankfurt, oui. Ses critiques contestent cette conclusion, et le débat continue. Notons enfin que, selon la Stanford Encyclopedia of Philosophy, la science actuelle, avec la physique quantique, ne prouve pas que tout soit rigoureusement déterminé, comme on le pensait à l'époque de l'« univers-horloge »."
+    }
+  ],
+  "video": {
+    "youtube_id": "kb_fhLt7kls",
+    "titre": "SPINOZA - Le libre arbitre n'est-il qu'une illusion ?",
+    "chaine": "Le Précepteur",
+    "duree": "44 min",
+    "url": "https://www.youtube.com/watch?v=kb_fhLt7kls",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Qu'affirme le déterminisme ?",
+      "choix": [
+        "Que l'avenir est ouvert à tout",
+        "Que tout est causé par le passé et les lois de la nature",
+        "Que Dieu n'existe pas"
+      ],
+      "reponse": 1,
+      "explication": "Le déterminisme dit que le passé et les lois de la nature fixent entièrement l'avenir."
+    },
+    {
+      "question": "Qui a répondu à Érasme par « Du serf arbitre » ?",
+      "choix": [
+        "Calvin",
+        "Luther",
+        "Descartes",
+        "Augustin"
+      ],
+      "reponse": 1,
+      "explication": "Martin Luther répond en 1525 au traité d'Érasme sur le libre arbitre."
+    },
+    {
+      "question": "Pour Hobbes, qu'est-ce qu'être libre ?",
+      "choix": [
+        "Ne pas avoir de causes",
+        "Ne pas rencontrer d'obstacle extérieur",
+        "Obéir à la loi"
+      ],
+      "reponse": 1,
+      "explication": "Pour Hobbes, la liberté est l'absence d'obstacles extérieurs : c'est une position compatibiliste."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "déterminisme",
+      "definition": "Thèse selon laquelle tout ce qui arrive est entièrement fixé par le passé et les lois de la nature."
+    },
+    {
+      "mot": "responsabilité morale",
+      "definition": "Le fait de mériter d'être blâmé ou félicité pour ce que l'on fait."
+    },
+    {
+      "mot": "Augustin",
+      "definition": "Saint Augustin (354-430), penseur chrétien qui fait le lien entre la philosophie antique et le Moyen Âge."
+    },
+    {
+      "mot": "compatibilisme",
+      "definition": "Position selon laquelle la liberté est compatible avec le déterminisme."
+    },
+    {
+      "mot": "expérience de pensée",
+      "definition": "Situation imaginaire qu'on examine par le raisonnement pour tester une idée."
+    }
+  ],
+  "epoque": "Contemporain",
+  "region": "Europe",
+  "themes": [
+    "métaphysique",
+    "éthique",
+    "esprit"
+  ],
+  "tags": [
+    "liberté",
+    "déterminisme",
+    "responsabilité",
+    "volonté"
+  ],
+  "lies": [
+    "le-dilemme-du-tramway",
+    "le-stoicisme",
+    "cogito"
+  ],
+  "sources": [
+    {
+      "titre": "Free Will",
+      "url": "https://plato.stanford.edu/entries/freewill/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "deux conditions (faire autrement, être la source), Augustin, Thomas d'Aquin et le désir rationnel, définition de Hobbes, argument contre le compatibilisme, trois grandes positions, cas de Frankfurt, lien avec la responsabilité morale"
+    },
+    {
+      "titre": "Free Will",
+      "url": "https://iep.utm.edu/freewill/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "définitions du libre arbitre et du déterminisme, Hobbes et Hume compatibilistes, libertariens et déterministes durs, responsabilité sans contrainte ni manipulation"
+    },
+    {
+      "titre": "Desiderius Erasmus",
+      "url": "https://plato.stanford.edu/entries/erasmus/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "traité d'Érasme sur le libre arbitre (1524), réponse de Luther Du serf arbitre (1525) et leurs positions"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

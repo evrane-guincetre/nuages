@@ -1,0 +1,145 @@
+{
+  "id": "qu-est-ce-que-le-bonheur",
+  "ordre": 9,
+  "type": "question",
+  "titre": "Qu'est-ce que le bonheur ?",
+  "accroche": "Tout le monde veut être heureux. Mais personne n'arrive à dire exactement ce que c'est.",
+  "image": {
+    "src": "/images/qu-est-ce-que-le-bonheur/moulin-de-la-galette",
+    "alt": "Bal du moulin de la Galette, tableau de Renoir (1876) : une foule joyeuse danse sous les arbres",
+    "legende": "Pierre-Auguste Renoir, Bal du moulin de la Galette, 1876 (musée d'Orsay)",
+    "credit": "Pierre-Auguste Renoir",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir,_Le_Moulin_de_la_Galette.jpg",
+    "largeur": 960,
+    "hauteur": 715
+  },
+  "minute": "Tout le monde veut être heureux. Le philosophe Emmanuel Kant remarquait pourtant que personne ne sait dire précisément ce qu'il désire quand il cherche le bonheur.\n\nUne partie du problème vient du mot lui-même. « Bonheur » peut désigner un état d'esprit (se sentir bien, content, serein) ou une vie qui va bien pour celui qui la vit. En anglais, *happiness* vient d'ailleurs de *hap* : la chance.\n\nLes philosophes grecs ont proposé plusieurs réponses. Pour Aristote, le bonheur est une vie active, menée selon la vertu. Pour Épicure, c'est l'absence de douleur et de trouble. Pour les stoïciens, seule la vertu compte vraiment.\n\nAujourd'hui, les psychologues mesurent aussi le bonheur. Ils constatent que nous nous habituons vite aux bonnes comme aux mauvaises nouvelles. ==Les relations qui nous soutiennent, des activités qui ont du sens et un peu de sécurité comptent souvent plus que les grandes richesses.==\n\nAlors, le bonheur : une émotion, une manière de vivre, ou un idéal jamais atteint ?",
+  "approfondissement": [
+    {
+      "intertitre": "Deux sens d'un même mot",
+      "texte": "Quand on parle de bonheur, on ne parle pas toujours de la même chose. Au sens psychologique, être heureux, c'est se trouver dans un certain état d'esprit, plutôt joyeux et serein. Au sens du [[bien-être]], une vie heureuse est une vie qui va bien pour la personne qui la vit, même si elle traverse des moments difficiles.\n\nCe second sens est le plus ancien en philosophie. Le mot anglais garde d'ailleurs la trace de la chance : *happiness* vient de *hap*, la bonne fortune.",
+      "saviez_vous": "D'après les études sur les jumeaux, une partie importante de notre niveau de bien-être serait héréditaire : les chercheurs retiennent souvent une proportion d'environ 50 %."
+    },
+    {
+      "intertitre": "Les réponses des Anciens",
+      "texte": "Pour Aristote, le but de la vie humaine est l'[[eudaimonia]], souvent traduit par « bonheur » ou « épanouissement ». Ce n'est pas une émotion passagère, mais une vie entière faite d'actions accomplies selon la vertu.\n\nPour Épicure, le bonheur est un plaisir bien compris : ne pas souffrir dans son corps et ne pas être troublé dans son esprit. Il s'atteint en limitant ses désirs.\n\nPour les stoïciens, enfin, seule la vertu est un bien et elle suffit au bonheur. La santé ou la richesse ne sont ni bonnes ni mauvaises en elles-mêmes."
+    },
+    {
+      "intertitre": "Un idéal de l'imagination",
+      "texte": "Le philosophe Emmanuel Kant se montre plus sceptique. Tout homme désire être heureux, mais le bonheur est un concept si indéterminé que personne ne peut dire en termes précis et cohérents ce qu'il veut vraiment. Chacun l'imagine à sa façon, à partir de sa propre expérience.\n\nPour Kant, le bonheur ne peut donc pas servir de fondement à la morale : on ne peut pas en tirer de règle certaine et valable pour tous.",
+      "citation": {
+        "texte": "Le bonheur est un idéal, non de la raison, mais de l'imagination.",
+        "auteur": "Emmanuel Kant",
+        "reference": "Fondements de la métaphysique des mœurs, deuxième section (trad. Victor Delbos)"
+      }
+    },
+    {
+      "intertitre": "Ce que disent les chercheurs",
+      "texte": "La psychologie étudie aussi le bonheur. Les chercheurs distinguent la satisfaction que l'on a de sa vie, prise dans son ensemble, et l'état émotionnel au jour le jour.\n\nUn résultat revient souvent : l'[[adaptation]]. Après un grand événement, comme un gain au loto ou un accident, notre niveau de bonheur change beaucoup… puis tend à revenir vers son point de départ. L'argent compte pour la satisfaction de vie, mais son lien avec les émotions positives est bien plus faible. Une grande enquête mondiale, le sondage Gallup, montre ainsi que la satisfaction de vie suit surtout la prospérité matérielle, alors que les émotions positives dépendent davantage du respect que l'on reçoit et des proches sur qui l'on peut compter. Parmi les sources de bonheur les plus citées : des relations qui soutiennent, des activités intéressantes, la sécurité, le sentiment que sa vie a un sens, et une certaine maîtrise de ses choix."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Selon Kant, le bonheur est un idéal…",
+      "choix": [
+        "de la raison",
+        "de l'imagination",
+        "de la religion"
+      ],
+      "reponse": 1,
+      "explication": "Pour Kant, le bonheur est « un idéal, non de la raison, mais de l'imagination » : trop flou pour fonder une règle."
+    },
+    {
+      "question": "Qu'est-ce que l'adaptation, d'après les psychologues ?",
+      "choix": [
+        "Le fait de toujours être plus heureux avec plus d'argent",
+        "Le retour vers son niveau de bonheur habituel après un grand événement",
+        "Le fait de ne jamais changer d'humeur"
+      ],
+      "reponse": 1,
+      "explication": "Après un gain ou un accident, le bonheur change beaucoup puis tend à revenir vers son point de départ."
+    },
+    {
+      "question": "Pour Épicure, le bonheur, c'est…",
+      "choix": [
+        "La gloire",
+        "L'absence de douleur et de trouble",
+        "La richesse"
+      ],
+      "reponse": 1,
+      "explication": "Épicure cherche l'absence de douleur dans le corps et de trouble dans l'esprit."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "bien-être",
+      "definition": "Au sens philosophique : ce qui rend une vie bonne pour la personne qui la vit."
+    },
+    {
+      "mot": "eudaimonia",
+      "definition": "Mot grec pour le bonheur ou l'épanouissement : chez Aristote, une vie faite d'actions conformes à la vertu."
+    },
+    {
+      "mot": "adaptation",
+      "definition": "Tendance à revenir, après un événement heureux ou malheureux, vers son niveau de bonheur habituel."
+    }
+  ],
+  "epoque": "Antiquité",
+  "region": "Monde",
+  "themes": [
+    "éthique",
+    "sagesse",
+    "esprit"
+  ],
+  "tags": [
+    "bonheur",
+    "plaisir",
+    "vertu",
+    "psychologie"
+  ],
+  "lies": [
+    "aristote",
+    "epicure",
+    "le-stoicisme",
+    "pensees-pour-moi-meme"
+  ],
+  "sources": [
+    {
+      "titre": "Happiness",
+      "url": "https://plato.stanford.edu/entries/happiness/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "deux sens du mot (état psychologique et bien-être), origine « good hap », satisfaction de vie et état émotionnel, adaptation, héritabilité d'environ 50 %, lien entre revenu et bonheur, principales sources de bonheur"
+    },
+    {
+      "titre": "Fondements de la métaphysique des mœurs (trad. Delbos) / Deuxième section",
+      "url": "https://fr.wikisource.org/wiki/Fondements_de_la_m%C3%A9taphysique_des_m%C5%93urs_(trad._Delbos)/Deuxi%C3%A8me_section",
+      "site": "Wikisource (texte de Kant)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "concept indéterminé du bonheur, citation « un idéal, non de la raison, mais de l'imagination »"
+    },
+    {
+      "titre": "Aristotle",
+      "url": "https://iep.utm.edu/aristotle/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "eudaimonia comme vie d'actions conformes à la vertu"
+    },
+    {
+      "titre": "Epicurus",
+      "url": "https://plato.stanford.edu/entries/epicurus/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "bonheur épicurien : absence de douleur et de trouble"
+    },
+    {
+      "titre": "Stoicism",
+      "url": "https://plato.stanford.edu/entries/stoicism/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "la vertu seul bien, les indifférents"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

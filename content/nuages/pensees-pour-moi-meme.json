@@ -1,0 +1,97 @@
+{
+  "id": "pensees-pour-moi-meme",
+  "ordre": 11,
+  "type": "livre",
+  "titre": "Pensées pour moi-même",
+  "accroche": "Le journal intime d'un empereur romain, écrit entre deux batailles, jamais destiné à être lu.",
+  "image": {
+    "src": "/images/pensees-pour-moi-meme/marc-aurele",
+    "alt": "Statue équestre de Marc Aurèle, musées du Capitole, Rome",
+    "legende": "Statue équestre de Marc Aurèle, bronze antique (musées du Capitole, Rome)",
+    "credit": "Photo : Alvesgaspar",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_Capitoline_Hill_September_2015-1.jpg",
+    "largeur": 960,
+    "hauteur": 1348
+  },
+  "minute": "Marc Aurèle est empereur de Rome de 161 à sa mort, en 180. Une grande partie de son règne se passe en campagne militaire, en Europe centrale, face à des peuples qui attaquent les frontières.\n\nPendant ces campagnes, il écrit. Pas pour publier un livre, mais pour lui-même : il se rappelle les principes du [[stoïcisme]] qu'il veut appliquer dans sa vie. Ces notes, rédigées en grec, forment douze livres. Leur titre grec signifie simplement « À soi-même ».\n\nOn y trouve un homme très puissant qui se parle avec franchise. Il se prépare aux gens désagréables qu'il croisera dans la journée, il médite sur la brièveté de la vie, il se rappelle que tout passe. ==Il s'entraîne surtout à juger les événements avec calme, depuis un point de vue plus large que le sien.==\n\nCe carnet personnel a traversé les siècles, et il reste une porte d'entrée très accessible vers la sagesse stoïcienne.",
+  "approfondissement": [
+    {
+      "intertitre": "Un empereur philosophe",
+      "texte": "Né en 121, Marc Aurèle reçoit une éducation soignée en rhétorique et en philosophie. En 138, il est adopté par l'empereur Antonin le Pieux, à qui il succède en 161. Il partage d'abord le pouvoir avec Lucius Verus, puis règne seul à partir de 169.\n\nSon règne est marqué par des guerres continuelles, surtout en Europe centrale, le long du Danube. C'est probablement là, entre 171 et 175, qu'il écrit la plupart de ses pensées. Il trouve pourtant le temps de soutenir la philosophie : il crée à Athènes quatre chaires d'enseignement, une pour chacune des grandes écoles.",
+      "saviez_vous": "Le titre « À soi-même » n'est peut-être pas de Marc Aurèle : il n'est mentionné pour la première fois que vers l'an 900, par un érudit byzantin nommé Aréthas."
+    },
+    {
+      "intertitre": "Un carnet d'exercices",
+      "texte": "Les *Pensées* ne forment pas un traité bien construit. Ce sont des notes, souvent courtes, qui reviennent sans cesse sur les mêmes idées. C'est normal : Marc Aurèle ne cherche pas à convaincre un lecteur, il cherche à se transformer lui-même. Il écrit pour se rappeler et rendre concrètes les leçons stoïciennes qu'il veut vivre.\n\nLe premier livre est une longue liste de remerciements : Marc Aurèle y dit ce qu'il a appris de sa famille, de ses maîtres et de ses amis. Parmi ses influences, la plus forte est celle d'[[Épictète]], l'ancien esclave devenu grand maître stoïcien.",
+      "citation": {
+        "texte": "Le temps que dure la vie de l'homme n'est qu'un point ; son être est dans un perpétuel écoulement.",
+        "auteur": "Marc Aurèle",
+        "reference": "Pensées pour moi-même, II, 17 (trad. J. Barthélemy-Saint-Hilaire)"
+      }
+    },
+    {
+      "intertitre": "Les grands thèmes",
+      "texte": "Plusieurs idées reviennent tout au long du livre. D'abord, tout passe : les choses, les gens, la gloire, et nous-mêmes. Ensuite, il faut vivre en accord avec la nature et avec la raison, que les stoïciens appellent le [[logos]]. Enfin, nous sommes liés aux autres : chacun fait partie d'une grande communauté humaine.\n\nMarc Aurèle s'exerce aussi à regarder sa vie « d'en haut », depuis le point de vue du cosmos. Vues de là, beaucoup de nos colères et de nos inquiétudes paraissent minuscules, presque sans importance.\n\nLe deuxième livre s'ouvre sur un conseil étonnant : chaque matin, se préparer à croiser des gens désagréables, en se rappelant qu'ils agissent mal par ignorance du bien et du mal. Dans la traduction de Barthélemy-Saint-Hilaire, il se dit : « Je pourrai bien rencontrer aujourd'hui un fâcheux, un ingrat, un insolent, un fripon, un traître. »"
+    },
+    {
+      "intertitre": "Un livre qui a traversé les siècles",
+      "texte": "La première édition imprimée paraît en 1558, à partir d'un manuscrit aujourd'hui perdu ; un autre manuscrit, conservé au Vatican, sert aussi de base aux éditions modernes.\n\nEn français, il a été publié sous plusieurs titres, comme *Pensées* ou *Pensées pour moi-même*. Tous rappellent que ce livre n'était pas fait pour nous. C'est peut-être pour cela qu'il nous touche autant."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dans quelle langue Marc Aurèle a-t-il écrit ses Pensées ?",
+      "choix": ["En latin", "En grec", "En hébreu"],
+      "reponse": 1,
+      "explication": "Bien qu'empereur romain, il écrit ses notes en grec, la langue de la philosophie."
+    },
+    {
+      "question": "Pour qui Marc Aurèle écrivait-il ce texte ?",
+      "choix": ["Pour le Sénat", "Pour ses soldats", "Pour lui-même", "Pour son fils"],
+      "reponse": 2,
+      "explication": "Ce sont des notes personnelles, jamais destinées à être publiées : le titre grec signifie « À soi-même »."
+    },
+    {
+      "question": "Quel philosophe a le plus influencé Marc Aurèle ?",
+      "choix": ["Épicure", "Épictète", "Platon"],
+      "reponse": 1,
+      "explication": "Sa principale influence est le stoïcien Épictète."
+    }
+  ],
+  "glossaire": [
+    { "mot": "stoïcisme", "definition": "École philosophique fondée à Athènes vers 300 av. J.-C. : seule la vertu est un bien, il faut vivre en accord avec la nature et la raison." },
+    { "mot": "Épictète", "definition": "Philosophe stoïcien né vers 55, ancien esclave, dont l'enseignement est rassemblé dans le Manuel et les Entretiens." },
+    { "mot": "logos", "definition": "Pour les stoïciens, la raison qui organise l'univers et dont participe la raison humaine." }
+  ],
+  "epoque": "Antiquité",
+  "dates": { "debut": 171, "fin": 175 },
+  "region": "Empire romain",
+  "themes": ["éthique", "sagesse"],
+  "tags": ["Rome", "stoïcisme", "empereur", "journal"],
+  "lies": ["le-stoicisme", "epicure", "qu-est-ce-que-le-bonheur"],
+  "sources": [
+    {
+      "titre": "Marcus Aurelius",
+      "url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates et règne, titre grec « À soi-même », douze livres en grec, notes non destinées à la publication, écrites pendant les campagnes, grands thèmes, influence d'Épictète, remerciements du livre I"
+    },
+    {
+      "titre": "Marcus Aurelius",
+      "url": "https://iep.utm.edu/marcus/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "adoption par Antonin en 138, règne partagé avec Lucius Verus, campagnes en Europe centrale, rédaction vers 171-175, quatre chaires à Athènes, titre attesté vers 900 par Aréthas, première édition imprimée en 1558, manuscrit du Vatican"
+    },
+    {
+      "titre": "Pensées pour moi-même / Livre II",
+      "url": "https://fr.wikisource.org/wiki/Pens%C3%A9es_pour_moi-m%C3%AAme/Livre_II",
+      "site": "Wikisource (trad. J. Barthélemy-Saint-Hilaire, 1876)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "conseil du matin (II, 1) et citation sur la brièveté de la vie (II, 17)"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}
