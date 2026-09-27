@@ -43,7 +43,12 @@ export default function Etiquette({
   onAppui: (e: React.PointerEvent) => void;
 }) {
   const forme = grand ? FORME_JOUR : FORME_PETIT;
-  const long = nuage.titre.length > 24;
+  // Le titre doit toujours tenir en entier dans la forme : la taille baisse avec sa longueur.
+  const n = nuage.titre.length;
+  const taillePetit =
+    n <= 18 ? "text-[17.5px] sm:text-[19px]" : n <= 26 ? "text-[15px] sm:text-[16px]" : n <= 34 ? "text-[13.5px] sm:text-[14.5px]" : "text-[12.5px] sm:text-[13.5px]";
+  const tailleGrand =
+    n <= 16 ? "text-[1.55rem] sm:text-[1.75rem]" : n <= 26 ? "text-[1.3rem] sm:text-[1.45rem]" : "text-[1.1rem] sm:text-[1.25rem]";
   const classes = [
     "etiquette relative block text-center transition-[transform,filter] duration-300",
     grand
@@ -101,10 +106,10 @@ export default function Etiquette({
             >
               <span className="nuit-seulement">✦ </span>Nuage du jour<span className="nuit-seulement"> ✦</span>
             </span>
-            <span className="mt-1 font-serif text-[1.55rem] font-bold sm:text-[1.75rem]" style={{ color: "var(--nuage-jour-texte)" }}>
+            <span data-titre className={`mt-1 font-serif font-bold leading-[1.1] ${tailleGrand}`} style={{ color: "var(--nuage-jour-texte)" }}>
               {nuage.titre}
             </span>
-            <span className="line-clamp-2 text-[12px] leading-snug opacity-80" style={{ color: "var(--nuage-jour-texte)" }}>
+            <span className={`${n > 26 ? "line-clamp-1" : "line-clamp-2"} text-[12px] leading-snug opacity-80`} style={{ color: "var(--nuage-jour-texte)" }}>
               {nuage.accroche}
             </span>
             <span className="mt-0.5 text-[10.5px] opacity-70" style={{ color: "var(--nuage-jour-texte)" }}>
@@ -122,7 +127,8 @@ export default function Etiquette({
               <TypeNuage type={nuage.type} court suffixe={statut.lu ? "Lu" : undefined} className="!text-[9.5px]" />
             )}
             <span
-              className={`line-clamp-2 font-serif font-semibold ${long ? "text-[15px] sm:text-[16px]" : "text-[17.5px] sm:text-[19px]"}`}
+              data-titre
+              className={`font-serif font-semibold leading-[1.15] ${taillePetit}`}
               style={{ color: "var(--nuage-texte)" }}
             >
               {statut.favori && <span className="mr-1 text-[0.8em]" style={{ color: "var(--accent)" }}>★</span>}
