@@ -1,0 +1,151 @@
+{
+  "id": "kant",
+  "ordre": 37,
+  "type": "philosophe",
+  "titre": "Kant",
+  "accroche": "Il n'a presque jamais quitté sa ville, et pourtant il a bouleversé notre façon de penser la connaissance et la morale.",
+  "image": {
+    "src": "/images/kant/portrait",
+    "alt": "Portrait d'Emmanuel Kant, homme mince aux cheveux poudrés, en habit clair, tenant une plume",
+    "legende": "Johann Gottlieb Becker, portrait d'Emmanuel Kant, 1768",
+    "credit": "Johann Gottlieb Becker",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg",
+    "largeur": 960,
+    "hauteur": 1253
+  },
+  "minute": "Emmanuel Kant naît en 1724 à Königsberg, en Prusse, dans une famille modeste d'artisans. Il y passera toute sa vie, sans jamais s'éloigner de sa région. Pendant quinze ans, il enseigne à l'université sans être payé par elle, avant d'y devenir professeur de logique et de métaphysique.\n\nÀ 57 ans, en 1781, il publie la *Critique de la raison pure*. Suivront la *Critique de la raison pratique* (1788) et la *Critique de la faculté de juger* (1790).\n\nSon idée la plus célèbre est une « révolution copernicienne » en philosophie. ==Ce n'est pas notre esprit qui se règle sur les choses : ce sont les choses, telles que nous les connaissons, qui se règlent sur notre esprit.==\n\nNous ne connaissons donc jamais les choses telles qu'elles sont en elles-mêmes, mais seulement telles qu'elles nous apparaissent.\n\nKant résume toute la philosophie en trois questions : Que puis-je savoir ? Que dois-je faire ? Qu'ai-je à espérer ?",
+  "approfondissement": [
+    {
+      "intertitre": "Une vie à Königsberg",
+      "texte": "Son père est sellier, un homme travailleur, qui détestait le mensonge et resta pauvre. Sa mère, très pieuse, appartient au courant protestant du piétisme. Emmanuel est le quatrième de ses onze enfants.\n\nKant ne voyage pas, mais Königsberg est une ville universitaire et un grand port de commerce, où passent des étrangers de toute l'Europe. Il y enseigne une vingtaine d'heures par semaine, dans de nombreuses matières, et devient un professeur apprécié. Il prend sa retraite en 1796 et meurt en 1804.",
+      "saviez_vous": "Kant lisait Rousseau avec passion : il disait avoir appris de lui ce qu'est la vraie nature humaine."
+    },
+    {
+      "intertitre": "La révolution copernicienne",
+      "texte": "Copernic avait compris que ce n'est pas le ciel qui tourne autour de nous, mais nous qui tournons. Kant opère un renversement comparable. On pensait que la connaissance devait se régler sur les objets. Et si c'étaient les objets qui se réglaient sur notre façon de connaître ?\n\nNotre esprit ne reçoit pas passivement le monde : il organise ce qu'il perçoit, grâce à des cadres qu'il possède avant toute expérience, [[a priori]]. Notre sensibilité apporte ses propres formes, l'espace et le temps ; notre entendement, des concepts, les catégories. Nous ne pouvons connaître a priori des choses, écrit Kant, que ce que nous y mettons nous-mêmes.\n\nD'où l'[[idéalisme transcendantal]] : nous connaissons les [[phénomènes]], les choses telles qu'elles nous apparaissent, jamais les « choses en soi »."
+    },
+    {
+      "intertitre": "Que dois-je faire ?",
+      "texte": "La morale de Kant repose sur l'autonomie : c'est notre propre raison qui se donne sa loi. Agir moralement, ce n'est pas chercher le bonheur ou suivre ses penchants, c'est agir par devoir, selon une règle que l'on pourrait vouloir voir appliquée par tous. Il l'appelle l'impératif catégorique.",
+      "citation": {
+        "texte": "Deux choses remplissent l'âme d'une admiration et d'un respect toujours renaissants […] : le ciel étoilé au-dessus de nous, la loi morale au-dedans.",
+        "auteur": "Emmanuel Kant",
+        "reference": "Critique de la raison pratique, conclusion (trad. Jules Barni)"
+      }
+    },
+    {
+      "intertitre": "Qu'ai-je à espérer ?",
+      "texte": "Pour Kant, on ne doit pas aider les autres parce que cela nous fait plaisir, mais parce que c'est juste. Pourtant, la raison ne peut s'empêcher d'espérer un monde où la vertu serait récompensée : un monde de moralité complète et de bonheur. Kant l'appelle le [[souverain bien]].\n\nOr aucun être humain n'arrive à une parfaite sainteté dans cette vie. Pour croire que le souverain bien est possible, il faut donc, selon Kant, croire que l'âme est immortelle et que Dieu existe. Ce ne sont pas des connaissances, mais des « postulats » de la raison pratique : des croyances qu'exige la morale."
+    },
+    {
+      "intertitre": "Un tournant dans l'histoire de la philosophie",
+      "texte": "Avant les *Critiques*, Kant a d'abord suivi la philosophie rationaliste enseignée en Allemagne. Entre 1760 et 1770, il en découvre les insuffisances. Il lit les moralistes anglais, Hume, et s'efforce de concilier la science de Newton avec la morale.\n\nAprès sa thèse de 1770, il publie très peu pendant une dizaine d'années : c'est le temps où il prépare la *Critique de la raison pure*. Elle paraît en 1781, puis dans une seconde édition très remaniée en 1787."
+    }
+  ],
+  "video": {
+    "youtube_id": "5Hsm_6GrqhA",
+    "titre": "KANT - Les limites de notre connaissance",
+    "chaine": "Le Précepteur",
+    "duree": "43 min",
+    "url": "https://www.youtube.com/watch?v=5Hsm_6GrqhA",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Qu'appelle-t-on la « révolution copernicienne » de Kant ?",
+      "choix": [
+        "Sa découverte d'une planète",
+        "L'idée que les objets, tels que nous les connaissons, se règlent sur notre esprit",
+        "Son voyage autour du monde"
+      ],
+      "reponse": 1,
+      "explication": "Notre esprit organise l'expérience : nous ne connaissons des choses que ce que nous y mettons a priori."
+    },
+    {
+      "question": "Que connaissons-nous, selon Kant ?",
+      "choix": [
+        "Les choses en soi",
+        "Les phénomènes, les choses telles qu'elles nous apparaissent",
+        "Rien du tout"
+      ],
+      "reponse": 1,
+      "explication": "Les choses en soi restent hors de notre portée."
+    },
+    {
+      "question": "Quelle est la première des trois questions de Kant ?",
+      "choix": [
+        "Que dois-je faire ?",
+        "Que puis-je savoir ?",
+        "Qui suis-je ?"
+      ],
+      "reponse": 1,
+      "explication": "Puis viennent « Que dois-je faire ? » et « Qu'ai-je à espérer ? »."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "a priori",
+      "definition": "Qui ne vient pas de l'expérience, mais la précède et la rend possible."
+    },
+    {
+      "mot": "idéalisme transcendantal",
+      "definition": "Doctrine de Kant : nous ne connaissons que les choses telles qu'elles nous apparaissent, organisées par notre esprit."
+    },
+    {
+      "mot": "phénomènes",
+      "definition": "Les choses telles qu'elles nous apparaissent, par opposition aux choses « en soi »."
+    },
+    {
+      "mot": "souverain bien",
+      "definition": "Chez Kant, l'union parfaite de la vertu et du bonheur, que la raison espère sans pouvoir la connaître."
+    }
+  ],
+  "epoque": "Lumières",
+  "dates": {
+    "debut": 1724,
+    "fin": 1804
+  },
+  "region": "Allemagne",
+  "themes": [
+    "connaissance",
+    "éthique",
+    "métaphysique"
+  ],
+  "tags": [
+    "Lumières",
+    "critique",
+    "morale",
+    "raison"
+  ],
+  "lies": [
+    "qu-est-ce-que-le-bonheur",
+    "du-contrat-social",
+    "le-libre-arbitre",
+    "spinoza"
+  ],
+  "sources": [
+    {
+      "titre": "Immanuel Kant",
+      "url": "https://plato.stanford.edu/entries/kant/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates, Königsberg sans quitter la région, famille modeste d'artisans piétistes, enseignant non payé (1755-1770) puis professeur de logique et métaphysique, une vingtaine d'heures par semaine, professeur apprécié, dix ans de silence après 1770, espace et temps formes de la sensibilité, trois Critiques (1781/1787, 1788, 1790), retraite en 1796, révolution copernicienne et citation, idéalisme transcendantal, phénomènes et choses en soi, catégories a priori, autonomie et loi morale, influence de Hume et de Rousseau, souverain bien, sainteté impossible dans cette vie, postulats de l'immortalité de l'âme et de l'existence de Dieu"
+    },
+    {
+      "titre": "Notice sur la vie et les œuvres de Kant (Victor Delbos)",
+      "url": "https://fr.wikisource.org/wiki/Fondements_de_la_m%C3%A9taphysique_des_m%C5%93urs_(trad._Delbos)/Notice_sur_la_vie_et_les_%C5%93uvres_de_Kant",
+      "site": "Wikisource",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Königsberg ville universitaire et commerçante, père sellier qui détestait le mensonge, mère piétiste, quatrième de onze enfants, évolution de 1760 à 1770, lecture des moralistes anglais, de Hume et de Rousseau, Newton"
+    },
+    {
+      "titre": "Critique de la raison pratique (trad. Barni), conclusion, et Critique de la raison pure (trad. Barni), Méthodologie, chapitre 2",
+      "url": "https://fr.wikisource.org/wiki/Critique_de_la_raison_pratique_(trad._Barni)/P2/Conclusion",
+      "site": "Wikisource (textes de Kant)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "citation du ciel étoilé et de la loi morale, trois questions « Que puis-je savoir ? Que dois-je faire ? Qu'ai-je à espérer ? »"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

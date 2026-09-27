@@ -1,0 +1,130 @@
+{
+  "id": "peut-on-tout-connaitre",
+  "ordre": 44,
+  "type": "question",
+  "titre": "Peut-on tout connaître ?",
+  "accroche": "La science avance sans cesse. Mais certaines limites de la connaissance semblent impossibles à franchir, même en principe.",
+  "image": {
+    "src": "/images/peut-on-tout-connaitre/flammarion",
+    "alt": "Gravure sur bois : un voyageur à genoux passe la tête à travers la voûte étoilée du ciel et découvre des roues et des mécanismes mystérieux au-delà",
+    "legende": "Gravure anonyme parue dans L'Atmosphère de Camille Flammarion (1888) : un homme passe la tête au bord du ciel",
+    "credit": "Graveur anonyme (Camille Flammarion, L'Atmosphère, 1888)",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Flammarion.jpg",
+    "largeur": 960,
+    "hauteur": 804
+  },
+  "minute": "Le savant Pierre-Simon de Laplace imagine un jour une intelligence immense, bien plus puissante que la nôtre. Si elle connaissait à un instant donné toutes les forces de la nature et la position de chaque chose, elle pourrait tout calculer. Pour elle, rien ne serait incertain : l'avenir comme le passé seraient sous ses yeux.\n\nCe rêve d'une connaissance totale a été fortement ébranlé au XXe siècle. En physique, le principe d'[[incertitude]] de Heisenberg (1927) affirme qu'on ne peut pas connaître en même temps, avec une précision parfaite, la position et la vitesse d'une particule.\n\nEn mathématiques, Kurt Gödel démontre en 1931 que dans tout système logique assez riche, il existe des énoncés qu'on ne peut ni prouver ni réfuter.\n\n==Ces limites ne viennent pas d'un manque d'effort ou d'instruments : elles semblent inscrites dans la nature même du savoir.==\n\nFaut-il pour autant désespérer ? Savoir où s'arrête notre savoir, c'est aussi une connaissance.",
+  "approfondissement": [
+    {
+      "intertitre": "Le rêve de Laplace",
+      "texte": "Dans son *Essai philosophique sur les probabilités*, Laplace part d'une idée : l'état présent de l'univers est l'effet de son état passé et la cause de son état futur. Tout est donc enchaîné.\n\nIl en tire l'image d'une intelligence capable de tout embrasser dans une même formule, des plus grands astres au plus léger atome. L'esprit humain, ajoute-t-il, en donne une « faible esquisse » avec l'astronomie, qui prévoit si bien le mouvement des planètes.\n\nPourtant, ce passage se trouve au début d'un livre consacré… au calcul des probabilités. Parce que nous ne sommes pas cette intelligence, nous devons raisonner sur des chances.",
+      "citation": {
+        "texte": "Rien ne serait incertain pour elle, et l'avenir comme le passé serait présent à ses yeux.",
+        "auteur": "Pierre-Simon de Laplace",
+        "reference": "Essai philosophique sur les probabilités"
+      }
+    },
+    {
+      "intertitre": "L'incertitude de Heisenberg",
+      "texte": "La physique classique supposait qu'on peut attribuer une valeur exacte à toutes les grandeurs en même temps. La mécanique quantique le nie. Plus on connaît précisément la position d'une particule, moins on peut dire précisément quelle est sa quantité de mouvement, et inversement.\n\nWerner Heisenberg présente ces relations dans un article de 1927. Leur interprétation reste discutée : est-ce une limite de ce que nous pouvons mesurer, ou une propriété de la réalité elle-même ? Dans les deux cas, le rêve de Laplace d'une connaissance parfaite de l'état présent se heurte à un obstacle."
+    },
+    {
+      "intertitre": "Gödel et les limites de la preuve",
+      "texte": "En janvier 1931, le logicien Kurt Gödel publie deux théorèmes qui comptent parmi les résultats les plus importants de la logique moderne.\n\nLe premier dit que, dans tout système formel cohérent capable de faire un peu d'arithmétique, il existe des énoncés qu'on ne peut ni démontrer ni réfuter à l'intérieur du système. Le second ajoute qu'un tel système ne peut pas prouver sa propre cohérence.\n\nAutrement dit, même en mathématiques, royaume de la certitude, aucune liste de règles ne peut tout prouver. On a tenté d'appliquer ces résultats à d'autres domaines, comme l'esprit humain, mais ces usages sont bien plus contestés.",
+      "saviez_vous": "Les théorèmes de Gödel ne disent pas que « tout est relatif » : ils portent sur des systèmes formels précis, et sont eux-mêmes rigoureusement démontrés."
+    },
+    {
+      "intertitre": "Ce que nous ne pouvons pas connaître",
+      "texte": "Les philosophes n'ont pas attendu la physique moderne pour interroger les limites du savoir. Socrate affirmait savoir qu'il ne savait rien. Les sceptiques de l'Antiquité suspendaient leur jugement.\n\nKant, lui, trace une frontière nette : nous ne connaissons les choses que telles qu'elles nous apparaissent, organisées par notre esprit, jamais telles qu'elles sont en elles-mêmes. Des questions comme l'existence de Dieu ou l'immortalité de l'âme dépassent, selon lui, ce que la raison peut prouver.\n\nReconnaître ces limites n'est pas un échec, ni une invitation à tout croire. C'est ce qui permet de distinguer ce que l'on sait, ce que l'on croit, et ce que l'on ignore."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que pourrait faire l'intelligence imaginée par Laplace ?",
+      "choix": [
+        "Lire dans les pensées",
+        "Calculer tout l'avenir et tout le passé de l'univers",
+        "Voyager dans le temps"
+      ],
+      "reponse": 1,
+      "explication": "Connaissant toutes les forces et toutes les positions, rien ne serait incertain pour elle."
+    },
+    {
+      "question": "Que dit le principe d'incertitude de Heisenberg ?",
+      "choix": [
+        "Que les physiciens se trompent souvent",
+        "Qu'on ne peut pas connaître en même temps, parfaitement, la position et la vitesse d'une particule",
+        "Que la lumière n'existe pas"
+      ],
+      "reponse": 1,
+      "explication": "Plus la position est précise, moins la quantité de mouvement l'est, et inversement."
+    },
+    {
+      "question": "Que montre le premier théorème de Gödel ?",
+      "choix": [
+        "Que les mathématiques sont fausses",
+        "Qu'il existe des énoncés ni démontrables ni réfutables dans tout système assez riche",
+        "Que 2 + 2 = 5"
+      ],
+      "reponse": 1,
+      "explication": "Aucun système formel cohérent contenant un peu d'arithmétique ne peut tout prouver."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "incertitude",
+      "definition": "En physique quantique, l'impossibilité de connaître simultanément et exactement certaines grandeurs, comme la position et la vitesse."
+    }
+  ],
+  "epoque": "Contemporain",
+  "region": "Monde",
+  "themes": [
+    "connaissance",
+    "sciences",
+    "logique"
+  ],
+  "tags": [
+    "savoir",
+    "limites",
+    "physique",
+    "mathématiques"
+  ],
+  "lies": [
+    "socrate",
+    "kant",
+    "le-scepticisme",
+    "le-malin-genie"
+  ],
+  "sources": [
+    {
+      "titre": "Essai philosophique sur les probabilités",
+      "url": "https://fr.wikisource.org/wiki/Essai_philosophique_sur_les_probabilit%C3%A9s/1a",
+      "site": "Wikisource (texte de Laplace)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "état présent effet du passé et cause du futur, intelligence qui connaîtrait toutes les forces et toutes les positions, citation, astronomie comme « faible esquisse »"
+    },
+    {
+      "titre": "The Uncertainty Principle",
+      "url": "https://plato.stanford.edu/entries/qt-uncertainty/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "article de Heisenberg de 1927, valeurs exactes en physique classique mais pas en mécanique quantique, position et quantité de mouvement, discussions sur l'interprétation"
+    },
+    {
+      "titre": "Gödel's Incompleteness Theorems",
+      "url": "https://plato.stanford.edu/entries/goedel-incompleteness/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "énoncés des deux théorèmes, publication en janvier 1931, importance en logique, applications à l'esprit plus controversées"
+    },
+    {
+      "titre": "Immanuel Kant",
+      "url": "https://plato.stanford.edu/entries/kant/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "phénomènes et choses en soi, Dieu et immortalité hors de la connaissance (postulats de la raison pratique)"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

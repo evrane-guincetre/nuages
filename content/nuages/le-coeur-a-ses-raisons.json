@@ -1,0 +1,122 @@
+{
+  "id": "le-coeur-a-ses-raisons",
+  "ordre": 42,
+  "type": "citation",
+  "titre": "« Le cœur a ses raisons que la raison ne connaît point »",
+  "accroche": "On la cite pour parler d'amour. Pascal, lui, parlait surtout de Dieu, et des limites de la raison.",
+  "image": {
+    "src": "/images/le-coeur-a-ses-raisons/pascal",
+    "alt": "Gravure ancienne : portrait de Blaise Pascal dans un médaillon, cheveux longs et col blanc, avec l'inscription de ses dates de naissance et de mort",
+    "legende": "Blaise Pascal, gravure d'après Philippe de Champaigne (bibliothèque patrimoniale de Clermont-Ferrand)",
+    "credit": "Gravure d'après Philippe de Champaigne",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:BOYER_2074_-_Blaise_Pascal_n%C3%A9_le_19_Juin_1623_mort_le_19_Aoust_1662.jpg",
+    "largeur": 925,
+    "hauteur": 1283
+  },
+  "minute": "« Le cœur a ses raisons, que la raison ne connaît point. » La phrase est de Blaise Pascal, mathématicien, physicien et penseur chrétien du XVIIe siècle. On la trouve dans ses *Pensées*, des notes rassemblées et publiées après sa mort.\n\nAujourd'hui, on la cite souvent pour excuser un coup de foudre. Mais la suite du texte montre que Pascal pensait à autre chose : « C'est le cœur qui sent Dieu, et non la raison. Voilà ce que c'est que la foi parfaite, Dieu sensible au cœur. »\n\nPascal n'est pas contre la raison : c'est un grand savant. Mais il pense qu'elle a des limites. Les preuves métaphysiques de l'existence de Dieu, écrit-il, ont peu de valeur.\n\n==Pour Pascal, il existe une autre manière de connaître que le raisonnement : une connaissance directe, intuitive, qu'il appelle le « cœur ».==\n\nLe mot a donc chez lui un sens plus large que les sentiments amoureux.",
+  "approfondissement": [
+    {
+      "intertitre": "Un savant précoce",
+      "texte": "Blaise Pascal naît en 1623 à Clermont. Très jeune, il fréquente à Paris le cercle du savant Mersenne. À Rouen, où son père travaille à la collecte des impôts, il met au point vers 1645 le premier prototype d'une machine à calculer.\n\nIl s'intéresse aussi au vide. En 1648, il fait réaliser par son beau-frère, Florin Périer, une expérience célèbre au sommet du puy de Dôme : on compare la hauteur du mercure dans deux tubes, l'un laissé au pied de la montagne sous la surveillance d'un religieux, l'autre emporté au sommet. En 1654, il correspond avec le mathématicien Fermat sur le calcul des chances dans les jeux de hasard, aux origines du calcul des probabilités.",
+      "saviez_vous": "Pascal a cousu dans son vêtement le récit d'une nuit mystique, celle du 23 novembre 1654, et l'a porté sur lui jusqu'à sa mort."
+    },
+    {
+      "intertitre": "La nuit du 23 novembre 1654",
+      "texte": "Cette nuit-là, Pascal vit une expérience intense, comme un rêve ou une extase, qu'il interprète comme une conversion religieuse. Il en écrit un résumé, le *Mémorial*, qu'il garde sur lui jusqu'à sa mort, huit ans plus tard.\n\nSa vie change alors profondément. Il abandonne ses échanges mathématiques avec Fermat, renonce à publier un traité sur le vide pourtant prêt à être imprimé, et se tourne vers la défense du christianisme. Il est proche de Port-Royal, où sa sœur Jacqueline est devenue religieuse, un monastère lié au courant janséniste.\n\nIl meurt en 1662, à 39 ans, sans avoir achevé son grand projet : une apologie de la religion chrétienne. Ses notes deviendront les *Pensées*. L'un de leurs fragments les plus célèbres est le « pari », un argument en faveur de la croyance en Dieu."
+    },
+    {
+      "intertitre": "Un roseau pensant",
+      "texte": "Pascal ne méprise pas la pensée, au contraire. Dans l'un de ses fragments les plus célèbres, il compare l'homme à un roseau, la chose la plus fragile de la nature : une vapeur, une goutte d'eau suffit pour le tuer.\n\nMais c'est un roseau qui pense. Même si l'univers l'écrasait, l'homme serait plus noble que ce qui le tue, parce qu'il sait qu'il meurt, et que l'univers, lui, n'en sait rien.",
+      "citation": {
+        "texte": "Toute notre dignité consiste dans la pensée. […] Travaillons donc à bien penser. Voilà le principe de la morale.",
+        "auteur": "Blaise Pascal",
+        "reference": "Pensées, édition de Port-Royal (1670)"
+      }
+    },
+    {
+      "intertitre": "Géomètres et esprits fins",
+      "texte": "Pascal distingue deux manières de penser. Les géomètres avancent pas à pas, à partir de définitions et de principes bien clairs. Les esprits « fins » jugent au contraire d'un seul coup d'œil, tacitement, naturellement, sans pouvoir toujours expliquer comment.\n\nChacun a ses faiblesses : le géomètre se perd s'il n'a pas de principes bien éclaircis, l'esprit fin n'a pas la patience de descendre jusqu'aux premiers principes. On peut rapprocher le « cœur » de Pascal de cette seconde forme de connaissance : directe, intuitive, et pourtant pleine de raisons."
+    }
+  ],
+  "video": {
+    "youtube_id": "CNr84ZlVfVY",
+    "titre": "PASCAL - Le cœur a ses raisons que la raison ignore",
+    "chaine": "Le Précepteur",
+    "duree": "33 min",
+    "url": "https://www.youtube.com/watch?v=CNr84ZlVfVY",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Dans le texte de Pascal, qu'est-ce que le cœur « sent » ?",
+      "choix": [
+        "L'amour",
+        "Dieu",
+        "La peur"
+      ],
+      "reponse": 1,
+      "explication": "« C'est le cœur qui sent Dieu, et non la raison. Voilà ce que c'est que la foi parfaite. »"
+    },
+    {
+      "question": "Qu'a inventé Pascal à Rouen, vers 1645 ?",
+      "choix": [
+        "Une lunette astronomique",
+        "Le prototype d'une machine à calculer",
+        "Un baromètre de poche"
+      ],
+      "reponse": 1,
+      "explication": "Son père travaillait alors à la collecte des impôts : les calculs ne manquaient pas."
+    },
+    {
+      "question": "Pourquoi l'homme, « roseau pensant », est-il plus noble que l'univers ?",
+      "choix": [
+        "Parce qu'il est plus fort",
+        "Parce qu'il sait qu'il meurt, alors que l'univers n'en sait rien",
+        "Parce qu'il vit plus longtemps"
+      ],
+      "reponse": 1,
+      "explication": "Toute notre dignité consiste dans la pensée."
+    }
+  ],
+  "glossaire": [],
+  "epoque": "XVIIe siècle",
+  "dates": {
+    "debut": 1623,
+    "fin": 1662
+  },
+  "region": "France",
+  "themes": [
+    "religion",
+    "connaissance",
+    "esprit"
+  ],
+  "tags": [
+    "Pascal",
+    "foi",
+    "raison",
+    "cœur"
+  ],
+  "lies": [
+    "meditations-metaphysiques",
+    "montaigne",
+    "qu-est-ce-que-le-bonheur"
+  ],
+  "sources": [
+    {
+      "titre": "Blaise Pascal",
+      "url": "https://plato.stanford.edu/entries/pascal/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates, cercle de Mersenne, Rouen et père collecteur d'impôts, prototype de machine à calculer (1645), expérience du puy de Dôme par Florin Périer (1648), correspondance avec Fermat sur les probabilités (1654), nuit du 23 novembre 1654 et Mémorial cousu dans son vêtement, abandon des mathématiques et du traité sur le vide, Jacqueline à Port-Royal, jansénisme, Pensées posthumes et apologie du christianisme, faible valeur des preuves métaphysiques, roseau pensant, fragment du pari, tube surveillé par un religieux"
+    },
+    {
+      "titre": "Pensées de M. Pascal sur la religion (2e éd., Desprez, 1670), chapitres XXIII, XXVIII et XXXI",
+      "url": "https://fr.wikisource.org/wiki/Pens%C3%A9es_(Pascal)/2e_%C3%A9d._Desprez/XXVIII",
+      "site": "Wikisource (texte de Pascal)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "citation « Le cœur a ses raisons… » et sa suite sur Dieu sensible au cœur (XXVIII), roseau pensant et citation sur la dignité (XXIII), géomètres et esprits fins (XXXI)"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

@@ -1,0 +1,128 @@
+{
+  "id": "meditations-metaphysiques",
+  "ordre": 40,
+  "type": "livre",
+  "titre": "Méditations métaphysiques",
+  "accroche": "Six jours pour tout remettre en doute, puis tout reconstruire : le grand livre de Descartes, publié en 1641.",
+  "image": {
+    "src": "/images/meditations-metaphysiques/titre-1641",
+    "alt": "Page de titre en latin des Meditationes de prima philosophia de Descartes, imprimée à Paris en 1641, avec une gravure de phénix",
+    "legende": "Page de titre de la première édition, en latin, Paris, 1641 (Bibliothèque nationale de France)",
+    "credit": "Bibliothèque nationale de France (Gallica)",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Meditationes_de_prima_philosophia_1641.jpg",
+    "largeur": 960,
+    "hauteur": 1556
+  },
+  "minute": "En 1641, René Descartes publie à Paris, en latin, un petit livre au titre imposant : les *Méditations sur la philosophie première*. On les connaît en français sous le nom de *Méditations métaphysiques*.\n\nLe livre se présente comme six méditations, comme une réflexion menée sur plusieurs jours : le narrateur parle lui-même de « ces jours passés ». Le narrateur, « je », décide de se défaire une bonne fois de toutes ses anciennes opinions pour tout rebâtir sur des fondations solides.\n\nIl doute d'abord de ses sens, puis de tout. Il découvre ensuite une certitude : « je suis, j'existe ». À partir de là, il prouve l'existence de Dieu, puis retrouve la confiance dans le monde extérieur.\n\n==Le livre ne se contente pas d'affirmer : il invite le lecteur à faire lui-même, pas à pas, l'expérience du doute.==\n\nIl paraît accompagné d'objections de grands savants de l'époque, et des réponses de Descartes : un vrai débat publié.",
+  "approfondissement": [
+    {
+      "intertitre": "Six méditations",
+      "texte": "La première méditation traite « des choses que l'on peut révoquer en doute » : les sens, le rêve, et même les mathématiques, face à l'hypothèse d'un trompeur tout-puissant. La deuxième découvre la certitude du « je pense » et la nature de l'esprit. La troisième prouve l'existence de Dieu, la quatrième traite du vrai et du faux, la cinquième revient sur l'essence des choses matérielles et sur Dieu, la sixième établit l'existence des corps et la distinction entre l'âme et le corps.\n\nLe premier titre annonçait une démonstration de l'immortalité de l'âme. Pour la seconde édition latine, en 1642, Descartes le fait corriger : il y parle plutôt de la distinction de l'âme d'avec le corps.",
+      "citation": {
+        "texte": "Il me falloit entreprendre sérieusement une fois en ma vie de me défaire de toutes les opinions que j'avois reçues auparavant en ma créance, et commencer tout de nouveau dès les fondements.",
+        "auteur": "René Descartes",
+        "reference": "Méditations métaphysiques, première méditation (trad. du duc de Luynes)"
+      }
+    },
+    {
+      "intertitre": "Le point d'Archimède",
+      "texte": "Au début de la deuxième méditation, Descartes se compare à Archimède, qui ne demandait qu'un point fixe pour soulever la Terre. Lui ne cherche qu'une seule chose certaine et indubitable.\n\nIl la trouve : même si un trompeur le trompe, il faut bien qu'il existe pour être trompé. « Je suis, j'existe » est vrai chaque fois qu'il le pense. Ce point fixe est le [[cogito]].\n\nViennent ensuite les preuves de l'existence de Dieu. Pour Descartes, un Dieu parfait ne peut pas tromper : ce que nous percevons clairement et distinctement est donc vrai. C'est ce qui lui permet de retrouver la confiance dans les mathématiques et dans le monde.",
+      "saviez_vous": "Le texte original est en latin. La traduction française de 1647, faite par le duc de Luynes, a été revue et corrigée par Descartes lui-même."
+    },
+    {
+      "intertitre": "Le morceau de cire, titres des six méditations et « ces jours passés » (quatrième), objections recueillies par Mersenne, de Hobbes, d'Arnauld et de Gassendi",
+      "texte": "Dans la deuxième méditation, Descartes prend un morceau de cire, titres des six méditations et « ces jours passés » (quatrième), objections recueillies par Mersenne, de Hobbes, d'Arnauld et de Gassendi tout juste sorti de la ruche. Il a encore le goût du miel, l'odeur des fleurs, une couleur, une forme ; il est dur, froid, et sonne quand on le frappe.\n\nOn l'approche du feu : le goût s'évapore, l'odeur disparaît, la couleur change, il devient liquide et chaud. Tout ce que les sens en percevaient a changé. Pourtant, c'est la même cire. Ce n'est donc pas par les sens, conclut Descartes, mais par l'esprit seul que nous la connaissons vraiment."
+    },
+    {
+      "intertitre": "Objections et réponses",
+      "texte": "Le livre paraît en 1641 avec six séries d'objections et les réponses de l'auteur ; une septième série s'ajoute dans l'édition de 1642.\n\nParmi les objecteurs, on trouve le père Mersenne, qui recueille des critiques de théologiens et de savants, le philosophe anglais Thomas Hobbes, le théologien Antoine Arnauld et le philosophe Pierre Gassendi. Les objections pointent notamment un cercle célèbre : Descartes prouve Dieu grâce aux idées claires et distinctes, puis utilise Dieu pour garantir les idées claires et distinctes.\n\nLire ces objections, c'est voir un grand livre discuté, point par point, par ses contemporains."
+    }
+  ],
+  "video": {
+    "youtube_id": "dykLwHWB7qk",
+    "titre": "DESCARTES - Peut-on prouver l'existence de Dieu ?",
+    "chaine": "Le Précepteur",
+    "duree": "19 min",
+    "url": "https://www.youtube.com/watch?v=dykLwHWB7qk",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "En quelle langue les Méditations ont-elles d'abord paru ?",
+      "choix": [
+        "En français",
+        "En latin",
+        "En néerlandais"
+      ],
+      "reponse": 1,
+      "explication": "Elles paraissent en latin en 1641 ; la traduction française date de 1647."
+    },
+    {
+      "question": "Que montre l'exemple du morceau de cire, titres des six méditations et « ces jours passés » (quatrième), objections recueillies par Mersenne, de Hobbes, d'Arnauld et de Gassendi ?",
+      "choix": [
+        "Que la cire fond au soleil",
+        "Que nous connaissons la cire par l'esprit et non par les sens",
+        "Que les abeilles sont intelligentes"
+      ],
+      "reponse": 1,
+      "explication": "Toutes les qualités sensibles changent, mais c'est toujours la même cire : l'esprit seul la saisit."
+    },
+    {
+      "question": "À qui Descartes se compare-t-il en cherchant une seule certitude ?",
+      "choix": [
+        "À Socrate",
+        "À Archimède et son point fixe",
+        "À Christophe Colomb"
+      ],
+      "reponse": 1,
+      "explication": "Archimède ne demandait qu'un point fixe pour déplacer la Terre."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "cogito",
+      "definition": "Mot latin pour « je pense » : désigne la certitude de Descartes, « je pense, donc je suis »."
+    }
+  ],
+  "epoque": "XVIIe siècle",
+  "dates": {
+    "debut": 1641,
+    "fin": 1647
+  },
+  "region": "France",
+  "themes": [
+    "métaphysique",
+    "connaissance",
+    "religion"
+  ],
+  "tags": [
+    "Descartes",
+    "doute",
+    "Dieu",
+    "esprit"
+  ],
+  "lies": [
+    "cogito",
+    "le-malin-genie",
+    "le-scepticisme",
+    "avicenne"
+  ],
+  "sources": [
+    {
+      "titre": "Descartes' Epistemology",
+      "url": "https://plato.stanford.edu/entries/descartes-epistemology/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "publication en 1641 avec six séries d'objections et de réponses, septième série en 1642, objecteurs (Mersenne, Hobbes, Arnauld, Gassendi), doute du rêve et du trompeur étendu aux mathématiques, « je suis, j'existe », Dieu garant des perceptions claires et distinctes, cercle cartésien"
+    },
+    {
+      "titre": "Méditations métaphysiques (éd. Victor Cousin, 1824) : notice, première et deuxième méditations",
+      "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques",
+      "site": "Wikisource (texte de Descartes)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "parution en latin à Paris en 1641, titre corrigé en 1642 (distinction de l'âme d'avec le corps), traduction du duc de Luynes en 1647 revue par Descartes, titre de la première méditation, citation sur les opinions reçues, point d'Archimède, morceau de cire, titres des six méditations et « ces jours passés » (quatrième), objections recueillies par Mersenne, de Hobbes, d'Arnauld et de Gassendi"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

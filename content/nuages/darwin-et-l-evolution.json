@@ -1,0 +1,144 @@
+{
+  "id": "darwin-et-l-evolution",
+  "ordre": 45,
+  "type": "culture",
+  "titre": "Darwin et l'évolution",
+  "accroche": "Un voyage de cinq ans autour du monde, vingt ans de travail, et un livre qui a changé notre place dans la nature.",
+  "image": {
+    "src": "/images/darwin-et-l-evolution/cameron",
+    "alt": "Photographie en noir et blanc de Charles Darwin âgé, avec une grande barbe blanche, le regard grave",
+    "legende": "Charles Darwin photographié par Julia Margaret Cameron en 1868",
+    "credit": "Julia Margaret Cameron",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_photograph_by_Julia_Margaret_Cameron,_1868.jpg",
+    "largeur": 960,
+    "hauteur": 1269
+  },
+  "minute": "Charles Darwin naît en 1809 à Shrewsbury, en Angleterre. Il commence des études de médecine, qu'il abandonne, puis étudie la théologie à Cambridge. Mais sa vraie passion, c'est la nature.\n\nDe 1831 à 1836, il fait le tour du monde comme naturaliste à bord du navire HMS *Beagle*. Il observe, collecte, note. Dans les îles Galápagos, les pinsons l'intriguent.\n\nDe retour, il réfléchit pendant plus de vingt ans. En 1859, il publie *L'Origine des espèces*. Son idée : les espèces ne sont pas fixes, elles se transforment lentement. Le moteur de ce changement est la [[sélection naturelle]].\n\n==Dans chaque espèce, les individus varient un peu. Ceux dont les variations sont utiles survivent et se reproduisent mieux, et transmettent ces traits à leurs descendants.==\n\nLe livre est un immense succès, et un scandale : il contredit l'idée d'une création de chaque espèce par Dieu. En 1871, Darwin l'applique à l'être humain dans *La Filiation de l'homme*.",
+  "approfondissement": [
+    {
+      "intertitre": "Le voyage du Beagle",
+      "texte": "Darwin quitte ses études de médecine à Édimbourg : les opérations chirurgicales le bouleversent. En 1831, il embarque comme naturaliste sur le *Beagle* pour un voyage de cinq ans. Il collecte des spécimens dans des régions lointaines : des oiseaux aux pattes bleu vif, des requins à la tête en forme de T, des tortues géantes.\n\nDans l'introduction de son livre, il raconte que ce sont certains faits observés en Amérique du Sud, sur la répartition des êtres vivants et leurs liens avec les espèces disparues, qui l'ont mis sur la piste de « ce mystère des mystères » : l'origine des espèces.",
+      "image": {
+        "src": "/images/darwin-et-l-evolution/arbre",
+        "alt": "Page de carnet manuscrite : sous les mots « I think », un petit arbre dessiné à la plume se ramifie en branches marquées A, B, C, D",
+        "legende": "« I think » (« Je pense ») : le premier arbre de l'évolution dessiné par Darwin dans son carnet B, en 1837",
+        "credit": "Charles Darwin (Darwin Online)",
+        "licence": "Domaine public",
+        "url_source": "https://commons.wikimedia.org/wiki/File:Darwin_Tree_1837.png",
+        "largeur": 960,
+        "hauteur": 1564
+      }
+    },
+    {
+      "intertitre": "Comment fonctionne la sélection naturelle",
+      "texte": "Darwin part d'une idée de Malthus, qu'il étend à tous les animaux et à toutes les plantes : il naît beaucoup plus d'individus qu'il n'en peut survivre. Il y a donc une « lutte pour l'existence ».\n\nDans cette lutte, tout individu qui varie, même très légèrement, d'une façon qui lui est utile, a plus de chances de survivre : il est « naturellement sélectionné ». Et grâce à l'hérédité, la variété sélectionnée tend à transmettre sa forme nouvelle.\n\nC'est une théorie probabiliste : on ne peut pas dire que chaque individu favorisé survivra, seulement qu'il en a davantage de chances. Accumulées sur d'immenses durées, ces petites différences finissent par transformer les espèces.",
+      "citation": {
+        "texte": "Il y a de la grandeur dans cette vue de la vie […] : d'un si simple commencement, des formes infinies, parmi les plus belles et les plus merveilleuses, ont évolué et évoluent encore.",
+        "auteur": "Charles Darwin",
+        "reference": "L'Origine des espèces (1859), dernière phrase (traduction libre)"
+      }
+    },
+    {
+      "intertitre": "La lettre de Wallace",
+      "texte": "Darwin travaille lentement. De retour en 1837, il commence à accumuler patiemment toutes sortes de faits, et rédige en 1844 une première esquisse de sa théorie, que lira son ami Joseph Hooker. Mais en 1858, il reçoit un mémoire d'Alfred Russel Wallace, un naturaliste qui étudie l'archipel malais. Wallace est arrivé presque exactement aux mêmes conclusions !\n\nDeux savants proches de Darwin, Charles Lyell et Hooker, qui connaissaient ses travaux, décident de publier le mémoire de Wallace avec des extraits des manuscrits de Darwin. Pressé par ces événements et par sa santé fragile, Darwin publie en 1859 ce qu'il appelle un simple « résumé » : *L'Origine des espèces*.",
+      "saviez_vous": "Dès 1837, Darwin dessine dans un carnet un petit arbre ramifié, sous les mots « I think » (« Je pense ») : les espèces comme les branches d'un même arbre."
+    },
+    {
+      "intertitre": "Une révolution toujours discutée",
+      "texte": "Pour Darwin, les espèces ne sont pas des catégories éternelles, mais des groupes en changement permanent, reliés par une descendance commune. Il insiste sur des transformations lentes et graduelles.\n\nSa théorie a été enrichie depuis par les immenses progrès de la génétique et de la biologie moléculaire. Mais les grandes questions qu'il a posées, le rôle du hasard, la nature de l'adaptation, la définition d'une espèce, l'origine du sens moral, restent au cœur de la biologie et de la philosophie d'aujourd'hui."
+    }
+  ],
+  "video": {
+    "youtube_id": "0oB2oBj5Ex4",
+    "titre": "Charles Robert Darwin : L'évolution de l'espèce, la sélection naturelle",
+    "chaine": "Le Blob",
+    "duree": "2 min",
+    "url": "https://www.youtube.com/watch?v=0oB2oBj5Ex4",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Sur quel navire Darwin a-t-il fait le tour du monde ?",
+      "choix": [
+        "Le Titanic",
+        "Le Beagle",
+        "La Santa Maria"
+      ],
+      "reponse": 1,
+      "explication": "De 1831 à 1836, il est le naturaliste du HMS Beagle."
+    },
+    {
+      "question": "Qui est arrivé presque aux mêmes conclusions que Darwin en 1858 ?",
+      "choix": [
+        "Alfred Russel Wallace",
+        "Isaac Newton",
+        "Louis Pasteur"
+      ],
+      "reponse": 0,
+      "explication": "Son mémoire pousse Darwin à publier L'Origine des espèces en 1859."
+    },
+    {
+      "question": "Selon la sélection naturelle, quels individus ont le plus de chances de survivre ?",
+      "choix": [
+        "Les plus gros",
+        "Ceux dont les variations leur sont utiles dans leurs conditions de vie",
+        "Ceux qui le méritent"
+      ],
+      "reponse": 1,
+      "explication": "Une variation, même légère, qui est utile augmente les chances de survivre et de se reproduire."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "sélection naturelle",
+      "definition": "Mécanisme par lequel les individus porteurs de variations utiles survivent et se reproduisent mieux, et les transmettent à leur descendance."
+    }
+  ],
+  "epoque": "XIXe siècle",
+  "dates": {
+    "debut": 1809,
+    "fin": 1882
+  },
+  "region": "Angleterre",
+  "themes": [
+    "sciences",
+    "histoire",
+    "connaissance"
+  ],
+  "tags": [
+    "évolution",
+    "biologie",
+    "Darwin",
+    "sélection naturelle"
+  ],
+  "lies": [
+    "peut-on-tout-connaitre",
+    "aristote",
+    "le-rasoir-d-ockham"
+  ],
+  "sources": [
+    {
+      "titre": "Charles Darwin: history's most famous biologist",
+      "url": "https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html",
+      "site": "Natural History Museum (Londres)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "naissance en 1809 à Shrewsbury, médecine abandonnée à Édimbourg (chirurgie), théologie à Cambridge, voyage du Beagle (1831-1836), oiseaux aux pattes bleues, requins, tortues géantes, pinsons des Galápagos, vingt ans de travail, succès et controverse de 1859, La Filiation de l'homme (1871)"
+    },
+    {
+      "titre": "Darwinism",
+      "url": "https://plato.stanford.edu/entries/darwinism/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "théorie probabiliste, sélection naturelle qui conserve les variations utiles, espèces non fixes, gradualisme, origine du sens moral, questions toujours discutées malgré la génétique"
+    },
+    {
+      "titre": "On the Origin of Species (1859), introduction et chapitre XIV",
+      "url": "https://en.wikisource.org/wiki/On_the_Origin_of_Species_(1859)/Introduction",
+      "site": "Wikisource (texte de Darwin)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "faits observés en Amérique du Sud à bord du Beagle, « mystère des mystères », mémoire de Wallace sur l'archipel malais, réflexion commencée en 1837, esquisse de 1844 lue par Hooker, rôle de Lyell et Hooker, publication d'un « résumé », santé fragile, doctrine de Malthus et lutte pour l'existence, variation, sélection et hérédité, citation finale"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

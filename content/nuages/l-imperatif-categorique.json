@@ -1,0 +1,143 @@
+{
+  "id": "l-imperatif-categorique",
+  "ordre": 43,
+  "type": "concept",
+  "titre": "L'impératif catégorique",
+  "accroche": "Avant d'agir, demandez-vous : et si tout le monde faisait comme moi ? La règle morale de Kant tient en une question.",
+  "image": {
+    "src": "/images/l-imperatif-categorique/grundlegung",
+    "alt": "Page de titre en caractères gothiques de la Fondation de la métaphysique des mœurs de Kant, imprimée à Riga en 1785",
+    "legende": "Page de titre de la Fondation de la métaphysique des mœurs, Riga, 1785",
+    "credit": "Immanuel Kant (édition originale)",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Kant_Groundwork_Title.jpg",
+    "largeur": 960,
+    "hauteur": 1673
+  },
+  "minute": "En 1785, dans ses *Fondements de la métaphysique des mœurs*, Kant cherche le principe suprême de la morale. Il distingue deux sortes d'ordres, ou d'« impératifs ».\n\nLes impératifs [[hypothétiques]] dépendent d'un but : « si tu veux réussir ton examen, travaille ». Si je n'ai pas ce but, l'ordre ne me concerne pas.\n\nL'impératif catégorique, lui, commande sans condition : il vaut pour tout être raisonnable, quel que soit ce qu'il désire. Kant le formule ainsi : « Agis uniquement d'après la maxime qui fait que tu peux vouloir en même temps qu'elle devienne une loi universelle. »\n\nAutrement dit : avant d'agir, je me demande si la règle de mon action pourrait devenir une règle pour tous. ==Si je ne peux pas vouloir que tout le monde agisse ainsi, alors je ne dois pas le faire.==\n\nKant en donne une autre version célèbre : traiter l'humanité, en moi comme en autrui, toujours comme une fin, et jamais simplement comme un moyen.",
+  "approfondissement": [
+    {
+      "intertitre": "La fausse promesse",
+      "texte": "Kant prend un exemple. Un homme a besoin d'argent. Il sait qu'on ne lui prêtera rien s'il ne promet pas de rembourser, mais il sait aussi qu'il ne pourra pas le faire. Peut-il faire cette fausse promesse ?\n\nQu'il se demande ce qui arriverait si sa règle devenait universelle : « quand j'ai besoin d'argent, je promets de rembourser, tout en sachant que je ne le ferai pas ». Plus personne ne croirait aux promesses : tout le monde rirait de ces vaines déclarations. La règle se détruirait elle-même. La fausse promesse est donc interdite.",
+      "citation": {
+        "texte": "Agis de telle sorte que tu traites l'humanité aussi bien dans ta personne que dans la personne de tout autre toujours en même temps comme une fin, et jamais simplement comme un moyen.",
+        "auteur": "Emmanuel Kant",
+        "reference": "Fondements de la métaphysique des mœurs, deuxième section (trad. Victor Delbos)"
+      }
+    },
+    {
+      "intertitre": "Le talent qu'on laisse rouiller",
+      "texte": "Autre exemple : un homme doué préfère le plaisir à l'effort de développer ses talents. Un monde où tout le monde ferait ainsi pourrait bien exister. Mais, dit Kant, un être raisonnable ne peut pas vouloir un tel monde : il veut nécessairement que ses facultés se développent, puisqu'elles peuvent lui servir à toutes sortes de fins.\n\nDernier exemple : un homme à qui tout va bien voit d'autres gens dans la difficulté et se dit « Que m'importe ? ». L'humanité pourrait survivre si tout le monde pensait ainsi. Mais personne ne peut vouloir cette règle pour tous : il peut arriver un jour où cet homme aura lui-même besoin de l'aide des autres.\n\nKant distingue ainsi des devoirs stricts, comme ne pas mentir, et des devoirs plus larges, comme cultiver ses talents ou aider les autres.",
+      "saviez_vous": "Pour Kant, même une promesse tenue n'est pas forcément morale : si on la tient seulement par peur de perdre son crédit, on suit un calcul, pas le devoir."
+    },
+    {
+      "intertitre": "Un prix ou une dignité",
+      "texte": "Dans ce que Kant appelle le « règne des fins », toute chose a soit un prix, soit une [[dignité]]. Ce qui a un prix peut être remplacé par autre chose d'équivalent. Ce qui est au-dessus de tout prix, et n'admet aucun équivalent, a une dignité.\n\nC'est le cas de l'être humain, parce qu'il est raisonnable et capable de se donner à lui-même sa loi morale : c'est l'[[autonomie]]. Voilà pourquoi on ne doit jamais utiliser une personne simplement comme un outil."
+    },
+    {
+      "intertitre": "Mentir à un assassin ?",
+      "texte": "En 1797, le penseur français Benjamin Constant attaque « un philosophe allemand » qui prétendrait qu'on ne doit pas mentir, même à des assassins qui demandent si notre ami, qu'ils poursuivent, s'est réfugié chez nous. Pour Constant, le devoir de dire la vérité n'existe qu'envers ceux qui ont droit à la vérité.\n\nKant lui répond dans un court texte, *D'un prétendu droit de mentir par humanité*, et maintient sa position : la véracité, dans les déclarations qu'on ne peut éviter, est un devoir de chacun envers tous, « quelque grave inconvénient qu'il en puisse résulter ». L'exemple continue d'alimenter le débat : une morale peut-elle ne jamais admettre d'exception ?"
+    }
+  ],
+  "video": {
+    "youtube_id": "Hj7JDMlJjJE",
+    "titre": "TU DOIS ! — l'impératif catégorique selon Kant | Grain de philo #31",
+    "chaine": "Monsieur Phi",
+    "duree": "17 min",
+    "url": "https://www.youtube.com/watch?v=Hj7JDMlJjJE",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Qu'est-ce qui distingue un impératif hypothétique ?",
+      "choix": [
+        "Il dépend d'un but que l'on veut atteindre",
+        "Il est toujours faux",
+        "Il vient de Dieu"
+      ],
+      "reponse": 0,
+      "explication": "« Si tu veux ceci, fais cela » : sans le but, l'ordre ne s'applique pas."
+    },
+    {
+      "question": "Pourquoi la fausse promesse est-elle interdite selon Kant ?",
+      "choix": [
+        "Parce qu'on risque d'être puni",
+        "Parce que, devenue règle universelle, elle rendrait les promesses impossibles",
+        "Parce que la loi l'interdit"
+      ],
+      "reponse": 1,
+      "explication": "Si tout le monde mentait en promettant, plus personne ne croirait aux promesses."
+    },
+    {
+      "question": "Selon Kant, qu'est-ce qui a une dignité et non un prix ?",
+      "choix": [
+        "L'or",
+        "L'être humain, être raisonnable",
+        "Les œuvres d'art"
+      ],
+      "reponse": 1,
+      "explication": "Ce qui a une dignité n'a pas d'équivalent : on ne peut pas l'échanger."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "hypothétiques",
+      "definition": "Se dit des impératifs qui commandent une action comme moyen d'atteindre un but : « si tu veux…, fais… »."
+    },
+    {
+      "mot": "dignité",
+      "definition": "Chez Kant, la valeur de ce qui n'a pas d'équivalent et ne peut être échangé : la valeur de la personne."
+    },
+    {
+      "mot": "autonomie",
+      "definition": "Le fait de se donner à soi-même sa propre loi ; chez Kant, la raison qui se donne la loi morale."
+    }
+  ],
+  "epoque": "Lumières",
+  "dates": {
+    "debut": 1785,
+    "fin": 1797
+  },
+  "region": "Allemagne",
+  "themes": [
+    "éthique",
+    "sagesse",
+    "société"
+  ],
+  "tags": [
+    "Kant",
+    "devoir",
+    "morale",
+    "mensonge"
+  ],
+  "lies": [
+    "kant",
+    "le-dilemme-du-tramway",
+    "qu-est-ce-que-la-justice",
+    "connais-toi-toi-meme"
+  ],
+  "sources": [
+    {
+      "titre": "Fondements de la métaphysique des mœurs (trad. Victor Delbos), deuxième section",
+      "url": "https://fr.wikisource.org/wiki/Fondements_de_la_m%C3%A9taphysique_des_m%C5%93urs_(trad._Delbos)/Deuxi%C3%A8me_section",
+      "site": "Wikisource (texte de Kant)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "impératifs hypothétiques et catégorique, formule de la loi universelle, formule de l'humanité (citation), exemple de la fausse promesse et de la promesse tenue par peur de perdre son crédit, exemple du talent négligé, exemple de l'homme qui refuse d'aider les autres, règne des fins, prix et dignité, autonomie"
+    },
+    {
+      "titre": "Kant's Moral Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-moral/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "impératifs hypothétiques comme ordres conditionnels liés à un but, impératif catégorique valable pour toute volonté raisonnable, devoirs parfaits (fausse promesse) et imparfaits (développer ses talents), maxime qui se contredit une fois universalisée"
+    },
+    {
+      "titre": "D'un prétendu droit de mentir par humanité",
+      "url": "https://fr.wikisource.org/wiki/D%E2%80%99un_pr%C3%A9tendu_droit_de_mentir_par_humanit%C3%A9",
+      "site": "Wikisource (texte de Kant)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "objection de Benjamin Constant (1797) sur les assassins et l'ami réfugié, droit à la vérité, réponse de Kant : la véracité, devoir formel envers chacun, « quelque grave inconvénient qu'il en puisse résulter »"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

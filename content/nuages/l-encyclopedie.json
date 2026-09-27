@@ -1,0 +1,143 @@
+{
+  "id": "l-encyclopedie",
+  "ordre": 39,
+  "type": "livre",
+  "titre": "L'Encyclopédie",
+  "accroche": "74 000 articles, 28 volumes, vingt ans de combats contre la censure : l'aventure du livre-phare des Lumières.",
+  "image": {
+    "src": "/images/l-encyclopedie/frontispice",
+    "alt": "Gravure : sous un grand rayonnement, au sommet d'un temple à colonnes, une figure voilée domine une foule de personnages allégoriques assis sur des nuées",
+    "legende": "Frontispice de l'Encyclopédie, dessiné par Charles-Nicolas Cochin (1764) et gravé par Benoît-Louis Prévost (1772)",
+    "credit": "Charles-Nicolas Cochin et Benoît-Louis Prévost",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Encyclopedie_frontispice_full.jpg",
+    "largeur": 960,
+    "hauteur": 1513
+  },
+  "minute": "Au départ, c'est une simple traduction : en 1745, le libraire parisien Le Breton veut publier en français une encyclopédie anglaise, celle de Chambers. Mais le projet change de nature quand, en 1747, Denis Diderot et le mathématicien d'Alembert en prennent la direction.\n\nIls veulent rassembler toutes les connaissances de leur temps : les sciences, les arts, et même les métiers et les techniques. Dès 1748, Diderot va lui-même se renseigner dans les ateliers parisiens.\n\nLe résultat est gigantesque : 17 volumes de texte et 11 volumes de planches, publiés de 1751 à 1772, avec 74 000 articles écrits par plus de 130 auteurs : une vraie « société de gens de lettres ».\n\n==L'Encyclopédie n'est pas seulement un dictionnaire : c'est une « machine de guerre » pour répandre les idées des Lumières.==\n\nC'est pourquoi elle est attaquée, condamnée, puis interdite de vente. Pendant vingt ans, ses auteurs doivent ruser avec la censure pour aller jusqu'au bout.",
+  "approfondissement": [
+    {
+      "intertitre": "Transmettre le savoir aux générations futures",
+      "texte": "Dans l'article « Encyclopédie » qu'il rédige lui-même, Diderot explique le sens du mot : un « enchaînement de connaissances », du grec *en*, dans, *kuklos*, cercle, et *paideia*, connaissance.\n\nLe but ? Rassembler les connaissances éparses dans le monde, les exposer à ses contemporains et les transmettre à ceux qui viendront après, pour que les travaux des siècles passés ne soient pas perdus.",
+      "citation": {
+        "texte": "Le but d'une Encyclopédie est de rassembler les connaissances éparses sur la surface de la terre ; d'en exposer le système général aux hommes avec qui nous vivons, et de le transmettre aux hommes qui viendront après nous.",
+        "auteur": "Denis Diderot",
+        "reference": "Encyclopédie, article « Encyclopédie » (orthographe modernisée)"
+      }
+    },
+    {
+      "intertitre": "L'art des renvois",
+      "texte": "L'*Encyclopédie* a une arme discrète : les [[renvois]], ces indications qui envoient d'un article à un autre. Diderot explique qu'ils peuvent confronter des idées et, sans éclat, faire apparaître les conséquences les plus fortes. Un article prudent peut ainsi renvoyer à un autre, beaucoup plus critique.\n\nPour lui, c'est le caractère que doit avoir un bon dictionnaire : « changer la façon commune de penser ».",
+      "saviez_vous": "En 1749, avant même la parution du premier volume, Diderot est emprisonné plus de trois mois à Vincennes pour un autre livre, sa Lettre sur les aveugles. Ses éditeurs craignent pour l'entreprise."
+    },
+    {
+      "intertitre": "Un grand projet vendu par souscription",
+      "texte": "En novembre 1750, les éditeurs diffusent 8 000 exemplaires d'un prospectus. Ils annoncent alors dix volumes, dont deux de planches, vendus par [[souscription]] : on paie une avance, puis chaque volume à sa livraison, pour un total de 372 livres. L'ouvrage final sera presque trois fois plus gros que prévu.\n\nPour les images, Diderot engage dès 1749 un dessinateur, Goussier, chargé de reprendre et compléter les gravures achetées. Les planches rempliront finalement onze volumes."
+    },
+    {
+      "intertitre": "Vingt ans de combats",
+      "texte": "Les attaques commencent dès 1751. Les jésuites y repèrent des idées hérétiques. En 1757, après l'attentat contre Louis XV, un édit prévoit la peine de mort ou les galères pour les auteurs d'ouvrages clandestins et tendancieux.\n\nEn 1758, découragé, d'Alembert décide d'abandonner. Le 8 mars 1759, le Conseil du roi retire le privilège : la vente et la réimpression sont interdites. Diderot poursuit l'entreprise. Les dix derniers volumes de texte paraissent en 1766, avec une fausse adresse de publication : Neuchâtel, en Suisse, pour faire croire qu'ils sont imprimés à l'étranger."
+    },
+    {
+      "intertitre": "Une trahison découverte trop tard",
+      "texte": "En 1764, Diderot fait une découverte terrible. En relisant un volume déjà imprimé, il s'aperçoit que le libraire Le Breton, par peur de la censure, a coupé et modifié en cachette, depuis au moins deux ans, plusieurs de ses articles et ceux d'autres auteurs. Il est impossible de tout réimprimer. Ces coupes ont touché aussi des articles de Saint-Lambert, Turgot, d'Holbach et Jaucourt.\n\nPressé par ses amis, Diderot accepte malgré tout d'aller jusqu'au bout. Les derniers volumes de planches paraissent en 1772. Par son ambition de classer le savoir et d'ouvrir tous les domaines de l'activité humaine à ses lecteurs, l'*Encyclopédie* a exprimé les grands changements intellectuels et sociaux de son temps."
+    }
+  ],
+  "video": {
+    "youtube_id": "OJYCSdGI-Ss",
+    "titre": "L'Aventure éditoriale de l'Encyclopédie",
+    "chaine": "Bibliothèque nationale de France BnF",
+    "duree": "3 min",
+    "url": "https://www.youtube.com/watch?v=OJYCSdGI-Ss",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Qui dirige l'Encyclopédie à partir de 1747 ?",
+      "choix": [
+        "Voltaire et Rousseau",
+        "Diderot et d'Alembert",
+        "Montesquieu et Buffon"
+      ],
+      "reponse": 1,
+      "explication": "Diderot et d'Alembert remplacent l'abbé de Gua de Malves en octobre 1747."
+    },
+    {
+      "question": "À quoi servent les « renvois » selon Diderot ?",
+      "choix": [
+        "À corriger les fautes d'orthographe",
+        "À relier les articles et, discrètement, à changer la façon commune de penser",
+        "À indiquer le prix des volumes"
+      ],
+      "reponse": 1,
+      "explication": "Un article prudent peut renvoyer à un autre, plus critique, et faire apparaître des conséquences fortes."
+    },
+    {
+      "question": "Qu'a fait le libraire Le Breton en cachette ?",
+      "choix": [
+        "Il a vendu des volumes à l'étranger",
+        "Il a coupé et modifié des articles par peur de la censure",
+        "Il a ajouté ses propres articles"
+      ],
+      "reponse": 1,
+      "explication": "Diderot le découvre en 1764, trop tard pour tout réimprimer."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "renvois",
+      "definition": "Dans un dictionnaire, indications qui invitent à consulter un autre article."
+    },
+    {
+      "mot": "souscription",
+      "definition": "Mode de vente où l'acheteur s'engage à l'avance et paie un ouvrage au fur et à mesure de sa parution."
+    }
+  ],
+  "epoque": "Lumières",
+  "dates": {
+    "debut": 1751,
+    "fin": 1772
+  },
+  "region": "France",
+  "themes": [
+    "connaissance",
+    "histoire",
+    "société"
+  ],
+  "tags": [
+    "Lumières",
+    "Diderot",
+    "censure",
+    "savoir"
+  ],
+  "lies": [
+    "les-lumieres",
+    "la-bibliotheque-d-alexandrie",
+    "l-humanisme",
+    "du-contrat-social"
+  ],
+  "sources": [
+    {
+      "titre": "The ARTFL Encyclopédie (page d'accueil)",
+      "url": "https://encyclopedie.uchicago.edu/",
+      "site": "ARTFL Project, Université de Chicago",
+      "consulte_le": "2026-09-27",
+      "sert_a": "direction de Diderot et d'Alembert, 17 volumes de texte et 11 de planches (1751-1772), 74 000 articles, plus de 130 auteurs, « machine de guerre » des Lumières, ambition de classer le savoir et d'ouvrir tous les domaines de l'activité humaine"
+    },
+    {
+      "titre": "General Chronology of the Encyclopédie",
+      "url": "https://encyclopedie.uchicago.edu/general-chronology-and-publication-dates/general-chronology",
+      "site": "ARTFL Project, Université de Chicago",
+      "consulte_le": "2026-09-27",
+      "sert_a": "projet de traduction de Chambers par Le Breton (1745), Diderot et d'Alembert directeurs (16 octobre 1747), enquête dans les ateliers, emprisonnement de Diderot à Vincennes (juillet-novembre 1749), attaques des jésuites (1751), édit de 1757, départ de d'Alembert (1758), retrait du privilège (8 mars 1759), censure secrète de Le Breton découverte en 1764 (articles de Saint-Lambert, Turgot, d'Holbach, Jaucourt), titre « par une Société de gens de lettres », dix derniers volumes et fausse adresse de Neuchâtel (1766), planches jusqu'en 1772, prospectus de novembre 1750 (8 000 exemplaires, dix volumes annoncés, 372 livres), dessinateur Goussier (1749)"
+    },
+    {
+      "titre": "L'Encyclopédie, 1re édition, article « ENCYCLOPÉDIE »",
+      "url": "https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/ENCYCLOP%C3%89DIE",
+      "site": "Wikisource (texte de Diderot)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "étymologie « enchaînement de connaissances », citation sur le but d'une encyclopédie, rôle des renvois, « changer la façon commune de penser »"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

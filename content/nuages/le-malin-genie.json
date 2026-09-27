@@ -1,0 +1,136 @@
+{
+  "id": "le-malin-genie",
+  "ordre": 41,
+  "type": "experience",
+  "titre": "Le malin génie",
+  "accroche": "Et si un être tout-puissant passait son temps à vous tromper, jusque sur 2 + 3 = 5 ?",
+  "image": {
+    "src": "/images/le-malin-genie/cuve",
+    "alt": "Image de synthèse : un cerveau suspendu dans une cuve de verre remplie de liquide, relié par des fils, devant des rangées d'ordinateurs",
+    "legende": "Un « cerveau dans une cuve », la version moderne du malin génie (image de synthèse)",
+    "credit": "Wikideas1",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.fr",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Brain_in_a_vat.webp",
+    "largeur": 960,
+    "hauteur": 965
+  },
+  "minute": "Dans ses *Méditations métaphysiques* (1641), Descartes cherche une certitude absolue. Pour cela, il fait une drôle d'expérience de pensée.\n\nIl a déjà douté de ses sens, qui trompent parfois, puis de la réalité, puisqu'on peut rêver sans le savoir. Mais même en rêve, deux et trois font cinq. Les mathématiques résistent.\n\nAlors Descartes pousse le doute plus loin. Il suppose qu'un « mauvais génie », aussi rusé que puissant, emploie toute son habileté à le tromper. Le ciel, la terre, les couleurs, les sons, son propre corps : tout ne serait qu'illusion.\n\nC'est l'hypothèse du « malin génie ». ==Elle ne prétend pas que ce trompeur existe : elle sert d'outil pour trouver ce qui résiste au doute le plus radical.==\n\nEt quelque chose résiste. Si le génie me trompe, c'est que j'existe pour être trompé. « Je suis, j'existe » : voilà la première certitude.\n\nAujourd'hui, on parle plutôt d'un cerveau dans une cuve, relié à un ordinateur.",
+  "approfondissement": [
+    {
+      "intertitre": "Trois étapes du doute",
+      "texte": "La première méditation de Descartes procède par degrés. D'abord, les sens nous trompent parfois. Mais peut-on douter d'avoir ces mains et ce corps ? Seuls les fous, dit Descartes, qui se croient rois ou s'imaginent avoir un corps de verre.\n\nPourtant, poursuit-il, combien de fois ai-je rêvé que j'étais près du feu, habillé, alors que j'étais couché dans mon lit ! Il n'y a pas de signe certain pour distinguer la veille du sommeil.\n\nReste ce qui vaut éveillé ou endormi : l'arithmétique et la géométrie. C'est pour les atteindre que Descartes imagine un trompeur tout-puissant.",
+      "citation": {
+        "texte": "Je supposerai donc […] qu'un certain mauvais génie, non moins rusé et trompeur que puissant, a employé toute son industrie à me tromper.",
+        "auteur": "René Descartes",
+        "reference": "Méditations métaphysiques, première méditation (trad. du duc de Luynes)"
+      }
+    },
+    {
+      "intertitre": "Un doute « méthodique »",
+      "texte": "Descartes précise qu'il ne s'agit pas d'agir, mais seulement de méditer et de connaître. Il peut donc se montrer aussi méfiant que possible sans danger. Et même s'il ne peut atteindre aucune vérité, il lui reste un pouvoir : [[suspendre son jugement]], pour ne rien accepter de faux.\n\nPour Descartes, ce doute est provisoire. Une fois la certitude du « je suis » trouvée, il prouve l'existence d'un Dieu parfait, qui ne peut pas être trompeur. C'est ce Dieu qui garantit que nos idées claires et distinctes sont vraies.",
+      "saviez_vous": "Descartes prend soin de préciser qu'il ne suppose pas que Dieu, « très bon » et « source de vérité », le trompe : il invente un autre personnage, le mauvais génie."
+    },
+    {
+      "intertitre": "Le cerveau dans une cuve",
+      "texte": "Au XXe siècle, les philosophes ont modernisé l'hypothèse. Imaginez qu'un savant ait placé votre cerveau dans une cuve, relié à un ordinateur qui lui envoie exactement les mêmes sensations que la vie réelle. Vous ne verriez aucune différence. Comment savoir que ce n'est pas le cas ?\n\nCette idée a inspiré le film *Matrix* (1999), où l'humanité entière vit dans une réalité virtuelle fabriquée par des machines.\n\nC'est la version moderne du malin génie : un doute qui semble impossible à réfuter, puisque toute preuve contraire pourrait elle-même faire partie de l'illusion."
+    },
+    {
+      "intertitre": "La réponse de Putnam",
+      "texte": "En 1981, le philosophe Hilary Putnam propose une réponse surprenante. Selon lui, un mot ne désigne une chose que s'il existe un lien de cause à effet approprié entre le mot et la chose. Une fourmi qui dessinerait par hasard le visage de Churchill dans le sable n'aurait pas représenté Churchill.\n\nOr un cerveau dans une cuve n'a jamais été en contact avec de vrais cerveaux ni de vraies cuves. Quand il dit « cuve », il ne désigne donc pas une vraie cuve. Conclusion de Putnam : la phrase « nous sommes des cerveaux dans une cuve » ne peut pas être vraie quand nous la pensons. Elle se réfute elle-même, comme la phrase « tous les énoncés généraux sont faux ».\n\nL'argument est brillant, mais les philosophes discutent encore de ce qu'il prouve exactement."
+    }
+  ],
+  "video": {
+    "youtube_id": "-rViWPw-Q0M",
+    "titre": "Le Malin Génie de Monsieur Descartes - Les petits Platons",
+    "chaine": "Les petits Platons",
+    "duree": "13 min",
+    "url": "https://www.youtube.com/watch?v=-rViWPw-Q0M",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Pourquoi Descartes imagine-t-il un malin génie ?",
+      "choix": [
+        "Parce qu'il croit aux démons",
+        "Pour pouvoir douter même des mathématiques, qui résistent au doute du rêve",
+        "Pour écrire un conte"
+      ],
+      "reponse": 1,
+      "explication": "Éveillé ou endormi, 2 + 3 = 5 : il faut un trompeur tout-puissant pour en douter."
+    },
+    {
+      "question": "Quelle certitude résiste au malin génie ?",
+      "choix": [
+        "Que le monde existe",
+        "Que j'existe, puisque je suis trompé",
+        "Que Dieu est trompeur"
+      ],
+      "reponse": 1,
+      "explication": "« Je suis, j'existe » : pour être trompé, il faut exister."
+    },
+    {
+      "question": "Selon Putnam, pourquoi « nous sommes des cerveaux dans une cuve » ne peut-il pas être vrai ?",
+      "choix": [
+        "Parce que la technique n'existe pas",
+        "Parce qu'un cerveau en cuve ne pourrait pas désigner de vraies cuves avec ses mots",
+        "Parce que Descartes l'a prouvé"
+      ],
+      "reponse": 1,
+      "explication": "Sans lien causal avec de vraies cuves, son mot « cuve » ne les désigne pas : la phrase se réfute elle-même."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "suspendre son jugement",
+      "definition": "Ne rien affirmer ni nier tant qu'on n'est pas certain."
+    }
+  ],
+  "epoque": "XVIIe siècle",
+  "dates": {
+    "debut": 1641,
+    "fin": 1641
+  },
+  "region": "France",
+  "themes": [
+    "connaissance",
+    "métaphysique",
+    "esprit"
+  ],
+  "tags": [
+    "doute",
+    "Descartes",
+    "illusion",
+    "réalité virtuelle"
+  ],
+  "lies": [
+    "cogito",
+    "meditations-metaphysiques",
+    "zhuangzi",
+    "caverne-de-platon"
+  ],
+  "sources": [
+    {
+      "titre": "Méditations métaphysiques, première méditation (éd. Victor Cousin, 1824)",
+      "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques/M%C3%A9ditation_premi%C3%A8re",
+      "site": "Wikisource (texte de Descartes)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "fous qui se croient rois ou de verre, rêve d'être près du feu, absence d'indices pour distinguer veille et sommeil, deux et trois font cinq, citation du mauvais génie, illusions du ciel, de la terre, des couleurs, des sons et du corps, méditer et non agir, suspendre son jugement, Dieu « très bon » et « source de vérité »"
+    },
+    {
+      "titre": "Descartes' Epistemology",
+      "url": "https://plato.stanford.edu/entries/descartes-epistemology/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "doute du rêve et doute du trompeur étendu aux mathématiques, « je suis, j'existe » dans la deuxième méditation, Dieu garant des perceptions claires et distinctes"
+    },
+    {
+      "titre": "Brain in a Vat Argument, The",
+      "url": "https://iep.utm.edu/brain-in-a-vat-argument/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "version moderne du malin génie, film Matrix (1999), argument de Putnam (Reason, Truth and History, 1981), contrainte causale sur la référence, exemple de la fourmi et de Churchill, phrase qui se réfute elle-même, débat sur ce qu'il prouve"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

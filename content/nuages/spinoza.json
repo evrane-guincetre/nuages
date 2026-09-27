@@ -1,0 +1,136 @@
+{
+  "id": "spinoza",
+  "ordre": 36,
+  "type": "philosophe",
+  "titre": "Spinoza",
+  "accroche": "Exclu de sa communauté à 24 ans, il polissait des lentilles et écrivait que Dieu et la Nature ne font qu'un.",
+  "image": {
+    "src": "/images/spinoza/portrait",
+    "alt": "Portrait de Spinoza, jeune homme aux longs cheveux bruns bouclés, grand col blanc et habit noir",
+    "legende": "Portrait de Spinoza, peintre anonyme, vers 1665",
+    "credit": "Peintre anonyme",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Spinoza.jpg",
+    "largeur": 960,
+    "hauteur": 1115
+  },
+  "minute": "Baruch Spinoza naît en 1632 à Amsterdam, dans une famille de marchands juifs d'origine portugaise. Élève brillant, il doit pourtant interrompre ses études à 17 ans pour aider au commerce familial.\n\nEn 1656, à 24 ans, sa communauté l'exclut par le [[herem]] le plus sévère qu'elle ait jamais prononcé. On lui reproche des « hérésies abominables ». Il quitte ensuite Amsterdam et gagne sa vie en polissant des lentilles pour instruments d'optique.\n\nSa philosophie tient en deux mots latins : *Deus, sive Natura*, « Dieu, c'est-à-dire la Nature ». Dieu n'est pas un juge qui récompense et punit : c'est la Nature tout entière, qui agit par nécessité.\n\n==Pour Spinoza, être libre, ce n'est pas faire n'importe quoi : c'est vivre guidé par la raison plutôt que par les passions.==\n\nSon *Traité théologico-politique*, publié sans nom d'auteur en 1670, fait scandale. Il meurt en 1677 à La Haye. Son grand livre, l'*Éthique*, ne paraît qu'après sa mort.",
+  "approfondissement": [
+    {
+      "intertitre": "Le plus sévère des bannissements",
+      "texte": "Le 27 juillet 1656, la communauté juive séfarade d'Amsterdam prononce contre Spinoza le herem le plus dur de son histoire. Il ne sera jamais levé. On ne sait pas exactement quelles étaient ses « actions monstrueuses », mais on peut le deviner d'après ses livres : il y nie l'immortalité de l'âme, rejette l'idée d'un Dieu qui veille sur le monde, et affirme que la Loi n'a pas été donnée littéralement par Dieu.\n\nSpinoza s'installe à Rijnsburg, près de Leyde, puis à Voorburg, et enfin à La Haye. Il gagne sa vie en taillant des lentilles, le commerce lui étant devenu impossible.",
+      "saviez_vous": "L'Éthique n'a été publiée qu'après sa mort : ses amis ont aussitôt envoyé ses manuscrits à Amsterdam pour les faire imprimer. Ses œuvres posthumes furent interdites dans toute la Hollande dès 1678."
+    },
+    {
+      "intertitre": "Une philosophie « à la manière des géomètres »",
+      "texte": "L'*Éthique* a une forme unique. Comme un livre de géométrie d'Euclide, elle avance par définitions, axiomes, propositions et démonstrations. Spinoza veut démontrer, au sens le plus fort du mot, la vérité sur Dieu, la nature et l'être humain.\n\nIl n'existe selon lui qu'une seule [[substance]], infinie : Dieu, ou la Nature. Elle possède une infinité d'attributs, dont nous n'en connaissons que deux : la pensée et l'étendue. Tout ce qui existe, les corps comme les esprits, en est une manière d'être. Tout ce qui arrive découle nécessairement de cette nature.\n\nSpinoza distingue deux faces de la Nature. La « Nature naturante » est son côté actif et créateur : Dieu et ses attributs. La « Nature naturée » est tout ce qui en découle et existe en elle : les choses, les corps, les idées.",
+      "citation": {
+        "texte": "Cet être éternel et infini que nous appelons Dieu, ou la Nature, agit avec la même nécessité qu'il existe.",
+        "auteur": "Spinoza",
+        "reference": "Éthique, IVe partie, préface (traduction libre)"
+      }
+    },
+    {
+      "intertitre": "Persévérer dans son être",
+      "texte": "Pour Spinoza, chaque chose s'efforce de persévérer dans son être. Cet effort, le [[conatus]], est l'essence même de chaque chose.\n\nNos passions nous rendent dépendants des choses extérieures. En les comprenant, nous gagnons en puissance d'agir. L'homme libre, selon Spinoza, est celui qui vit sous la conduite de la raison et non sous l'empire des passions. Le vrai bonheur vient de la connaissance : comprendre notre place dans l'ordre nécessaire de la nature, ce qu'il appelle l'amour intellectuel de Dieu."
+    },
+    {
+      "intertitre": "Un défenseur de la liberté de penser",
+      "texte": "En 1670, Spinoza publie sans nom d'auteur son *Traité théologico-politique*. Le livre fait scandale : un critique le dit « forgé en enfer par le diable lui-même ». Spinoza y défend la liberté de penser et un gouvernement indépendant des autorités religieuses. Pour lui, la vraie piété se résume à quelques principes simples : aimer Dieu et son prochain.\n\nQuand il meurt à La Haye en 1677, d'une maladie respiratoire, il travaille encore à un *Traité politique*. Ses amis publient ses écrits, mais retirent de l'édition en néerlandais les mots « ou la Nature » après « Dieu », sans doute par peur des réactions."
+    }
+  ],
+  "video": {
+    "youtube_id": "crt1WS-SAC8",
+    "titre": "SPINOZA - Dieu n'attend rien de nous",
+    "chaine": "Le Précepteur",
+    "duree": "44 min",
+    "url": "https://www.youtube.com/watch?v=crt1WS-SAC8",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Que signifie Deus, sive Natura ?",
+      "choix": [
+        "Dieu contre la Nature",
+        "Dieu, c'est-à-dire la Nature",
+        "Dieu a créé la Nature"
+      ],
+      "reponse": 1,
+      "explication": "Pour Spinoza, Dieu et la Nature ne font qu'un."
+    },
+    {
+      "question": "Comment l'Éthique est-elle construite ?",
+      "choix": [
+        "Comme un roman",
+        "Comme un livre de géométrie, avec définitions, axiomes et démonstrations",
+        "Comme un recueil de poèmes"
+      ],
+      "reponse": 1,
+      "explication": "Spinoza suit la méthode d'Euclide pour démontrer ses thèses."
+    },
+    {
+      "question": "Qu'est-ce que le conatus ?",
+      "choix": [
+        "L'effort de chaque chose pour persévérer dans son être",
+        "Le nom de sa communauté",
+        "Une lentille d'optique"
+      ],
+      "reponse": 0,
+      "explication": "C'est l'essence même de chaque chose, selon Spinoza."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "herem",
+      "definition": "Dans le judaïsme, l'exclusion d'une personne de sa communauté."
+    },
+    {
+      "mot": "substance",
+      "definition": "Ce qui existe en soi et par soi ; pour Spinoza, il n'y en a qu'une : Dieu, ou la Nature."
+    },
+    {
+      "mot": "conatus",
+      "definition": "Mot latin pour « effort » : chez Spinoza, la tendance de chaque chose à persévérer dans son être."
+    }
+  ],
+  "epoque": "XVIIe siècle",
+  "dates": {
+    "debut": 1632,
+    "fin": 1677
+  },
+  "region": "Pays-Bas",
+  "themes": [
+    "métaphysique",
+    "éthique",
+    "religion"
+  ],
+  "tags": [
+    "Dieu",
+    "Nature",
+    "déterminisme",
+    "liberté de penser"
+  ],
+  "lies": [
+    "sommes-nous-vraiment-libres",
+    "l-ane-de-buridan",
+    "le-libre-arbitre",
+    "le-stoicisme"
+  ],
+  "sources": [
+    {
+      "titre": "Baruch Spinoza",
+      "url": "https://plato.stanford.edu/entries/spinoza/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "naissance à Amsterdam en 1632, famille de marchands juifs portugais, études interrompues à 17 ans, herem du 27 juillet 1656 jamais levé, « actions monstrueuses » et « hérésies abominables », idées probables (âme, providence, Loi), Rijnsburg, Voorburg, La Haye, Traité théologico-politique anonyme (1670) et critique « forgé en enfer », Deus sive Natura et citation, retrait de « ou la Nature » dans l'édition néerlandaise, une substance et deux attributs connus, Nature naturante et Nature naturée, nécessité, bonheur et amour intellectuel de Dieu, liberté de penser, piété réduite à l'amour de Dieu et du prochain, mort en 1677 en travaillant au Traité politique"
+    },
+    {
+      "titre": "Benedict de Spinoza (1632—1677)",
+      "url": "https://iep.utm.edu/spinoza/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "polissage de lentilles, mort d'une maladie respiratoire à La Haye, méthode géométrique à la manière d'Euclide, conatus comme essence, homme libre guidé par la raison, Éthique achevée vers 1675 et publiée après sa mort, œuvres posthumes interdites en Hollande en 1678"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}
