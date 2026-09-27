@@ -17,12 +17,29 @@ export function Barre({ valeur, total, teinte }: { valeur: number; total: number
 }
 
 // Toutes les catégories avec le nombre de nuages, le nombre de lus et une barre
-export default function ListeCategories({ groupes }: { groupes: GroupeCategories[] }) {
+export default function ListeCategories({ groupes, tous }: { groupes: GroupeCategories[]; tous: string[] }) {
   const pret = useHydrate();
   const lectures = useNuages((s) => s.lectures);
+  const tousLus = pret ? tous.filter((id) => lectures[id]).length : 0;
 
   return (
     <div className="flex flex-col gap-10">
+      {/* Accès direct à la liste complète, avant les catégories */}
+      <Link
+        href="/ciel-entier/"
+        className="carte flex flex-col gap-2 rounded-[var(--rayon-carte)] p-5 transition hover:-translate-y-0.5"
+      >
+        <span className="flex items-baseline justify-between gap-3">
+          <span className="font-serif text-[1.55rem] font-semibold">Tous les sujets</span>
+          <span className="shrink-0 text-xs text-[var(--encre-douce)] tabular-nums">
+            {tousLus} / {tous.length} lu{tousLus > 1 ? "s" : ""}
+          </span>
+        </span>
+        <Barre valeur={tousLus} total={tous.length} />
+        <span className="text-xs text-[var(--encre-douce)]">
+          {tous.length} nuages, à parcourir, trier et rechercher librement →
+        </span>
+      </Link>
       {groupes.map((g) => (
         <section key={g.titre}>
           <h2 className="mb-3 font-serif text-[1.7rem] font-semibold">{g.titre}</h2>
