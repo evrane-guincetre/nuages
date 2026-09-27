@@ -1,0 +1,143 @@
+{
+  "id": "montaigne",
+  "ordre": 28,
+  "type": "philosophe",
+  "titre": "Montaigne",
+  "accroche": "Il s'enferme dans sa tour pour écrire un livre sur un sujet inépuisable : lui-même. Et invente l'essai.",
+  "image": {
+    "src": "/images/montaigne/dumonstier",
+    "alt": "Portrait de Montaigne en buste, crâne dégarni, moustache, large fraise blanche et collier d'or, avec l'inscription « Le seigneur de Montaigne »",
+    "legende": "Portrait de Montaigne, peintre anonyme, vers 1578",
+    "credit": "Peintre anonyme",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Montaigne-Dumonstier.jpg",
+    "largeur": 698,
+    "hauteur": 900
+  },
+  "minute": "Michel de Montaigne naît en 1533 au château de Montaigne, près de Bordeaux. Son père lui fait apprendre le latin comme une langue maternelle : à la maison, personne n'a le droit de lui parler une autre langue !\n\nDevenu magistrat au parlement de Bordeaux, il s'y lie d'une amitié profonde avec Étienne de La Boétie. À 37 ans, il se retire de la vie publique pour lire, réfléchir et écrire.\n\nIl en sort les *[[Essais]]*, publiés pour la première fois en 1580. Il y parle de tout : de l'amitié, de la mort, des cannibales, et même… des pouces. Mais surtout, il s'observe lui-même, avec ses contradictions.\n\nSa devise tient en trois mots : « Que sais-je ? » ==Pour Montaigne, l'important n'est pas d'accumuler du savoir, mais d'exercer son propre jugement.==\n\nIl meurt en 1592, en travaillant encore à son livre. Ses *Essais* ont fait de l'« essai » un genre littéraire.",
+  "approfondissement": [
+    {
+      "intertitre": "Une enfance en latin",
+      "texte": "Le père de Montaigne, Pierre Eyquem, a des idées originales sur l'éducation. Il interdit à tous les membres de la maison de parler au petit Michel dans une autre langue que le latin. Chaque matin, on le réveille en musique. Ensuite seulement, il entre au collège de Guyenne, à Bordeaux.\n\nMagistrat au parlement de Bordeaux, il rencontre La Boétie. Leur amitié ne dure que quelques années : La Boétie meurt en 1563. Montaigne lui consacre l'un de ses plus beaux chapitres, « De l'amitié ». Peu après, il épouse Françoise de La Chassaigne : une union qu'on a décrite comme aimable, mais assez froide, bien loin de la passion de cette amitié.",
+      "citation": {
+        "texte": "Si on me presse de dire pourquoy je l'aymois, je sens que cela ne se peut exprimer, qu'en respondant : Par ce que c'estoit luy ; par ce que c'estoit moy.",
+        "auteur": "Montaigne",
+        "reference": "Essais, livre I, chapitre 28, « De l'amitié »"
+      }
+    },
+    {
+      "intertitre": "« Que sais-je ? »",
+      "texte": "Montaigne a beaucoup lu les sceptiques de l'Antiquité. Dans un très long chapitre, l'« Apologie de Raimond Sebond », il montre les limites de la raison humaine, qui se croit supérieure à tout.\n\nPlutôt que d'affirmer « je doute », ce qui serait encore affirmer quelque chose, il préfère une question : « Que sais-je ? » Il la fait graver sur une médaille, avec l'image d'une balance, symbole d'un jugement qui ne penche d'aucun côté.\n\nSon regard sceptique porte aussi sur la coutume : bien des choses que nous croyons naturelles ne sont que des habitudes de notre pays.",
+      "saviez_vous": "Montaigne a aussi été maire de Bordeaux, après sa retraite : la vie publique l'a rattrapé."
+    },
+    {
+      "intertitre": "Qui sont les barbares ?",
+      "texte": "Montaigne a longtemps gardé chez lui un homme qui avait vécu dix ou douze ans dans cet « autre monde » découvert en son siècle, là où l'explorateur Villegagnon avait fondé la « France antarctique ». Dans le chapitre « Des cannibales », il parle des peuples qu'on lui a décrits. Les Européens les appellent « sauvages » et « barbares ». Montaigne retourne l'accusation : nous appelons barbare ce qui n'est pas dans nos habitudes.\n\nIl ajoute que nous jugeons toujours à partir des coutumes de notre propre pays, où nous croyons trouver « la parfaite religion » et les usages parfaits. On y voit une critique de ce qu'on appellera plus tard l'[[ethnocentrisme]].\n\nMontaigne insiste aussi sur sa haine de la cruauté.",
+      "citation": {
+        "texte": "Chacun appelle barbarie ce qui n'est pas de son usage.",
+        "auteur": "Montaigne",
+        "reference": "Essais, livre I, chapitre 31, « Des cannibales » (orthographe modernisée)"
+      }
+    },
+    {
+      "intertitre": "Un livre sans fin",
+      "texte": "Montaigne commence à écrire vers 1572. La première édition des *Essais*, en 1580, compte 94 chapitres. Il ne cesse ensuite de les enrichir, en ajoutant des passages dans les marges. Il travaille encore à une nouvelle édition quand il meurt, en 1592.\n\nC'est une admiratrice devenue son amie, Marie de Gournay, qui publie l'édition posthume de 1595. Les *Essais* influencent ensuite Descartes, Pascal ou Hobbes, et font de Montaigne l'un des pères de la réflexion moderne sur la nature humaine."
+    }
+  ],
+  "video": {
+    "youtube_id": "Wovl5XkIalw",
+    "titre": "MONTAIGNE - Les cannibales sont-ils des barbares ?",
+    "chaine": "Le Précepteur à l'essentiel",
+    "duree": "12 min",
+    "url": "https://www.youtube.com/watch?v=Wovl5XkIalw",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Quelle langue le jeune Montaigne apprend-il d'abord ?",
+      "choix": [
+        "Le grec",
+        "Le latin",
+        "L'occitan"
+      ],
+      "reponse": 1,
+      "explication": "Son père interdit qu'on lui parle une autre langue que le latin."
+    },
+    {
+      "question": "Quelle est la devise de Montaigne ?",
+      "choix": [
+        "« Je pense, donc je suis »",
+        "« Que sais-je ? »",
+        "« Connais-toi toi-même »"
+      ],
+      "reponse": 1,
+      "explication": "« Que sais-je ? », gravé sur une médaille avec une balance."
+    },
+    {
+      "question": "Selon Montaigne, qu'appelons-nous « barbarie » ?",
+      "choix": [
+        "Ce qui est cruel",
+        "Ce qui n'est pas dans nos habitudes",
+        "Ce qui vient d'Amérique"
+      ],
+      "reponse": 1,
+      "explication": "« Chacun appelle barbarie ce qui n'est pas de son usage. »"
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "Essais",
+      "definition": "Le livre de Montaigne : des « essais » au sens d'expériences, où il met son jugement à l'épreuve sur mille sujets."
+    },
+    {
+      "mot": "ethnocentrisme",
+      "definition": "Tendance à juger les autres peuples à partir des valeurs et des habitudes de son propre groupe."
+    }
+  ],
+  "epoque": "Renaissance",
+  "dates": {
+    "debut": 1533,
+    "fin": 1592
+  },
+  "region": "France",
+  "themes": [
+    "sagesse",
+    "connaissance",
+    "société"
+  ],
+  "tags": [
+    "Renaissance",
+    "scepticisme",
+    "amitié",
+    "essai"
+  ],
+  "lies": [
+    "le-scepticisme",
+    "connais-toi-toi-meme",
+    "pensees-pour-moi-meme"
+  ],
+  "sources": [
+    {
+      "titre": "Michel de Montaigne",
+      "url": "https://plato.stanford.edu/entries/montaigne/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates, château près de Bordeaux, latin comme langue maternelle, collège de Guyenne, retraite à 37 ans, maire de Bordeaux, éditions de 1580, 1588 et 1595, genre de l'essai, jugement plutôt qu'accumulation de savoir, devise « Que sais-je ? » et médaille, relativisme, pouvoir de la coutume, influence sur Descartes, Pascal et Hobbes"
+    },
+    {
+      "titre": "Michel de Montaigne (1533—1592)",
+      "url": "https://iep.utm.edu/montaign/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Pierre Eyquem, interdiction de parler une autre langue que le latin, réveil en musique, parlement de Bordeaux, La Boétie et sa mort en 1563, mariage avec Françoise de La Chassaigne, écriture à partir de 1572, 94 chapitres en 1580, sujets variés jusqu'aux pouces, travail sur une nouvelle édition à sa mort, haine de la cruauté, Marie de Gournay et l'édition de 1595"
+    },
+    {
+      "titre": "Essais, livre I, chapitres 28 et 31, et livre II, chapitre 12 (exemplaire de Bordeaux, éd. 1595)",
+      "url": "https://fr.wikisource.org/wiki/Essais/Livre_I/Chapitre_31",
+      "site": "Wikisource (texte de Montaigne)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "citation « Par ce que c'estoit luy » (I, 28), homme ayant vécu dix ou douze ans là où Villegagnon fonda la France antarctique, citation sur la barbarie et « la parfaicte religion » (I, 31), « Que sçay-je ? » et la balance, préférence pour l'interrogation (II, 12)"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

@@ -1,0 +1,122 @@
+{
+  "id": "avicenne",
+  "ordre": 26,
+  "type": "philosophe",
+  "titre": "Avicenne",
+  "accroche": "Médecin, vizir et philosophe : il imaginait un homme flottant dans le vide pour prouver que l'âme existe.",
+  "image": {
+    "src": "/images/avicenne/canon",
+    "alt": "Première page d'un manuscrit arabe du Canon de la médecine, avec un bandeau décoré d'or et de bleu au-dessus du texte",
+    "legende": "Début d'un manuscrit du Canon de la médecine d'Avicenne, copié en 1597-1598 (bibliothèque de l'université Yale)",
+    "credit": "Copiste anonyme",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Avicenna_canon_1597.jpg",
+    "largeur": 960,
+    "hauteur": 1362
+  },
+  "minute": "Ibn Sina, que l'Europe appellera Avicenne, naît vers 980 à Afshana, un village près de Boukhara, en Asie centrale. C'est un enfant prodige : il affirme avoir maîtrisé toutes les sciences à 18 ans, en grande partie seul.\n\nMédecin à la cour des souverains, puis vizir, il mène une vie agitée, de ville en ville. Il écrit pourtant une œuvre immense. Son *Canon de la médecine* sera enseigné en Europe et dans le monde islamique jusqu'au début de l'époque moderne. Son grand livre de philosophie, *La Guérison*, veut expliquer toute la réalité.\n\nAvicenne connaît Aristote par des traductions en arabe et bâtit à partir de lui son propre système. ==Son influence sur la pensée médiévale, islamique, juive et chrétienne, n'a été dépassée que par celle d'Aristote.==\n\nSon idée la plus célèbre est une [[expérience de pensée]] : l'« homme volant ». Même privé de tous ses sens, dit-il, un homme saurait qu'il existe.",
+  "approfondissement": [
+    {
+      "intertitre": "Un autodidacte de génie",
+      "texte": "Le père d'Avicenne est un gouverneur local. La famille s'installe à Boukhara, où le jeune homme étudie le droit et la médecine. Il profite surtout de l'excellente bibliothèque des médecins de la cour : il y lit les textes grecs traduits en arabe.\n\nDans son autobiographie, il raconte qu'il n'a compris le but de la *Métaphysique* d'Aristote qu'après avoir lu un court traité du philosophe al-Farabi. Et quand un problème lui résistait, il allait prier à la mosquée pour trouver l'inspiration… ou buvait parfois un peu de vin !",
+      "saviez_vous": "Certains spécialistes pensent que l'autobiographie d'Avicenne est en partie un procédé littéraire : elle veut montrer qu'on peut atteindre le plus haut savoir par l'intuition."
+    },
+    {
+      "intertitre": "Médecin et vizir",
+      "texte": "Vers l'an 1000, les changements de pouvoir en Asie centrale obligent Avicenne à chercher sans cesse de nouveaux protecteurs. Il passe par le Khwarezm, puis par Jurjan, où il rencontre Juzjani, qui devient son disciple et son secrétaire. Il est médecin, puis ministre : en 1015, il devient vizir du prince Shams al-Dawla, à Hamadan, puis sert un autre souverain à Ispahan.\n\nIl meurt en 1037, d'une colique, pendant une expédition militaire. Son œuvre médicale, le *Canon*, sera l'un des manuels de médecine les plus utilisés pendant des siècles."
+    },
+    {
+      "intertitre": "L'homme volant",
+      "texte": "Au début de son *Traité de l'âme*, Avicenne propose une expérience de pensée. Imaginez un homme créé d'un coup, en pleine possession de ses moyens, mais aveugle, suspendu dans l'air et incapable de percevoir quoi que ce soit par ses sens.\n\nCet homme ne peut pas affirmer que son corps existe, puisqu'il ne le perçoit pas. Pourtant, il ne peut pas douter que lui-même existe. Pour Avicenne, cela montre que l'âme, le « moi » qui pense, est distincte du corps : c'est une forme de [[dualisme]].\n\nL'argument annonce, six siècles à l'avance, le « Je pense, donc je suis » de Descartes. Il soulève d'ailleurs la même objection : comment être sûr que ce sujet qui pense est bien le moi ?"
+    },
+    {
+      "intertitre": "Essence et existence",
+      "texte": "Avicenne est aussi connu pour une distinction qui va marquer le Moyen Âge : celle de l'[[essence]] et de l'existence. Savoir ce qu'est une chose, ce n'est pas encore savoir si elle existe.\n\nSa métaphysique influence profondément les penseurs chrétiens, en particulier Thomas d'Aquin. Dans le monde islamique, son influence est si grande qu'un spécialiste a parlé d'une véritable « pandémie avicennienne ». On le surnomme d'ailleurs « le Maître par excellence ».\n\nIl a aussi ses adversaires. Le théologien al-Ghazali l'accuse d'hérésie : selon lui, la philosophie d'Avicenne revient à nier que Dieu connaisse les choses particulières. Le débat entre philosophie et théologie ne fait que commencer."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel ouvrage médical d'Avicenne a été enseigné en Europe pendant des siècles ?",
+      "choix": [
+        "La Guérison",
+        "Le Canon de la médecine",
+        "Le Traité de l'âme"
+      ],
+      "reponse": 1,
+      "explication": "Le Canon de la médecine a servi de manuel jusqu'au début de l'époque moderne."
+    },
+    {
+      "question": "Que veut montrer l'expérience de l'« homme volant » ?",
+      "choix": [
+        "Que l'homme peut voler",
+        "Que l'âme a conscience d'elle-même sans passer par le corps",
+        "Que les sens ne se trompent jamais"
+      ],
+      "reponse": 1,
+      "explication": "Privé de ses sens, l'homme ne connaît pas son corps, mais sait qu'il existe : l'âme serait distincte du corps."
+    },
+    {
+      "question": "Grâce à quel auteur Avicenne dit-il avoir compris la Métaphysique d'Aristote ?",
+      "choix": [
+        "Al-Farabi",
+        "Platon",
+        "Averroès"
+      ],
+      "reponse": 0,
+      "explication": "Selon son autobiographie, un court traité d'al-Farabi lui a enfin fait comprendre le but de la Métaphysique."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "expérience de pensée",
+      "definition": "Situation imaginaire qu'on examine par le raisonnement pour tester une idée."
+    },
+    {
+      "mot": "dualisme",
+      "definition": "Idée selon laquelle l'âme (ou l'esprit) et le corps sont deux réalités distinctes."
+    },
+    {
+      "mot": "essence",
+      "definition": "Ce qu'est une chose, sa définition, indépendamment du fait qu'elle existe ou non."
+    }
+  ],
+  "epoque": "Moyen Âge",
+  "dates": {
+    "debut": 980,
+    "fin": 1037
+  },
+  "region": "Asie centrale et Perse",
+  "themes": [
+    "métaphysique",
+    "esprit",
+    "sciences"
+  ],
+  "tags": [
+    "philosophie islamique",
+    "médecine",
+    "âme",
+    "Aristote"
+  ],
+  "lies": [
+    "aristote",
+    "cogito",
+    "le-rasoir-d-ockham"
+  ],
+  "sources": [
+    {
+      "titre": "Avicenna (Ibn Sina) (c. 980—1037)",
+      "url": "https://iep.utm.edu/avicenna/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "naissance vers 980 à Afshana, père gouverneur, études à Boukhara, bibliothèque de la cour samanide, sciences maîtrisées à 18 ans, autobiographie et al-Farabi, prière et vin, lecture littéraire de l'autobiographie, médecin et vizir (Hamadan en 1015, Ispahan), mort de colique en 1037, Canon enseigné jusqu'au début de l'époque moderne, homme volant et comparaison avec Descartes, essence et existence, influence sur Thomas d'Aquin, critique d'al-Ghazali, Khwarezm, Jurjan et Juzjani, « pandémie avicennienne »"
+    },
+    {
+      "titre": "Ibn Sina [Avicenna]",
+      "url": "https://plato.stanford.edu/entries/ibn-sina/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "nom complet, Afshana près de Boukhara, textes grecs en traduction arabe, La Guérison (al-Shifa) comme somme de toute la réalité, Canon de la médecine, influence seconde seulement à celle d'Aristote, surnom de « Maître par excellence »"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

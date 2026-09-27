@@ -1,0 +1,128 @@
+{
+  "id": "l-ane-de-buridan",
+  "ordre": 31,
+  "type": "experience",
+  "titre": "L'âne de Buridan",
+  "accroche": "Un âne affamé, deux tas de foin identiques à égale distance. Il ne sait pas lequel choisir… et meurt de faim.",
+  "image": {
+    "src": "/images/l-ane-de-buridan/lacma",
+    "alt": "Caricature : un âne coiffé d'un haut-de-forme, marqué « Public », hésite entre une femme qui tend un rameau d'olivier et un guerrier qui brandit une épée",
+    "legende": "Cham, « L'âne de Buridan entre deux opinions » : le public hésite entre la paix et la guerre (Le Charivari, 1859)",
+    "credit": "Cham (Amédée de Noé), LACMA",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:L%27ane_de_Buridan_entre_deux_opinions_LACMA_M.76.132.94.jpg",
+    "largeur": 960,
+    "hauteur": 1110
+  },
+  "minute": "Imaginez un âne qui a faim. À sa gauche, un tas de foin. À sa droite, un autre tas, exactement pareil, exactement à la même distance. Rien ne le pousse plus vers l'un que vers l'autre.\n\nQue va-t-il faire ? S'il lui faut une raison pour choisir, il n'en a aucune. Il reste donc immobile, hésite sans fin… et finit par mourir de faim, entre deux repas.\n\nCette histoire absurde porte le nom de Jean Buridan, un philosophe français du XIVe siècle. Pourtant, on ne la trouve nulle part dans ses écrits ! Elle a sans doute été inventée par ses adversaires pour se moquer de sa théorie de la liberté.\n\nL'idée est encore plus ancienne : Aristote parlait déjà d'un homme aussi affamé qu'assoiffé, placé entre à manger et à boire.\n\n==La vraie question est celle-ci : faut-il toujours une raison pour choisir ? Ou sommes-nous capables de décider sans raison ?==",
+  "approfondissement": [
+    {
+      "intertitre": "Qui était Buridan ?",
+      "texte": "Jean Buridan naît vers 1300, près de Béthune, en Picardie. Étudiant pauvre, il fait toute sa carrière à l'université de Paris, où il enseigne la philosophie et dont il est deux fois recteur, en 1328 et en 1340. On perd sa trace après 1358.\n\nSa célébrité a fait naître des légendes. On raconte qu'il aurait été jeté dans la Seine, enfermé dans un sac, sur ordre du roi, à cause d'une liaison avec la reine. Ou qu'il aurait frappé le futur pape Clément VI avec une chaussure. Aucune de ces histoires n'a pu être vérifiée.",
+      "saviez_vous": "Buridan n'a jamais parlé d'âne : l'exemple semble être né comme une parodie de sa théorie, inventée par ses critiques."
+    },
+    {
+      "intertitre": "Une parodie de la liberté",
+      "texte": "Pour Buridan, la volonté est libre parce qu'elle peut suspendre sa décision : quand un jugement pratique n'est pas absolument certain, elle peut le renvoyer pour un examen plus approfondi.\n\nSes critiques ont trouvé cette idée absurde. Ils l'auraient caricaturée avec l'âne : un animal parfaitement libre de différer son choix… mais mort. L'âne est libre, mais il meurt de faim.\n\nAristote avait déjà utilisé une image proche, dans son *Traité du ciel*, pour parler de l'équilibre de la Terre : un homme qui aurait aussi faim que soif, avec la même intensité, resterait immobile entre la nourriture et la boisson.",
+      "citation": {
+        "texte": "Cet homme qu'on suppose avoir tout ensemble une soif et une faim très vives […] s'abstiendrait également de boire et de manger.",
+        "auteur": "Aristote",
+        "reference": "Traité du ciel, livre II, chapitre 13 (trad. Jules Barthélemy-Saint-Hilaire)"
+      }
+    },
+    {
+      "intertitre": "Spinoza : un homme n'est pas un âne",
+      "texte": "Au XVIIe siècle, Spinoza, qui nie le libre arbitre, se pose l'objection : si l'homme n'a pas de volonté libre, que se passera-t-il s'il se trouve en équilibre, comme l'âne de Buridan ? Mourra-t-il de faim et de soif ?\n\nSa réponse est franche. Oui, un homme placé dans un tel équilibre, ne percevant rien d'autre que sa faim, sa soif, et une nourriture et une boisson également éloignées, périra de faim et de soif. Et si on lui demande s'il faut alors considérer cet homme comme un âne plutôt qu'un homme, Spinoza répond avec humour qu'il n'en sait rien."
+    },
+    {
+      "intertitre": "Leibniz : une situation impossible",
+      "texte": "Leibniz, lui, pense qu'il y a toujours quelque chose qui incline la volonté dans un sens. Il admet que si le cas se présentait, l'âne se laisserait mourir de faim. Mais selon lui, ce cas ne peut pas exister dans la nature.\n\nPour que l'âne soit parfaitement en équilibre, il faudrait que l'univers entier puisse être coupé en deux moitiés parfaitement identiques, par un plan passant par le milieu de l'âne. Or ni les parties de l'univers, ni même les organes de l'animal ne sont identiques des deux côtés. Il y a donc toujours une petite différence qui fait pencher la balance, même si nous ne la voyons pas.\n\nLe débat reste actuel : quand nous choisissons entre deux options équivalentes, est-ce le hasard, une raison cachée, ou notre liberté qui tranche ?"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Trouve-t-on l'histoire de l'âne dans les écrits de Buridan ?",
+      "choix": [
+        "Oui, dans son livre sur la liberté",
+        "Non, elle semble être une parodie inventée par ses critiques"
+      ],
+      "reponse": 1,
+      "explication": "L'exemple n'apparaît nulle part chez Buridan : il se moque sans doute de sa théorie du choix."
+    },
+    {
+      "question": "Chez Aristote, entre quoi l'homme hésite-t-il ?",
+      "choix": [
+        "Entre deux chemins",
+        "Entre manger et boire, ayant aussi faim que soif",
+        "Entre deux amis"
+      ],
+      "reponse": 1,
+      "explication": "Aristote imagine un homme aussi affamé qu'assoiffé, qui resterait immobile."
+    },
+    {
+      "question": "Pourquoi Leibniz juge-t-il le cas de l'âne impossible ?",
+      "choix": [
+        "Parce que les ânes ne mangent pas de foin",
+        "Parce que l'univers n'est jamais parfaitement identique des deux côtés",
+        "Parce que Dieu l'interdit"
+      ],
+      "reponse": 1,
+      "explication": "Il y a toujours une petite différence, même invisible, qui fait pencher le choix."
+    }
+  ],
+  "glossaire": [],
+  "epoque": "Moyen Âge",
+  "dates": {
+    "debut": 1300,
+    "fin": 1361
+  },
+  "region": "France",
+  "themes": [
+    "métaphysique",
+    "esprit",
+    "logique"
+  ],
+  "tags": [
+    "liberté",
+    "choix",
+    "paradoxe",
+    "Moyen Âge"
+  ],
+  "lies": [
+    "le-libre-arbitre",
+    "le-paradoxe-du-tas",
+    "aristote",
+    "le-rasoir-d-ockham"
+  ],
+  "sources": [
+    {
+      "titre": "John Buridan",
+      "url": "https://plato.stanford.edu/entries/buridan/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "naissance vers 1300 près de Béthune, étudiant boursier, carrière à Paris, recteur en 1328 et 1340, dernière mention en 1358, légendes (Seine, Clément VI), exemple absent de ses écrits, précédent d'Aristote (Du ciel 295b32), parodie de sa théorie du libre choix (suspendre le jugement)"
+    },
+    {
+      "titre": "Traité du ciel, livre II (trad. Jules Barthélemy-Saint-Hilaire, 1866)",
+      "url": "https://fr.wikisource.org/wiki/Trait%C3%A9_du_Ciel/Livre_II",
+      "site": "Wikisource (texte d'Aristote)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "homme affamé et assoiffé qui reste immobile, citation, contexte de l'équilibre de la Terre"
+    },
+    {
+      "titre": "Éthique, deuxième partie (trad. Charles Appuhn, 1913)",
+      "url": "https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)/Deuxi%C3%A8me_partie_:_De_la_nature_et_de_l%E2%80%99origine_de_l%E2%80%99%C3%A2me",
+      "site": "Wikisource (texte de Spinoza)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "objection de l'âne de Buridan et réponse de Spinoza : l'homme en équilibre périrait, « je n'en sais rien » (fin de la deuxième partie)"
+    },
+    {
+      "titre": "Essais de Théodicée, première partie, § 49",
+      "url": "https://fr.wikisource.org/wiki/Essais_de_Th%C3%A9odic%C3%A9e/Premi%C3%A8re_partie",
+      "site": "Wikisource (texte de Leibniz)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "l'âne se laisserait mourir de faim si le cas était possible, univers impossible à couper en deux moitiés identiques"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

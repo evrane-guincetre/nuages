@@ -1,0 +1,138 @@
+{
+  "id": "l-homme-est-un-loup-pour-l-homme",
+  "ordre": 32,
+  "type": "citation",
+  "titre": "« L'homme est un loup pour l'homme »",
+  "accroche": "On l'attribue à Hobbes. Elle vient en réalité d'une comédie romaine… et Hobbes ne disait pas seulement cela.",
+  "image": {
+    "src": "/images/l-homme-est-un-loup-pour-l-homme/leviathan",
+    "alt": "Gravure : un roi géant couronné, tenant une épée et une crosse, domine un paysage ; son corps est formé d'une foule de petits personnages",
+    "legende": "Abraham Bosse, frontispice du Léviathan de Hobbes, 1651 : le souverain géant est fait de tous les citoyens",
+    "credit": "Abraham Bosse (British Library)",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.fr",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg",
+    "largeur": 960,
+    "hauteur": 1531
+  },
+  "minute": "« L'homme est un loup pour l'homme » : la formule résume une vision très sombre de l'humanité. Livrés à eux-mêmes, les humains se dévoreraient les uns les autres.\n\nElle vient d'une comédie latine de Plaute, *La Comédie des ânes*. Un marchand refuse d'y confier son argent à un inconnu : « L'homme est un loup pour l'homme, tant qu'on ne sait pas qui il est. »\n\nC'est le philosophe anglais Thomas Hobbes qui l'a rendue célèbre au XVIIe siècle. Pour lui, sans un pouvoir fort pour imposer la paix, les hommes vivraient dans une guerre de tous contre tous.\n\nMais on oublie souvent la suite. Hobbes écrit que l'homme est à la fois un dieu pour l'homme, et un loup pour l'homme. ==Entre citoyens d'un même État, règnent la justice et la charité ; entre États, la ruse et la violence.==\n\nLa formule pose une question qui traverse toute la philosophie politique : les hommes sont-ils naturellement méchants, ou est-ce la situation qui les rend dangereux ?",
+  "approfondissement": [
+    {
+      "intertitre": "Une réplique de comédie",
+      "texte": "Dans *La Comédie des ânes* (*Asinaria*) de Plaute, un marchand vient livrer de l'argent. Un esclave, Léonidas, tente de se le faire remettre et jure qu'on peut lui faire confiance. Le marchand se méfie : il ne connaît pas cet homme.\n\nSa réponse est devenue proverbiale : un homme est un loup pour un autre homme, et non un homme, tant qu'il ne sait pas quel genre d'homme il est. Chez Plaute, la phrase n'a rien d'une grande théorie : c'est la prudence d'un commerçant face à un inconnu.",
+      "citation": {
+        "texte": "Lupus est homo homini, non homo, quom qualis sit non novit.",
+        "auteur": "Plaute",
+        "reference": "La Comédie des ânes (Asinaria), vers 495. « L'homme est un loup pour l'homme, et non un homme, quand il ne sait pas qui il est. »"
+      }
+    },
+    {
+      "intertitre": "Un dieu et un loup",
+      "texte": "Hobbes reprend la formule en 1642, dans la lettre qui ouvre son livre *Du citoyen*. Il cite deux dictons opposés, et dit que les deux sont vrais : l'homme est une sorte de dieu pour l'homme, et l'homme est un vrai loup pour l'homme.\n\nLe premier est vrai quand on compare les citoyens entre eux : la justice et la charité les rapprochent de Dieu. Le second est vrai quand on compare les cités entre elles : les États se traitent par la ruse et la violence. Hobbes ne dit donc pas simplement que l'homme est mauvais.",
+      "saviez_vous": "Hobbes a écrit sa philosophie politique en observant la guerre civile anglaise : pour lui, même le gouvernement le plus dur vaut mieux que les horreurs d'une guerre civile."
+    },
+    {
+      "intertitre": "La guerre de tous contre tous",
+      "texte": "Dans le *Léviathan* (1651), Hobbes imagine l'[[état de nature]], la situation des hommes sans aucun État. Tous y sont à peu près égaux : même le plus faible peut tuer le plus fort, par la ruse ou en s'alliant avec d'autres.\n\nTrois causes poussent alors à la querelle : la compétition, pour les biens ; la méfiance, pour sa sécurité ; et la gloire, pour sa réputation. Tant qu'aucun pouvoir commun ne tient les hommes en respect, c'est « la guerre de chacun contre chacun ». Pas d'agriculture, pas d'art, pas de société : la vie humaine y est « solitaire, pauvre, méchante, brutale et courte ».\n\nVous trouvez cela exagéré ? Hobbes vous répond : quand vous partez en voyage, vous vous armez ; la nuit, vous fermez votre porte à clé ; chez vous, vous fermez vos coffres. Que pensez-vous donc de vos semblables ?"
+    },
+    {
+      "intertitre": "Le remède : le Léviathan",
+      "texte": "Pour sortir de cette guerre, les hommes passent entre eux un accord, un [[contrat social]] : ils confient leur pouvoir à un souverain absolu, chargé de garantir la paix. C'est le Léviathan qui donne son titre au livre. Sur la célèbre gravure du livre, ce géant est formé de tous les petits corps des citoyens.\n\nLes spécialistes discutent encore de ce que Hobbes pensait vraiment de la nature humaine : les hommes ne chercheraient-ils que leur propre intérêt ? Ou est-ce l'absence d'État, la peur et la méfiance qui les rendent dangereux ?"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "D'où vient la formule « L'homme est un loup pour l'homme » ?",
+      "choix": [
+        "D'un traité de Hobbes",
+        "D'une comédie latine de Plaute",
+        "De la Bible"
+      ],
+      "reponse": 1,
+      "explication": "On la trouve dans La Comédie des ânes de Plaute ; Hobbes l'a rendue célèbre bien plus tard."
+    },
+    {
+      "question": "Selon Hobbes, quand l'homme est-il « un dieu pour l'homme » ?",
+      "choix": [
+        "Entre citoyens d'un même État",
+        "Entre États",
+        "À l'état de nature"
+      ],
+      "reponse": 0,
+      "explication": "Entre citoyens règnent la justice et la charité ; entre cités, la ruse et la violence."
+    },
+    {
+      "question": "Comment Hobbes décrit-il la vie à l'état de nature ?",
+      "choix": [
+        "Paisible et heureuse",
+        "Solitaire, pauvre, méchante, brutale et courte",
+        "Libre et joyeuse"
+      ],
+      "reponse": 1,
+      "explication": "Sans pouvoir commun, c'est la guerre de chacun contre chacun."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "état de nature",
+      "definition": "Situation imaginée des êtres humains avant, ou sans, toute organisation politique."
+    },
+    {
+      "mot": "contrat social",
+      "definition": "Accord par lequel des individus acceptent de former une société politique et de se soumettre à des règles communes."
+    }
+  ],
+  "epoque": "XVIIe siècle",
+  "dates": {
+    "debut": 1642,
+    "fin": 1651
+  },
+  "region": "Europe",
+  "themes": [
+    "politique",
+    "société",
+    "éthique"
+  ],
+  "tags": [
+    "Hobbes",
+    "Plaute",
+    "nature humaine",
+    "État"
+  ],
+  "lies": [
+    "le-prince",
+    "qu-est-ce-que-la-justice",
+    "le-libre-arbitre"
+  ],
+  "sources": [
+    {
+      "titre": "Plautus, Asinaria",
+      "url": "https://www.thelatinlibrary.com/plautus/asinaria.shtml",
+      "site": "The Latin Library (texte latin de Plaute)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "réplique « lupus est homo homini, non homo, quom qualis sit non novit » (v. 495), scène du marchand qui refuse de confier l'argent à un inconnu (Léonidas)"
+    },
+    {
+      "titre": "Philosophicall Rudiments Concerning Government and Society (De Cive, trad. anglaise de 1651), épître dédicatoire",
+      "url": "https://en.wikisource.org/wiki/Philosophicall_Rudiments_Concerning_Government_and_Society",
+      "site": "Wikisource (texte de Hobbes)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "l'homme est un dieu et un loup pour l'homme, dieu entre citoyens (justice et charité), loup entre cités (ruse et violence)"
+    },
+    {
+      "titre": "Leviathan (1651), chapitre 13",
+      "url": "https://en.wikisource.org/wiki/Leviathan_(1651)/Chapter_13",
+      "site": "Wikisource (texte de Hobbes)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "trois causes de querelle, guerre de chacun contre chacun, vie « solitary, poore, nasty, brutish, and short », exemple du voyageur armé et des coffres fermés"
+    },
+    {
+      "titre": "Hobbes's Moral and Political Philosophy",
+      "url": "https://plato.stanford.edu/entries/hobbes-moral/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "De Cive (1642), Léviathan (1651), contexte de la guerre civile anglaise, égalité à l'état de nature (le plus faible peut tuer le plus fort), contrat et souverain absolu, débat sur l'égoïsme"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

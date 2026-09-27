@@ -1,0 +1,136 @@
+{
+  "id": "du-contrat-social",
+  "ordre": 33,
+  "type": "livre",
+  "titre": "Du contrat social de Rousseau",
+  "accroche": "« L'homme est né libre, et partout il est dans les fers. » Comment obéir aux lois tout en restant libre ?",
+  "image": {
+    "src": "/images/du-contrat-social/rousseau",
+    "alt": "Portrait au pastel de Jean-Jacques Rousseau, souriant légèrement, perruque poudrée et habit brun",
+    "legende": "Maurice Quentin de La Tour, portrait de Jean-Jacques Rousseau (musée Carnavalet, Paris)",
+    "credit": "Maurice Quentin de La Tour, musée Carnavalet",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_de_Jean-Jacques_Rousseau_(1712-1778),_%C3%A9crivain_et_philosophe_-_P210_-_Mus%C3%A9e_Carnavalet.jpg",
+    "largeur": 960,
+    "hauteur": 1259
+  },
+  "minute": "*Du contrat social* paraît en 1762. Son auteur, Jean-Jacques Rousseau, est né à Genève en 1712, dans une famille d'horlogers. Le livre commence par une phrase restée célèbre : « L'homme est né libre, et partout il est dans les fers. »\n\nComment en est-on arrivé là ? Rousseau avoue l'ignorer. Il cherche plutôt ce qui peut rendre le pouvoir [[légitime]]. Sa réponse : la force ne suffit jamais. Céder à la force, c'est une nécessité, pas un devoir.\n\nLe seul pouvoir légitime naît d'un accord, le contrat social. Chacun s'unit à tous, et le peuple entier devient souverain. Les lois expriment alors la « [[volonté générale]] », celle qui vise l'intérêt commun.\n\n==En obéissant à des lois qu'il a lui-même contribué à faire, chaque citoyen n'obéit qu'à lui-même.==\n\nLe livre est condamné à Paris et à Genève, et Rousseau doit s'exiler. Ses idées inspireront pourtant la pensée démocratique moderne.",
+  "approfondissement": [
+    {
+      "intertitre": "Le problème fondamental",
+      "texte": "Rousseau commence par écarter le « droit du plus fort ». Le plus fort n'est jamais assez fort pour rester toujours le maître, s'il ne transforme pas sa force en droit et l'obéissance en devoir. Mais la force est une puissance physique : on ne voit pas quelle morale pourrait en sortir.\n\nIl faut donc trouver autre chose. Rousseau formule ainsi le problème que le contrat social doit résoudre.",
+      "citation": {
+        "texte": "Trouver une forme d'association qui défende et protège de toute la force commune la personne et les biens de chaque associé, et par laquelle chacun s'unissant à tous n'obéisse pourtant qu'à lui-même et reste aussi libre qu'auparavant.",
+        "auteur": "Jean-Jacques Rousseau",
+        "reference": "Du contrat social, livre I, chapitre 6 (orthographe modernisée)"
+      }
+    },
+    {
+      "intertitre": "Volonté générale ou volonté de tous ?",
+      "texte": "Pour Rousseau, la volonté générale n'est pas la simple addition des désirs de chacun. Celle-ci, la « volonté de tous », ne regarde que l'intérêt privé. La volonté générale, elle, ne regarde que l'intérêt commun.\n\nElle est toujours droite, dit-il, mais le peuple peut se tromper en délibérant : on veut toujours son bien, mais on ne le voit pas toujours. On ne corrompt jamais le peuple, mais on le trompe souvent.\n\nD'où une formule qui a fait couler beaucoup d'encre : celui qui refuse d'obéir à la volonté générale y sera contraint par tout le corps social, ce qui signifie, écrit Rousseau, qu'« on le forcera d'être libre ».",
+      "saviez_vous": "Rousseau écrit aussi : « S'il y avait un peuple de dieux, il se gouvernerait démocratiquement. Un gouvernement si parfait ne convient pas à des hommes. »"
+    },
+    {
+      "intertitre": "Contre les représentants",
+      "texte": "Pour Rousseau, la [[souveraineté]] appartient au peuple et ne peut pas être déléguée. Les députés ne sont que des commissaires : une loi que le peuple n'a pas ratifiée en personne n'est pas une loi.\n\nIl s'en prend au modèle anglais : le peuple anglais se croit libre, mais il ne l'est que pendant l'élection des membres du Parlement. Sitôt qu'ils sont élus, il redevient esclave. L'idée même de représentants, ajoute-t-il, vient du gouvernement féodal."
+    },
+    {
+      "intertitre": "Bon par nature, corrompu par la société",
+      "texte": "Le *Contrat social* s'inscrit dans une pensée plus large. Au début des années 1750, Rousseau remporte le concours de l'Académie de Dijon avec un discours où il soutient que le progrès des sciences et des arts a corrompu les mœurs. Pour lui, les êtres humains sont bons par nature : c'est la société qui les rend mauvais.\n\nIl distingue deux formes d'amour de soi. L'« amour de soi » est un instinct naturel : il nous pousse simplement à nous conserver. L'« amour-propre », lui, naît de la vie en société : il nous pousse à nous comparer aux autres et à vouloir être préférés. À cela s'ajoute la pitié, une compassion naturelle pour ceux qui souffrent.\n\n*Du contrat social* et *Émile*, son traité d'éducation, paraissent tous deux en 1762. Ils sont condamnés à Paris et à Genève, et Rousseau doit fuir. Ses idées ont ensuite nourri des lectures très différentes, du libéralisme jusqu'au communisme, et influencé des philosophes comme Kant ou Rawls."
+    }
+  ],
+  "video": {
+    "youtube_id": "mZqIVAV6YlQ",
+    "titre": "ROUSSEAU - Le contrat social",
+    "chaine": "Le Précepteur",
+    "duree": "49 min",
+    "url": "https://www.youtube.com/watch?v=mZqIVAV6YlQ",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Par quelle phrase commence le premier chapitre du Contrat social ?",
+      "choix": [
+        "« L'homme est un loup pour l'homme »",
+        "« L'homme est né libre, et partout il est dans les fers »",
+        "« Je pense, donc je suis »"
+      ],
+      "reponse": 1,
+      "explication": "C'est la phrase d'ouverture du livre I, chapitre 1."
+    },
+    {
+      "question": "Quelle différence Rousseau fait-il entre volonté générale et volonté de tous ?",
+      "choix": [
+        "Aucune",
+        "La volonté générale vise l'intérêt commun, la volonté de tous additionne les intérêts privés",
+        "La volonté générale est celle du roi"
+      ],
+      "reponse": 1,
+      "explication": "La volonté de tous n'est qu'une somme de volontés particulières ; la volonté générale regarde l'intérêt commun."
+    },
+    {
+      "question": "Que pense Rousseau du peuple anglais ?",
+      "choix": [
+        "Qu'il est le plus libre du monde",
+        "Qu'il n'est libre que pendant l'élection des députés",
+        "Qu'il devrait avoir un roi plus fort"
+      ],
+      "reponse": 1,
+      "explication": "Sitôt les députés élus, il redevient « esclave » : la souveraineté ne se représente pas."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "légitime",
+      "definition": "Qui est juste, conforme au droit, et pas seulement imposé par la force."
+    },
+    {
+      "mot": "volonté générale",
+      "definition": "Chez Rousseau, la volonté du peuple entier tournée vers l'intérêt commun, source des lois."
+    },
+    {
+      "mot": "souveraineté",
+      "definition": "Le pouvoir suprême de décider dans un État ; pour Rousseau, il appartient au peuple."
+    }
+  ],
+  "epoque": "Lumières",
+  "dates": {
+    "debut": 1712,
+    "fin": 1778
+  },
+  "region": "France et Suisse",
+  "themes": [
+    "politique",
+    "société",
+    "éthique"
+  ],
+  "tags": [
+    "Rousseau",
+    "démocratie",
+    "liberté",
+    "Lumières"
+  ],
+  "lies": [
+    "l-homme-est-un-loup-pour-l-homme",
+    "la-democratie-athenienne",
+    "la-republique",
+    "le-prince"
+  ],
+  "sources": [
+    {
+      "titre": "Jean Jacques Rousseau",
+      "url": "https://plato.stanford.edu/entries/rousseau/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates, naissance à Genève dans une famille d'horlogers, prix de l'Académie de Dijon pour le Discours sur les sciences et les arts, bonté naturelle corrompue par la société, Émile et Contrat social (1762) condamnés à Paris et à Genève, exil, volonté générale, « forcé d'être libre », rejet du gouvernement représentatif, amour de soi, amour-propre et pitié, lectures contradictoires et influence sur Kant et Rawls"
+    },
+    {
+      "titre": "Du contrat social (édition de 1762), livres I à III",
+      "url": "https://fr.wikisource.org/wiki/Du_contrat_social/%C3%89dition_1762",
+      "site": "Wikisource (texte de Rousseau)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "« L'homme est né libre… » et « Je l'ignore » (I, 1), droit du plus fort (I, 3), citation du problème fondamental (I, 6), « on le forcera d'être libre » (I, 7), volonté générale et volonté de tous, peuple trompé mais jamais corrompu (II, 3), peuple de dieux (III, 4), députés commissaires et peuple anglais (III, 15)"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

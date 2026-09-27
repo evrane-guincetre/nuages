@@ -1,0 +1,148 @@
+{
+  "id": "sommes-nous-vraiment-libres",
+  "ordre": 34,
+  "type": "question",
+  "titre": "Sommes-nous vraiment libres ?",
+  "accroche": "Vous avez l'impression de choisir. Mais savez-vous vraiment pourquoi vous avez choisi ?",
+  "image": {
+    "src": "/images/sommes-nous-vraiment-libres/pinocchio",
+    "alt": "Dessin ancien : Pinocchio court vers la foule rassemblée devant le « Grand théâtre des marionnettes »",
+    "legende": "Pinocchio, la marionnette qui voulait être libre, court au théâtre au lieu d'aller à l'école (Le avventure di Pinocchio, édition de 1892)",
+    "credit": "Illustration de l'édition Bemporad de Pinocchio (1892), OPAL Università di Torino",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Collodi_-_Le_avventure_di_Pinocchio,_Bemporad,_1892_(page_40_crop).jpg",
+    "largeur": 960,
+    "hauteur": 648
+  },
+  "minute": "Tout à l'heure, vous avez peut-être choisi entre un thé et un café. Vous aviez le sentiment d'être libre : vous auriez pu prendre l'autre.\n\nMais ce sentiment suffit-il ? Au XVIIe siècle, Spinoza répond que non. Les hommes se croient libres, dit-il, parce qu'ils ont conscience de leurs actions, mais ignorent les causes qui les déterminent. Un petit enfant croit vouloir librement le lait ; un homme ivre croit parler librement.\n\nLes neurosciences ont relancé la question. Le chercheur Benjamin Libet a observé une activité du cerveau qui semblait précéder la décision consciente. Mais le sens de ces résultats est aujourd'hui très discuté.\n\nD'autres philosophes répondent à l'inverse. ==Pour Sartre, nous sommes « condamnés à être libres » : aucune excuse ne peut nous décharger de nos choix.==\n\nEntre illusion et responsabilité totale, la question reste ouverte. Et si la liberté n'était pas un fait, mais quelque chose qui se conquiert ?",
+  "approfondissement": [
+    {
+      "intertitre": "L'illusion de la liberté selon Spinoza",
+      "texte": "Pour Spinoza, tout dans la nature a une cause, y compris nos désirs. Nous croyons que nos actions dépendent de notre volonté, mais ce sont, dit-il, des mots dont nous n'avons aucune idée : personne ne sait ce qu'est la volonté ni comment elle ferait bouger le corps.\n\nSes exemples sont frappants. Le peureux croit vouloir librement la fuite, le jeune garçon en colère la vengeance. Le bavard croit parler par une libre décision, alors qu'il ne peut pas retenir son envie de parler. Et l'expérience montre que souvent, dominés par des passions contraires, « nous voyons le meilleur et faisons le pire ».",
+      "citation": {
+        "texte": "Les hommes se trompent en ce qu'ils se croient libres ; et cette opinion consiste en cela seul qu'ils ont conscience de leurs actions et sont ignorants des causes par où ils sont déterminés.",
+        "auteur": "Spinoza",
+        "reference": "Éthique, deuxième partie, scolie de la proposition 35 (trad. Charles Appuhn)"
+      }
+    },
+    {
+      "intertitre": "Ce qui dépend de nous",
+      "texte": "Bien avant Spinoza, le stoïcien Épictète proposait une autre façon d'être libre. Son *Manuel* s'ouvre sur une distinction : il y a les choses qui dépendent de nous, et celles qui n'en dépendent pas.\n\nNos pensées, nos résolutions, nos désirs et nos refus dépendent de nous : c'est notre œuvre. Notre corps, la richesse, l'opinion des autres, le pouvoir, non. Les premières sont libres par nature ; les secondes sont fragiles et étrangères à nous. Celui qui les confond devient malheureux, esclave des hommes, des circonstances et de l'opinion. Pour Épictète, la vraie liberté est intérieure : elle consiste à ne vouloir que ce qui dépend de soi.",
+      "saviez_vous": "Épictète est arrivé enfant à Rome comme esclave. C'est encore esclave qu'il a suivi les leçons d'un maître stoïcien, avant de devenir lui-même l'un des plus célèbres."
+    },
+    {
+      "intertitre": "Le cerveau décide-t-il avant nous ?",
+      "texte": "Le neuroscientifique Benjamin Libet a mené des expériences simples, en mesurant l'activité du cerveau de personnes qui faisaient un geste spontané. Il a observé une activité « préparatoire », appelée [[potentiel de préparation]], peu avant le geste. Libet l'a interprétée comme le signe que le cerveau « décide » avant que nous en ayons conscience.\n\nD'autres travaux montrent que nos choix peuvent être influencés par des facteurs dont nous n'avons pas conscience. Certains chercheurs en ont conclu que la volonté consciente serait une illusion.\n\nMais l'interprétation de Libet a été sévèrement critiquée. Après de nombreuses études, les neuroscientifiques ne savent plus très bien ce que signifie ce fameux signal. Beaucoup de philosophes estiment que ces expériences ne suffisent pas à trancher."
+    },
+    {
+      "intertitre": "Condamnés à être libres",
+      "texte": "Au XXe siècle, Jean-Paul Sartre défend la position inverse. Pour lui, aucune situation ne nous impose une seule réponse : c'est toujours nous qui choisissons le sens que nous lui donnons. Même la fatigue d'un randonneur qui s'effondre suppose, selon lui, qu'il ait décidé de ne plus résister.\n\nNous sommes donc « condamnés » à la liberté. Il n'y a ni morale absolue, ni volonté divine, ni loi naturelle pour justifier nos actes : il n'y a, dit-il, pas d'excuses derrière nous, ni de justifications devant nous. D'où l'angoisse, et une responsabilité totale.\n\nSe cacher derrière son rôle ou ses habitudes pour fuir cette liberté, c'est ce que Sartre appelle la [[mauvaise foi]]."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Selon Spinoza, pourquoi les hommes se croient-ils libres ?",
+      "choix": [
+        "Parce qu'ils le sont vraiment",
+        "Parce qu'ils ont conscience de leurs actions mais ignorent leurs causes",
+        "Parce que Dieu le leur a dit"
+      ],
+      "reponse": 1,
+      "explication": "Leur idée de la liberté vient de ce qu'ils ne connaissent pas les causes de leurs actions."
+    },
+    {
+      "question": "Qu'a observé Benjamin Libet ?",
+      "choix": [
+        "Une activité cérébrale qui semblait précéder la décision consciente",
+        "Que le cerveau ne fonctionne pas pendant le sommeil",
+        "Que les animaux sont libres"
+      ],
+      "reponse": 0,
+      "explication": "Il a mesuré un « potentiel de préparation », mais son interprétation reste très discutée."
+    },
+    {
+      "question": "Pour Sartre, nous sommes…",
+      "choix": [
+        "des marionnettes",
+        "« condamnés à être libres »",
+        "libres seulement le dimanche"
+      ],
+      "reponse": 1,
+      "explication": "Rien ne nous dispense de choisir : ni Dieu, ni une morale absolue, ni les excuses."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "potentiel de préparation",
+      "definition": "Activité électrique du cerveau mesurée juste avant un mouvement volontaire."
+    },
+    {
+      "mot": "mauvaise foi",
+      "definition": "Chez Sartre, le fait de se mentir à soi-même pour fuir sa liberté, par exemple en se réduisant à son rôle."
+    }
+  ],
+  "epoque": "Contemporain",
+  "region": "Monde",
+  "themes": [
+    "esprit",
+    "métaphysique",
+    "éthique"
+  ],
+  "tags": [
+    "liberté",
+    "déterminisme",
+    "neurosciences",
+    "responsabilité"
+  ],
+  "lies": [
+    "le-libre-arbitre",
+    "l-ane-de-buridan",
+    "le-stoicisme",
+    "pensees-pour-moi-meme"
+  ],
+  "sources": [
+    {
+      "titre": "Éthique, deuxième et troisième parties (trad. Charles Appuhn, 1913)",
+      "url": "https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)/Deuxi%C3%A8me_partie_:_De_la_nature_et_de_l%E2%80%99origine_de_l%E2%80%99%C3%A2me",
+      "site": "Wikisource (texte de Spinoza)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "citation sur l'illusion de la liberté et volonté dont nous n'avons aucune idée (II, scolie de la prop. 35), exemples de l'enfant, du garçon en colère, du peureux, de l'homme ivre et du bavard, « nous voyons le meilleur et faisons le pire » (III, scolie de la prop. 2)"
+    },
+    {
+      "titre": "Free Will",
+      "url": "https://plato.stanford.edu/entries/freewill/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "expériences de Libet et potentiel de préparation, influences inconscientes sur les choix, thèse de la volonté consciente comme illusion (Wegner), critiques sévères et incertitude actuelle des neuroscientifiques"
+    },
+    {
+      "titre": "Existentialism",
+      "url": "https://plato.stanford.edu/entries/existentialism/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "« condamnés à être libres », ni morale absolue, ni volonté divine, ni loi naturelle, pas d'excuses ni de justifications (Sartre 1946), angoisse et responsabilité"
+    },
+    {
+      "titre": "Jean-Paul Sartre",
+      "url": "https://plato.stanford.edu/entries/sartre/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "aucune situation n'impose une réponse, exemple du randonneur fatigué, mauvaise foi et rôle social"
+    },
+    {
+      "titre": "Manuel d'Épictète (trad. Joly), introduction et texte",
+      "url": "https://fr.wikisource.org/wiki/Manuel_d%E2%80%99%C3%89pict%C3%A8te_(trad._Joly)/Texte_entier",
+      "site": "Wikisource (texte d'Épictète)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "distinction des choses qui dépendent de nous (pensées, résolutions, désirs) et de celles qui n'en dépendent pas (corps, richesse, opinion, pouvoir), libres ou esclaves par nature, esclavage envers les hommes, les circonstances et l'opinion"
+    },
+    {
+      "titre": "Epictetus (c. 55—135 C.E.)",
+      "url": "https://iep.utm.edu/epictetu/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Épictète venu enfant à Rome comme esclave, élève du stoïcien Musonius Rufus alors qu'il était encore esclave"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

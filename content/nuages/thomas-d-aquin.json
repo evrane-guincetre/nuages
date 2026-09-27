@@ -1,0 +1,132 @@
+{
+  "id": "thomas-d-aquin",
+  "ordre": 27,
+  "type": "philosophe",
+  "titre": "Thomas d'Aquin",
+  "accroche": "Au XIIIe siècle, un moine italien veut montrer que la foi chrétienne n'a rien à craindre de la raison, ni d'Aristote.",
+  "image": {
+    "src": "/images/thomas-d-aquin/crivelli",
+    "alt": "Saint Thomas d'Aquin en habit de dominicain, tenant un livre et une petite église, sur un fond doré",
+    "legende": "Carlo Crivelli, Saint Thomas d'Aquin, XVe siècle (National Gallery, Londres)",
+    "credit": "Carlo Crivelli",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Saint_Thomas_Aquinas_(Crivelli,_15th-century).jpg",
+    "largeur": 960,
+    "hauteur": 1442
+  },
+  "minute": "Thomas d'Aquin naît vers 1225 près d'Aquino, entre Rome et Naples, dans une riche famille noble. Enfant, il étudie à l'abbaye du Mont-Cassin. À 19 ans, contre l'avis des siens, il entre chez les dominicains, un ordre nouveau voué à la prédication et à l'étude.\n\nIl enseigne la théologie à l'université de Paris. À son époque, les universités s'ouvrent à la philosophie grecque et arabe, en particulier à Aristote. Mais ce philosophe païen ne risque-t-il pas de contredire la foi ?\n\nThomas pense le contraire. ==Pour lui, la raison bien utilisée ne peut pas contredire la foi : si un philosophe semble le faire, c'est qu'il raisonne mal.==\n\nIl consacre donc une énergie immense à commenter Aristote, et construit une œuvre gigantesque, dont la *Somme théologique*, restée inachevée. Il y démontre notamment que la raison peut prouver l'existence de Dieu. Il meurt en 1274, en route vers un concile. L'Église le proclame saint en 1323.",
+  "approfondissement": [
+    {
+      "intertitre": "Une vocation contrariée",
+      "texte": "Thomas est le plus jeune d'au moins neuf enfants. Sa famille, qui possède le château de Roccasecca, espère qu'il deviendra un jour un personnage important de l'abbaye du Mont-Cassin. Quand il choisit les dominicains, ses parents le retiennent pendant un an au château. Une histoire célèbre raconte même qu'ils envoyèrent une prostituée dans sa chambre pour le détourner de sa vocation, et qu'il la chassa avec un tison brûlant.\n\nSes parents finissent par céder. Thomas étudie à Paris, puis à Cologne à partir de 1248, auprès d'Albert le Grand, un dominicain passionné de sciences, convaincu que la foi chrétienne ne peut que gagner à se confronter à la philosophie.",
+      "saviez_vous": "Thomas d'Aquin est l'un des « docteurs de l'Église » : le pape Pie V lui a donné ce titre en 1567."
+    },
+    {
+      "intertitre": "Cinq voies vers Dieu",
+      "texte": "Thomas pense que la raison naturelle peut démontrer l'existence de Dieu. Dans la *Somme théologique*, il propose cinq « voies ». Elles partent de ce que l'on observe dans le monde : le mouvement, les causes, les choses qui pourraient ne pas exister, les degrés de perfection et l'ordre de la nature.\n\nÀ chaque fois, il remonte à une cause première, puisqu'on ne peut pas remonter à l'infini dans une chaîne de causes qui agissent en même temps. Chaque voie se termine prudemment par une formule du type : « et c'est ce que tous appellent Dieu ».\n\nEn revanche, il refuse l'argument célèbre de saint Anselme, qui prétendait prouver Dieu à partir de sa seule définition."
+    },
+    {
+      "intertitre": "Ce que la raison ne peut pas prouver",
+      "texte": "Le monde a-t-il un commencement ? Aristote pensait prouver qu'il avait toujours existé. Beaucoup de contemporains de Thomas pensaient prouver le contraire. Le débat est l'un des plus violents de l'université médiévale.\n\nThomas refuse les deux camps : aucune démonstration n'est possible, ni dans un sens ni dans l'autre. Que le monde ait commencé, le chrétien le sait par la foi, pas par la philosophie. Il juge même que défendre la foi avec de mauvais arguments la discrédite.",
+      "citation": {
+        "texte": "Tout ce que j'ai écrit me semble de la paille en comparaison de ce qui m'a été révélé.",
+        "auteur": "Thomas d'Aquin, selon ses premiers biographes",
+        "reference": "Propos rapporté après décembre 1273, quand il cesse d'écrire (traduction libre)"
+      }
+    },
+    {
+      "intertitre": "La loi naturelle",
+      "texte": "En morale, Thomas distingue quatre sortes de lois : la loi éternelle, qui est le plan de Dieu pour le monde ; la [[loi naturelle]], la façon dont les êtres raisonnables y participent ; la loi humaine, établie par les hommes ; et la loi divine, révélée par la Bible.\n\nLe premier principe de la loi naturelle est simple : il faut faire et rechercher le bien, et éviter le mal. Tout le reste en découle, grâce à la raison, en tenant compte des circonstances.\n\nSa pensée, qu'on appelle le [[thomisme]], a profondément transformé la philosophie occidentale et suscité d'innombrables débats jusqu'à l'époque moderne."
+    }
+  ],
+  "video": {
+    "youtube_id": "QvWJiaE-wwI",
+    "titre": "Thomas d'Aquin face à Averroès - 1 Image 1 Histoire",
+    "chaine": "Cyrus North",
+    "duree": "3 min",
+    "url": "https://www.youtube.com/watch?v=QvWJiaE-wwI",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Pourquoi Thomas d'Aquin ne craint-il pas la philosophie d'Aristote ?",
+      "choix": [
+        "Parce qu'il pense qu'Aristote était chrétien",
+        "Parce que, pour lui, la raison bien utilisée ne peut pas contredire la foi",
+        "Parce qu'il ne l'a jamais lue"
+      ],
+      "reponse": 1,
+      "explication": "Si un philosophe semble contredire la foi, c'est qu'il raisonne mal : la vraie philosophie ne peut que servir la foi."
+    },
+    {
+      "question": "Que pense Thomas de la question du commencement du monde ?",
+      "choix": [
+        "Qu'on peut prouver que le monde a toujours existé",
+        "Qu'on peut prouver qu'il a commencé",
+        "Qu'aucune démonstration n'est possible : on le sait par la foi"
+      ],
+      "reponse": 2,
+      "explication": "Pour Thomas, la raison ne peut trancher ni dans un sens ni dans l'autre."
+    },
+    {
+      "question": "Quel est le premier principe de la loi naturelle ?",
+      "choix": [
+        "Obéir au roi",
+        "Faire le bien et éviter le mal",
+        "Chercher le plaisir"
+      ],
+      "reponse": 1,
+      "explication": "« Il faut faire et rechercher le bien, et éviter le mal » : le reste en découle."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "loi naturelle",
+      "definition": "Chez Thomas d'Aquin, les principes moraux que la raison humaine peut connaître par elle-même."
+    },
+    {
+      "mot": "thomisme",
+      "definition": "La philosophie de Thomas d'Aquin et de ses disciples."
+    }
+  ],
+  "epoque": "Moyen Âge",
+  "dates": {
+    "debut": 1225,
+    "fin": 1274
+  },
+  "region": "Europe",
+  "themes": [
+    "religion",
+    "métaphysique",
+    "éthique"
+  ],
+  "tags": [
+    "Moyen Âge",
+    "foi et raison",
+    "scolastique",
+    "Dieu"
+  ],
+  "lies": [
+    "aristote",
+    "avicenne",
+    "le-libre-arbitre",
+    "le-rasoir-d-ockham"
+  ],
+  "sources": [
+    {
+      "titre": "Thomas Aquinas",
+      "url": "https://plato.stanford.edu/entries/aquinas/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "naissance vers 1225 près d'Aquino, famille de Roccasecca, plus jeune de neuf enfants, Mont-Cassin, dominicains à 19 ans, un an de réclusion, Paris et Cologne avec Albert le Grand (1248), enseignement à Paris, rencontre de la théologie avec la philosophie grecque et arabe, influence sur la philosophie occidentale, Somme théologique inachevée, citation sur les philosophes et l'abus de la philosophie, cinq voies et « ce que tous appellent Dieu », refus de l'argument d'Anselme, éternité du monde indémontrable, défense de la foi par de mauvais arguments, quatre lois, arrêt d'écrire en décembre 1273 et citation sur la paille, mort en 1274, canonisation en 1323"
+    },
+    {
+      "titre": "Thomas Aquinas (1224/6—1274)",
+      "url": "https://iep.utm.edu/thomas-aquinas/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Roccasecca, Mont-Cassin, entrée chez les dominicains en 1244, anecdote de la prostituée et du tison, appelé au deuxième concile de Lyon, mort à Fossanova, canonisation en 1323, docteur de l'Église en 1567, cinq voies (mouvement, cause, contingence, degrés, finalité), premier précepte de la loi naturelle"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

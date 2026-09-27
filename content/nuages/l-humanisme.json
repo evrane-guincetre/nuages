@@ -1,0 +1,124 @@
+{
+  "id": "l-humanisme",
+  "ordre": 29,
+  "type": "courant",
+  "titre": "L'humanisme de la Renaissance",
+  "accroche": "Retrouver les livres des Anciens, apprendre à bien parler et à bien vivre : l'idéal qui a fait la Renaissance.",
+  "image": {
+    "src": "/images/l-humanisme/petrarque",
+    "alt": "Pétrarque debout dans une longue robe rouge à capuchon, un livre sous le bras, peint dans un cadre de fausse architecture",
+    "legende": "Andrea del Castagno, Pétrarque, fresque de la série des hommes illustres, vers 1450",
+    "credit": "Andrea del Castagno",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Petrarch_by_Bargilla.jpg",
+    "largeur": 773,
+    "hauteur": 1200
+  },
+  "minute": "Au XIVe siècle, en Italie, des lettrés se passionnent pour les auteurs de la Rome et de la Grèce antiques. Ils veulent écrire un latin aussi beau que celui de Cicéron, retrouver les textes oubliés et s'en inspirer pour vivre mieux.\n\nOn les appelle les [[humanistes]]. Leur programme porte un nom latin : les *studia humanitatis*, les « études d'humanité ». Il comprend cinq matières : la grammaire, la poésie, la rhétorique, l'histoire et la philosophie morale.\n\nLe premier grand humaniste est le poète Pétrarque, au XIVe siècle. Après lui, le mouvement part de Florence et gagne toute l'Italie, puis l'Europe. Des écoles se créent, des manuscrits sont redécouverts, on réapprend le grec.\n\n==L'humanisme devient le grand mouvement intellectuel de la Renaissance.==\n\nLe mot n'a pas le sens d'aujourd'hui : un humaniste de la Renaissance est d'abord un spécialiste des lettres anciennes, qui pense que ces études forment des êtres humains libres et cultivés.",
+  "approfondissement": [
+    {
+      "intertitre": "De Pétrarque à Florence",
+      "texte": "L'humanisme devient visible avec Pétrarque (1304-1374), dont les travaux impressionnent ses contemporains. Ses disciples directs, Boccace et Coluccio Salutati, sont florentins. Chancelier de Florence de 1375 à sa mort, Salutati emploie des humanistes et fait venir un savant grec, Manuel Chrysoloras, qui enseigne le grec pendant trois ans, de 1397 à 1400.\n\nDe Florence, le mouvement se répand dans toute l'Italie au XVe siècle. Partout, il s'accompagne de la création d'écoles. Des pédagogues comme Vittorino da Feltre, à Mantoue, ou Guarino de Vérone, à Ferrare, forment des élèves dont certains deviendront princes, d'autres savants.",
+      "saviez_vous": "L'humaniste Poggio Bracciolini a découvert dix discours perdus de Cicéron et une copie complète d'un grand traité d'éloquence romain, celui de Quintilien."
+    },
+    {
+      "intertitre": "Traquer les faux",
+      "texte": "Entre 1400 et 1450, de nombreux manuscrits grecs arrivent de Constantinople en Italie, et des humanistes formés au grec les traduisent en latin : Plutarque, Hérodote, Thucydide. Dès que l'imprimerie s'installe, à la fin des années 1460, les historiens romains comptent parmi les livres les plus imprimés.\n\nLes humanistes inventent aussi des méthodes pour étudier les textes : comparer les manuscrits, corriger les erreurs des copistes, replacer un écrit dans son époque.\n\nLe coup d'éclat le plus célèbre est celui de Lorenzo Valla. En 1440, il s'attaque à la « donation de Constantin », un célèbre document attribué à l'empereur romain Constantin. Valla prouve, par l'étude de la langue et de l'histoire, qu'il s'agit d'un faux, fabriqué au VIIIe siècle.\n\nPlus tard, Érasme publie la première édition imprimée du Nouveau Testament en grec (1516), avec sa propre traduction latine en regard. Luther s'en sert dès cette année-là pour ses cours."
+    },
+    {
+      "intertitre": "La dignité de l'homme",
+      "texte": "En 1486, le jeune Pic de la Mirandole réunit 900 thèses tirées d'auteurs chrétiens, musulmans, juifs et païens, et invite les savants à en débattre à Rome. Le pape fait interdire la rencontre et condamne treize de ces thèses.\n\nPic avait préparé un discours d'ouverture, publié après sa mort sous le titre *De la dignité de l'homme*. Dieu y explique à Adam qu'il ne lui a donné aucune place fixe dans le monde : l'homme peut se façonner lui-même. Pic rêvait aussi d'une [[concorde]] entre les philosophies, montrant que Platon et Aristote disent au fond la même chose.",
+      "citation": {
+        "texte": "Toi seul, parmi toutes les créatures, tu peux faire de toi ce que tu veux être.",
+        "auteur": "Pic de la Mirandole",
+        "reference": "Discours sur la dignité de l'homme, 1486 (traduction libre)"
+      }
+    },
+    {
+      "intertitre": "Et les femmes ?",
+      "texte": "L'humaniste Leonardo Bruni rédige un traité d'éducation destiné aux jeunes filles. Mais il en retire la rhétorique, qui prépare aux fonctions publiques, fermées aux femmes.\n\nPourtant, une douzaine de femmes humanistes se font connaître dans l'Italie du XVe siècle. Isotta Nogarola écrit un dialogue où elle défend Ève, face à un humaniste vénitien qui défend Adam. Christine de Pizan, s'inspirant d'un livre de Boccace sur les femmes célèbres, écrit *La Cité des dames* (1405). Elle est la première femme à répondre directement aux textes qui méprisaient les femmes."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelles matières forment les studia humanitatis ?",
+      "choix": [
+        "Mathématiques, physique, médecine",
+        "Grammaire, poésie, rhétorique, histoire, philosophie morale",
+        "Théologie et droit"
+      ],
+      "reponse": 1,
+      "explication": "Les « études d'humanité » réunissent cinq disciplines tournées vers les textes antiques."
+    },
+    {
+      "question": "Qu'a démontré Lorenzo Valla au sujet de la « donation de Constantin » ?",
+      "choix": [
+        "Qu'elle était authentique",
+        "Que c'était un faux du VIIIe siècle",
+        "Qu'elle avait été écrite par Cicéron"
+      ],
+      "reponse": 1,
+      "explication": "Par l'étude de la langue et de l'histoire, il prouve que le document est un faux."
+    },
+    {
+      "question": "Selon Pic de la Mirandole, qu'est-ce qui fait la dignité de l'homme ?",
+      "choix": [
+        "Sa force physique",
+        "Sa capacité à se façonner lui-même",
+        "Sa naissance noble"
+      ],
+      "reponse": 1,
+      "explication": "Dieu n'a donné à l'homme aucune place fixe : il peut faire de lui-même ce qu'il veut être."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "humanistes",
+      "definition": "À la Renaissance, les spécialistes des studia humanitatis, les lettres et la pensée de l'Antiquité."
+    },
+    {
+      "mot": "concorde",
+      "definition": "Accord, harmonie : chez Pic de la Mirandole, l'idée que les grandes philosophies s'accordent au fond."
+    }
+  ],
+  "epoque": "Renaissance",
+  "dates": {
+    "debut": 1350,
+    "fin": 1600
+  },
+  "region": "Europe",
+  "themes": [
+    "histoire",
+    "connaissance",
+    "société"
+  ],
+  "tags": [
+    "Renaissance",
+    "Italie",
+    "Antiquité",
+    "éducation"
+  ],
+  "lies": [
+    "montaigne",
+    "le-libre-arbitre",
+    "platon",
+    "la-bibliotheque-d-alexandrie"
+  ],
+  "sources": [
+    {
+      "titre": "Humanism: Renaissance (Albert Rabil Jr., New Dictionary of the History of Ideas)",
+      "url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/humanism-renaissance",
+      "site": "Encyclopedia.com",
+      "consulte_le": "2026-09-27",
+      "sert_a": "définition des humanistes et des cinq studia humanitatis, imitation du latin classique et de Cicéron, Pétrarque, Boccace et Salutati, Chrysoloras (1397-1400), diffusion depuis Florence et écoles, humanisme mouvement majeur de la Renaissance (1350-1600), Poggio Bracciolini, manuscrits grecs venus de Constantinople (1400-1450) et traductions, imprimerie à la fin des années 1460, méthodes critiques, Valla et la donation de Constantin, Nouveau Testament grec d'Érasme (1516) et Luther, traité de Bruni, femmes humanistes, Nogarola, Christine de Pizan et Boccace"
+    },
+    {
+      "titre": "Giovanni Pico della Mirandola",
+      "url": "https://plato.stanford.edu/entries/pico-della-mirandola/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "900 thèses de 1486, condamnation de treize thèses par Innocent VIII, discours publié après sa mort et titre donné ensuite, citation sur Adam, concorde entre Platon et Aristote"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

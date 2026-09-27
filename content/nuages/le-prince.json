@@ -1,0 +1,132 @@
+{
+  "id": "le-prince",
+  "ordre": 30,
+  "type": "livre",
+  "titre": "Le Prince de Machiavel",
+  "accroche": "Vaut-il mieux être aimé ou craint ? Un petit livre de 1513 a répondu sans détour.",
+  "image": {
+    "src": "/images/le-prince/machiavel",
+    "alt": "Portrait de Machiavel, homme mince au visage fin et au léger sourire, vêtu de noir",
+    "legende": "Santi di Tito, portrait de Nicolas Machiavel, seconde moitié du XVIe siècle",
+    "credit": "Santi di Tito",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg",
+    "largeur": 960,
+    "hauteur": 1235
+  },
+  "minute": "Nicolas Machiavel naît à Florence en 1469. Pendant quatorze ans, il sert la république florentine comme haut fonctionnaire, à la tête de la seconde chancellerie. Mais en 1512, la puissante famille des Médicis reprend le pouvoir. Machiavel est chassé, emprisonné, torturé.\n\nRetiré dans sa petite propriété à la campagne, il écrit en 1513 un court traité : *Le Prince*. Il le dédie à Laurent de Médicis, de la famille même qui l'a chassé.\n\nLe livre explique comment un prince peut conquérir le pouvoir et le garder. Machiavel ne décrit pas le souverain idéal des livres de morale : il regarde la politique telle qu'elle est. ==Pour lui, un bon prince n'a pas besoin d'être moralement bon : il doit d'abord savoir garder le pouvoir.==\n\nLe livre, publié après sa mort, lui vaudra une sombre réputation : le mot « [[machiavélique]] » deviendra synonyme de ruse et de manipulation. Pourtant, Machiavel était aussi un défenseur passionné des républiques.",
+  "approfondissement": [
+    {
+      "intertitre": "Aimé ou craint ?",
+      "texte": "C'est la question la plus célèbre du *Prince*. Le mieux serait d'être les deux, répond Machiavel. Mais comme c'est très difficile, s'il faut choisir, il est plus sûr d'être craint.\n\nSa raison est pessimiste : les hommes sont, dit-il, ingrats, changeants, dissimulés, peureux devant le danger et avides de gain. L'amour ne tient que par la reconnaissance, qui cède au moindre intérêt ; la crainte, elle, repose sur la peur du châtiment. Attention toutefois : le prince doit se faire craindre sans se faire haïr. Pour cela, il lui suffit de ne toucher ni aux biens de ses sujets, ni à l'honneur de leurs femmes.",
+      "citation": {
+        "texte": "Si l'une doit manquer, il est plus sûr d'être craint que d'être aimé.",
+        "auteur": "Machiavel",
+        "reference": "Le Prince, chapitre XVII (trad. Jean Vincent Périès)"
+      }
+    },
+    {
+      "intertitre": "Le renard et le lion",
+      "texte": "Faut-il toujours tenir sa parole ? Tout le monde, reconnaît Machiavel, trouve louable qu'un prince soit fidèle à ses promesses. Mais de grandes choses ont été accomplies par des princes qui en faisaient peu de cas.\n\nLe prince doit donc savoir agir en homme, mais aussi en bête. Et parmi les bêtes, il doit être à la fois renard et lion : renard pour reconnaître les pièges, lion pour effrayer les loups. Un prince avisé n'est pas obligé de tenir une promesse qui lui nuirait. Ce conseil ne serait pas bon si les hommes étaient tous gens de bien, ajoute-t-il, mais ils ne le sont pas.",
+      "saviez_vous": "Machiavel cite en exemple César Borgia : réputé cruel, il a pourtant, selon lui, rétabli l'ordre et la paix en Romagne."
+    },
+    {
+      "intertitre": "La fortune, un fleuve en crue",
+      "texte": "Beaucoup pensent que Dieu et la fortune, le hasard, gouvernent le monde, et qu'il est inutile de lutter. Machiavel refuse de réduire à rien notre libre arbitre. La fortune, dit-il, dirige peut-être la moitié de nos actions, mais nous laisse l'autre moitié.\n\nIl la compare à un fleuve impétueux : quand il déborde, il renverse tout. Mais les hommes peuvent, par temps calme, construire des digues et des canaux pour contenir la prochaine crue. La qualité qui permet d'affronter la fortune, Machiavel l'appelle la *[[virtù]]* : un ensemble de qualités souples, qui permettent de s'adapter aux circonstances."
+    },
+    {
+      "intertitre": "Un républicain ?",
+      "texte": "Machiavel a écrit un autre grand livre, les *Discours sur la première décade de Tite-Live*. Il y montre sa préférence pour les républiques, où le débat public et la participation du peuple protègent la liberté mieux qu'une monarchie.\n\nComment concilier ce républicain et l'auteur du *Prince* ? Les spécialistes en discutent encore. Certains voient en lui un cynique sans morale. D'autres, un observateur lucide qui décrit la politique réelle, au lieu de celle qu'on imagine. Publié en 1532, cinq ans après sa mort, *Le Prince* n'a jamais cessé d'être lu et discuté."
+    }
+  ],
+  "video": {
+    "youtube_id": "9tt12zMrx3M",
+    "titre": "MACHIAVEL - L'art de gouverner",
+    "chaine": "Le Précepteur",
+    "duree": "25 min",
+    "url": "https://www.youtube.com/watch?v=9tt12zMrx3M",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Selon Machiavel, s'il faut choisir, vaut-il mieux être…",
+      "choix": [
+        "aimé",
+        "craint",
+        "ignoré"
+      ],
+      "reponse": 1,
+      "explication": "« Il est plus sûr d'être craint que d'être aimé », à condition de ne pas se faire haïr."
+    },
+    {
+      "question": "Pourquoi le prince doit-il être à la fois renard et lion ?",
+      "choix": [
+        "Renard pour voir les pièges, lion pour effrayer les loups",
+        "Renard pour la vitesse, lion pour la beauté",
+        "Pour impressionner les artistes"
+      ],
+      "reponse": 0,
+      "explication": "Le lion ne voit pas les pièges, le renard ne se défend pas contre les loups : il faut les deux."
+    },
+    {
+      "question": "À quoi Machiavel compare-t-il la fortune ?",
+      "choix": [
+        "À une roue",
+        "À un fleuve en crue qu'on peut contenir par des digues",
+        "À une étoile"
+      ],
+      "reponse": 1,
+      "explication": "On ne peut pas empêcher la crue, mais on peut s'y préparer : c'est le rôle de la virtù."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "machiavélique",
+      "definition": "Rusé et sans scrupules, prêt à tout pour arriver à ses fins (d'après le nom de Machiavel)."
+    },
+    {
+      "mot": "virtù",
+      "definition": "Chez Machiavel, les qualités souples qui permettent à un dirigeant de s'adapter aux circonstances et de garder le pouvoir."
+    }
+  ],
+  "epoque": "Renaissance",
+  "dates": {
+    "debut": 1469,
+    "fin": 1527
+  },
+  "region": "Italie",
+  "themes": [
+    "politique",
+    "éthique",
+    "histoire"
+  ],
+  "tags": [
+    "Renaissance",
+    "pouvoir",
+    "Florence",
+    "réalisme politique"
+  ],
+  "lies": [
+    "la-republique",
+    "qu-est-ce-que-la-justice",
+    "l-humanisme",
+    "la-democratie-athenienne"
+  ],
+  "sources": [
+    {
+      "titre": "Niccolò Machiavelli",
+      "url": "https://plato.stanford.edu/entries/machiavelli/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "naissance à Florence en 1469, second chancelier à partir de 1498, retour des Médicis en 1512, prison et torture en 1513, retraite à la campagne et rédaction du Prince, publication posthume en 1532, pouvoir et morale, virtù et fortuna, préférence pour la crainte, Discours sur Tite-Live et préférence pour les républiques, débat sur le « machiavélisme »"
+    },
+    {
+      "titre": "Le Prince, dédicace et chapitres XVII, XVIII et XXV (trad. Jean Vincent Périès, 1855)",
+      "url": "https://fr.wikisource.org/wiki/Le_Prince/Chapitre_17",
+      "site": "Wikisource (texte de Machiavel)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dédicace à Laurent de Médicis, citation sur la crainte et portrait des hommes, crainte sans haine, César Borgia en Romagne (XVII), renard et lion, promesses (XVIII), fortune maîtresse de la moitié de nos actions et comparaison avec le fleuve (XXV)"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

@@ -1,0 +1,132 @@
+{
+  "id": "l-impressionnisme",
+  "ordre": 35,
+  "type": "culture",
+  "titre": "L'impressionnisme",
+  "accroche": "En 1874, un critique se moque d'un tableau intitulé Impression. Il vient, sans le vouloir, de baptiser un mouvement.",
+  "image": {
+    "src": "/images/l-impressionnisme/soleil-levant",
+    "alt": "Port brumeux à l'aube, en bleu-gris, avec un soleil orange et son reflet sur l'eau, et des barques sombres au premier plan",
+    "legende": "Claude Monet, Impression, soleil levant, 1872 (musée Marmottan Monet, Paris)",
+    "credit": "Claude Monet",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg",
+    "largeur": 960,
+    "hauteur": 745
+  },
+  "minute": "Au XIXe siècle, en France, un tableau réussi se peint en atelier, avec soin, d'après des croquis. Une bande de jeunes peintres veut faire autrement : peindre dehors, sur le motif, pour saisir la lumière du moment.\n\nEn 1874, Monet, Renoir, Degas, Cézanne et d'autres organisent leur propre exposition à Paris, dans l'ancien atelier du photographe Nadar. Monet y montre une vue du port du Havre à l'aube, peinte en quelques heures : des grues, des cheminées et des mâts noyés dans la brume, un soleil orange qui se reflète dans l'eau. Pour le catalogue, il l'intitule simplement *Impression*.\n\nUn critique moqueur, Louis Leroy, s'en empare et titre son article « L'exposition des impressionnistes ». ==Le mot, lancé comme une moquerie, devient le nom du mouvement.==\n\nLeurs touches rapides, leurs couleurs claires et leurs sujets tirés de la vie de tous les jours surprennent. Sept autres expositions suivront, jusqu'en 1886.",
+  "approfondissement": [
+    {
+      "intertitre": "Un matin au Havre",
+      "texte": "Vers novembre 1872, Monet séjourne à l'hôtel de l'Amirauté, au Havre. De la fenêtre de sa chambre, il peint rapidement l'avant-port, tôt le matin. Grues, cheminées et mâts baignent dans les brumes d'une aube d'automne. Les barques des passeurs, le soleil orange et ses reflets sont ajoutés à la fin.\n\nOn reconnaît à gauche le quai au Bois, à droite le quai Courbe, où des travaux sont en cours. Au centre, une ouverture marque l'écluse par laquelle passent les paquebots transatlantiques. La toile est petite : 50 centimètres sur 65.\n\nLe tableau surprend par la liberté de sa facture. Quand il faut lui trouver un titre pour le catalogue, Monet juge qu'il ne peut pas vraiment passer pour une « vue du Havre ». Il l'appelle donc *Impression*.",
+      "saviez_vous": "Le mot « impression » n'était pas nouveau : depuis le milieu du siècle, les peintres l'employaient pour parler de l'atmosphère d'une scène, par opposition à une description minutieuse."
+    },
+    {
+      "intertitre": "Une exposition indépendante",
+      "texte": "L'exposition de 1874 est organisée par la « Société anonyme des artistes peintres, sculpteurs, graveurs et lithographes ». Elle se tient dans l'ancien atelier de Nadar.\n\nEnvoyé par le journal satirique *Le Charivari*, le très conservateur Louis Leroy fait aussitôt le lien entre le titre de Monet et les ambitions controversées de ces jeunes peintres qui travaillent en plein air. Son article mordant paraît le 25 avril 1874.\n\nQuelques jours plus tard, le critique Jules Castagnary, grand défenseur du groupe, reprend le mot « impressionnistes », mais cette fois de façon positive. Dès lors, il désigne Monet et ses amis."
+    },
+    {
+      "intertitre": "Peindre la lumière",
+      "texte": "L'impressionnisme repose sur la pratique de la peinture en [[plein air]], spontanément, sur le motif, plutôt qu'en atelier. Le but : capter les effets passagers de la lumière du soleil.\n\nCela change la manière de peindre. Les artistes prennent davantage conscience de la lumière et de la couleur. Leur touche devient rapide, fragmentée en petites taches séparées, pour rendre ce qui passe et ne dure pas. Leurs sujets préférés sont les paysages et les scènes de la vie quotidienne.\n\nAutour de Monet, on trouve notamment Camille Pissarro, Berthe Morisot, Edgar Degas et Édouard Manet.",
+      "image": {
+        "src": "/images/l-impressionnisme/morisot",
+        "alt": "Une jeune mère assise, le menton dans la main, regarde son bébé endormi dans un berceau voilé de tulle blanc",
+        "legende": "Berthe Morisot, Le Berceau, 1872",
+        "credit": "Berthe Morisot",
+        "licence": "Domaine public",
+        "url_source": "https://commons.wikimedia.org/wiki/File:Berthe_Morisot_-_The_Cradle_-_Google_Art_Project.jpg",
+        "largeur": 960,
+        "hauteur": 1170
+      }
+    },
+    {
+      "intertitre": "Huit expositions, puis le monde",
+      "texte": "Après 1874, le groupe organise sept autres expositions, à intervalles, jusqu'en 1886.\n\nLa méthode impressionniste se répand ensuite hors de France. En Grande-Bretagne, par exemple, des peintres comme Walter Sickert ou Philip Wilson Steer l'adoptent.\n\nQuant au tableau de Monet, il est devenu le symbole de toute cette aventure. Il est aujourd'hui conservé au musée Marmottan Monet, à Paris, grâce au don d'Eugène et Victorine Donop de Monchy, en 1940. La signature porte une date, « 72 », ajoutée après coup."
+    }
+  ],
+  "video": {
+    "youtube_id": "5evIBaoR2BQ",
+    "titre": "Impressionnisme",
+    "chaine": "Musée d'Orsay",
+    "duree": "5 min",
+    "url": "https://www.youtube.com/watch?v=5evIBaoR2BQ",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "D'où vient le mot « impressionnisme » ?",
+      "choix": [
+        "D'un manifeste écrit par Monet",
+        "Du titre d'un tableau de Monet, repris par un critique moqueur",
+        "D'un terme de photographie"
+      ],
+      "reponse": 1,
+      "explication": "Louis Leroy s'inspire du titre Impression pour son article « L'exposition des impressionnistes »."
+    },
+    {
+      "question": "Où se tient la première exposition impressionniste, en 1874 ?",
+      "choix": [
+        "Au Louvre",
+        "Dans l'ancien atelier du photographe Nadar",
+        "Au Salon officiel"
+      ],
+      "reponse": 1,
+      "explication": "L'exposition de la « Société anonyme » se tient dans l'ancien atelier de Nadar."
+    },
+    {
+      "question": "Que cherchent à capter les impressionnistes ?",
+      "choix": [
+        "Les effets passagers de la lumière",
+        "Les scènes de l'histoire antique",
+        "Les rêves"
+      ],
+      "reponse": 0,
+      "explication": "Ils peignent en plein air pour saisir la lumière du moment."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "plein air",
+      "definition": "Peinture réalisée dehors, directement devant le paysage ou la scène, et non en atelier."
+    }
+  ],
+  "epoque": "XIXe siècle",
+  "dates": {
+    "debut": 1874,
+    "fin": 1886
+  },
+  "region": "France",
+  "themes": [
+    "esthétique",
+    "histoire",
+    "société"
+  ],
+  "tags": [
+    "peinture",
+    "Monet",
+    "lumière",
+    "art moderne"
+  ],
+  "lies": [
+    "qu-est-ce-que-le-bonheur",
+    "l-humanisme",
+    "montaigne"
+  ],
+  "sources": [
+    {
+      "titre": "Impression, soleil levant (notice de l'œuvre)",
+      "url": "https://www.marmottan.fr/en/notice/4014/",
+      "site": "Musée Marmottan Monet",
+      "consulte_le": "2026-09-27",
+      "sert_a": "séjour au Havre vers novembre 1872, vue de l'avant-port depuis l'hôtel de l'Amirauté, peinte en quelques heures, éléments ajoutés à la fin, liberté de facture, exposition de la Société anonyme dans l'ancien atelier de Nadar en 1874, choix du titre Impression, sens ancien du mot chez les peintres, article de Louis Leroy dans Le Charivari (25 avril 1874), Jules Castagnary, quais, écluse et dimensions, don Donop de Monchy (1940), date ajoutée après coup, conservation au musée Marmottan"
+    },
+    {
+      "titre": "Impressionism (Art Term)",
+      "url": "https://www.tate.org.uk/art/art-terms/i/impressionism",
+      "site": "Tate",
+      "consulte_le": "2026-09-27",
+      "sert_a": "peinture en plein air sur le motif plutôt qu'en atelier, effets passagers de la lumière, touche rapide et fragmentée, paysages et vie quotidienne, exposition de 1874 et sept autres jusqu'en 1886, Monet, Renoir, Degas, Cézanne, Pissarro, Morisot, Manet, diffusion en Grande-Bretagne (Sickert, Steer), nom donné par moquerie"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}
