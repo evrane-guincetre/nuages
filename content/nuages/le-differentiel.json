@@ -1,0 +1,124 @@
+{
+  "id": "le-differentiel",
+  "ordre": 54,
+  "type": "concept",
+  "titre": "Le différentiel",
+  "accroche": "Dans un virage, les deux roues d'un même essieu ne parcourent pas la même distance. Un astucieux jeu d'engrenages règle le problème.",
+  "image": {
+    "src": "/images/le-differentiel/schema",
+    "alt": "Dessin technique d'un différentiel : l'arbre de transmission entraîne une grande couronne dentée, qui fait tourner deux demi-arbres vers la roue gauche et la roue droite grâce à de petits pignons",
+    "legende": "Schéma d'un différentiel. L'arbre de transmission (« drive shaft ») et son pignon entraînent la couronne (« ring gear ») ; à l'intérieur du boîtier, les satellites (« differential pinion ») et les planétaires (« side gear ») répartissent le mouvement entre les demi-arbres des roues gauche et droite",
+    "credit": "Pearson Scott Foresman",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Differential_Gear_(PSF).png",
+    "largeur": 960,
+    "hauteur": 525
+  },
+  "minute": "Quand une voiture tourne, la roue située à l'extérieur du virage parcourt un chemin plus long que la roue intérieure. Elle doit donc tourner plus vite.\n\nPour des roues libres, comme celles d'une remorque, ce n'est pas un problème : chacune tourne à son rythme. Mais les roues motrices sont entraînées par le moteur. Si elles étaient reliées par un axe rigide, elles seraient obligées de tourner à la même vitesse, et l'une d'elles devrait glisser sur la route à chaque virage.\n\nLe [[différentiel]] résout ce problème. Placé entre le moteur et les deux roues d'un même essieu, c'est un ensemble d'engrenages qui transmet la force du moteur aux deux roues tout en les laissant tourner à des vitesses différentes.\n\n==Dans un différentiel classique, chaque roue reçoit la moitié de la force, mais tourne à la vitesse que lui impose la trajectoire.==\n\nL'idée remonte au XIXe siècle : l'ingénieur français Onésiphore Pecqueur l'imagine dès 1827 pour un chariot à vapeur.",
+  "approfondissement": [
+    {
+      "intertitre": "Comment ça marche ?",
+      "texte": "L'arbre de transmission, qui vient du moteur, fait tourner une grande roue dentée, la couronne. Celle-ci entraîne un boîtier, à l'intérieur duquel se trouvent de petits pignons, les satellites. Ils engrènent avec deux autres pignons, les planétaires, reliés chacun à une roue.\n\nEn ligne droite, les satellites ne tournent pas sur eux-mêmes : tout l'ensemble tourne d'un bloc et les deux roues vont à la même vitesse. En virage, les satellites se mettent à tourner : une roue peut alors accélérer pendant que l'autre ralentit d'autant.\n\nLes ingénieurs le résument par deux règles : la vitesse du boîtier est la moyenne des vitesses des deux roues, et la force est partagée à égalité entre les deux côtés.",
+      "saviez_vous": "La toute première automobile à essence, la Benz de 1886, possédait déjà un différentiel, placé sur un arbre entraîné par une courroie de cuir."
+    },
+    {
+      "intertitre": "Le défaut du différentiel",
+      "texte": "Le partage égal de la force a un inconvénient. Si l'une des roues se trouve sur une plaque de verglas ou dans la boue, elle ne peut transmettre qu'une force très faible. Comme l'autre roue reçoit la même force, elle ne peut pas faire mieux. Résultat : la roue sans adhérence patine, et la voiture n'avance plus.\n\nPour y remédier, on dispose de plusieurs solutions. L'[[antipatinage]] peut réduire la puissance du moteur, ou freiner la roue qui patine : la force renvoyée par le différentiel profite alors à l'autre roue. Les voitures à plusieurs essieux moteurs peuvent aussi transférer la force d'un essieu à l'autre."
+    },
+    {
+      "intertitre": "Bloquer ou limiter",
+      "texte": "La solution la plus radicale est le blocage du différentiel. Les deux roues sont alors reliées comme par un axe rigide et forcées de tourner à la même vitesse. C'est le cas sur les karts, et sur certains véhicules quand le conducteur enclenche le blocage. En virage sur route, en revanche, ce système fait glisser les pneus.\n\nEntre les deux, il existe des différentiels « à glissement limité ». On y ajoute des embrayages à friction, qui fonctionnent de façon mécanique ou pilotée par l'électronique. Certains modèles récents utilisent même des moteurs électriques pour faire passer la force d'une roue à l'autre."
+    },
+    {
+      "intertitre": "Onésiphore Pecqueur",
+      "texte": "Onésiphore Pecqueur (1792-1852) est un ingénieur mécanicien, chef des ateliers du Conservatoire des arts et métiers, à Paris. Spécialiste de mécanique de précision, il invente en 1818 une machine pour diviser les cercles gradués des instruments d'astronomie, et conçoit une pendule marquant le temps sidéral.\n\nEn 1827, il conçoit un chariot à vapeur destiné à circuler sur route. Pour la première fois, on y propose l'usage d'un différentiel. En 1828, il dépose un brevet pour ce véhicule, qui réunit selon lui « la plupart des organes propres à en faire un bon véhicule automoteur ».\n\nPlus tard, en 1848, il a aussi l'idée de faire fonctionner des outils à l'air comprimé."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Pourquoi a-t-on besoin d'un différentiel ?",
+      "choix": [
+        "Parce qu'en virage, la roue extérieure doit tourner plus vite que la roue intérieure",
+        "Pour faire tourner le moteur plus vite",
+        "Pour freiner"
+      ],
+      "reponse": 0,
+      "explication": "La roue extérieure parcourt un chemin plus long : elle doit tourner plus vite."
+    },
+    {
+      "question": "Dans un différentiel classique, comment la force est-elle répartie ?",
+      "choix": [
+        "Toute la force va à la roue la plus rapide",
+        "Chaque roue reçoit la moitié de la force",
+        "Toute la force va à la roue gauche"
+      ],
+      "reponse": 1,
+      "explication": "C'est ce qui explique qu'une roue sur le verglas fasse patiner l'ensemble."
+    },
+    {
+      "question": "Qui a imaginé le différentiel pour un véhicule dès 1827 ?",
+      "choix": [
+        "Carl Benz",
+        "Onésiphore Pecqueur",
+        "Henry Ford"
+      ],
+      "reponse": 1,
+      "explication": "Chef des ateliers du Conservatoire des arts et métiers, il l'imagine pour un chariot à vapeur."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "différentiel",
+      "definition": "Ensemble d'engrenages qui transmet la force du moteur à deux roues tout en leur permettant de tourner à des vitesses différentes."
+    },
+    {
+      "mot": "antipatinage",
+      "definition": "Système qui empêche les roues motrices de patiner, en réduisant la puissance du moteur ou en freinant la roue qui patine."
+    }
+  ],
+  "epoque": "XIXe siècle",
+  "dates": {
+    "debut": 1827,
+    "fin": 1828
+  },
+  "region": "France",
+  "themes": [
+    "automobile",
+    "sciences"
+  ],
+  "tags": [
+    "transmission",
+    "engrenages",
+    "virage",
+    "mécanique"
+  ],
+  "lies": [
+    "sous-virage-et-survirage",
+    "la-benz-patent-motorwagen",
+    "le-fardier-de-cugnot"
+  ],
+  "sources": [
+    {
+      "titre": "Vehicle Dynamics Compendium (Bengt Jacobson et al.)",
+      "url": "https://research.chalmers.se/publication/513850/file/513850_Fulltext.pdf",
+      "site": "Chalmers University of Technology (Suède)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "roue extérieure plus rapide en virage, différentiel ouvert (vitesse d'entrée moyenne des deux roues, couple partagé à égalité), axe rigide sur les karts et blocage de différentiel, glissement des pneus avec roues bloquées ensemble, embrayages à friction mécaniques ou pilotés, moteurs électriques de répartition, antipatinage par réduction du couple moteur ou freinage d'une roue, répartition entre essieux"
+    },
+    {
+      "titre": "Pecqueur, Onésiphore (1792-1852)",
+      "url": "https://www.dmg-lib.org/dmglib/main/biogrViewer_content.jsp?id=24775004&skipSearchBar=1",
+      "site": "DMG-Lib, Digital Mechanism and Gear Library (TU Ilmenau)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates, chef des ateliers du Conservatoire des arts et métiers, machine à diviser de 1818, pendule marquant le temps sidéral (1819), chariot à vapeur de 1827 proposant le différentiel, brevet de 1828 et citation, air comprimé en 1848"
+    },
+    {
+      "titre": "Benz, 1886, Motorwagen, Modell 1",
+      "url": "https://www.museonicolis.com/en/benz-co-modell-1/",
+      "site": "Museo Nicolis (Italie)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "arbre secondaire avec différentiel entraîné par une courroie de cuir sur la Benz de 1886"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

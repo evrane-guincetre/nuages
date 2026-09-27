@@ -1,0 +1,113 @@
+{
+  "id": "le-transfert-de-charge",
+  "ordre": 53,
+  "type": "concept",
+  "titre": "Le transfert de charge",
+  "accroche": "Quand vous freinez, votre voiture « pique du nez ». Ce petit mouvement change la façon dont chaque pneu tient la route.",
+  "image": {
+    "src": "/images/le-transfert-de-charge/rallye",
+    "alt": "Voiture de rallye blanche et décorée en plein virage sur une route mouillée, légèrement penchée vers l'extérieur",
+    "legende": "Une voiture de rallye en virage : son poids se reporte sur les roues extérieures",
+    "credit": "Photo : Tom Reynolds",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Rally_Victoria-_Saturday_(5179450147).jpg",
+    "largeur": 960,
+    "hauteur": 638
+  },
+  "minute": "Une voiture à l'arrêt repose sur ses quatre roues. Mais dès qu'elle freine, accélère ou tourne, son poids ne se répartit plus de la même façon : c'est le [[transfert de charge]].\n\nAu freinage, la charge se reporte vers l'avant : les roues avant sont plus appuyées au sol, les roues arrière allégées. La voiture « plonge ». À l'accélération, c'est l'inverse : l'arrière s'écrase, l'avant s'allège.\n\nEn virage, la charge passe vers les roues situées à l'extérieur de la courbe. La voiture penche.\n\n==Or un pneu tient d'autant mieux la route qu'il est appuyé : une roue allégée peut perdre son adhérence plus facilement.==\n\nC'est pourquoi le freinage est un moment délicat pour l'arrière de la voiture. Des roues arrière trop freinées alors qu'elles sont allégées peuvent se bloquer. Les voitures modernes répartissent donc automatiquement la force de freinage entre l'avant et l'arrière.\n\nPlus le centre de gravité est haut, plus ce transfert est important.",
+  "approfondissement": [
+    {
+      "intertitre": "Une affaire de hauteur",
+      "texte": "Pourquoi le poids se déplace-t-il ? Parce que la voiture freine au niveau du sol, alors que sa masse est située plus haut, au centre de gravité. Pendant le freinage, cette masse « continue » vers l'avant et fait basculer la charge sur l'essieu avant.\n\nLes équations de l'équilibre des moments le montrent : l'essieu avant est déchargé à l'accélération, et la charge passe sur l'essieu arrière ; l'inverse se produit au freinage. L'effet grandit avec la hauteur du centre de gravité et diminue quand l'empattement, la distance entre les essieux, augmente.\n\nEn virage, le transfert total vers les roues extérieures se calcule simplement : il est proportionnel à la masse, à l'accélération latérale et à la hauteur du centre de gravité, et inversement proportionnel à la voie, c'est-à-dire l'écartement des roues.",
+      "saviez_vous": "Au freinage, la caisse plonge vers l'avant ; à l'accélération, l'arrière s'écrase. Certaines suspensions sont dessinées pour limiter ces mouvements : on parle d'« anti-plongée » et d'« anti-cabrage »."
+    },
+    {
+      "intertitre": "Le danger des roues arrière bloquées",
+      "texte": "Une roue bloquée au freinage perd presque toute sa capacité à tenir la voiture latéralement. C'est un vrai problème à l'arrière, puisque les roues arrière sont justement allégées pendant le freinage : si la pression de freinage n'est pas adaptée, elles se bloquent les premières, et la voiture risque de partir en travers.\n\nPour l'éviter, on limite la pression de freinage envoyée à l'arrière. Aujourd'hui, les voitures utilisent pour cela une répartition électronique du freinage, qui fonctionne avec les mêmes éléments que l'ABS, l'antiblocage des roues, devenu obligatoire sur la plupart des marchés."
+    },
+    {
+      "intertitre": "Régler le comportement en virage",
+      "texte": "Le transfert de charge total en virage dépend seulement de la masse, de la hauteur du centre de gravité et de la voie : on ne peut pas le modifier avec un simple réglage. Mais on peut choisir comment il se répartit entre l'essieu avant et l'essieu arrière, grâce à la raideur en roulis de chacun, notamment avec les [[barres antiroulis]].\n\nL'essieu le plus raide en roulis encaisse une plus grande part du transfert. Or un pneu supporte de moins en moins bien les charges supplémentaires. Rendre l'avant plus raide rend donc la voiture plus sous-vireuse ; rendre l'arrière plus raide la rend plus survireuse. En général, les constructeurs font l'avant plus raide que l'arrière.\n\nPour que ces réglages fonctionnent, la caisse de la voiture doit elle-même être assez rigide."
+    },
+    {
+      "intertitre": "Jusqu'au retournement",
+      "texte": "Dans les cas extrêmes, le transfert de charge en virage peut soulever les roues intérieures, jusqu'au retournement de la voiture. Les voitures hautes, dont le centre de gravité est élevé, y sont plus exposées.\n\nSouvent, un retournement est « déclenché » : la voiture glisse de côté et heurte un obstacle, comme un trottoir, ou tombe dans un fossé, ce qui la fait basculer. C'est l'une des raisons pour lesquelles les systèmes de stabilité, qui empêchent la voiture de partir en glissade, sont si utiles."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Au freinage, vers où la charge se reporte-t-elle ?",
+      "choix": [
+        "Vers l'arrière",
+        "Vers l'avant",
+        "Elle ne bouge pas"
+      ],
+      "reponse": 1,
+      "explication": "Les roues avant sont plus appuyées, les roues arrière allégées."
+    },
+    {
+      "question": "Qu'est-ce qui augmente le transfert de charge ?",
+      "choix": [
+        "Un centre de gravité plus haut",
+        "Des pneus neufs",
+        "Une voiture plus basse"
+      ],
+      "reponse": 0,
+      "explication": "Plus la masse est haute, plus elle fait basculer la charge."
+    },
+    {
+      "question": "Pourquoi limite-t-on la force de freinage à l'arrière ?",
+      "choix": [
+        "Pour économiser les plaquettes",
+        "Parce que les roues arrière, allégées, risquent de se bloquer",
+        "Parce que le moteur est à l'avant"
+      ],
+      "reponse": 1,
+      "explication": "Une roue arrière bloquée ne tient plus la voiture latéralement."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "transfert de charge",
+      "definition": "Déplacement de la charge d'une roue à l'autre quand la voiture freine, accélère ou tourne."
+    },
+    {
+      "mot": "barres antiroulis",
+      "definition": "Barres qui relient les roues gauche et droite d'un même essieu et limitent l'inclinaison de la voiture en virage."
+    }
+  ],
+  "epoque": "Contemporain",
+  "region": "Monde",
+  "themes": [
+    "automobile",
+    "sciences"
+  ],
+  "tags": [
+    "dynamique",
+    "freinage",
+    "virage",
+    "adhérence"
+  ],
+  "lies": [
+    "sous-virage-et-survirage",
+    "le-differentiel"
+  ],
+  "sources": [
+    {
+      "titre": "Vehicle Dynamics Compendium (Bengt Jacobson et al.)",
+      "url": "https://research.chalmers.se/publication/513850/file/513850_Fulltext.pdf",
+      "site": "Chalmers University of Technology (Suède)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "transfert longitudinal entre essieux, essieu avant déchargé à l'accélération et chargé au freinage, équilibre des moments avec hauteur du centre de gravité et empattement, roue bloquée qui perd sa force latérale, risque de blocage des roues arrière, limitation de la pression arrière et répartition électronique avec l'ABS obligatoire, plongée et anti-plongée, anti-cabrage, report vers les roues extérieures en virage, raideur en roulis et comportement sous- ou survireur, avant généralement plus raide, soulèvement de roue et retournement déclenché"
+    },
+    {
+      "titre": "Influence of Body Stiffness on Vehicle Dynamics Characteristics in Passenger Cars (O. Danielsson, A. González Cocaña, mémoire de master, 2015)",
+      "url": "https://publications.lib.chalmers.se/records/fulltext/219391/219391.pdf",
+      "site": "Chalmers University of Technology (Suède)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "formule du transfert latéral total (masse × accélération latérale × hauteur du centre de gravité / voie), transfert total non réglable, répartition réglable par la raideur en roulis et les barres antiroulis, rôle de la rigidité de caisse"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

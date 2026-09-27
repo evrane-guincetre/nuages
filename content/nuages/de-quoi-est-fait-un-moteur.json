@@ -1,0 +1,124 @@
+{
+  "id": "de-quoi-est-fait-un-moteur",
+  "ordre": 47,
+  "type": "concept",
+  "titre": "De quoi est fait un moteur ?",
+  "accroche": "Bloc, culasse, pistons, bielles, vilebrequin, soupapes… Petit tour des pièces qui transforment l'essence en mouvement.",
+  "image": {
+    "src": "/images/de-quoi-est-fait-un-moteur/hall-scott",
+    "alt": "Moteur ancien à quatre cylindres en ligne posé sur un support ; l'un des cylindres est coupé et laisse voir le piston à l'intérieur, avec les ressorts de soupapes au sommet",
+    "legende": "Moteur Hall-Scott A-7-A à quatre cylindres en ligne, en coupe (époque de la Première Guerre mondiale) : on voit un piston dans son cylindre",
+    "credit": "Hall-Scott Motor Car Company (photo DPLA)",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.fr",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Hall-Scott_A-7-A,_In-line_4_Engine,_Cutaway_-_DPLA_-_92d9b973b19a0c436abb7fd1933b342d_(page_1).jpg",
+    "largeur": 960,
+    "hauteur": 897
+  },
+  "minute": "Un moteur de voiture transforme l'énergie contenue dans le carburant en énergie mécanique. Pour cela, il combine une partie fixe et une partie mobile.\n\nLa partie fixe, c'est d'abord le **bloc moteur**, en fonte ou en alliage, dans lequel sont creusés les cylindres. Il est fermé en haut par la **culasse**, et en bas par le **carter d'huile**. Un joint de culasse assure l'étanchéité entre les deux.\n\nLa partie mobile, c'est l'équipage qui travaille. Dans chaque cylindre coulisse un **piston**. Une **bielle** le relie au **vilebrequin**, un arbre coudé qui transforme le va-et-vient des pistons en rotation.\n\nEn haut, les **soupapes** laissent entrer le mélange et sortir les gaz brûlés, au bon moment. Elles sont commandées par l'**arbre à cames**, lui-même entraîné par le vilebrequin.\n\n==Un moteur, c'est une horlogerie : chaque pièce doit bouger exactement au bon instant.==\n\nAutour, d'autres circuits le font vivre : l'allumage, l'alimentation, le refroidissement et le graissage.",
+  "approfondissement": [
+    {
+      "intertitre": "Le bloc et la culasse",
+      "texte": "Le bloc moteur doit être assez solide pour contenir les explosions du carburant. Les cylindres peuvent être usinés directement dans le bloc, ou constitués de « chemises » rapportées. Les moteurs se distinguent aussi par la disposition de leurs cylindres : en ligne, comme beaucoup de quatre-cylindres, en V, comme les V6, ou à plat.\n\nLa culasse ferme le haut des cylindres. Elle abrite les soupapes, souvent l'arbre à cames, et les bougies. Entre la culasse et le bloc, le [[joint de culasse]] empêche les fuites de gaz, d'eau et d'huile : il subit des efforts considérables.\n\nLe moteur est fixé à la voiture par des supports en métal et en caoutchouc, qui amortissent ses vibrations.",
+      "saviez_vous": "Le volume total des cylindres s'appelle la cylindrée. Un moteur de 2 000 cm³ est un « deux litres »."
+    },
+    {
+      "intertitre": "Piston, bielle, vilebrequin",
+      "texte": "Le piston, souvent en alliage d'aluminium et de silicium, remplit plusieurs rôles : il assure l'étanchéité de la chambre de combustion, reçoit la pression des gaz et évacue la chaleur vers la paroi du cylindre. Des segments, logés dans des rainures du piston, rendent l'ajustement étanche.\n\nLa bielle comporte trois parties : le pied, articulé sur l'axe du piston ; le corps ; et la tête, qui tourne autour d'un maneton du vilebrequin.\n\nLe vilebrequin, en forme de manivelles successives, reçoit la poussée des bielles. À une extrémité, il fait avancer la voiture ; à l'autre, il entraîne les « auxiliaires » : arbre à cames, pompes… Un lourd [[volant moteur]] emmagasine de l'énergie pendant le temps moteur et la restitue pendant les autres temps, pour une rotation régulière."
+    },
+    {
+      "intertitre": "La distribution",
+      "texte": "Chaque cylindre possède au moins une soupape d'admission et une soupape d'échappement ; les moteurs qui tournent vite en ont souvent deux de chaque. Leur ouverture et leur fermeture sont commandées par les cames, des bossages portés par l'arbre à cames.\n\nDans certains moteurs, l'arbre à cames est placé sur le côté et agit sur les soupapes par des tiges et des culbuteurs. Dans d'autres, dits « à arbre à cames en tête », il est logé dans la culasse et peut attaquer directement les soupapes. L'ensemble de ce mécanisme s'appelle la [[distribution]]."
+    },
+    {
+      "intertitre": "Allumage, refroidissement, graissage",
+      "texte": "Chaque cylindre a sa bougie, dont les deux électrodes produisent une étincelle. Le courant de la batterie étant trop faible, il passe d'abord par un transformateur qui élève fortement sa tension.\n\nLa combustion produit une chaleur intense qui ferait fondre le moteur si elle n'était pas évacuée. Le plus souvent, un liquide mélangé à de l'antigel circule dans le bloc, puis dans un radiateur refroidi par un ventilateur. Les moteurs refroidis par air, eux, portent des ailettes.\n\nEnfin, les frottements usent les pièces et produisent de la chaleur : l'huile forme un mince film entre les pièces en mouvement. Une pompe la fait circuler depuis le carter jusqu'aux différentes parties du moteur."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle pièce relie le piston au vilebrequin ?",
+      "choix": [
+        "La soupape",
+        "La bielle",
+        "La culasse"
+      ],
+      "reponse": 1,
+      "explication": "La bielle transmet la force du piston au vilebrequin."
+    },
+    {
+      "question": "Que commande l'arbre à cames ?",
+      "choix": [
+        "L'ouverture et la fermeture des soupapes",
+        "Le freinage",
+        "La direction"
+      ],
+      "reponse": 0,
+      "explication": "Ses cames ouvrent et ferment les soupapes au bon moment."
+    },
+    {
+      "question": "À quoi sert le volant moteur ?",
+      "choix": [
+        "À diriger la voiture",
+        "À régulariser la rotation du vilebrequin",
+        "À refroidir le moteur"
+      ],
+      "reponse": 1,
+      "explication": "Il emmagasine de l'énergie pendant le temps moteur et la restitue ensuite."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "joint de culasse",
+      "definition": "Joint placé entre la culasse et le bloc moteur, qui empêche les fuites de gaz, d'eau et d'huile."
+    },
+    {
+      "mot": "volant moteur",
+      "definition": "Lourde roue fixée au bout du vilebrequin, qui régularise sa rotation grâce à son inertie."
+    },
+    {
+      "mot": "distribution",
+      "definition": "Ensemble des pièces qui commandent l'ouverture et la fermeture des soupapes."
+    }
+  ],
+  "epoque": "Contemporain",
+  "region": "Monde",
+  "themes": [
+    "automobile",
+    "sciences"
+  ],
+  "tags": [
+    "moteur",
+    "mécanique",
+    "pièces",
+    "technique"
+  ],
+  "lies": [
+    "le-moteur-a-quatre-temps",
+    "le-moteur-diesel"
+  ],
+  "sources": [
+    {
+      "titre": "Généralités du moteur (cours de technologie automobile, Fall, Guissé et Bâ, L.T.I.D. de Dakar)",
+      "url": "https://staff.univ-batna2.dz/sites/default/files/ghezal_mohamed/files/generalites_du_moteur.pdf",
+      "site": "Université de Batna 2 (document de cours)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "rôle du moteur, bloc en fonte ou en alliage, chemises, dispositions en ligne, en V et à plat, carter d'huile, supports élastiques, joint de culasse, rôles et alliage du piston, trois parties de la bielle, vilebrequin, manetons et auxiliaires, volant moteur, nombre de soupapes, types de distribution, cylindrée"
+    },
+    {
+      "titre": "Internal Combustion Engine (Gale Encyclopedia of Science)",
+      "url": "https://www.encyclopedia.com/science-and-technology/technology/technology-terms-and-concepts/internal-combustion-engine",
+      "site": "Encyclopedia.com",
+      "consulte_le": "2026-09-27",
+      "sert_a": "bloc qui contient les explosions, piston et segments, bielle et vilebrequin, arbre à cames entraîné par le vilebrequin, arbre à cames en tête, bougie et électrodes, transformateur, refroidissement par liquide et antigel, radiateur et ventilateur, ailettes, graissage par pompe à huile depuis le carter"
+    },
+    {
+      "titre": "Internal Combustion Engine Basics",
+      "url": "https://www.energy.gov/eere/vehicles/articles/internal-combustion-engine-basics",
+      "site": "U.S. Department of Energy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "cylindre fixe et piston mobile, gaz qui poussent le piston et font tourner le vilebrequin"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "le-moteur-a-quatre-temps",
+  "ordre": 46,
+  "type": "concept",
+  "titre": "Le moteur à quatre temps",
+  "accroche": "Admission, compression, explosion, échappement : le rythme qui fait tourner la plupart des moteurs à essence depuis 150 ans.",
+  "image": {
+    "src": "/images/le-moteur-a-quatre-temps/tangyes",
+    "alt": "Plaque de projection ancienne : quatre schémas d'un cylindre et de son piston relié à une manivelle, avec la description des quatre temps du cycle d'Otto",
+    "legende": "Plaque de projection de l'entreprise Tangyes (Birmingham), vers 1910 : les quatre temps du cycle d'Otto",
+    "credit": "Tangyes Ltd, auteur inconnu",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Lantern_Slide_-_Tangyes_Ltd,_Otto_Four-Stroke_Cycle_Diagram_,_circa_1910.jpg",
+    "largeur": 960,
+    "hauteur": 960
+  },
+  "minute": "Dans un moteur à essence, tout se passe dans un [[cylindre]], où un piston monte et descend. Chaque aller ou retour du piston s'appelle un « temps ». Il en faut quatre pour faire un cycle complet.\n\nPremier temps, l'**admission** : le piston descend et aspire un mélange d'air et d'essence.\n\nDeuxième temps, la **compression** : il remonte et comprime ce mélange.\n\nTroisième temps, la **combustion** : une étincelle de la bougie enflamme le mélange. Les gaz brûlés se dilatent et repoussent violemment le piston vers le bas.\n\nQuatrième temps, l'**échappement** : le piston remonte et chasse les gaz brûlés.\n\nPuis tout recommence, sans arrêt, tant que le moteur tourne.\n\n==Seul le troisième temps produit de la force : les trois autres préparent ou terminent le travail.==\n\nLe mouvement de va-et-vient du piston est transformé en rotation par le [[vilebrequin]], qui entraîne ensuite les roues. Ce principe a été breveté en 1862 par le Français Alphonse Beau de Rochas, et mis en œuvre en 1876 par l'Allemand Nikolaus Otto.",
+  "approfondissement": [
+    {
+      "intertitre": "Un moteur qui respire",
+      "texte": "Pendant l'admission, le piston descend alors que le cylindre est fermé par le haut. L'espace s'agrandit, ce qui crée une dépression : le mélange d'air et de carburant est aspiré par la soupape d'admission, un peu comme l'air entre dans nos poumons.\n\nLa compression, elle, chauffe le mélange et le rend plus facile à enflammer. Comme les gaz de la combustion disposent de peu de place pour se dilater, ils poussent plus fort sur le piston. C'est ce temps moteur qui fait tourner le vilebrequin.\n\nDans un moteur à essence, l'étincelle vient d'une bougie, placée en haut du cylindre, dans la culasse. Pour bien brûler, l'essence doit être mélangée à l'air dans une proportion d'environ 14 parts d'air pour une part d'essence.",
+      "saviez_vous": "Les mécaniciens anglophones résument les quatre temps par une formule : « suck, squeeze, bang, blow », c'est-à-dire « aspirer, serrer, exploser, souffler »."
+    },
+    {
+      "intertitre": "Comme à vélo",
+      "texte": "Le passage du mouvement rectiligne au mouvement circulaire ressemble au pédalage. La cuisse du cycliste joue le rôle du piston ; du genou au pied, la jambe fait office de bielle ; le pédalier est la manivelle. Le vilebrequin n'est d'ailleurs pas droit : il possède une partie coudée, une manivelle, pour chaque cylindre.\n\nUn moteur de voiture a en général quatre, six ou huit cylindres, qui travaillent chacun à leur tour, selon une séquence précise. Plus les cylindres sont nombreux, plus la force reçue par le vilebrequin est régulière, et plus le moteur tourne rond. Un lourd volant d'inertie aide aussi à garder une rotation constante."
+    },
+    {
+      "intertitre": "Beau de Rochas contre Otto",
+      "texte": "Nikolaus Otto n'était pas ingénieur au départ, mais vendeur de denrées. En 1864, il s'associe à Eugen Langen. Leur premier moteur remporte une médaille d'or à l'Exposition universelle de Paris de 1867 : il consomme moins de la moitié de l'énergie de ses concurrents.\n\nEn 1876, Otto construit un moteur à quatre temps. C'est un succès : plus de 30 000 moteurs de ce type sont construits avant 1886. Mais on découvre une brochure française fondée sur un brevet de 1862, déposé par l'ingénieur Alphonse Beau de Rochas, qui décrivait déjà le principe, sans avoir construit de moteur. En 1886, le brevet allemand d'Otto est annulé.\n\nLe principe porte pourtant encore son nom : on parle de « cycle d'Otto »."
+    },
+    {
+      "intertitre": "Et le deux-temps ?",
+      "texte": "Il existe aussi des moteurs à deux temps, qui combinent l'admission et l'échappement avec la compression et la combustion. Ils sont plus légers et plus puissants pour leur taille, et plus simples. Mais ils brûlent moins bien le carburant, car des résidus restent dans le cylindre, et s'usent plus vite, car ils s'allument deux fois plus souvent. On les réserve surtout aux petits moteurs.\n\nLes progrès du moteur à combustion continuent : les constructeurs ont réduit de plus de 99 % certaines émissions polluantes, comme les oxydes d'azote et les particules."
+    }
+  ],
+  "video": {
+    "youtube_id": "X0J-wCZXj0w",
+    "titre": "Qu'est-ce qu'un moteur à quatre temps ? - C'est pas sorcier",
+    "chaine": "C'est pas sorcier",
+    "duree": "2 min",
+    "url": "https://www.youtube.com/watch?v=X0J-wCZXj0w",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Quel est le seul temps qui produit de la force ?",
+      "choix": [
+        "L'admission",
+        "La compression",
+        "La combustion",
+        "L'échappement"
+      ],
+      "reponse": 2,
+      "explication": "Les gaz brûlés se dilatent et poussent le piston : c'est le temps moteur."
+    },
+    {
+      "question": "Quelle pièce transforme le va-et-vient du piston en rotation ?",
+      "choix": [
+        "La bougie",
+        "Le vilebrequin",
+        "La soupape"
+      ],
+      "reponse": 1,
+      "explication": "Le vilebrequin, relié au piston par une bielle, tourne comme un pédalier de vélo."
+    },
+    {
+      "question": "Qui a breveté le premier le principe du cycle à quatre temps ?",
+      "choix": [
+        "Nikolaus Otto",
+        "Alphonse Beau de Rochas",
+        "Rudolf Diesel"
+      ],
+      "reponse": 1,
+      "explication": "Son brevet de 1862 a fait annuler celui d'Otto en 1886."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "cylindre",
+      "definition": "Chambre en forme de tube, creusée dans le bloc moteur, dans laquelle se déplace le piston."
+    },
+    {
+      "mot": "vilebrequin",
+      "definition": "Arbre coudé qui transforme le mouvement de va-et-vient des pistons en mouvement de rotation."
+    }
+  ],
+  "epoque": "XIXe siècle",
+  "dates": {
+    "debut": 1862,
+    "fin": 1876
+  },
+  "region": "Europe",
+  "themes": [
+    "automobile",
+    "sciences"
+  ],
+  "tags": [
+    "moteur",
+    "mécanique",
+    "essence",
+    "piston"
+  ],
+  "lies": [
+    "de-quoi-est-fait-un-moteur",
+    "le-moteur-diesel",
+    "la-benz-patent-motorwagen"
+  ],
+  "sources": [
+    {
+      "titre": "Internal Combustion Engine Basics",
+      "url": "https://www.energy.gov/eere/vehicles/articles/internal-combustion-engine-basics",
+      "site": "U.S. Department of Energy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "quatre temps du moteur à allumage commandé, cylindre fixe et piston mobile, gaz qui poussent le piston et font tourner le vilebrequin, réduction de plus de 99 % des NOx et des particules"
+    },
+    {
+      "titre": "Internal Combustion Engine (Gale Encyclopedia of Science)",
+      "url": "https://www.encyclopedia.com/science-and-technology/technology/technology-terms-and-concepts/internal-combustion-engine",
+      "site": "Encyclopedia.com",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dépression à l'admission comparée aux poumons, compression qui chauffe le mélange, temps moteur, « suck, squeeze, bang and blow », bougie dans la culasse, mélange d'environ 14 parts d'air pour une d'essence, analogie du vélo, vilebrequin coudé, 4, 6 ou 8 cylindres, régularité et volant d'inertie, moteur à deux temps"
+    },
+    {
+      "titre": "Nikolaus Otto (Encyclopedia of World Biography)",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/nikolaus-otto",
+      "site": "Encyclopedia.com",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Otto vendeur, association avec Langen (1864), médaille d'or à Paris (1867), moteur à quatre temps (1876), plus de 30 000 moteurs, brochure fondée sur le brevet de Beau de Rochas (1862), annulation du brevet d'Otto (1886)"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

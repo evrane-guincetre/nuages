@@ -1,0 +1,134 @@
+{
+  "id": "le-fardier-de-cugnot",
+  "ordre": 49,
+  "type": "culture",
+  "titre": "Le fardier de Cugnot",
+  "accroche": "En 1770, un lourd chariot à vapeur avance tout seul, sans cheval : c'est la plus ancienne automobile de l'histoire.",
+  "image": {
+    "src": "/images/le-fardier-de-cugnot/musee",
+    "alt": "Grand chariot en bois à trois roues, avec une grosse chaudière de cuivre à l'avant, exposé sous des fenêtres cintrées",
+    "legende": "Le fardier à vapeur de Cugnot, exposé au musée des Arts et Métiers, à Paris",
+    "credit": "Photo : Joe deSousa",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.fr",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Joseph_Cugnot's_1770_Fardier_%C3%A0_Vapeur,_Mus%C3%A9e_des_arts_et_m%C3%A9tiers,_Paris_2015.jpg",
+    "largeur": 960,
+    "hauteur": 641
+  },
+  "minute": "Un « fardier », c'est un chariot très solide, fait pour transporter de lourdes charges. Celui de Nicolas Joseph Cugnot a une particularité extraordinaire : il avance sans cheval.\n\nCugnot est un ingénieur militaire français, né en 1725 à Void, dans l'actuelle Meuse. En 1769, le ministre de la Guerre de Louis XV, le duc de Choiseul, lui commande un véhicule capable de remplacer les chevaux qui tirent les canons de l'artillerie.\n\nCugnot construit d'abord un petit modèle, puis, en 1770, un fardier grandeur nature. Une chaudière à vapeur, placée tout à l'avant, alimente deux cylindres, qui font tourner l'unique roue avant.\n\n==C'est le premier véhicule capable de se passer de la traction animale : on le considère comme la plus ancienne automobile de l'histoire.==\n\nLes essais sont prometteurs, mais le projet est abandonné en 1771. Le fardier, lui, a survécu : on peut toujours le voir au musée des Arts et Métiers, à Paris.",
+  "approfondissement": [
+    {
+      "intertitre": "Une vapeur qui fait tourner une roue",
+      "texte": "Le fardier se compose de trois parties : un châssis en bois avec deux roues à l'arrière, un moteur à deux cylindres au-dessus de la roue avant, et une chaudière tout à l'avant.\n\nLa chaudière alimente les deux cylindres à tour de rôle. Le problème est de transformer le va-et-vient des pistons en rotation de la roue. Cugnot emprunte pour cela un mécanisme d'horlogerie : la [[roue à rochet]], une roue dentée qu'un cliquet oblige à tourner dans un seul sens. Ce système permet même de faire marche arrière.\n\nLe fardier grandeur nature devait transporter 5 tonnes à 4 km/h. Il pèse lui-même environ 4 tonnes, pour plus de 7 mètres de long. Il mêle le bois, le cuivre, le fer, la fonte et le laiton. Son moteur à deux cylindres fonctionne à haute pression et « à simple effet » : la vapeur ne pousse le piston que dans un sens. Cugnot en a conçu l'idée ; le fardier a été fabriqué par Michel Brézin.",
+      "saviez_vous": "Cugnot s'appuie sur plus d'un siècle de recherches sur la vapeur, menées notamment par Denis Papin, Thomas Savery et Thomas Newcomen."
+    },
+    {
+      "intertitre": "Un projet abandonné",
+      "texte": "Le second fardier est testé en 1770. L'expérience semble concluante et appelle de nouveaux essais, prévus en 1771. Mais ils sont annulés, après la disgrâce de son protecteur, le duc de Choiseul.\n\nL'idée d'une artillerie tirée par des « machines à feu » déchaîne les passions. En 1779 encore, un officier d'artillerie, le marquis de Saint-Auban, s'en moque dans une lettre.",
+      "citation": {
+        "texte": "La manie des nouveautés, Messieurs, a été portée à un point qui est à peine croyable ; on a prétendu substituer aux voitures et aux chevaux qui traînent l'artillerie, des machines à feu.",
+        "auteur": "Le marquis de Saint-Auban",
+        "reference": "Lettre de 1779, citée par le musée des Arts et Métiers"
+      }
+    },
+    {
+      "intertitre": "Sauvé deux fois",
+      "texte": "Terminé et en état de marche, le fardier reste oublié pendant trente ans dans les ateliers de l'Arsenal, à Paris. Pendant la Révolution, il est sauvé à deux reprises par Louis Nicolas Rolland, commissaire général de l'artillerie.\n\nIl entre en 1799 dans les collections du Conservatoire des arts et métiers, où il est installé en 1800. Il y est toujours, en parfait état, au musée des Arts et Métiers. En 2020, La Poste a émis un timbre pour ses 250 ans. Cugnot, lui, est mort à Paris en 1804."
+    },
+    {
+      "intertitre": "Le premier accident ? Une légende",
+      "texte": "On raconte souvent que le fardier aurait provoqué le premier accident de la route, en finissant sa course dans un mur. Selon le musée des Arts et Métiers, c'est une légende tenace, répandue au XIXe siècle par la presse de vulgarisation.\n\nL'invention de Cugnot n'a pas eu de suite immédiate. Mais il a été le premier à faire avancer un véhicule terrestre par la force de la vapeur, et à transformer le mouvement de va-et-vient d'un piston en rotation continue d'une roue : un principe qu'on retrouve dans tous les moteurs à pistons."
+    }
+  ],
+  "video": {
+    "youtube_id": "ir3rW9kVQpc",
+    "titre": "Fardier à vapeur de Nicolas-Joseph Cugnot, 1770",
+    "chaine": "Musée des Arts et Métiers",
+    "duree": "3 min",
+    "url": "https://www.youtube.com/watch?v=ir3rW9kVQpc",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "À quoi devait servir le fardier de Cugnot ?",
+      "choix": [
+        "À transporter des voyageurs",
+        "À tirer les canons de l'artillerie",
+        "À livrer du courrier"
+      ],
+      "reponse": 1,
+      "explication": "Il devait remplacer les chevaux qui tiraient l'artillerie."
+    },
+    {
+      "question": "Quel mécanisme transforme le mouvement des pistons en rotation ?",
+      "choix": [
+        "Une roue à rochet, empruntée à l'horlogerie",
+        "Une courroie",
+        "Un moteur électrique"
+      ],
+      "reponse": 0,
+      "explication": "Une roue dentée qu'un cliquet oblige à tourner dans un seul sens."
+    },
+    {
+      "question": "Le fardier a-t-il vraiment causé le premier accident de la route ?",
+      "choix": [
+        "Oui, contre un mur",
+        "Non, c'est une légende répandue au XIXe siècle"
+      ],
+      "reponse": 1,
+      "explication": "Selon le musée des Arts et Métiers, c'est une légende tenace."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "roue à rochet",
+      "definition": "Roue dentée qu'un cliquet oblige à tourner dans un seul sens ; utilisée en horlogerie."
+    }
+  ],
+  "epoque": "Lumières",
+  "dates": {
+    "debut": 1769,
+    "fin": 1771
+  },
+  "region": "France",
+  "themes": [
+    "automobile",
+    "histoire",
+    "sciences"
+  ],
+  "tags": [
+    "vapeur",
+    "invention",
+    "première automobile",
+    "Cugnot"
+  ],
+  "lies": [
+    "la-benz-patent-motorwagen",
+    "le-moteur-a-quatre-temps",
+    "l-encyclopedie"
+  ],
+  "sources": [
+    {
+      "titre": "Fardier à vapeur (notice de l'objet)",
+      "url": "https://www.arts-et-metiers.net/musee/fardier-vapeur",
+      "site": "Musée des Arts et Métiers (Cnam)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "premier véhicule libéré de la traction animale (1769), chaudière et deux cylindres de part et d'autre de la roue motrice, roue à rochet d'horlogerie et marche arrière, 5 tonnes à 4 km/h, abandon en 1771, citation du marquis de Saint-Auban (1779), dimensions et poids, matériaux, Michel Brézin fabricant, entrée en 1799"
+    },
+    {
+      "titre": "Fardier à vapeur de Joseph Cugnot",
+      "url": "https://www.arts-et-metiers.net/musee/fardier-vapeur-de-joseph-cugnot",
+      "site": "Musée des Arts et Métiers (Cnam)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "plus ancienne automobile de l'histoire, légende du premier accident répandue au XIXe siècle"
+    },
+    {
+      "titre": "250 ans du fardier de Cugnot 1770-2020 (communiqué de presse)",
+      "url": "https://www.arts-et-metiers.net/sites/arts-et-metiers/files/2021-10/field_media_document-3516-cp_timbre_fardier_de_cugnot_04_09_2020.pdf",
+      "site": "La Poste / Musée des Arts et Métiers",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Cugnot né à Void en 1725 et mort à Paris en 1804, commande du duc de Choiseul en 1769, petit modèle puis fardier de 1770, essais de 1771 annulés, Papin, Savery et Newcomen, trente ans à l'Arsenal, sauvé par Louis Nicolas Rolland, installé en 1800, trois parties du fardier, moteur à haute pression et simple effet, premier passage du va-et-vient à la rotation, timbre de 2020"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

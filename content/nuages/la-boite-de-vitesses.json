@@ -1,0 +1,124 @@
+{
+  "id": "la-boite-de-vitesses",
+  "ordre": 55,
+  "type": "concept",
+  "titre": "La boîte de vitesses et l'embrayage",
+  "accroche": "Un moteur ne sait tourner qu'entre 700 et 7 000 tours par minute. Pour rouler au pas comme sur l'autoroute, il lui faut une boîte de vitesses.",
+  "image": {
+    "src": "/images/la-boite-de-vitesses/renault",
+    "alt": "Planche ancienne : quatre schémas d'une boîte de vitesses, marqués 1re, 2e, 3e et 4e, où un trait épais montre le chemin suivi par la force entre l'arbre d'entrée et l'arbre de sortie",
+    "legende": "Schéma d'une boîte à quatre vitesses Renault : le trait noir suit le chemin de la force pour chaque rapport ; au centre, le dispositif de synchronisation (document conservé par Gallica)",
+    "credit": "Auteur inconnu (Gallica, BnF)",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Sch%C3%A9ma_de_la_boite_des_vitesses_%C3%A0_4_combinaisons_par_engrenages_toujours_en_prise_et_synchroniseurs_du_type_employ%C3%A9_d%C3%A9ja_sur_les_changements_de_vitesse_des_touristes_Renault..jpg",
+    "largeur": 960,
+    "hauteur": 593
+  },
+  "minute": "Un moteur à essence ne fonctionne qu'entre son régime de ralenti, environ 600 à 700 tours par minute, et son régime maximum, souvent 6 000 à 7 000 tours. Et il ne donne sa pleine force que sur une plage étroite.\n\nOr une voiture doit pouvoir démarrer en côte, rouler lentement en ville ou vite sur l'autoroute. La [[boîte de vitesses]] fait le lien. Grâce à des engrenages de tailles différentes, elle transforme la rotation du moteur.\n\nSur un petit rapport, comme la première, les roues tournent lentement, mais avec beaucoup de force : parfait pour démarrer. Sur un grand rapport, les roues tournent vite, avec moins de force : idéal pour rouler vite sans faire hurler le moteur.\n\n==La boîte ne crée pas de puissance : elle échange de la vitesse contre de la force, ou l'inverse.==\n\nPour démarrer et pour changer de rapport, il faut séparer un instant le moteur de la boîte : c'est le rôle de l'[[embrayage]].",
+  "approfondissement": [
+    {
+      "intertitre": "Échanger vitesse et force",
+      "texte": "La puissance d'un moteur est le produit de son couple, c'est-à-dire la force de rotation, et de son régime. Une boîte de vitesses ne change pas cette puissance : quand elle augmente le couple, elle diminue le régime, et inversement. Le couple de sortie est égal au couple d'entrée multiplié par le rapport de démultiplication.\n\nEn théorie, pour toujours tirer le meilleur du moteur, il faudrait une boîte avec une infinité de rapports. Ce n'est pas réalisable avec des engrenages. On s'approche de cette courbe idéale avec plusieurs rapports fixes, la première, la deuxième, et ainsi de suite.\n\nLes boîtes « à variation continue » s'en rapprochent davantage : elles permettent au moteur de travailler toujours à son meilleur régime, pour la puissance ou pour la consommation.",
+      "saviez_vous": "Après son voyage de 1888, Bertha Benz suggéra à son mari d'ajouter une vitesse supplémentaire à sa voiture. L'idée fut adoptée."
+    },
+    {
+      "intertitre": "À l'intérieur d'une boîte manuelle",
+      "texte": "Dans une boîte manuelle classique, la force entre par l'arbre primaire et ressort par l'arbre secondaire, en passant par des couples de pignons. Sur l'arbre secondaire, les pignons tournent librement ; lorsqu'on engage un rapport, un manchon coulissant, le « baladeur », solidarise l'un d'eux avec l'arbre.\n\nComme on ne peut pas engager un rapport pendant que le moteur transmet sa force, il faut interrompre le flux entre le moteur et la boîte, au démarrage et à chaque changement de vitesse. C'est le rôle de l'embrayage : une fois engagé, il transmet le couple du moteur à la boîte ; débrayé, il l'en sépare."
+    },
+    {
+      "intertitre": "Pourquoi l'embrayage patine",
+      "texte": "Une voiture à l'arrêt ne peut pas démarrer d'un coup : le moteur tourne déjà, alors que les roues sont immobiles. Avec une boîte à rapports fixes, il faut donc un embrayage qui accepte de glisser un moment.\n\nC'est ce qui se passe quand on « lâche doucement la pédale » : les deux parties de l'embrayage, qui fonctionne par friction, glissent l'une contre l'autre, puis finissent par tourner ensemble. Il faut l'engager avec soin, pour transmettre juste un peu moins que le couple maximal du moteur. Ce frottement est délicat à modéliser pour les ingénieurs, car il alterne entre adhérence et glissement."
+    },
+    {
+      "intertitre": "Les boîtes automatiques",
+      "texte": "L'embrayage et le passage des vitesses représentent l'essentiel de l'effort physique demandé au conducteur. D'où l'intérêt des boîtes automatiques, qui se chargent elles-mêmes du démarrage, du choix et du passage des rapports.\n\nUne boîte automatique traditionnelle utilise un [[convertisseur de couple]], un organe hydraulique qui permet de démarrer, augmente le couple et amortit les vibrations. Les rapports y sont obtenus par des trains d'engrenages « planétaires », qu'enclenchent des embrayages et des freins commandés par l'huile sous pression. Un ordinateur décide du bon moment pour passer chaque rapport."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Une boîte de vitesses augmente-t-elle la puissance du moteur ?",
+      "choix": [
+        "Oui, beaucoup",
+        "Non, elle échange de la vitesse contre de la force, ou l'inverse",
+        "Seulement en cinquième"
+      ],
+      "reponse": 1,
+      "explication": "Quand le couple augmente, le régime diminue : la puissance reste la même."
+    },
+    {
+      "question": "À quoi sert l'embrayage ?",
+      "choix": [
+        "À séparer un instant le moteur de la boîte, pour démarrer ou changer de rapport",
+        "À freiner la voiture",
+        "À refroidir le moteur"
+      ],
+      "reponse": 0,
+      "explication": "On ne peut pas engager un rapport pendant que le moteur transmet sa force."
+    },
+    {
+      "question": "Quel organe permet de démarrer dans une boîte automatique traditionnelle ?",
+      "choix": [
+        "Le convertisseur de couple",
+        "La bougie",
+        "Le radiateur"
+      ],
+      "reponse": 0,
+      "explication": "Cet organe hydraulique permet de démarrer, augmente le couple et amortit les vibrations."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "boîte de vitesses",
+      "definition": "Ensemble d'engrenages qui adapte la rotation du moteur à la vitesse de la voiture."
+    },
+    {
+      "mot": "embrayage",
+      "definition": "Mécanisme qui relie ou sépare le moteur et la boîte de vitesses."
+    },
+    {
+      "mot": "convertisseur de couple",
+      "definition": "Organe hydraulique d'une boîte automatique qui permet de démarrer en douceur et augmente le couple."
+    }
+  ],
+  "epoque": "Contemporain",
+  "region": "Monde",
+  "themes": [
+    "automobile",
+    "sciences"
+  ],
+  "tags": [
+    "transmission",
+    "engrenages",
+    "embrayage",
+    "conduite"
+  ],
+  "lies": [
+    "de-quoi-est-fait-un-moteur",
+    "le-differentiel",
+    "la-benz-patent-motorwagen"
+  ],
+  "sources": [
+    {
+      "titre": "Boîte de vitesses automatique – Principes (programme autodidactique 20)",
+      "url": "https://www.vag-technique.fr/ext_files/ssp/skoda/SSP_020_Bo%C3%AEte_de_vitesses_automatique_-_Bases.pdf",
+      "site": "Škoda Auto (document de formation technique)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "régimes de ralenti (600-700 tr/min) et maximum (6 000-7 000 tr/min), couple maximal sur une plage étroite, nombre infini de rapports impossible, puissance = couple × régime, couple de sortie = couple d'entrée × rapport, puissance inchangée, arbres primaire et secondaire, baladeurs, flux interrompu au démarrage et au passage des rapports, rôle de l'embrayage, effort physique du conducteur, convertisseur de couple, trains planétaires, embrayages et freins hydrauliques, commande électronique"
+    },
+    {
+      "titre": "Vehicle Dynamics Compendium (Bengt Jacobson et al.)",
+      "url": "https://research.chalmers.se/publication/513850/file/513850_Fulltext.pdf",
+      "site": "Chalmers University of Technology (Suède)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "force aux roues = couple × rapport / rayon, une courbe par rapport, boîte à variation continue idéale pour le moteur, embrayage nécessaire pour démarrer à l'arrêt, embrayage qui glisse et doit être engagé avec soin, alternance adhérence-glissement difficile à modéliser, boîte automatique à convertisseur"
+    },
+    {
+      "titre": "Bertha Benz (Ingenious women)",
+      "url": "https://www.dpma.de/english/our_office/publications/ingeniouswomen/berthabenz_1/index.html",
+      "site": "Office allemand des brevets et des marques (DPMA)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "vitesse supplémentaire suggérée par Bertha Benz après le voyage de 1888 et adoptée"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

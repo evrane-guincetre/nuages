@@ -1,0 +1,123 @@
+{
+  "id": "la-benz-patent-motorwagen",
+  "ordre": 50,
+  "type": "culture",
+  "titre": "La Benz Patent-Motorwagen",
+  "accroche": "Un tricycle à moteur breveté le 29 janvier 1886 : l'acte de naissance de l'automobile moderne. Et c'est une femme qui a prouvé qu'elle marchait.",
+  "image": {
+    "src": "/images/la-benz-patent-motorwagen/replique",
+    "alt": "Tricycle ancien à deux grandes roues arrière à rayons et une petite roue avant, avec une banquette en bois et une barre de direction",
+    "legende": "Réplique de la Benz Patent-Motorwagen de 1886 (Gyeongju World Automobile Museum, Corée du Sud)",
+    "credit": "Photo : Damian B Oh",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:1886_Benz_Patent-Motorwagen_Replica_(2).jpg",
+    "largeur": 960,
+    "hauteur": 720
+  },
+  "minute": "Le 29 janvier 1886, l'ingénieur Carl Benz, installé à Mannheim, dépose à l'Office impérial des brevets un brevet pour un « véhicule fonctionnant avec un moteur à gaz ». Il porte le numéro 37435.\n\nCe véhicule, c'est un tricycle : deux grandes roues à l'arrière, une petite à l'avant. Son moteur à un cylindre et à quatre temps, alimenté à l'essence, développe moins d'un cheval. Il roule à peine plus vite qu'un cycliste.\n\nC'est pourtant une révolution. Contrairement au fardier de Cugnot, lourd et à vapeur, la voiture de Benz est légère et mue par un moteur à combustion interne. ==Le brevet de Benz est considéré comme l'« acte de naissance » de l'automobile.==\n\nEn 1888, sa femme, Bertha Benz, prend le volant sans prévenir son mari et parcourt une centaine de kilomètres avec leurs deux fils. Elle prouve au monde que l'automobile peut servir.\n\nEn 2011, l'UNESCO a inscrit le brevet au registre de la Mémoire du monde.",
+  "approfondissement": [
+    {
+      "intertitre": "Un moteur de moins d'un cheval",
+      "texte": "Le moteur de la Patent-Motorwagen est un monocylindre horizontal à quatre temps, d'une cylindrée de 954 cm³. Il développe environ trois quarts de cheval à 400 tours par minute. Il est refroidi par eau et graissé par de simples burettes.\n\nL'essence passe par un carburateur à évaporation, et l'allumage est assuré par une bobine électrique. La force du moteur est transmise par une courroie de cuir à un arbre équipé d'un différentiel, puis aux roues par des chaînes.\n\nSelon les sources, sa vitesse maximale se situe entre 16 et 24 km/h. Le véhicule pèse environ 265 kg, dimensions, construction en 1885, pour 2,5 mètres de long. Il repose sur un cadre en acier et de grandes roues à rayons métalliques, garnies de caoutchouc plein. Benz l'avait construit dès 1885, avant même de déposer son brevet.",
+      "saviez_vous": "Le brevet de Carl Benz est conservé dans les archives de l'entreprise Daimler, à Stuttgart."
+    },
+    {
+      "intertitre": "Bertha Benz, pionnière",
+      "texte": "Née Cäcilie Bertha Ringer en 1849 à Pforzheim, dans une famille aisée, Bertha s'intéresse de près à la technique. Elle épouse Carl Benz et investit sa dot dans son entreprise encore fragile.\n\nLe 5 août 1888, sans prévenir son mari, elle part de Mannheim vers Pforzheim, sa ville natale, avec ses deux fils, au volant d'une version améliorée de la voiture. C'est le premier long voyage de l'histoire en automobile.\n\nLa légende raconte qu'elle aurait débouché une conduite de carburant avec son épingle à chapeau, et réparé l'allumage avec sa jarretière. Surtout, son expérience lui fait suggérer à Carl d'ajouter une troisième vitesse, une amélioration qui deviendra la norme."
+    },
+    {
+      "intertitre": "De l'atelier à l'industrie",
+      "texte": "Après le voyage de Bertha, la voiture de Benz est produite en petite série à partir de 1888 et mise en vente. On estime qu'cadre en acier, roues à rayons et caoutchouc plein, environ 25 exemplaires du premier modèle ont été construits entre 1886 et 1894.\n\nL'entreprise grandit vite : en 1900, Benz est devenu la plus grande usine automobile du monde. Bertha Benz est honorée par l'université technique de Karlsruhe pour ses 95 ans, peu avant sa mort en 1944.\n\nAujourd'hui, des musées du monde entier exposent des répliques de la Patent-Motorwagen."
+    },
+    {
+      "intertitre": "Un document du patrimoine mondial",
+      "texte": "En 2011, l'UNESCO a inscrit le brevet DRP 37435 au registre de la Mémoire du monde, qui rassemble les documents les plus importants de l'humanité. Il y figure avec d'autres archives de l'entreprise Daimler sur la première production en série, en 1888, et la mise sur le marché.\n\nPour l'UNESCO, ces documents marquent le début de la mobilité individuelle dans les pays industrialisés, et l'origine de notre « société de l'automobile »."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Combien de roues a la Benz Patent-Motorwagen ?",
+      "choix": [
+        "Deux",
+        "Trois",
+        "Quatre"
+      ],
+      "reponse": 1,
+      "explication": "C'est un tricycle : deux grandes roues à l'arrière, une petite à l'avant."
+    },
+    {
+      "question": "Qui a fait le premier long voyage en automobile, en 1888 ?",
+      "choix": [
+        "Carl Benz",
+        "Bertha Benz, avec ses deux fils",
+        "Gottlieb Daimler"
+      ],
+      "reponse": 1,
+      "explication": "Sans prévenir son mari, elle roule de Mannheim à Pforzheim."
+    },
+    {
+      "question": "Quelle puissance développait le moteur ?",
+      "choix": [
+        "Moins d'un cheval",
+        "Environ 50 chevaux",
+        "Environ 100 chevaux"
+      ],
+      "reponse": 0,
+      "explication": "Environ trois quarts de cheval à 400 tours par minute."
+    }
+  ],
+  "glossaire": [],
+  "epoque": "XIXe siècle",
+  "dates": {
+    "debut": 1886,
+    "fin": 1888
+  },
+  "region": "Allemagne",
+  "themes": [
+    "automobile",
+    "histoire"
+  ],
+  "tags": [
+    "Benz",
+    "première automobile",
+    "invention",
+    "Bertha Benz"
+  ],
+  "lies": [
+    "le-fardier-de-cugnot",
+    "le-moteur-a-quatre-temps",
+    "la-ford-t"
+  ],
+  "sources": [
+    {
+      "titre": "Patent DRP 37435 « Vehicle with gas engine operation » submitted by Carl Benz, 1886",
+      "url": "https://www.unesco.org/en/memory-world/patent-drp-37435-vehicle-gas-engine-operation-submitted-carl-benz-1886",
+      "site": "UNESCO, Mémoire du monde",
+      "consulte_le": "2026-09-27",
+      "sert_a": "date du 29 janvier 1886, intitulé du brevet, inscription en 2011, conservation dans les archives Daimler, documents sur la production en série de 1888, début de la mobilité individuelle et de la « société de l'automobile »"
+    },
+    {
+      "titre": "Bertha Benz (Ingenious women)",
+      "url": "https://www.dpma.de/english/our_office/publications/ingeniouswomen/berthabenz_1/index.html",
+      "site": "Office allemand des brevets et des marques (DPMA)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Bertha née Ringer en 1849 à Pforzheim, dot investie, voyage du 5 août 1888 avec ses deux fils sur une centaine de kilomètres, épingle à chapeau et jarretière, vitesse supplémentaire suggérée, plus grande usine automobile du monde en 1900, honneur à 95 ans, mort en 1944, Office impérial des brevets"
+    },
+    {
+      "titre": "Benz, 1886, Motorwagen, Modell 1",
+      "url": "https://www.museonicolis.com/en/benz-co-modell-1/",
+      "site": "Museo Nicolis (Italie)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "monocylindre horizontal à quatre temps, 954 cm³, 0,75 ch à 400 tr/min, carburateur à évaporation, bobine d'allumage, burettes, courroie, différentiel et chaînes, 16 km/h, 265 kg, dimensions, construction en 1885, brevet n° 37 435, voyage de Bertha de Mannheim à Pforzheim"
+    },
+    {
+      "titre": "Benz Patent Motorwagen (replica) - 1886",
+      "url": "https://www.lanemotormuseum.org/collection/cars/item/benz-patent-motorwagen-replica-1886/",
+      "site": "Lane Motor Museum (États-Unis)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "monocylindre de 2/3 de cheval refroidi par eau, 954 cm³, environ 15 mph (24 km/h), cadre en acier, roues à rayons et caoutchouc plein, environ 25 exemplaires construits de 1886 à 1894"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

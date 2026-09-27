@@ -1,0 +1,135 @@
+{
+  "id": "la-ford-t",
+  "ordre": 51,
+  "type": "culture",
+  "titre": "La Ford T et la chaîne de montage",
+  "accroche": "De 12 heures 30 à 93 minutes pour fabriquer une voiture : en 1913, Henry Ford invente la production de masse.",
+  "image": {
+    "src": "/images/la-ford-t/chaine-1913",
+    "alt": "Photographie noir et blanc : des ouvriers en casquette, alignés le long d'un établi, assemblent des pièces rondes qui avancent devant eux",
+    "legende": "Ouvriers sur une chaîne de montage de l'usine Ford, en 1913",
+    "credit": "Photographe inconnu",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913_(restored).jpg",
+    "largeur": 960,
+    "hauteur": 693
+  },
+  "minute": "En octobre 1908, l'Américain Henry Ford lance la Ford T. Elle coûte alors environ 850 dollars. Son ambition : une voiture que les gens ordinaires, et même ses propres ouvriers, puissent s'offrir.\n\nPour faire baisser les prix, il faut produire plus vite. En 1913, dans son usine de Highland Park, dans le Michigan, Ford met en place une [[chaîne de montage]] mobile. Au lieu que les ouvriers tournent autour de la voiture, c'est la voiture qui avance devant eux. Chacun reste à son poste et répète la même tâche.\n\nLe résultat est spectaculaire. Le temps de fabrication d'une Ford T passe de 12 heures 30 à 93 minutes. Le prix chute : 490 dollars en 1914, 260 dollars dans les années 1920.\n\n==L'automobile, objet de luxe, devient un produit de masse, à la portée même des ouvriers qui la fabriquent.==\n\nEn mai 1927, plus de 15 millions de Ford T ont été vendues dans le monde.",
+  "approfondissement": [
+    {
+      "intertitre": "Une idée venue des abattoirs",
+      "texte": "Ford n'a pas inventé le principe de toutes pièces. Il s'inspire de méthodes déjà utilisées dans les boulangeries industrielles, les moulins, les brasseries et les usines de conditionnement de viande.\n\nÀ Highland Park, le châssis de la voiture est d'abord tiré le long de la ligne par une corde, puis par un simple mécanisme de chaîne en mouvement. La voiture est construite étape par étape, chaque ouvrier ajoutant sa pièce au passage.\n\nLes ouvriers restant à des postes fixes, la production quotidienne passe de quelques centaines à plusieurs milliers de voitures.",
+      "image": {
+        "src": "/images/la-ford-t/model-t",
+        "alt": "Voiture ancienne rouge à capote noire, aux grandes roues à rayons, exposée sur une pelouse lors d'un rassemblement",
+        "legende": "Une Ford T de 1910, lors d'un rassemblement de voitures anciennes",
+        "credit": "Photo : Sicnag",
+        "licence": "CC BY 2.0",
+        "licence_url": "https://creativecommons.org/licenses/by/2.0",
+        "url_source": "https://commons.wikimedia.org/wiki/File:1910_Ford_Model_T_T1_Tourer_(16544743842).jpg",
+        "largeur": 960,
+        "hauteur": 640
+      }
+    },
+    {
+      "intertitre": "Le « palais de cristal »",
+      "texte": "L'usine de Highland Park ouvre ses portes le 1er janvier 1910, près de Détroit. Conçue par l'architecte Albert Kahn, elle compte quatre étages, un toit de verre et des murs percés d'immenses fenêtres : on la surnomme le « palais de cristal ». Cette lumière et cette aération améliorent les conditions de travail.\n\nLa Ford T y est assemblée jusqu'en 1927, même si une grande partie de la production part dans les années 1920 vers la nouvelle usine de River Rouge. L'usine de Highland Park est aujourd'hui classée monument historique national aux États-Unis."
+    },
+    {
+      "intertitre": "La journée à 5 dollars",
+      "texte": "Avec la chaîne, beaucoup d'ouvriers ne restent pas longtemps à l'usine, et Ford doit sans cesse en recruter de nouveaux.\n\nSa réponse surprend : la « journée à 5 dollars », lancée en 1914 pour une journée de huit heures. Elle comprend une part des bénéfices et fait plus que doubler le salaire quotidien des ouvriers. Ford réduit aussi la durée des journées d'une heure, ce qui lui permet d'organiser une troisième équipe et d'embaucher davantage.\n\nIl y trouve aussi son compte : mieux payés, ses ouvriers deviennent à leur tour des clients capables d'acheter une voiture.",
+      "saviez_vous": "Le prix de la Ford T a été divisé par plus de trois entre son lancement et le milieu des années 1920."
+    },
+    {
+      "intertitre": "La voiture la plus vendue au monde",
+      "texte": "Grâce à la chaîne de montage, la Ford T devient la voiture la plus vendue au monde. En mai 1927, plus de 15 millions d'exemplaires ont été vendus.\n\nLes chiffres racontent l'histoire : 850 dollars en 1908, 490 dollars en 1914, 260 dollars dans les années 1920. Pour réduire ses coûts sans sacrifier la qualité, Ford a misé sur la vitesse de production plutôt que sur des marges élevées.\n\nLa méthode de Highland Park a profondément transformé la fabrication automobile. Elle a rendu la voiture accessible à la classe moyenne américaine."
+    },
+    {
+      "intertitre": "Le revers de la médaille",
+      "texte": "Chaque ouvrier ne voit plus qu'un petit morceau du produit final : il reste à son poste et répète la même opération, pendant que la voiture défile. La difficulté de garder les ouvriers, qui oblige Ford à augmenter fortement les salaires, montre que ce nouveau travail n'est pas facile à supporter.\n\nLa Ford T a donc posé une question qui ne nous a plus quittés : comment concilier l'efficacité de la production et la vie de ceux qui travaillent ?"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Combien de temps fallait-il pour fabriquer une Ford T après l'arrivée de la chaîne ?",
+      "choix": [
+        "12 heures 30",
+        "93 minutes",
+        "3 jours"
+      ],
+      "reponse": 1,
+      "explication": "Le temps passe de 12 heures 30 à 93 minutes."
+    },
+    {
+      "question": "Qu'est-ce que la « journée à 5 dollars » ?",
+      "choix": [
+        "Le prix d'une Ford T",
+        "Un salaire qui fait plus que doubler la paie des ouvriers",
+        "Une taxe sur les voitures"
+      ],
+      "reponse": 1,
+      "explication": "Ford veut retenir ses ouvriers, qui quittent souvent l'usine."
+    },
+    {
+      "question": "Combien de Ford T avaient été vendues en mai 1927 ?",
+      "choix": [
+        "Environ 150 000",
+        "Plus de 15 millions",
+        "Environ 1 milliard"
+      ],
+      "reponse": 1,
+      "explication": "C'est alors la voiture la plus vendue au monde."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "chaîne de montage",
+      "definition": "Organisation où le produit avance devant des ouvriers qui, chacun à son poste, effectuent toujours la même opération."
+    }
+  ],
+  "epoque": "XXe siècle",
+  "dates": {
+    "debut": 1908,
+    "fin": 1927
+  },
+  "region": "États-Unis",
+  "themes": [
+    "automobile",
+    "histoire",
+    "société"
+  ],
+  "tags": [
+    "Ford",
+    "industrie",
+    "production de masse",
+    "travail"
+  ],
+  "lies": [
+    "la-benz-patent-motorwagen",
+    "de-quoi-est-fait-un-moteur"
+  ],
+  "sources": [
+    {
+      "titre": "Ford Implements the Moving Assembly Line (This Month in Business History)",
+      "url": "https://guides.loc.gov/this-month-in-business-history/October/Ford",
+      "site": "Bibliothèque du Congrès (États-Unis)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "chaîne mobile en octobre 1913 à Highland Park, passage de 12 h 30 à 93 minutes, inspiration des boulangeries, moulins, brasseries et conditionnement de viande, prix de 850 $ (1908), 490 $ (1914) et 260 $ (1924), plus de 15 millions vendues en mai 1927, voiture la plus vendue au monde, postes fixes et production de centaines à milliers par jour, accès de la classe moyenne"
+    },
+    {
+      "titre": "Assembly Line Revolution",
+      "url": "https://corporate.ford.com/articles/history/moving-assembly-line/",
+      "site": "Ford Motor Company",
+      "consulte_le": "2026-09-27",
+      "sert_a": "châssis tiré par une corde puis par une chaîne, construction étape par étape, rotation du personnel, journée à 5 dollars avec participation aux bénéfices qui fait plus que doubler le salaire, journées réduites d'une heure et troisième équipe, voiture accessible aux ouvriers"
+    },
+    {
+      "titre": "Ford Highland Park Plant (Encyclopedia of Detroit)",
+      "url": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/ford-highland-park-plant",
+      "site": "Detroit Historical Society",
+      "consulte_le": "2026-09-27",
+      "sert_a": "ouverture le 1er janvier 1910, architecte Albert Kahn, surnom de « palais de cristal », verre, lumière et aération, chaîne mobile en 1913, 5 dollars pour une journée de huit heures en 1914, River Rouge dans les années 1920, assemblage de la Ford T jusqu'en 1927, monument historique national en 1978"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

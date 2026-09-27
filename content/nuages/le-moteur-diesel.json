@@ -1,0 +1,129 @@
+{
+  "id": "le-moteur-diesel",
+  "ordre": 48,
+  "type": "concept",
+  "titre": "Le moteur Diesel",
+  "accroche": "Pas de bougie, pas d'étincelle : dans un Diesel, c'est l'air comprimé, devenu brûlant, qui enflamme le carburant.",
+  "image": {
+    "src": "/images/le-moteur-diesel/prototype-1897",
+    "alt": "Grand moteur ancien à un cylindre vertical, avec un volant d'inertie, exposé sur un socle de pierre dans une salle de musée",
+    "legende": "Le moteur Diesel prototype de 1897, exposé au Deutsches Museum de Munich",
+    "credit": "Photo : Frank Schulenburg",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Station%C3%A4rer_Dieselmotor,_Prototyp_1897,_Deutsches_Museum-L1001401.jpg",
+    "largeur": 960,
+    "hauteur": 1243
+  },
+  "minute": "Un moteur Diesel fonctionne, lui aussi, en quatre temps. Mais il a une particularité : il n'a pas besoin d'étincelle pour enflammer son carburant.\n\nDans un moteur à essence, on aspire un mélange d'air et d'essence, puis une bougie l'enflamme. Dans un Diesel, on n'aspire que de l'air. Cet air est comprimé très fortement, ce qui le rend très chaud. Le carburant est alors pulvérisé dans cet air brûlant, et il s'enflamme tout seul. On parle d'[[allumage par compression]].\n\nCe moteur porte le nom de son inventeur, l'ingénieur Rudolf Diesel, né à Paris en 1858. Il dépose son brevet en 1893. En 1897, après de nombreux échecs, son moteur atteint un rendement de 26 %, à une époque où les machines à vapeur plafonnaient autour de 10 %.\n\n==Plus lourd et plus cher à fabriquer, le Diesel est aussi plus robuste et moins coûteux à faire fonctionner.==\n\nIl conquiert les navires, les camions, les trains, puis les voitures.",
+  "approfondissement": [
+    {
+      "intertitre": "Un ingénieur brillant",
+      "texte": "Rudolf Diesel naît à Paris en 1858. Élève exceptionnel, il obtient une bourse pour l'École polytechnique de Munich, où il suit notamment les cours de Carl von Linde, spécialiste des machines et de la réfrigération. Diplômé en tête de sa promotion en 1880, il travaille ensuite pour Linde, à Paris.\n\nIl rêve d'un moteur « universel », capable de fonctionner avec différents carburants, et qui gaspillerait beaucoup moins d'énergie en chaleur que les moteurs de son temps. En 1893, il obtient son brevet et publie un livre : *Théorie et construction d'un moteur thermique rationnel*.",
+      "saviez_vous": "À l'époque de Diesel, la machine à vapeur est la grande source d'énergie de l'industrie. Son moteur, deux fois et demie plus efficace, promet une petite révolution."
+    },
+    {
+      "intertitre": "Quatre ans de mise au point",
+      "texte": "Diesel convainc l'entreprise Maschinenfabrik Augsburg, future MAN, de s'associer avec Krupp. Les essais commencent le 10 août 1893 à Augsburg, mais le premier moteur ne fonctionne pas.\n\nIl faut quatre ans et de nombreuses modifications pour arriver au succès. Le 17 février 1897, le moteur d'essai atteint un rendement de 26,2 % en charge. C'est un moteur à un cylindre, à quatre temps, refroidi par eau, d'une puissance d'environ 20 chevaux, qui tourne très lentement : 172 tours par minute.\n\nPour y parvenir, Diesel a dû abandonner une partie de sa théorie de départ : le moteur fonctionne à des pressions bien plus élevées que prévu, et au pétrole lampant."
+    },
+    {
+      "intertitre": "Succès et drame",
+      "texte": "En juin 1897, Diesel annonce son succès devant la Société des ingénieurs allemands, puis vend des licences dans le monde entier, notamment au brasseur américain Adolphus Busch. Mais la mise au point industrielle est difficile, et certains contestent l'originalité de ses idées. Épuisé, il doit se reposer plusieurs mois en sanatorium.\n\nMauvais gestionnaire, il est au bord de la ruine en 1913. Dans la nuit du 29 au 30 septembre, il disparaît du pont du navire *Dresden*, parti d'Anvers pour l'Angleterre. Son corps est retrouvé dix jours plus tard ; tout laisse penser à un suicide."
+    },
+    {
+      "intertitre": "La conquête des transports",
+      "texte": "Plus lourds et plus chers à construire, pour une même puissance, que les moteurs à essence, les moteurs Diesel sont en revanche plus durables et moins coûteux à utiliser. Ils s'imposent dans la marine dans les années 1920, dans les camions et les engins de chantier dans les années 1930, dans les chemins de fer dans les années 1950, puis progressent dans les voitures après les crises pétrolières des années 1970.\n\nComme les autres moteurs à combustion, le Diesel a fait d'énormes progrès : les constructeurs ont réduit de plus de 99 % certaines émissions polluantes, comme les oxydes d'azote et les particules."
+    }
+  ],
+  "video": {
+    "youtube_id": "5ziTd4Mv0cM",
+    "titre": "Comment fonctionne le moteur d'une voiture ? - C'est pas sorcier",
+    "chaine": "C'est pas sorcier",
+    "duree": "3 min",
+    "url": "https://www.youtube.com/watch?v=5ziTd4Mv0cM",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Comment le carburant s'enflamme-t-il dans un Diesel ?",
+      "choix": [
+        "Grâce à une bougie",
+        "Au contact de l'air comprimé devenu très chaud",
+        "Grâce à une allumette"
+      ],
+      "reponse": 1,
+      "explication": "C'est l'allumage par compression : pas d'étincelle."
+    },
+    {
+      "question": "Quel rendement le moteur de Diesel atteint-il en 1897 ?",
+      "choix": [
+        "Environ 10 %",
+        "Environ 26 %",
+        "Environ 90 %"
+      ],
+      "reponse": 1,
+      "explication": "26,2 %, contre environ 10 % pour les machines à vapeur de l'époque."
+    },
+    {
+      "question": "Où est né Rudolf Diesel ?",
+      "choix": [
+        "À Munich",
+        "À Paris",
+        "À Londres"
+      ],
+      "reponse": 1,
+      "explication": "Il naît à Paris en 1858 et étudie ensuite à Munich."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "allumage par compression",
+      "definition": "Inflammation du carburant provoquée par la chaleur de l'air fortement comprimé, sans étincelle."
+    }
+  ],
+  "epoque": "XIXe siècle",
+  "dates": {
+    "debut": 1893,
+    "fin": 1897
+  },
+  "region": "Allemagne",
+  "themes": [
+    "automobile",
+    "sciences",
+    "histoire"
+  ],
+  "tags": [
+    "moteur",
+    "Diesel",
+    "mécanique",
+    "invention"
+  ],
+  "lies": [
+    "le-moteur-a-quatre-temps",
+    "de-quoi-est-fait-un-moteur"
+  ],
+  "sources": [
+    {
+      "titre": "Diesel, Rudolph (1858–1913) (Macmillan Encyclopedia of Energy)",
+      "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/diesel-rudolph-1858-1913",
+      "site": "Encyclopedia.com",
+      "consulte_le": "2026-09-27",
+      "sert_a": "études à Munich et cours de Linde, diplôme en 1880, travail pour Linde à Paris, moteur « universel » et pertes de chaleur, brevet et livre de 1893, syndicat Augsburg-Krupp, prototype fiable en 1897, pressions élevées et pétrole lampant, annonce de juin 1897, licences (dont Adolphus Busch), sanatorium, critiques, ruine et disparition du Dresden en 1913, avantages et inconvénients du Diesel, conquête des transports par décennies"
+    },
+    {
+      "titre": "Early History of the Diesel Engine",
+      "url": "https://dieselnet.com/tech/diesel_history.php",
+      "site": "DieselNet",
+      "consulte_le": "2026-09-27",
+      "sert_a": "naissance à Paris en 1858, machine à vapeur dominante, allumage par compression, essais à Augsburg à partir du 10 août 1893, premier essai raté, rendement de 26,2 % le 17 février 1897 contre environ 10 % pour la vapeur, caractéristiques du moteur d'essai (1 cylindre, 20 ch, 172 tr/min)"
+    },
+    {
+      "titre": "Internal Combustion Engine Basics",
+      "url": "https://www.energy.gov/eere/vehicles/articles/internal-combustion-engine-basics",
+      "site": "U.S. Department of Energy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "le Diesel n'aspire que de l'air, le comprime puis y pulvérise le carburant qui s'enflamme, réduction de plus de 99 % des NOx et des particules"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

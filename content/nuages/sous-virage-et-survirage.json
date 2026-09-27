@@ -1,0 +1,124 @@
+{
+  "id": "sous-virage-et-survirage",
+  "ordre": 52,
+  "type": "concept",
+  "titre": "Sous-virage et survirage",
+  "accroche": "Dans un virage pris trop vite, une voiture peut tirer tout droit… ou se mettre à tourner sur elle-même. Pourquoi ?",
+  "image": {
+    "src": "/images/sous-virage-et-survirage/esp",
+    "alt": "Schéma vu du dessus : à gauche, une voiture tourne de plus en plus sur elle-même dans un virage ; à droite, des flèches bleues montrent l'action correctrice de l'ESP",
+    "legende": "À gauche, une voiture qui tourne trop dans le virage (« overstuur », survirage en néerlandais) ; à droite, l'ESP qui la redresse",
+    "credit": "Hubert Crhistiaen",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Overstuur2.svg",
+    "largeur": 960,
+    "hauteur": 384
+  },
+  "minute": "Quand une voiture prend un virage, ses pneus doivent l'empêcher de continuer tout droit. Mais leur adhérence a une limite. Si l'on va trop vite, ce sont soit les roues avant, soit les roues arrière qui décrochent en premier.\n\nSi l'avant glisse d'abord, la voiture tourne moins que ce que le conducteur demande : elle « tire tout droit » vers l'extérieur du virage. C'est le [[sous-virage]].\n\nSi c'est l'arrière qui glisse, la voiture tourne plus qu'on ne le voudrait : l'arrière chasse, et elle peut partir en tête-à-queue. C'est le [[survirage]].\n\n==Presque toutes les voitures de série sont conçues pour sous-virer légèrement, parce qu'une voiture survireuse devient instable et difficile à contrôler.==\n\nEn sous-virage, le conducteur doit tourner davantage le volant à mesure que la vitesse augmente, un comportement stable, que les ingénieurs préfèrent. Aujourd'hui, un système électronique, l'ESP, surveille la voiture et freine une roue précise pour corriger l'un ou l'autre défaut.",
+  "approfondissement": [
+    {
+      "intertitre": "Une définition d'ingénieur",
+      "texte": "Les ingénieurs mesurent ce comportement sur une grande piste circulaire, souvent de 100 mètres de diamètre. On roule sur un cercle de rayon fixe en augmentant peu à peu la vitesse.\n\nUne voiture sous-vireuse demande de plus en plus d'angle de volant pour rester sur le même cercle quand la vitesse augmente. Une voiture survireuse, au contraire, demande de moins en moins de volant : il faut « ouvrir » la direction. Une voiture parfaitement neutre demanderait toujours le même angle.\n\nLes ingénieurs résument cela par un chiffre, le gradient de sous-virage : positif pour une voiture sous-vireuse, négatif pour une survireuse, nul pour une neutre.",
+      "image": {
+        "src": "/images/sous-virage-et-survirage/trajectoire",
+        "alt": "Schéma : une voiture aborde un virage ; une ligne verte en pointillés suit la route, une ligne rouge part tout droit hors de la route",
+        "legende": "Sous-virage : au lieu de suivre la trajectoire voulue (en vert), la voiture élargit sa courbe et sort de la route (en rouge)",
+        "credit": "Den Hieperboree",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "url_source": "https://commons.wikimedia.org/wiki/File:Understeer-right-hand-drive.svg",
+        "largeur": 960,
+        "hauteur": 960
+      }
+    },
+    {
+      "intertitre": "La vitesse critique",
+      "texte": "Pour une voiture survireuse, il existe une « vitesse critique ». Au-delà, la voiture devient instable : la moindre petite perturbation, un léger coup de volant par exemple, fait croître fortement sa rotation sur elle-même. C'est pour éviter ce danger que les constructeurs conçoivent leurs voitures sous-vireuses.\n\nMais une voiture sous-vireuse n'est pas à l'abri. Si l'on dépasse l'adhérence de l'essieu avant, la direction ne répond plus ; si c'est l'arrière qui décroche, la voiture perd sa stabilité. Tout dépend de l'adhérence disponible, donc de l'état de la route.",
+      "saviez_vous": "Sur un virage de 100 mètres de rayon, avec une excellente adhérence, la limite est d'environ 113 km/h ; si l'adhérence est divisée par deux, par exemple sur route glissante, elle tombe vers 80 km/h."
+    },
+    {
+      "intertitre": "Freiner ou accélérer dans un virage",
+      "texte": "Un pneu ne peut fournir qu'une force limitée, qu'on représente par un « cercle d'adhérence ». Cette force peut servir à tourner, à freiner ou à accélérer, mais pas à tout faire au maximum en même temps.\n\nUne roue bloquée au freinage, ou qui patine à l'accélération, perd donc presque toute sa capacité à tenir la voiture latéralement. Voilà pourquoi il faut être plus prudent en changeant la force de freinage ou d'accélération en plein virage qu'en tournant le volant pendant qu'on freine ou qu'on accélère en ligne droite. C'est aussi le rôle de l'ABS : empêcher les roues de se bloquer pour garder la voiture dirigeable."
+    },
+    {
+      "intertitre": "L'ESP, l'ange gardien",
+      "texte": "Le contrôle électronique de stabilité, souvent appelé ESP ou ESC, compare en permanence la rotation voulue par le conducteur, calculée à partir de l'angle du volant et de la vitesse, et la rotation réelle de la voiture.\n\nEn cas de survirage, il freine surtout la roue avant extérieure au virage, pour redresser la voiture. En cas de sous-virage, il freine surtout la roue arrière intérieure, pour l'aider à tourner.\n\nSon efficacité est prouvée. Une étude américaine de 2005 estime qu'il réduit d'environ 50 % les accidents impliquant un seul véhicule. Une étude de l'IIHS, un institut américain de sécurité routière, citée par la même étude, trouvait une baisse de 34 % des accidents mortels."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que fait une voiture qui sous-vire ?",
+      "choix": [
+        "Elle tourne plus que prévu",
+        "Elle tire tout droit vers l'extérieur du virage",
+        "Elle freine toute seule"
+      ],
+      "reponse": 1,
+      "explication": "L'avant glisse d'abord : la voiture tourne moins que ce que demande le conducteur."
+    },
+    {
+      "question": "Pourquoi les voitures de série sont-elles conçues pour sous-virer ?",
+      "choix": [
+        "Parce que c'est plus amusant",
+        "Parce qu'une voiture survireuse devient instable et difficile à contrôler",
+        "Parce que c'est moins cher"
+      ],
+      "reponse": 1,
+      "explication": "Au-delà de sa vitesse critique, une voiture survireuse peut partir en tête-à-queue."
+    },
+    {
+      "question": "En cas de survirage, quelle roue l'ESP freine-t-il surtout ?",
+      "choix": [
+        "La roue avant extérieure",
+        "La roue arrière intérieure",
+        "Toutes les roues en même temps"
+      ],
+      "reponse": 0,
+      "explication": "Freiner l'avant extérieur crée une rotation qui redresse la voiture."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "sous-virage",
+      "definition": "Comportement d'une voiture dont l'avant glisse en premier : elle tourne moins que ce que demande le conducteur."
+    },
+    {
+      "mot": "survirage",
+      "definition": "Comportement d'une voiture dont l'arrière glisse en premier : elle tourne plus que prévu et peut partir en tête-à-queue."
+    }
+  ],
+  "epoque": "Contemporain",
+  "region": "Monde",
+  "themes": [
+    "automobile",
+    "sciences"
+  ],
+  "tags": [
+    "dynamique",
+    "virage",
+    "adhérence",
+    "sécurité"
+  ],
+  "lies": [
+    "le-transfert-de-charge",
+    "le-differentiel"
+  ],
+  "sources": [
+    {
+      "titre": "Vehicle Dynamics Compendium (Bengt Jacobson et al.)",
+      "url": "https://research.chalmers.se/publication/513850/file/513850_Fulltext.pdf",
+      "site": "Chalmers University of Technology (Suède)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "définition du gradient de sous-virage (positif, négatif, nul), piste circulaire d'environ 100 m, braquage croissant ou décroissant avec la vitesse, véhicules conçus sous-vireurs car les survireurs sont instables, vitesse critique, perte de direction ou de stabilité à la limite d'adhérence, exemple de 113 km/h et 80 km/h sur un rayon de 100 m, cercle d'adhérence, roue bloquée ou qui patine, prudence en virage, fonctionnement de l'ESC (vitesse, volant, vitesse de lacet) et roues freinées"
+    },
+    {
+      "titre": "Real World Crash Evaluation of Vehicle Stability Control (VSC) Technology (G. Bahouth, 2005)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3217442/",
+      "site": "Annual Proceedings of the Association for the Advancement of Automotive Medicine (PubMed Central)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "descriptions du survirage (perte de l'arrière) et du sous-virage (glissement de l'avant), roues freinées par le système, baisse d'environ 52,6 % des accidents à un seul véhicule, étude IIHS citée (baisse de 34 % des accidents mortels)"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}
