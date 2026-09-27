@@ -9,7 +9,7 @@
     "lint": "eslint",
     "image": "tsx scripts/image.ts",
     "prebuild": "tsx scripts/sw.ts",
-    "icones": "tsx scripts/icones.ts"
+    "logo": "tsx scripts/logo.ts"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

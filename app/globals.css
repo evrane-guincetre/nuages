@@ -421,3 +421,70 @@ body:has(.page-lecture) .lune,
 body:has(.page-lecture) .astre {
   display: none;
 }
+
+/* ── Logo ─────────────────────────────────────────────────────────────────── */
+
+/* Petite animation discrète (coupée par « réduire les animations ») */
+.logo-anime .logo-etoile {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: logo-scintille 3.2s ease-in-out infinite;
+}
+
+.logo-anime .logo-nuage {
+  animation: logo-flotte 6s ease-in-out infinite alternate;
+}
+
+@keyframes logo-scintille {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.72);
+  }
+}
+
+@keyframes logo-flotte {
+  from {
+    transform: translateY(0.6px);
+  }
+  to {
+    transform: translateY(-0.8px);
+  }
+}
+
+/* Écran de démarrage : fond bleu nuit, logo au centre, puis fondu */
+#demarrage {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(to bottom, #0b1230, #18224f 55%, #2b3470);
+  transition:
+    opacity 0.6s ease,
+    visibility 0.6s;
+}
+
+#demarrage svg {
+  width: min(62vw, 300px);
+  height: auto;
+  /* Couleurs de la version nuit, quel que soit le moment */
+  --logo-nuage: #f4f0ff;
+  --logo-astre: #f2c572;
+  --logo-mot: #f2c572;
+}
+
+#demarrage.fini,
+.deja-demarre #demarrage {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.deja-demarre #demarrage {
+  transition: none;
+}

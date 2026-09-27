@@ -122,6 +122,10 @@ export const THEMES = {
     revoirFond: "rgba(196, 83, 58, 0.08)",
     revoirForme: "rgba(255, 255, 255, 0.94)", // fond du nuage « à revoir » (A : nuage blanc)
     lu: "#2F7A55",
+    // Logo (jour : nuage encre, lune corail)
+    logoNuage: "#2B2740",
+    logoAstre: "#C4533A",
+    logoMot: "#2B2740",
     etoiles: "0",
   },
   nuit: {
@@ -170,6 +174,10 @@ export const THEMES = {
     revoirFond: "rgba(242, 197, 114, 0.12)",
     revoirForme: "rgba(242, 197, 114, 0.12)", // C : voile doré
     lu: "#C9C5E8",
+    // Logo (nuit : nuage clair, lune et mot dorés)
+    logoNuage: "#F4F0FF",
+    logoAstre: "#F2C572",
+    logoMot: "#F2C572",
     etoiles: "1",
   },
 } satisfies Record<"jour" | "nuit", Record<string, string>>;

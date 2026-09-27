@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import Logo from "./Logo";
 import { IconeCategories, IconeCiel, IconeNotes, IconeProgression, IconeReglages } from "./Icones";
 
 type Rubrique = {
@@ -54,6 +55,12 @@ export default function Navigation() {
           WebkitBackdropFilter: "blur(18px) saturate(1.3)",
         }}
       >
+        {/* Symbole du logo (PC seulement) : retour au ciel */}
+        <li className="hidden md:flex">
+          <Link href="/" aria-label="Nuages, retour au ciel" className="flex min-h-[44px] items-center px-2">
+            <Logo className="h-8 w-8" />
+          </Link>
+        </li>
         {RUBRIQUES.map((r) => {
           const actif = estActif(r, chemin);
           return (

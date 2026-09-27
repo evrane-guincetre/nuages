@@ -8,6 +8,7 @@ import { REGLAGES_DEFAUT, useHydrate, useNuages, type Donnees, type Reglages as 
 import { aujourdhui, indexDuJour } from "@/lib/jour";
 import { telecharger } from "@/lib/fichier";
 import { annoncer } from "@/components/ui/Annonce";
+import Logo from "@/components/ui/Logo";
 
 function Section({ titre, children }: { titre: string; children: React.ReactNode }) {
   return (
@@ -295,6 +296,7 @@ export default function Reglages({ nuages }: { nuages: NuageResume[] }) {
       </Section>
 
       <Section titre="À propos">
+        <Logo mot anime className="h-16 w-auto self-start" />
         <div className="lecture flex flex-col gap-3 !text-[17px]">
           <p>
             <strong>Nuages</strong> t&apos;apprend chaque jour quelque chose en culture générale, surtout en philosophie :

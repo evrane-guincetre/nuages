@@ -43,6 +43,12 @@ Le design suit « Nuages-guide-design.pdf » :
 - **nuit** = version C · Nuit étoilée : bleu nuit, étoiles, lune, touches dorées. Elle sert aussi de mode sombre ;
 - de la version B · Carnet : seulement le surlignage des phrases clés et la zone de notes lignée.
 
+**Logo** : un nuage en bulle de pensée, un croissant de lune qui se lève derrière et une petite étoile. Il est dessiné dans `theme/logo.ts` (tracés SVG, couleurs lues dans le thème) ; le mot « Nuages » est un tracé tiré de Cormorant Garamond italique (`theme/logo-mot.ts`). Dans le site, le logo suit le thème jour / nuit et s'anime doucement (coupé si « réduire les animations »). `npm run logo` régénère :
+- `public/logo/` : `logo-symbole.svg`, `logo-complet.svg` (nuit) et leurs versions `-jour` ;
+- `public/favicon.svg`, `public/icons/favicon-32.png`, `favicon-16.png` (version simplifiée, lisible en 16 px) ;
+- `public/icons/icon-192.png`, `icon-512.png`, `icon-maskable-512.png` (symbole dans les 60 % du centre), `apple-touch-icon.png` (180 × 180, sans transparence) ;
+- `public/icons/demarrage-*.png` : écrans de démarrage iPhone. Sur Android, l'écran de démarrage est construit à partir du manifest (fond bleu nuit + icône + nom).
+
 Polices : **Cormorant Garamond** (titres et texte de lecture, en 500, 21 px sur téléphone) et **Outfit** (interface).
 
 **Tout le design se règle dans `theme/theme.ts`** : couleurs du ciel pour chaque moment, couleurs de l'interface (jour et nuit), couleurs par type de sujet, polices, tailles, rayons, ombres et transparences. Ce fichier est transformé en variables CSS (`theme/css.ts`) que lisent toutes les pages et la scène 3D. Changer une couleur = une seule ligne à modifier. Le passage du jour à la nuit se fait en fondu de 3,5 secondes.
@@ -93,7 +99,7 @@ theme/                thème jour / nuit (theme.ts) et génération des variable
 public/images/<id>/   images WebP en 480, 960 et 1600 px
 scripts/image.ts      téléchargement d'une image libre depuis Wikimedia Commons
 scripts/sw.ts         génération du service worker (hors ligne)
-scripts/icones.ts     génération des icônes de l'application
+scripts/logo.ts       génération du logo, des icônes et des écrans de démarrage
 ```
 
 ## Ajouter une image depuis Wikimedia Commons

@@ -8,6 +8,7 @@ import type { NuageResume } from "@/content/schema";
 import { nuageDuJour, suggestions } from "@/lib/daily";
 import { aReviser, serie, useHydrate, useNuages, useSession } from "@/lib/store";
 import { IconeActualiser } from "@/components/ui/Icones";
+import Logo from "@/components/ui/Logo";
 import { aujourdhui, indexDuJour, msAvantMinuit } from "@/lib/jour";
 import { useCapacites, useMouvementReduit } from "@/lib/perf";
 import { useCiel } from "@/lib/useCiel";
@@ -321,8 +322,8 @@ export default function Accueil({ nuages }: { nuages: NuageResume[] }) {
       <header
         className={`pointer-events-none absolute top-0 left-0 px-5 pt-[max(1.1rem,env(safe-area-inset-top))] transition-opacity duration-500 sm:px-8 sm:pt-7 ${envol ? "opacity-0" : ""}`}
       >
-        <h1 className="font-serif text-[2.6rem] leading-none font-semibold italic sm:text-5xl" style={{ color: ciel.nuit ? "var(--or)" : "var(--encre)" }}>
-          Nuages
+        <h1>
+          <Logo mot anime className="h-[52px] w-auto sm:h-[60px]" />
         </h1>
         <p className="mt-1.5 text-[13px] text-[var(--encre)]">
           {dateTexte}

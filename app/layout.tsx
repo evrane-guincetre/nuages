@@ -3,6 +3,9 @@ import { Cormorant_Garamond, Outfit } from "next/font/google";
 import { scriptCiel } from "@/lib/ciel";
 import { cssTheme } from "@/theme/css";
 import { CIELS } from "@/theme/theme";
+import { ECRANS_IPHONE } from "@/theme/logo";
+import Logo from "@/components/ui/Logo";
+import FinDemarrage from "@/components/ui/FinDemarrage";
 import HorlogeCiel from "@/components/ui/HorlogeCiel";
 import Confettis from "@/components/ui/Confettis";
 import Annonce from "@/components/ui/Annonce";
@@ -30,18 +33,31 @@ export const metadata: Metadata = {
   title: { default: "Nuages", template: "%s · Nuages" },
   description: "Chaque jour, un nuage de culture générale et de philosophie à explorer.",
   applicationName: "Nuages",
-  appleWebApp: { capable: true, title: "Nuages", statusBarStyle: "default" },
-  icons: { apple: "/icons/apple-touch-icon.png" },
+  appleWebApp: {
+    capable: true,
+    title: "Nuages",
+    statusBarStyle: "black-translucent",
+    // Écran de démarrage iPhone (fond bleu nuit, logo au centre)
+    startupImage: ECRANS_IPHONE.map(([l, h, lc, hc, d]) => ({
+      url: `/icons/demarrage-${l}x${h}.png`,
+      media: `(device-width: ${lc}px) and (device-height: ${hc}px) and (-webkit-device-pixel-ratio: ${d}) and (orientation: portrait)`,
+    })),
+  },
+  icons: {
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/icons/favicon-32.png", sizes: "32x32", type: "image/png" },
+      { url: "/icons/favicon-16.png", sizes: "16x16", type: "image/png" },
+    ],
+    apple: { url: "/icons/apple-touch-icon.png", sizes: "180x180" },
+  },
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: CIELS.nuit.haut },
-    { color: CIELS.aube.haut },
-  ],
+  themeColor: CIELS.nuit.haut,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -50,8 +66,18 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         <style dangerouslySetInnerHTML={{ __html: cssTheme() }} />
         <script dangerouslySetInnerHTML={{ __html: scriptCiel }} />
+        {/* L'écran de démarrage ne s'affiche qu'une fois par session */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(sessionStorage.getItem("nuages-demarre"))document.documentElement.classList.add("deja-demarre")}catch(e){}`,
+          }}
+        />
       </head>
       <body className="min-h-dvh">
+        <div id="demarrage" aria-hidden>
+          <Logo mot anime />
+        </div>
+        <FinDemarrage />
         <div className="ciel-fond" aria-hidden />
         <div className="etoiles" aria-hidden />
         <div className="astre" aria-hidden />
