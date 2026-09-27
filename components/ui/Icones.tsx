@@ -76,3 +76,35 @@ export const IconePlus = (p: P) => (
     <circle cx="18" cy="12" r="1.3" />
   </svg>
 );
+export const IconeActualiser = (p: P) => (
+  <svg {...base} width={17} height={17} {...p}>
+    <path d="M20 12a8 8 0 1 1-2.3-5.6" />
+    <path d="M20 4v4.5h-4.5" />
+  </svg>
+);
+export const IconeCoeur = ({ plein, ...p }: P & { plein?: boolean }) => (
+  <svg {...base} {...p} fill={plein ? "currentColor" : "none"}>
+    <path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z" />
+  </svg>
+);
+export const IconeRetour = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="m14.5 6-6 6 6 6" />
+  </svg>
+);
+export const IconeHautParleur = (p: P) => (
+  <svg {...base} width={17} height={17} {...p}>
+    <path d="M4 10v4h3.5L12 18V6L7.5 10Z" />
+    <path d="M15.5 9.5a3.5 3.5 0 0 1 0 5M18 7a7 7 0 0 1 0 10" />
+  </svg>
+);
+export const IconeChevron = (p: P) => (
+  <svg {...base} width={16} height={16} {...p}>
+    <path d="m6 9 6 6 6-6" />
+  </svg>
+);
+export const IconeNuagePetit = (p: P) => (
+  <svg {...base} width={15} height={15} {...p}>
+    <path d="M7 18h10a4 4 0 0 0 .6-7.96A5.5 5.5 0 0 0 7.1 9.6 4.2 4.2 0 0 0 7 18Z" />
+  </svg>
+);

@@ -63,6 +63,8 @@ export const citationSchema = z.object({
 export const sectionSchema = z.object({
   intertitre: z.string().min(2),
   texte: z.string().min(20),
+  // Encadré « Le saviez-vous ? » : seulement une information confirmée par les sources
+  saviez_vous: z.string().min(20).max(260).optional(),
   image: imageSchema.optional(),
   citation: citationSchema.optional(),
 });

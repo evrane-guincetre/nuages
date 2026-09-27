@@ -102,9 +102,11 @@ const TRI: Tri[] = Array.from({ length: LIMITE }, () => ({
 export default function Particules({
   etatsRef,
   reduit,
+  opacite,
 }: {
   etatsRef: React.MutableRefObject<Map<string, EtatNuage>>;
   reduit: boolean;
+  opacite: number; // opacité des nuages selon le moment du jour (theme.ts → CIELS)
 }) {
   const texture = useTexture("/textures/cloud.png");
   const mesh = useRef<THREE.InstancedMesh>(null);
@@ -191,7 +193,7 @@ export default function Particules({
         slot.m.compose(_p, _qz.premultiply(_q), _s.set(taille, taille, taille));
         slot.dist = _p.distanceTo(cam);
         slot.c.copy(_c);
-        slot.o = b.opacite * a * (slot.dist < FONDU ? slot.dist / FONDU : 1);
+        slot.o = b.opacite * opacite * a * (slot.dist < FONDU ? slot.dist / FONDU : 1);
         n++;
       }
     }

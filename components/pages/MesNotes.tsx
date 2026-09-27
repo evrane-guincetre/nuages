@@ -9,8 +9,7 @@ import { lireNotes, notesEnMarkdown, telecharger } from "@/lib/fichier";
 import { aujourdhui } from "@/lib/jour";
 import { annoncer } from "@/components/ui/Annonce";
 
-export const boutonCls =
-  "verre rounded-full px-4 py-2.5 text-sm font-medium text-[var(--encre)] transition hover:brightness-105 active:scale-95";
+export const boutonCls = "bouton bouton-secondaire";
 
 export default function MesNotes({ nuages }: { nuages: NuageResume[] }) {
   const pret = useHydrate();
@@ -66,10 +65,10 @@ export default function MesNotes({ nuages }: { nuages: NuageResume[] }) {
         onChange={(e) => setTexte(e.target.value)}
         placeholder="Rechercher dans mes notes…"
         aria-label="Rechercher dans mes notes"
-        className="verre mb-5 w-full rounded-full px-5 py-3 text-[15px] placeholder:text-[var(--encre-douce)] focus:outline-none focus:ring-2 focus:ring-sky-400/60"
+        className="champ mb-5 w-full text-[15px]"
       />
       {!liste.length ? (
-        <p className="verre rounded-3xl p-8 text-center text-[var(--encre-douce)]">
+        <p className="carte rounded-[var(--rayon-carte)] p-8 text-center text-[var(--encre-douce)]">
           {Object.keys(notes).length
             ? "Aucun résultat."
             : "Pas encore de note. Dans chaque nuage, la zone « Ce que j'ai retenu » t'attend."}
@@ -78,12 +77,12 @@ export default function MesNotes({ nuages }: { nuages: NuageResume[] }) {
         <ul className="flex flex-col gap-3">
           {liste.map(([id, n]) => (
             <li key={id}>
-              <Link href={`/nuage/${id}/#notes`} className="verre block rounded-3xl p-5 transition hover:brightness-105">
+              <Link href={`/nuage/${id}/#notes`} className="carte block rounded-[var(--rayon-carte)] p-5 transition hover:brightness-105">
                 <span className="flex items-baseline justify-between gap-3">
-                  <span className="font-serif text-xl">{titres[id] ?? id}</span>
+                  <span className="font-serif text-[1.35rem] font-semibold">{titres[id] ?? id}</span>
                   <span className="shrink-0 text-xs text-[var(--encre-douce)]">{dateCourte(n.modifie)}</span>
                 </span>
-                <span className="mt-2 line-clamp-4 block font-serif text-[17px] leading-relaxed whitespace-pre-line text-[var(--encre)]">
+                <span className="cahier mt-2 line-clamp-4 block rounded-[12px] text-[14.5px] whitespace-pre-line text-[var(--encre)]">
                   {n.texte}
                 </span>
               </Link>

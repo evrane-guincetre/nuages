@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Favoris" };
 
 export default function PageFavoris() {
   return (
-    <PageCadre titre="Favoris" sousTitre="Les nuages que tu as mis de côté." large>
+    <PageCadre titre="Favoris" sousTitre="Les nuages que tu as mis de côté." large onglets="categories">
       <Favoris nuages={getResumes()} />
     </PageCadre>
   );

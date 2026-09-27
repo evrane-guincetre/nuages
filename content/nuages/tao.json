@@ -14,7 +14,7 @@
     "largeur": 926,
     "hauteur": 1688
   },
-  "minute": "Le Tao (on écrit aussi Dao) signifie « la Voie ». C'est l'idée centrale du *Tao Te King* (ou *Daodejing*), un court livre chinois d'environ 5 000 caractères, divisé en 81 chapitres.\n\nLe livre est attribué à Lao-tseu (Laozi), dont le nom veut dire « Vieux Maître ». Selon l'historien chinois Sima Qian, il aurait été archiviste à la cour des Zhou. Quittant la Chine par une passe de l'ouest, il aurait confié au gardien de la frontière, Yin Xi, un livre en deux parties. Beaucoup de spécialistes pensent aujourd'hui que ce personnage est légendaire.\n\nLe Tao est le principe de toutes choses, mais il échappe aux sens et aux mots. La première phrase du livre le dit : « La voie qui peut être exprimée par la parole n'est pas la Voie éternelle. »\n\nPour vivre en accord avec le Tao, le sage pratique le [[wu wei]], le « non-agir » : agir sans forcer et sans calcul égoïste. Son modèle est l'eau, qui fait du bien à tous les êtres sans lutter.",
+  "minute": "Le Tao (on écrit aussi Dao) signifie « la Voie ». C'est l'idée centrale du *Tao Te King* (ou *Daodejing*), un court livre chinois d'environ 5 000 caractères, divisé en 81 chapitres.\n\nLe livre est attribué à Lao-tseu (Laozi), dont le nom veut dire « Vieux Maître ». Selon l'historien chinois Sima Qian, il aurait été archiviste à la cour des Zhou. Quittant la Chine par une passe de l'ouest, il aurait confié au gardien de la frontière, Yin Xi, un livre en deux parties. Beaucoup de spécialistes pensent aujourd'hui que ce personnage est légendaire.\n\nLe Tao est le principe de toutes choses, mais il échappe aux sens et aux mots. La première phrase du livre le dit : « ==La voie qui peut être exprimée par la parole n'est pas la Voie éternelle.== »\n\nPour vivre en accord avec le Tao, le sage pratique le [[wu wei]], le « non-agir » : agir sans forcer et sans calcul égoïste. Son modèle est l'eau, qui fait du bien à tous les êtres sans lutter.",
   "approfondissement": [
     {
       "intertitre": "Lao-tseu, entre histoire et légende",
@@ -22,7 +22,8 @@
     },
     {
       "intertitre": "Des manuscrits sortis de terre",
-      "texte": "Au XXe siècle, l'archéologie a renouvelé notre connaissance du texte. En 1973, à Mawangdui, près de Changsha, on découvre deux manuscrits du *Laozi* sur soie, dans une tombe scellée en 168 avant notre ère. Surprise : les deux grandes parties y sont dans l'ordre inverse de celui des éditions habituelles.\n\nEn 1993, une tombe de Guodian, dans la province du Hubei, livre des lattes de bambou inscrites, datées d'environ 300 avant notre ère. Elles contiennent environ 2 000 caractères qui correspondent au *Laozi*, soit bien plus d'un siècle avant les manuscrits de Mawangdui."
+      "texte": "Au XXe siècle, l'archéologie a renouvelé notre connaissance du texte. En 1973, à Mawangdui, près de Changsha, on découvre deux manuscrits du *Laozi* sur soie, dans une tombe scellée en 168 avant notre ère. Surprise : les deux grandes parties y sont dans l'ordre inverse de celui des éditions habituelles.\n\nEn 1993, une tombe de Guodian, dans la province du Hubei, livre des lattes de bambou inscrites, datées d'environ 300 avant notre ère. Elles contiennent environ 2 000 caractères qui correspondent au *Laozi*, soit bien plus d'un siècle avant les manuscrits de Mawangdui.",
+      "saviez_vous": "Les plus anciens fragments connus du *Tao Te King*, trouvés à Guodian en 1993, sont écrits sur des lattes de bambou datées d'environ 300 avant notre ère."
     },
     {
       "intertitre": "Dao et De",
@@ -41,33 +42,67 @@
   "quiz": [
     {
       "question": "Que signifie le mot « Tao » ?",
-      "choix": ["La Force", "La Voie", "Le Ciel", "Le Maître"],
+      "choix": [
+        "La Force",
+        "La Voie",
+        "Le Ciel",
+        "Le Maître"
+      ],
       "reponse": 1,
       "explication": "Tao (ou Dao) signifie « la Voie »."
     },
     {
       "question": "Le « non-agir » (wu wei) consiste-t-il à ne rien faire du tout ?",
-      "choix": ["Oui, il faut rester immobile", "Non, il s'agit d'agir sans forcer ni chercher son intérêt"],
+      "choix": [
+        "Oui, il faut rester immobile",
+        "Non, il s'agit d'agir sans forcer ni chercher son intérêt"
+      ],
       "reponse": 1,
       "explication": "Le wu wei n'est pas l'inaction totale : c'est une action libérée du désir égoïste, en accord avec le cours des choses."
     },
     {
       "question": "À quoi le chapitre 8 compare-t-il l'homme d'une vertu supérieure ?",
-      "choix": ["À une montagne", "À l'eau", "Au feu", "À un vieil arbre"],
+      "choix": [
+        "À une montagne",
+        "À l'eau",
+        "Au feu",
+        "À un vieil arbre"
+      ],
       "reponse": 1,
       "explication": "« L'homme d'une vertu supérieure est comme l'eau » : elle fait du bien aux êtres et ne lutte point."
     }
   ],
   "glossaire": [
-    { "mot": "wu wei", "definition": "« Non-agir » : agir sans forcer, sans désir égoïste, en suivant le cours naturel des choses." },
-    { "mot": "ziran", "definition": "« Naturel », « spontané » : ce qui est ainsi de soi-même, sans modèle extérieur." },
-    { "mot": "bois brut", "definition": "En chinois pu : le bloc de bois non taillé, image de la simplicité et de l'authenticité." }
+    {
+      "mot": "wu wei",
+      "definition": "« Non-agir » : agir sans forcer, sans désir égoïste, en suivant le cours naturel des choses."
+    },
+    {
+      "mot": "ziran",
+      "definition": "« Naturel », « spontané » : ce qui est ainsi de soi-même, sans modèle extérieur."
+    },
+    {
+      "mot": "bois brut",
+      "definition": "En chinois pu : le bloc de bois non taillé, image de la simplicité et de l'authenticité."
+    }
   ],
   "epoque": "Antiquité",
   "region": "Chine",
-  "themes": ["sagesse", "métaphysique", "religion"],
-  "tags": ["Chine", "taoïsme", "sagesse", "philosophies orientales"],
-  "lies": ["bateau-de-thesee", "socrate"],
+  "themes": [
+    "sagesse",
+    "métaphysique",
+    "religion"
+  ],
+  "tags": [
+    "Chine",
+    "taoïsme",
+    "sagesse",
+    "philosophies orientales"
+  ],
+  "lies": [
+    "bateau-de-thesee",
+    "socrate"
+  ],
   "sources": [
     {
       "titre": "Laozi",

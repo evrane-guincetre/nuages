@@ -1,15 +1,17 @@
 import type { NuageType } from "@/content/schema";
 import { aujourdhui } from "./jour";
 
-export const TYPE_INFO: Record<NuageType, { label: string; pluriel: string; teinte: string }> = {
-  philosophe: { label: "Philosophe", pluriel: "Philosophes", teinte: "#e0b64a" },
-  concept: { label: "Concept", pluriel: "Concepts", teinte: "#6fb3e8" },
-  question: { label: "Grande question", pluriel: "Grandes questions", teinte: "#a38be0" },
-  livre: { label: "Livre", pluriel: "Livres", teinte: "#f08a7a" },
-  courant: { label: "Courant de pensée", pluriel: "Courants de pensée", teinte: "#5fc4a8" },
-  experience: { label: "Expérience de pensée", pluriel: "Expériences de pensée", teinte: "#4cc3c9" },
-  citation: { label: "Citation expliquée", pluriel: "Citations expliquées", teinte: "#e889b5" },
-  culture: { label: "Culture générale", pluriel: "Culture générale", teinte: "#d9b98a" },
+// La couleur de chaque type vient du thème (theme/theme.ts → TEINTES) et change
+// entre le jour et la nuit : on passe donc par une variable CSS.
+export const TYPE_INFO: Record<NuageType, { label: string; court: string; pluriel: string; teinte: string }> = {
+  philosophe: { court: "Philosophe", label: "Philosophe", pluriel: "Philosophes", teinte: "var(--type-philosophe)" },
+  concept: { court: "Concept", label: "Concept", pluriel: "Concepts", teinte: "var(--type-concept)" },
+  question: { court: "Question", label: "Question", pluriel: "Grandes questions", teinte: "var(--type-question)" },
+  livre: { court: "Livre", label: "Livre", pluriel: "Livres", teinte: "var(--type-livre)" },
+  courant: { court: "Courant", label: "Courant", pluriel: "Courants de pensée", teinte: "var(--type-courant)" },
+  experience: { court: "Expérience", label: "Expérience de pensée", pluriel: "Expériences de pensée", teinte: "var(--type-experience)" },
+  citation: { court: "Citation", label: "Citation", pluriel: "Citations expliquées", teinte: "var(--type-citation)" },
+  culture: { court: "Culture", label: "Culture générale", pluriel: "Culture générale", teinte: "var(--type-culture)" },
 };
 
 const MOIS = [

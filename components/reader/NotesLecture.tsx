@@ -36,27 +36,29 @@ export default function NotesLecture({ id }: { id: string }) {
   };
 
   return (
-    <section id="notes" aria-labelledby="titre-notes" className="verre scroll-mt-20 rounded-[2rem] p-6 sm:p-10">
+    <section id="notes" aria-labelledby="titre-notes" className="scroll-mt-24">
       <div className="flex items-baseline justify-between gap-3">
-        <h2 id="titre-notes" className="font-serif text-2xl">
+        <h2 id="titre-notes" className="font-serif text-[1.8rem] font-semibold italic" style={{ color: "var(--titre-section)" }}>
           Ce que j&apos;ai retenu
         </h2>
-        <Link href="/notes/" className="text-xs text-[var(--encre-douce)] underline underline-offset-4">
+        <Link href="/notes/" className="inline-flex min-h-[44px] items-center text-xs text-[var(--encre-douce)] underline underline-offset-4">
           Toutes mes notes
         </Link>
       </div>
       <textarea
         value={texte}
         onChange={(e) => changer(e.target.value)}
-        rows={4}
+        rows={5}
         placeholder="Une idée, une question, un lien avec autre chose…"
-        className="lecture mt-4 w-full resize-y rounded-2xl border border-white/60 bg-white/40 p-4 text-[var(--encre)] placeholder:text-[var(--encre-douce)] focus:outline-none focus:ring-2 focus:ring-sky-400/60 dark:border-white/10 dark:bg-white/5"
+        aria-label="Ce que j'ai retenu"
+        className="cahier mt-2 w-full resize-y rounded-[var(--rayon-moyen)] text-[15px] text-[var(--encre)] placeholder:text-[var(--encre-douce)] focus:outline-2 focus:outline-[var(--accent)]"
+        style={{ border: "1px solid var(--champ-bord)" }}
       />
-      <p className="mt-2 text-xs text-[var(--encre-douce)]" aria-live="polite">
+      <p className="mt-1.5 text-[11.5px] text-[var(--encre-douce)]" aria-live="polite">
         {etat === "…"
           ? "Enregistrement…"
           : note
-            ? `${etat === "✓" ? "Enregistré ✓ · " : ""}Modifié le ${dateCourte(note.modifie)} à ${new Date(note.modifie).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })}`
+            ? `Enregistré automatiquement${etat === "✓" ? " ✓" : ""} · modifié le ${dateCourte(note.modifie)} à ${new Date(note.modifie).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })}`
             : "Enregistré automatiquement sur cet appareil."}
       </p>
     </section>

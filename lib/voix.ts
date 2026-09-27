@@ -24,12 +24,15 @@ function morceaux(texte: string): string[] {
 export function texteParle(md: string): string {
   return md
     .replace(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g, "$1")
+    .replace(/==/g, "")
     .replace(/[*_#>`]/g, "")
     .replace(/\n+/g, ". ")
     .replace(/\.\s*\./g, ".");
 }
 
-export function useVoix() {
+export type Voix = { disponible: boolean; parle: boolean; lire: (texte: string) => void; arreter: () => void };
+
+export function useVoix(): Voix {
   const [parle, setParle] = useState(false);
   const disponible = typeof window !== "undefined" && "speechSynthesis" in window;
 

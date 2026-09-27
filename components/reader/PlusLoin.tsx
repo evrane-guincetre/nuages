@@ -1,95 +1,81 @@
 "use client";
 
-import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import type { Nuage } from "@/content/schema";
 import { TexteRiche } from "./Glossaire";
 import ImageNuage from "./ImageNuage";
 
-export default function PlusLoin({
-  sections,
-  minutes,
-}: {
-  sections: Nuage["approfondissement"];
-  minutes: number;
-}) {
-  const [ouvert, setOuvert] = useState(false);
-
+// « Aller plus loin » : intertitres, encadré « Le saviez-vous ? », images, citations
+export default function PlusLoin({ sections, ouvert }: { sections: Nuage["approfondissement"]; ouvert: boolean }) {
   return (
-    <section aria-labelledby="titre-plus-loin">
-      <button
-        type="button"
-        onClick={() => setOuvert((o) => !o)}
-        aria-expanded={ouvert}
-        className="verre group flex w-full items-center justify-between gap-4 rounded-[2rem] px-6 py-5 text-left transition hover:brightness-105 sm:px-10"
-      >
-        <span>
-          <span id="titre-plus-loin" className="block font-serif text-2xl">
-            Aller plus loin
-          </span>
-          <span className="text-sm text-[var(--encre-douce)]">
-            {sections.length} parties · {minutes} min de lecture
-          </span>
-        </span>
-        <motion.span
-          animate={{ rotate: ouvert ? 180 : 0 }}
-          className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-white/50 text-lg dark:bg-white/10"
-          aria-hidden
+    <AnimatePresence initial={false}>
+      {ouvert && (
+        <motion.section
+          id="plus-loin"
+          aria-labelledby="titre-plus-loin"
+          initial={{ height: 0, opacity: 0 }}
+          animate={{ height: "auto", opacity: 1 }}
+          exit={{ height: 0, opacity: 0 }}
+          transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+          className="scroll-mt-24 overflow-hidden"
         >
-          ↓
-        </motion.span>
-      </button>
-
-      <AnimatePresence initial={false}>
-        {ouvert && (
-          <motion.div
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: "auto", opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden"
-          >
-            <div className="flex flex-col gap-6 pt-6">
+          <div className="mt-8 border-t pt-6" style={{ borderColor: "var(--carte-bord)" }}>
+            <h2 id="titre-plus-loin" className="font-serif text-[2rem] font-semibold italic" style={{ color: "var(--titre-section)" }}>
+              Aller plus loin
+            </h2>
+            <div className="mt-2 flex flex-col gap-7">
               {sections.map((s, i) => (
                 <motion.article
                   key={i}
-                  initial={{ opacity: 0, y: 28 }}
+                  initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: "-60px" }}
-                  transition={{ duration: 0.6, ease: "easeOut" }}
-                  className="verre overflow-hidden rounded-[2rem]"
+                  viewport={{ once: true, margin: "-40px" }}
+                  transition={{ duration: 0.5 }}
                 >
+                  <h3 className="mb-2 text-[17px] font-semibold">{s.intertitre}</h3>
+                  <div className="texte-detail">
+                    <TexteRiche texte={s.texte} />
+                  </div>
+                  {s.saviez_vous && (
+                    <aside
+                      className="mt-5 rounded-[var(--rayon-carte)] px-5 py-4"
+                      style={{ background: "var(--saviez-fond)", border: "1px solid var(--carte-bord)" }}
+                    >
+                      <p className="surtitre !text-[10.5px]" style={{ color: "var(--saviez-titre)" }}>
+                        Le saviez-vous ?
+                      </p>
+                      <div className="mt-1.5 font-serif text-[1.2rem] leading-snug font-semibold [&_em]:italic">
+                        <TexteRiche texte={s.saviez_vous} />
+                      </div>
+                    </aside>
+                  )}
                   {s.image && (
-                    <figure>
-                      <ImageNuage image={s.image} className="max-h-[26rem] w-full object-cover" />
-                      <figcaption className="px-6 pt-2 text-xs text-[var(--encre-douce)] sm:px-10">
+                    <figure className="mt-5">
+                      <ImageNuage image={s.image} className="max-h-[26rem] w-full rounded-[var(--rayon-carte)] object-cover" />
+                      <figcaption className="mt-1.5 text-[11.5px] text-[var(--encre-douce)]">
                         {s.image.legende ?? s.image.alt} — {s.image.credit}, {s.image.licence}
                       </figcaption>
                     </figure>
                   )}
-                  <div className="p-6 sm:p-10">
-                    <h3 className="mb-4 font-serif text-2xl leading-snug sm:text-3xl">{s.intertitre}</h3>
-                    <div className="lecture">
-                      <TexteRiche texte={s.texte} />
-                    </div>
-                    {s.citation && (
-                      <blockquote className="relative mt-8 border-l-2 border-amber-300 pl-6">
-                        <p className="font-serif text-2xl leading-snug italic sm:text-[1.7rem]">
-                          « {s.citation.texte} »
-                        </p>
-                        <footer className="mt-3 text-sm text-[var(--encre-douce)]">
-                          — {s.citation.auteur}
-                          {s.citation.reference && <>, <cite>{s.citation.reference}</cite></>}
-                        </footer>
-                      </blockquote>
-                    )}
-                  </div>
+                  {s.citation && (
+                    <blockquote className="mt-5 border-l-2 pl-5" style={{ borderColor: "var(--accent)" }}>
+                      <p className="font-serif text-[1.45rem] leading-snug font-medium italic">« {s.citation.texte} »</p>
+                      <footer className="mt-2 text-[13px] text-[var(--encre-douce)]">
+                        — {s.citation.auteur}
+                        {s.citation.reference && (
+                          <>
+                            , <cite>{s.citation.reference}</cite>
+                          </>
+                        )}
+                      </footer>
+                    </blockquote>
+                  )}
                 </motion.article>
               ))}
             </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </section>
+          </div>
+        </motion.section>
+      )}
+    </AnimatePresence>
   );
 }

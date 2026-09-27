@@ -5,16 +5,22 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useNuages } from "@/lib/store";
 import { ECHELLES_TEXTE } from "@/lib/ciel";
 import { partagerLien } from "@/lib/partage";
-import { annoncer } from "@/components/ui/Annonce";
-import { useVoix } from "@/lib/voix";
+import type { Voix } from "@/lib/voix";
 
-// Bouton « ⋯ » de la page de lecture
-export default function MenuLecture({ id, titre, texteAudio }: { id: string; titre: string; texteAudio: string }) {
+// Bouton « ⋯ » de la page de lecture : partager, taille du texte, écouter, sources
+export default function MenuLecture({
+  id,
+  titre,
+  voix,
+  texteAudio,
+}: {
+  id: string;
+  titre: string;
+  voix: Voix;
+  texteAudio: string;
+}) {
   const [ouvert, setOuvert] = useState(false);
-  const favori = useNuages((s) => s.favoris.includes(id));
   const taille = useNuages((s) => s.reglages.texte);
-  const { basculerFavori, changerReglages } = useNuages.getState();
-  const voix = useVoix();
   const boite = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -33,12 +39,11 @@ export default function MenuLecture({ id, titre, texteAudio }: { id: string; tit
 
   const changerTaille = (d: number) => {
     const v = Math.max(0, Math.min(ECHELLES_TEXTE.length - 1, taille + d));
-    changerReglages({ texte: v });
+    useNuages.getState().changerReglages({ texte: v });
     window.__ciel?.();
   };
 
-  const item =
-    "flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left text-sm text-[var(--encre)] hover:bg-white/50 dark:hover:bg-white/10";
+  const item = "flex min-h-[44px] w-full items-center gap-3 rounded-[12px] px-3 text-left text-[14px] hover:bg-[var(--carte)]";
 
   return (
     <div ref={boite} className="relative">
@@ -48,19 +53,10 @@ export default function MenuLecture({ id, titre, texteAudio }: { id: string; tit
         aria-expanded={ouvert}
         aria-haspopup="menu"
         aria-label="Plus d'options"
-        className="verre grid h-10 w-10 place-items-center rounded-full text-lg text-[var(--encre)] transition hover:brightness-105"
+        className="bouton-rond bouton-flottant text-lg"
       >
         ⋯
       </button>
-      {voix.parle && (
-        <button
-          type="button"
-          onClick={voix.arreter}
-          className="verre absolute top-0 left-12 flex h-10 items-center gap-2 rounded-full px-4 text-sm whitespace-nowrap"
-        >
-          <span className="animate-pulse">◼</span> Arrêter la lecture
-        </button>
-      )}
       <AnimatePresence>
         {ouvert && (
           <motion.div
@@ -69,22 +65,9 @@ export default function MenuLecture({ id, titre, texteAudio }: { id: string; tit
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -6 }}
             transition={{ duration: 0.14 }}
-            className="verre absolute top-12 left-0 z-50 w-64 rounded-2xl p-1.5"
-            style={{ background: "var(--verre-fort)", transformOrigin: "top left" }}
+            className="carte absolute top-12 right-0 z-50 w-64 rounded-[var(--rayon-moyen)] p-1.5"
+            style={{ background: "var(--carte-forte)", transformOrigin: "top right" }}
           >
-            <button
-              type="button"
-              role="menuitem"
-              className={item}
-              onClick={() => {
-                basculerFavori(id);
-                annoncer(favori ? "Retiré des favoris" : "Ajouté aux favoris ★");
-                setOuvert(false);
-              }}
-            >
-              <span className="w-4 text-center">{favori ? "★" : "☆"}</span>
-              {favori ? "Retirer des favoris" : "Ajouter aux favoris"}
-            </button>
             <button
               type="button"
               role="menuitem"
@@ -94,15 +77,21 @@ export default function MenuLecture({ id, titre, texteAudio }: { id: string; tit
                 setOuvert(false);
               }}
             >
-              <span className="w-4 text-center">⤴</span> Partager
+              <span className="w-4 text-center">⤴</span> Partager le lien
             </button>
-            <div className="flex items-center gap-3 px-3 py-2 text-sm">
+            <div className="flex min-h-[44px] items-center gap-3 px-3 text-[14px]">
               <span className="w-4 text-center">Aa</span>
               <span className="flex-1">Taille du texte</span>
-              <button type="button" onClick={() => changerTaille(-1)} disabled={taille <= 0} className="h-8 w-8 rounded-full bg-white/60 disabled:opacity-40 dark:bg-white/10" aria-label="Texte plus petit">
+              <button type="button" onClick={() => changerTaille(-1)} disabled={taille <= 0} className="bouton-rond !h-9 !w-9 disabled:opacity-40" aria-label="Texte plus petit">
                 −
               </button>
-              <button type="button" onClick={() => changerTaille(1)} disabled={taille >= ECHELLES_TEXTE.length - 1} className="h-8 w-8 rounded-full bg-white/60 disabled:opacity-40 dark:bg-white/10" aria-label="Texte plus grand">
+              <button
+                type="button"
+                onClick={() => changerTaille(1)}
+                disabled={taille >= ECHELLES_TEXTE.length - 1}
+                className="bouton-rond !h-9 !w-9 disabled:opacity-40"
+                aria-label="Texte plus grand"
+              >
                 +
               </button>
             </div>

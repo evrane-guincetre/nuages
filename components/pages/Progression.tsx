@@ -20,8 +20,8 @@ function meilleureSerie(jours: string[]): number {
 
 function Tuile({ valeur, label, detail }: { valeur: React.ReactNode; label: string; detail?: string }) {
   return (
-    <div className="verre flex flex-col rounded-3xl p-4">
-      <span className="font-serif text-4xl leading-none tabular-nums">{valeur}</span>
+    <div className="carte flex flex-col rounded-[var(--rayon-carte)] p-4">
+      <span className="font-serif text-4xl leading-none font-semibold tabular-nums [font-variant-numeric:lining-nums]">{valeur}</span>
       <span className="mt-2 text-sm font-medium">{label}</span>
       {detail && <span className="text-xs text-[var(--encre-douce)]">{detail}</span>}
     </div>
@@ -62,31 +62,29 @@ export default function Progression({ nuages }: { nuages: NuageResume[] }) {
         <Tuile valeur={`${epoquesLues.size}/${epoquesDispo.length}`} label="époques explorées" />
       </div>
 
-      <section className="verre rounded-3xl p-5">
-        <h2 className="mb-3 font-serif text-xl">Ces 12 dernières semaines</h2>
-        <p className="mb-3 text-xs text-[var(--encre-douce)]">Chaque case est un jour ; bleu = au moins un nuage lu.</p>
+      <section className="carte rounded-[var(--rayon-carte)] p-5">
+        <h2 className="mb-3 font-serif text-[1.4rem] font-semibold">Ces 12 dernières semaines</h2>
+        <p className="mb-3 text-xs text-[var(--encre-douce)]">Chaque case est un jour ; case colorée = au moins un nuage lu.</p>
         <div className="grid w-max grid-flow-col gap-1" style={{ gridTemplateRows: "repeat(7, 16px)", gridTemplateColumns: "repeat(12, 16px)" }}>
           {cases.map((j) => (
             <span
               key={j}
               title={dateCourte(j)}
-              className={`rounded-[4px] ${actifs.has(j) ? "bg-sky-400 dark:bg-sky-300" : "bg-black/5 dark:bg-white/10"} ${j === auj ? "ring-2 ring-amber-300" : ""}`}
+              className="rounded-[4px]"
+              style={{ background: actifs.has(j) ? "var(--accent)" : "var(--champ-bord)", outline: j === auj ? "2px solid var(--encre-douce)" : undefined }}
             />
           ))}
         </div>
       </section>
 
       <section>
-        <h2 className="mb-3 font-serif text-2xl">Époques explorées</h2>
+        <h2 className="mb-3 font-serif text-[1.7rem] font-semibold">Époques explorées</h2>
         <div className="flex flex-wrap gap-2">
           {EPOQUES.map((e) => (
             <span
               key={e}
-              className={`rounded-full px-3.5 py-1.5 text-sm ${
-                epoquesLues.has(e)
-                  ? "bg-amber-200 font-medium text-amber-950"
-                  : "verre text-[var(--encre-douce)]"
-              }`}
+              className={`badge !px-3.5 !py-1.5 !text-sm ${epoquesLues.has(e) ? "!font-semibold" : "!text-[var(--encre-douce)]"}`}
+              style={epoquesLues.has(e) ? { background: "var(--bouton-fond)", color: "var(--bouton-texte)", borderColor: "var(--bouton-fond)" } : undefined}
             >
               {epoquesLues.has(e) ? "✓ " : ""}
               {e}
@@ -96,8 +94,8 @@ export default function Progression({ nuages }: { nuages: NuageResume[] }) {
       </section>
 
       <section>
-        <h2 className="mb-3 font-serif text-2xl">Par type de sujet</h2>
-        <div className="verre flex flex-col gap-3 rounded-3xl p-5">
+        <h2 className="mb-3 font-serif text-[1.7rem] font-semibold">Par type de sujet</h2>
+        <div className="carte flex flex-col gap-3 rounded-[var(--rayon-carte)] p-5">
           {TYPES.map((t) => {
             const tous = nuages.filter((n) => n.type === t);
             const l = tous.filter((n) => lectures[n.id]).length;
@@ -117,8 +115,8 @@ export default function Progression({ nuages }: { nuages: NuageResume[] }) {
       </section>
 
       <section>
-        <h2 className="mb-3 font-serif text-2xl">Révisions</h2>
-        <div className="verre rounded-3xl p-5 text-[15px]">
+        <h2 className="mb-3 font-serif text-[1.7rem] font-semibold">Révisions</h2>
+        <div className="carte rounded-[var(--rayon-carte)] p-5 text-[15px]">
           {dus.length ? (
             <p>
               À revoir aujourd&apos;hui :{" "}

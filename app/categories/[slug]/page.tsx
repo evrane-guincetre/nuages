@@ -27,6 +27,7 @@ export default async function PageCategorie({ params }: PageProps<"/categories/[
 
   return (
     <PageCadre
+      onglets="categories"
       titre={c.label}
       sousTitre={
         <>

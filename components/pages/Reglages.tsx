@@ -11,8 +11,8 @@ import { annoncer } from "@/components/ui/Annonce";
 
 function Section({ titre, children }: { titre: string; children: React.ReactNode }) {
   return (
-    <section className="verre rounded-3xl p-5 sm:p-6">
-      <h2 className="mb-4 font-serif text-2xl">{titre}</h2>
+    <section className="carte rounded-[var(--rayon-carte)] p-5 sm:p-6">
+      <h2 className="mb-4 font-serif text-[1.7rem] font-semibold">{titre}</h2>
       <div className="flex flex-col gap-5">{children}</div>
     </section>
   );
@@ -39,11 +39,7 @@ function Choix<T extends string>({
             type="button"
             aria-pressed={valeur === o.v}
             onClick={() => onChange(o.v)}
-            className={`rounded-full px-3.5 py-2 text-sm transition ${
-              valeur === o.v
-                ? "bg-sky-600 font-medium text-white shadow dark:bg-sky-300 dark:text-slate-900"
-                : "bg-white/50 text-[var(--encre)] hover:bg-white/80 dark:bg-white/10 dark:hover:bg-white/20"
-            }`}
+            className={`bouton !px-4 !text-[14px] ${valeur === o.v ? "bouton-principal" : "bouton-secondaire"}`}
           >
             {o.label}
           </button>
@@ -146,9 +142,9 @@ export default function Reglages({ nuages }: { nuages: NuageResume[] }) {
             max={ECHELLES_TEXTE.length - 1}
             value={r.texte}
             onChange={(e) => changer({ texte: Number(e.target.value) })}
-            className="accent-sky-600"
+            className="accent-[var(--accent)]"
           />
-          <span className="lecture rounded-2xl bg-white/40 p-4 dark:bg-white/5">
+          <span className="lecture rounded-[var(--rayon-moyen)] p-4" style={{ background: "var(--champ-fond)" }}>
             « Une vie sans examen ne vaut pas d&apos;être vécue. »
           </span>
         </label>
@@ -166,7 +162,7 @@ export default function Reglages({ nuages }: { nuages: NuageResume[] }) {
             max={10}
             value={r.nombre}
             onChange={(e) => changer({ nombre: Number(e.target.value) })}
-            className="accent-sky-600"
+            className="accent-[var(--accent)]"
           />
           <span className="text-xs text-[var(--encre-douce)]">Nuage du jour compris.</span>
         </label>
@@ -174,8 +170,8 @@ export default function Reglages({ nuages }: { nuages: NuageResume[] }) {
           <legend className="mb-2 text-sm font-medium">Types de sujets proposés</legend>
           <div className="grid gap-2 sm:grid-cols-2">
             {TYPES.map((t) => (
-              <label key={t} className="flex items-center gap-3 rounded-2xl bg-white/40 px-3 py-2.5 text-sm dark:bg-white/5">
-                <input type="checkbox" checked={r.types.includes(t)} onChange={() => basculerType(t)} className="h-4 w-4 accent-sky-600" />
+              <label key={t} className="flex min-h-[44px] items-center gap-3 rounded-[var(--rayon-moyen)] px-3 text-sm" style={{ background: "var(--champ-fond)" }}>
+                <input type="checkbox" checked={r.types.includes(t)} onChange={() => basculerType(t)} className="h-4 w-4 accent-[var(--accent)]" />
                 <span className="h-2.5 w-2.5 rounded-full" style={{ background: TYPE_INFO[t].teinte }} />
                 {TYPE_INFO[t].pluriel}
               </label>
@@ -187,7 +183,7 @@ export default function Reglages({ nuages }: { nuages: NuageResume[] }) {
             type="checkbox"
             checked={r.revisions}
             onChange={(e) => changer({ revisions: e.target.checked })}
-            className="mt-0.5 h-4 w-4 accent-sky-600"
+            className="mt-0.5 h-4 w-4 accent-[var(--accent)]"
           />
           <span>
             <span className="font-medium">Révisions</span>
@@ -206,7 +202,7 @@ export default function Reglages({ nuages }: { nuages: NuageResume[] }) {
                   <button
                     type="button"
                     onClick={() => demasquer(id)}
-                    className="rounded-full bg-white/50 px-3 py-1.5 text-sm dark:bg-white/10"
+                    className="bouton bouton-secondaire !text-[13px]"
                     title="Proposer à nouveau"
                   >
                     {nuages.find((x) => x.id === id)?.titre ?? id} · rétablir
@@ -237,10 +233,10 @@ export default function Reglages({ nuages }: { nuages: NuageResume[] }) {
           la retrouver sur un autre téléphone.
         </p>
         <div className="flex flex-wrap gap-2">
-          <button type="button" onClick={exporterTout} className="verre rounded-full px-4 py-2.5 text-sm font-medium">
+          <button type="button" onClick={exporterTout} className="bouton bouton-secondaire">
             ⤓ Exporter une sauvegarde
           </button>
-          <button type="button" onClick={() => fichier.current?.click()} className="verre rounded-full px-4 py-2.5 text-sm font-medium">
+          <button type="button" onClick={() => fichier.current?.click()} className="bouton bouton-secondaire">
             ⤒ Restaurer une sauvegarde
           </button>
           <input
@@ -257,7 +253,7 @@ export default function Reglages({ nuages }: { nuages: NuageResume[] }) {
           <button
             type="button"
             onClick={() => changer({ ...REGLAGES_DEFAUT })}
-            className="rounded-full px-4 py-2.5 text-sm text-[var(--encre-douce)] underline underline-offset-4"
+            className="bouton text-[var(--encre-douce)] underline underline-offset-4"
           >
             Réglages par défaut
           </button>
@@ -266,12 +262,13 @@ export default function Reglages({ nuages }: { nuages: NuageResume[] }) {
           <button
             type="button"
             onClick={() => setConfirmer(true)}
-            className="w-max rounded-full bg-rose-100 px-4 py-2.5 text-sm font-medium text-rose-900 dark:bg-rose-400/20 dark:text-rose-100"
+            className="bouton w-max"
+            style={{ background: "var(--erreur-fond)", color: "var(--erreur)", border: "1px solid var(--erreur)" }}
           >
             Réinitialiser ma progression…
           </button>
         ) : (
-          <div className="rounded-2xl bg-rose-100/80 p-4 text-sm text-rose-950 dark:bg-rose-400/15 dark:text-rose-50">
+          <div className="rounded-[var(--rayon-moyen)] p-4 text-sm" style={{ background: "var(--erreur-fond)", border: "1px solid var(--erreur)" }}>
             <p>
               Effacer l&apos;historique de lecture, les résultats des quiz, les révisions et la série de jours ? Tes notes,
               favoris et réglages sont gardés. Cette action est définitive.
@@ -284,11 +281,12 @@ export default function Reglages({ nuages }: { nuages: NuageResume[] }) {
                   setConfirmer(false);
                   annoncer("Progression remise à zéro");
                 }}
-                className="rounded-full bg-rose-600 px-4 py-2 font-medium text-white"
+                className="bouton"
+                style={{ background: "var(--erreur)", color: "var(--accent-texte)" }}
               >
                 Oui, tout effacer
               </button>
-              <button type="button" onClick={() => setConfirmer(false)} className="rounded-full px-4 py-2 underline">
+              <button type="button" onClick={() => setConfirmer(false)} className="bouton underline">
                 Annuler
               </button>
             </div>

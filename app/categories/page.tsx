@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "Catégories" };
 
 export default function PageCategories() {
   return (
-    <PageCadre titre="Catégories" sousTitre="Types de sujets, époques et grands thèmes : où en es-tu ?" large>
+    <PageCadre titre="Catégories" sousTitre="Types de sujets, époques et grands thèmes : où en es-tu ?" large onglets="categories">
       <ListeCategories groupes={categories(getResumes())} />
     </PageCadre>
   );

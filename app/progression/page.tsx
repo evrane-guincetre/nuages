@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Progression" };
 
 export default function PageProgression() {
   return (
-    <PageCadre titre="Progression" sousTitre="Ta série, tes lectures, tes quiz et les époques explorées." large>
+    <PageCadre titre="Progression" sousTitre="Ta série, tes lectures, tes quiz et les époques explorées." large onglets="progres">
       <Progression nuages={getResumes()} />
     </PageCadre>
   );

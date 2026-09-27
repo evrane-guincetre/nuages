@@ -2,6 +2,7 @@
 
 import type { NuageResume } from "@/content/schema";
 import { TYPE_INFO, dateCourte } from "@/lib/types";
+import TypeNuage from "@/components/ui/TypeNuage";
 
 export type StatutNuage = {
   lu: boolean;
@@ -10,7 +11,18 @@ export type StatutNuage = {
   favori: boolean;
 };
 
-// Titre et vignette d'un nuage : du vrai HTML posé par-dessus la scène 3D
+// Silhouettes de nuage (SVG). Tailles fixes : le texte s'adapte à l'intérieur.
+const FORME_PETIT = {
+  vb: "0 0 208 118",
+  d: "M40 112C18 112 6 96 11 79 15 64 29 58 42 60 43 40 61 27 82 31 92 13 120 8 138 24 150 17 173 23 177 45 195 47 204 63 201 80 198 99 184 112 166 112Z",
+};
+const FORME_JOUR = {
+  vb: "0 0 340 196",
+  d: "M52 188C22 188 6 166 13 142 19 121 40 110 62 114 63 80 94 58 126 66 142 32 186 22 214 46 232 36 262 44 272 72 302 70 328 94 330 124 334 160 312 188 280 188Z",
+};
+
+// Titre et informations d'un nuage : du vrai HTML en forme de nuage, posé sur la
+// scène 3D (ou seul dans la version 2D).
 export default function Etiquette({
   nuage,
   grand,
@@ -30,12 +42,17 @@ export default function Etiquette({
   onMenu: (x: number, y: number) => void;
   onAppui: (e: React.PointerEvent) => void;
 }) {
-  const info = TYPE_INFO[nuage.type];
-  const surtitre = statut.revoir
-    ? "↻ À revoir"
-    : grand
-      ? `Nuage du jour · ${info.label}`
-      : info.label;
+  const forme = grand ? FORME_JOUR : FORME_PETIT;
+  const long = nuage.titre.length > 24;
+  const classes = [
+    "etiquette relative block text-center transition-[transform,filter] duration-300",
+    grand
+      ? "h-[172px] w-[300px] sm:h-[196px] sm:w-[340px] xl:h-[224px] xl:w-[390px]"
+      : "h-[104px] w-[184px] sm:h-[114px] sm:w-[202px] xl:h-[128px] xl:w-[226px]",
+    actif ? "scale-[1.06] brightness-[1.04]" : "",
+    statut.revoir ? "forme-revoir" : "",
+  ].join(" ");
+
   return (
     <button
       type="button"
@@ -50,65 +67,73 @@ export default function Etiquette({
       }}
       onFocus={() => onSurvol(true)}
       onBlur={() => onSurvol(false)}
-      className={`verre etiquette flex w-max items-center gap-2.5 rounded-full text-left transition-transform duration-300 select-none ${
-        actif ? "scale-105" : ""
-      } ${grand ? "py-1.5 pl-1.5 pr-5" : "py-1 pl-1 pr-3.5"}`}
+      aria-label={`${grand ? "Nuage du jour : " : ""}${nuage.titre} (${TYPE_INFO[nuage.type].label})${statut.revoir ? ", à revoir" : statut.lu ? ", déjà lu" : ""}`}
+      className={classes}
       style={{
         touchAction: "none",
         pointerEvents: "auto",
-        boxShadow: actif
-          ? `0 0 0 2px ${info.teinte}66, var(--ombre)`
-          : statut.revoir
-            ? "0 0 0 2px #a78bfa88, var(--ombre)"
-            : undefined,
+        filter: grand
+          ? "drop-shadow(0 0 28px var(--nuage-jour-halo))"
+          : "drop-shadow(0 10px 14px var(--nuage-ombre))",
       }}
     >
-      <span className="relative shrink-0">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={nuage.vignette}
-          alt=""
-          draggable={false}
-          loading="lazy"
-          className={`rounded-full object-cover ${grand ? "h-14 w-14" : "h-9 w-9 sm:h-10 sm:w-10"}`}
+      <svg viewBox={forme.vb} className="absolute inset-0 h-full w-full overflow-visible" aria-hidden>
+        <path
+          d={forme.d}
+          className="forme"
+          fill={grand ? "var(--nuage-jour-fond)" : statut.revoir ? "var(--revoir-forme)" : "var(--nuage-fond)"}
+          stroke={grand ? "transparent" : statut.revoir ? "var(--revoir)" : "var(--nuage-contour)"}
+          strokeWidth={1.2}
+          vectorEffect="non-scaling-stroke"
         />
-        {statut.revoir ? (
-          <span
-            className="absolute -right-0.5 -bottom-0.5 grid h-4.5 w-4.5 place-items-center rounded-full bg-violet-300 text-[10px] text-violet-950 ring-2 ring-white"
-            title="À revoir"
-          >
-            ↻
-          </span>
-        ) : statut.lu ? (
-          <span
-            className="absolute -right-0.5 -bottom-0.5 grid h-4.5 w-4.5 place-items-center rounded-full bg-amber-300 text-[10px] text-amber-900 ring-2 ring-white"
-            title="Déjà lu"
-          >
-            ✓
-          </span>
-        ) : null}
-        {statut.favori && (
-          <span className="absolute -top-1 -left-1 text-[13px] drop-shadow" title="Favori">
-            ★
-          </span>
-        )}
-      </span>
-      <span className="flex flex-col leading-tight">
-        <span
-          className={`${statut.revoir ? "text-violet-600 dark:text-violet-300" : "teinte-texte"} text-[10px] font-medium tracking-wider whitespace-nowrap uppercase`}
-          style={statut.revoir ? undefined : { color: info.teinte }}
-        >
-          {surtitre}
-        </span>
-        <span
-          className={`font-serif whitespace-nowrap text-[var(--encre)] ${grand ? "text-xl" : "text-[14px] sm:text-[15px]"}`}
-        >
-          {nuage.titre}
-        </span>
-        {statut.revoir && statut.vuLe && (
-          <span className="text-[10px] whitespace-nowrap text-[var(--encre-douce)]">
-            Vu pour la dernière fois le {dateCourte(statut.vuLe)}
-          </span>
+      </svg>
+
+      <span
+        className={`absolute inset-x-[9%] flex flex-col items-center justify-center gap-0.5 leading-tight ${
+          grand ? "top-[30%] bottom-[7%]" : "top-[33%] bottom-[8%]"
+        }`}
+      >
+        {grand ? (
+          <>
+            <span
+              className="surtitre rounded-full px-2.5 py-[3px] !text-[9.5px]"
+              style={{ background: "var(--badge-jour-fond)", color: "var(--badge-jour-texte)" }}
+            >
+              <span className="nuit-seulement">✦ </span>Nuage du jour<span className="nuit-seulement"> ✦</span>
+            </span>
+            <span className="mt-1 font-serif text-[1.55rem] font-bold sm:text-[1.75rem]" style={{ color: "var(--nuage-jour-texte)" }}>
+              {nuage.titre}
+            </span>
+            <span className="line-clamp-2 text-[12px] leading-snug opacity-80" style={{ color: "var(--nuage-jour-texte)" }}>
+              {nuage.accroche}
+            </span>
+            <span className="mt-0.5 text-[10.5px] opacity-70" style={{ color: "var(--nuage-jour-texte)" }}>
+              {TYPE_INFO[nuage.type].label} · 1 min
+              {statut.lu && " · ✓ Lu"}
+            </span>
+          </>
+        ) : (
+          <>
+            {statut.revoir ? (
+              <span className="surtitre !text-[9.5px]" style={{ color: "var(--revoir)" }}>
+                À revoir
+              </span>
+            ) : (
+              <TypeNuage type={nuage.type} court suffixe={statut.lu ? "Lu" : undefined} className="!text-[9.5px]" />
+            )}
+            <span
+              className={`line-clamp-2 font-serif font-semibold ${long ? "text-[15px] sm:text-[16px]" : "text-[17.5px] sm:text-[19px]"}`}
+              style={{ color: "var(--nuage-texte)" }}
+            >
+              {statut.favori && <span className="mr-1 text-[0.8em]" style={{ color: "var(--accent)" }}>★</span>}
+              {nuage.titre}
+            </span>
+            {statut.revoir && statut.vuLe && (
+              <span className="text-[9.5px] opacity-80" style={{ color: "var(--revoir)" }}>
+                vu le {dateCourte(statut.vuLe)}
+              </span>
+            )}
+          </>
         )}
       </span>
     </button>

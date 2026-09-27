@@ -4,6 +4,9 @@ import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import type { Nuage } from "@/content/schema";
 
+const LETTRES = ["A", "B", "C", "D"];
+
+// Mini-quiz : une question à la fois (« 1 / 3 »), bonne réponse mise en valeur
 export default function Quiz({
   questions,
   onTermine,
@@ -11,96 +14,111 @@ export default function Quiz({
   questions: Nuage["quiz"];
   onTermine: (score: number, total: number) => void;
 }) {
+  const [etape, setEtape] = useState(0);
   const [reponses, setReponses] = useState<(number | null)[]>(() => questions.map(() => null));
-  const [signale, setSignale] = useState(false);
+  const fini = etape >= questions.length;
+  const score = reponses.filter((r, i) => r === questions[i].reponse).length;
 
-  const repondre = (q: number, c: number) => {
-    if (reponses[q] !== null) return;
-    const suite = reponses.map((r, i) => (i === q ? c : r));
+  const repondre = (c: number) => {
+    if (reponses[etape] !== null) return;
+    const suite = reponses.map((r, i) => (i === etape ? c : r));
     setReponses(suite);
-    if (!signale && suite.every((r) => r !== null)) {
-      setSignale(true);
-      const score = suite.filter((r, i) => r === questions[i].reponse).length;
-      onTermine(score, questions.length);
+    if (suite.every((r) => r !== null)) {
+      onTermine(suite.filter((r, i) => r === questions[i].reponse).length, questions.length);
     }
   };
 
-  const score = reponses.filter((r, i) => r === questions[i].reponse).length;
-  const fini = reponses.every((r) => r !== null);
+  const q = questions[Math.min(etape, questions.length - 1)];
+  const choisi = reponses[etape];
 
   return (
-    <section aria-labelledby="titre-quiz" className="verre rounded-[2rem] p-6 sm:p-10">
-      <h2 id="titre-quiz" className="font-serif text-2xl">
-        Mini-quiz
-      </h2>
-      <p className="mt-1 text-sm text-[var(--encre-douce)]">Les réponses sont dans le texte.</p>
+    <section aria-labelledby="titre-quiz" className="carte rounded-[var(--rayon-carte)] p-5 sm:p-7">
+      <div className="flex items-center justify-between">
+        <h2 id="titre-quiz" className="surtitre" style={{ color: "var(--or)" }}>
+          Mini-quiz
+        </h2>
+        <span className="surtitre tabular-nums" style={{ color: "var(--or)" }}>
+          {Math.min(etape + 1, questions.length)} / {questions.length}
+        </span>
+      </div>
 
-      <ol className="mt-6 flex flex-col gap-8">
-        {questions.map((q, qi) => {
-          const choisi = reponses[qi];
-          return (
-            <li key={qi}>
-              <p className="font-serif text-xl leading-snug">
-                <span className="mr-2 text-[var(--encre-douce)]">{qi + 1}.</span>
-                {q.question}
-              </p>
-              <div className="mt-3 grid gap-2 sm:grid-cols-2">
-                {q.choix.map((c, ci) => {
-                  const bon = ci === q.reponse;
-                  const etat =
-                    choisi === null ? "neutre" : bon ? "bon" : ci === choisi ? "faux" : "eteint";
-                  return (
-                    <motion.button
-                      key={ci}
-                      type="button"
-                      disabled={choisi !== null}
-                      onClick={() => repondre(qi, ci)}
-                      animate={etat === "faux" ? { x: [0, -6, 6, -4, 4, 0] } : etat === "bon" && ci === choisi ? { scale: [1, 1.04, 1] } : {}}
-                      transition={{ duration: 0.4 }}
-                      className={`rounded-2xl border px-4 py-3 text-left text-[15px] transition ${
-                        etat === "neutre"
-                          ? "border-white/60 bg-white/40 hover:bg-white/70 dark:border-white/10 dark:bg-white/5 dark:hover:bg-white/10"
-                          : etat === "bon"
-                            ? "border-emerald-400 bg-emerald-100/80 text-emerald-950 dark:bg-emerald-400/20 dark:text-emerald-100"
-                            : etat === "faux"
-                              ? "border-rose-400 bg-rose-100/80 text-rose-950 dark:bg-rose-400/20 dark:text-rose-100"
-                              : "border-transparent bg-white/20 opacity-60 dark:bg-white/5"
-                      }`}
-                    >
-                      {c}
-                    </motion.button>
-                  );
-                })}
-              </div>
-              <AnimatePresence>
-                {choisi !== null && (
-                  <motion.p
-                    initial={{ opacity: 0, height: 0 }}
-                    animate={{ opacity: 1, height: "auto" }}
-                    className="mt-3 overflow-hidden text-[15px] leading-relaxed text-[var(--encre-douce)]"
+      <AnimatePresence mode="wait">
+        {!fini ? (
+          <motion.div
+            key={etape}
+            initial={{ opacity: 0, x: 24 }}
+            animate={{ opacity: 1, x: 0 }}
+            exit={{ opacity: 0, x: -24 }}
+            transition={{ duration: 0.25 }}
+          >
+            <p className="mt-3 font-serif text-[1.45rem] leading-snug font-semibold">{q.question}</p>
+            <div className="mt-4 flex flex-col gap-2">
+              {q.choix.map((c, ci) => {
+                const bon = ci === q.reponse;
+                const etat = choisi === null ? "neutre" : bon ? "bon" : ci === choisi ? "faux" : "eteint";
+                return (
+                  <motion.button
+                    key={ci}
+                    type="button"
+                    disabled={choisi !== null}
+                    onClick={() => repondre(ci)}
+                    animate={etat === "faux" ? { x: [0, -6, 6, -4, 4, 0] } : {}}
+                    transition={{ duration: 0.35 }}
+                    className="flex min-h-[48px] items-center justify-between gap-3 rounded-[var(--rayon-moyen)] px-4 py-2.5 text-left text-[15px] transition"
+                    style={{
+                      background:
+                        etat === "bon" ? "var(--succes-fond)" : etat === "faux" ? "var(--erreur-fond)" : "var(--champ-fond)",
+                      border: `1.5px solid ${
+                        etat === "bon" ? "var(--succes)" : etat === "faux" ? "var(--erreur)" : "var(--champ-bord)"
+                      }`,
+                      opacity: etat === "eteint" ? 0.55 : 1,
+                    }}
                   >
-                    <strong className="text-[var(--encre)]">
-                      {choisi === q.reponse ? "Bonne réponse. " : "Pas tout à fait. "}
-                    </strong>
-                    {q.explication}
-                  </motion.p>
-                )}
-              </AnimatePresence>
-            </li>
-          );
-        })}
-      </ol>
-
-      {fini && (
-        <motion.p
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="mt-8 rounded-2xl bg-white/40 p-4 text-center font-serif text-xl dark:bg-white/5"
-        >
-          {score === questions.length ? "Parfait ! " : ""}
-          {score} / {questions.length} bonne{score > 1 ? "s" : ""} réponse{score > 1 ? "s" : ""}
-        </motion.p>
-      )}
+                    <span>
+                      <span className="mr-2 text-[var(--encre-douce)]">{LETTRES[ci]} ·</span>
+                      {c}
+                    </span>
+                    {etat === "bon" && <span style={{ color: "var(--succes)" }}>✓</span>}
+                    {etat === "faux" && <span style={{ color: "var(--erreur)" }}>✕</span>}
+                  </motion.button>
+                );
+              })}
+            </div>
+            {choisi !== null && (
+              <motion.div initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }}>
+                <p className="mt-4 text-[14.5px] leading-relaxed">
+                  <strong style={{ color: choisi === q.reponse ? "var(--succes)" : "var(--erreur)" }}>
+                    {choisi === q.reponse ? "Bonne réponse ! " : "Pas tout à fait. "}
+                  </strong>
+                  <span className="text-[var(--encre-douce)]">{q.explication}</span>
+                </p>
+                <button type="button" onClick={() => setEtape((e) => e + 1)} className="bouton bouton-secondaire mt-4">
+                  {etape + 1 < questions.length ? "Question suivante →" : "Voir mon score"}
+                </button>
+              </motion.div>
+            )}
+          </motion.div>
+        ) : (
+          <motion.div key="fin" initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} className="py-4 text-center">
+            <p className="font-serif text-[2.4rem] font-semibold">
+              {score} / {questions.length}
+            </p>
+            <p className="text-[15px] text-[var(--encre-douce)]">
+              {score === questions.length ? "Parfait, tout est juste !" : score > 0 ? "Pas mal ! Relis le texte pour la suite." : "Relis le texte et retente ta chance."}
+            </p>
+            <button
+              type="button"
+              onClick={() => {
+                setReponses(questions.map(() => null));
+                setEtape(0);
+              }}
+              className="bouton bouton-secondaire mt-4"
+            >
+              Recommencer
+            </button>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </section>
   );
 }

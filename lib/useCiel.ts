@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { lireCiel, type EtatCiel } from "./ciel";
+import { CIEL_DEFAUT, lireCiel, type EtatCiel } from "./ciel";
 
 declare global {
   interface Window {
@@ -11,7 +11,7 @@ declare global {
 
 // Suit les couleurs du ciel posées par le script de lib/ciel.ts
 export function useCiel(): EtatCiel {
-  const [etat, setEtat] = useState<EtatCiel>({ phase: "jour", nuit: false, nuage: "#ffffff" });
+  const [etat, setEtat] = useState<EtatCiel>(CIEL_DEFAUT);
   useEffect(() => {
     const maj = () => setEtat(lireCiel());
     maj();

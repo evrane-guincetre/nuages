@@ -1,17 +1,21 @@
 "use client";
 
-import { useCallback, useEffect, useRef } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
 import type { Nuage, NuageResume } from "@/content/schema";
-import { TYPE_INFO, dateCourte, dateFr } from "@/lib/types";
+import { TYPE_INFO, dateFr } from "@/lib/types";
 import { serie, useHydrate, useNuages } from "@/lib/store";
-import { texteParle } from "@/lib/voix";
+import { aujourdhui, ecartJours } from "@/lib/jour";
+import { texteParle, useVoix } from "@/lib/voix";
+import { annoncer } from "@/components/ui/Annonce";
 import { lancerConfettis } from "@/components/ui/Confettis";
 import FondBrume from "@/components/ui/FondBrume";
+import { IconeChevron, IconeCoeur, IconeHautParleur, IconeNuagePetit, IconeRetour } from "@/components/ui/Icones";
 import { GlossaireProvider } from "./Glossaire";
 import ImageNuage from "./ImageNuage";
-import Minute from "./Minute";
+import { BarreMinute, TexteMinute, useMinuteur } from "./Minute";
 import PlusLoin from "./PlusLoin";
 import Quiz from "./Quiz";
 import Video from "./Video";
@@ -28,10 +32,15 @@ const apparait = {
 // Temps passé sur la page (visible) avant de compter une lecture
 const TEMPS_LECTURE = 20_000;
 
+const ordinal = (n: number) => (n === 1 ? "1re" : `${n}e`);
+
+// Page de lecture, dans l'ordre du guide de design :
+// barre du haut · image · badges et titre · barre de 60 s · texte 1 minute ·
+// Écouter / Aller plus loin · sections détaillées · vidéo · quiz · notes ·
+// nuages liés · sources · pied de page.
 export default function Lecture({
   nuage,
   lies,
-  minutesPlusLoin,
   sources,
 }: {
   nuage: Nuage;
@@ -39,11 +48,15 @@ export default function Lecture({
   minutesPlusLoin: number;
   sources: React.ReactNode;
 }) {
+  const router = useRouter();
   const info = TYPE_INFO[nuage.type];
   const pret = useHydrate();
+  const voix = useVoix();
+  const [plusLoin, setPlusLoin] = useState(false);
   const enregistrerLecture = useNuages((s) => s.enregistrerLecture);
   const enregistrerQuiz = useNuages((s) => s.enregistrerQuiz);
   const lecture = useNuages((s) => s.lectures[nuage.id]);
+  const revision = useNuages((s) => s.revisions[nuage.id]);
   const favori = useNuages((s) => s.favoris.includes(nuage.id));
   const compteRef = useRef(false);
 
@@ -57,6 +70,8 @@ export default function Lecture({
       lancerConfettis(n > 1 ? `Série : ${n} jours d'affilée ☁︎` : "Premier nuage du jour ☁︎");
     }
   }, [enregistrerLecture, nuage.id]);
+
+  const { bloc, secondes } = useMinuteur(lire);
 
   // …après 20 secondes passées sur la page (onglet visible)
   useEffect(() => {
@@ -85,12 +100,30 @@ export default function Lecture({
     [nuage.titre, nuage.minute, ...nuage.approfondissement.flatMap((s) => [s.intertitre, s.texte])].join("\n")
   );
 
+  const ecouter = () => {
+    if (!voix.disponible) return annoncer("La lecture à voix haute n'est pas disponible sur cet appareil");
+    if (voix.parle) voix.arreter();
+    else voix.lire(texteAudio);
+  };
+
+  const ouvrirPlusLoin = () => {
+    setPlusLoin((o) => !o);
+    if (!plusLoin) setTimeout(() => document.getElementById("plus-loin")?.scrollIntoView({ behavior: "smooth", block: "start" }), 80);
+  };
+
+  const retour = () => {
+    if (window.history.length > 1) router.back();
+    else router.push("/");
+  };
+
+  const joursAvantRevision = revision ? ecartJours(aujourdhui(), revision.prochaine) : null;
+
   return (
     <GlossaireProvider entrees={nuage.glossaire}>
-      {/* Brume qui se dissipe en arrivant depuis le ciel */}
+      {/* Voile qui se dissipe en arrivant depuis le ciel */}
       <motion.div
         className="pointer-events-none fixed inset-0 z-40"
-        style={{ background: "var(--ciel-nuage)" }}
+        style={{ background: "var(--brume)" }}
         initial={{ opacity: 1 }}
         animate={{ opacity: 0 }}
         transition={{ duration: 0.9, ease: "easeOut" }}
@@ -98,119 +131,150 @@ export default function Lecture({
       />
       <FondBrume />
 
-      <nav className="sticky top-0 z-30 flex items-center gap-2 px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-3 sm:px-6 md:pt-4">
-        <Link
-          href="/"
-          className="verre rounded-full px-4 py-2 text-sm font-medium text-[var(--encre)] transition hover:brightness-105"
-        >
-          ← Le ciel
-        </Link>
-        <MenuLecture id={nuage.id} titre={nuage.titre} texteAudio={texteAudio} />
-      </nav>
+      <div className="page-lecture mx-auto max-w-[760px] md:px-6 md:pt-6" style={{ paddingBottom: "calc(env(safe-area-inset-bottom) + 3rem)" }}>
+        {/* 1. Barre du haut */}
+        <nav className="sticky top-0 z-30 -mb-[60px] flex items-center justify-between px-4 pt-[max(0.75rem,env(safe-area-inset-top))] md:top-3 md:px-3">
+          <button type="button" onClick={retour} className="bouton-rond bouton-flottant" aria-label="Retour">
+            <IconeRetour />
+          </button>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => {
+                useNuages.getState().basculerFavori(nuage.id);
+                annoncer(favori ? "Retiré des favoris" : "Ajouté aux favoris");
+              }}
+              aria-pressed={pret && favori}
+              aria-label={favori ? "Retirer des favoris" : "Ajouter aux favoris"}
+              className="bouton-rond bouton-flottant"
+              style={pret && favori ? { color: "var(--accent)" } : undefined}
+            >
+              <IconeCoeur plein={pret && favori} />
+            </button>
+            <MenuLecture id={nuage.id} titre={nuage.titre} voix={voix} texteAudio={texteAudio} />
+          </div>
+        </nav>
 
-      <main className="mx-auto -mt-16 max-w-3xl px-3 sm:px-6" style={{ paddingBottom: "calc(var(--barre-bas) + 4rem)" }}>
-        {/* En-tête visuel */}
-        <motion.header
-          initial={{ opacity: 0, scale: 0.97 }}
+        {/* 2. Image du sujet avec crédit */}
+        <motion.figure
+          initial={{ opacity: 0, scale: 1.03 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-          className="relative overflow-hidden rounded-b-[2rem] sm:mt-20 sm:rounded-[2rem]"
-          style={{ boxShadow: `0 30px 80px -30px ${info.teinte}aa` }}
+          className="relative overflow-hidden md:rounded-t-[var(--rayon-grand)]"
         >
           <ImageNuage
             image={nuage.image}
             prioritaire
-            sizes="(min-width: 768px) 768px, 100vw"
-            className="h-[62vh] max-h-[640px] min-h-[380px] w-full object-cover"
+            sizes="(min-width: 768px) 760px, 100vw"
+            className="h-[42vh] max-h-[460px] min-h-[260px] w-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
-          <div className="absolute inset-x-0 bottom-0 p-6 text-white sm:p-10">
-            <span className="flex flex-wrap items-center gap-2">
-              <span
-                className="inline-block rounded-full px-3 py-1 text-[11px] font-semibold tracking-wider text-slate-900 uppercase"
-                style={{ background: info.teinte }}
-              >
-                {info.label}
-              </span>
-              {pret && lecture && (
-                <span className="rounded-full bg-amber-200/95 px-3 py-1 text-[11px] font-semibold text-amber-950">
-                  ✓ Lu le {dateCourte(lecture.derniere)}
-                  {lecture.fois > 1 ? ` · ${lecture.fois} lectures` : ""}
-                </span>
-              )}
-              {pret && favori && (
-                <span className="text-lg" title="Favori">
-                  ★
-                </span>
-              )}
+          <figcaption className="absolute bottom-9 left-3 max-w-[85%] truncate rounded-full bg-black/55 px-2.5 py-1 text-[10.5px] text-white/90 backdrop-blur">
+            {nuage.image.credit} · {nuage.image.licence} · Wikimedia Commons
+          </figcaption>
+        </motion.figure>
+
+        {/* Carte de lecture qui remonte par-dessus l'image */}
+        <main
+          className="relative -mt-7 rounded-t-[var(--rayon-grand)] px-5 pt-6 pb-8 sm:px-8 md:rounded-b-[var(--rayon-grand)]"
+          style={{
+            background: "var(--fond-lecture)",
+            borderTop: "1px solid var(--carte-bord)",
+            backdropFilter: "blur(16px)",
+            WebkitBackdropFilter: "blur(16px)",
+          }}
+        >
+          {/* 3. Badges, titre, temps de lecture */}
+          <div className="flex flex-wrap gap-2">
+            <span className="badge" style={{ background: `color-mix(in srgb, ${info.teinte} 22%, transparent)`, borderColor: `color-mix(in srgb, ${info.teinte} 45%, transparent)` }}>
+              {info.label}
             </span>
-            <h1 className="mt-3 font-serif text-4xl leading-[1.05] sm:text-6xl">{nuage.titre}</h1>
-            <p className="mt-3 max-w-xl font-serif text-lg text-white/90 italic sm:text-xl">{nuage.accroche}</p>
-            <p className="mt-4 text-xs text-white/75">
-              1 min · + {minutesPlusLoin} min pour aller plus loin · {nuage.epoque}
-            </p>
+            <span className="badge">{nuage.epoque}</span>
           </div>
-        </motion.header>
-
-        <div className="mt-6 flex flex-col gap-6">
-          <motion.div {...apparait}>
-            <Minute texte={nuage.minute} onFini={lire} />
-          </motion.div>
-
-          <motion.div {...apparait}>
-            <PlusLoin sections={nuage.approfondissement} minutes={minutesPlusLoin} />
-          </motion.div>
-
-          {nuage.video && (
-            <motion.div {...apparait}>
-              <Video video={nuage.video} />
-            </motion.div>
-          )}
-
-          <motion.div {...apparait}>
-            <Quiz questions={nuage.quiz} onTermine={quizFini} />
-          </motion.div>
-
-          <motion.div {...apparait}>{pret && <NotesLecture id={nuage.id} />}</motion.div>
-
-          {lies.length > 0 && (
-            <motion.section {...apparait} aria-labelledby="titre-lies">
-              <h2 id="titre-lies" className="mb-3 px-2 font-serif text-2xl">
-                Nuages liés
-              </h2>
-              <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-                {lies.map((l) => (
-                  <Link
-                    key={l.id}
-                    href={`/nuage/${l.id}/`}
-                    className="verre group overflow-hidden rounded-3xl transition hover:-translate-y-1"
-                  >
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={l.vignette} alt="" loading="lazy" className="aspect-[4/3] w-full object-cover" />
-                    <span className="block p-3">
-                      <span
-                        className="teinte-texte block text-[10px] font-semibold tracking-wider uppercase"
-                        style={{ color: TYPE_INFO[l.type].teinte }}
-                      >
-                        {TYPE_INFO[l.type].label}
-                      </span>
-                      <span className="font-serif text-lg leading-tight">{l.titre}</span>
-                    </span>
-                  </Link>
-                ))}
-              </div>
-            </motion.section>
-          )}
-
-          <motion.div {...apparait} id="sources" className="scroll-mt-20">
-            {sources}
-          </motion.div>
-
-          <p className="text-center text-xs text-[var(--encre-douce)]">
-            Nuage vérifié le {dateFr(nuage.verifie_le)}
+          <h1 className="mt-3 font-serif text-[2.55rem] leading-[1.05] font-semibold sm:text-[3.1rem]">{nuage.titre}</h1>
+          <p className="mt-2 text-[12.5px] text-[var(--encre-douce)]">
+            1 min de lecture · Vérifié le {dateFr(nuage.verifie_le)}
           </p>
-        </div>
-      </main>
+
+          {/* 4. Barre de 60 secondes + 5. texte « 1 minute » */}
+          <div ref={bloc}>
+            <BarreMinute secondes={secondes} />
+            <TexteMinute texte={nuage.minute} />
+          </div>
+
+          {/* 6. Écouter / Aller plus loin */}
+          <div className="mt-6 grid grid-cols-2 gap-3">
+            <button type="button" onClick={ecouter} className="bouton bouton-secondaire" aria-pressed={voix.parle}>
+              <IconeHautParleur /> {voix.parle ? "Arrêter" : "Écouter"}
+            </button>
+            <button type="button" onClick={ouvrirPlusLoin} className="bouton bouton-principal" aria-expanded={plusLoin} aria-controls="plus-loin">
+              Aller plus loin
+              <IconeChevron className={`transition ${plusLoin ? "rotate-180" : ""}`} />
+            </button>
+          </div>
+
+          {/* 7. Sections détaillées */}
+          <PlusLoin sections={nuage.approfondissement} ouvert={plusLoin} />
+
+          <div className="mt-10 flex flex-col gap-9">
+            {/* 8. Vidéo */}
+            {nuage.video && (
+              <motion.div {...apparait}>
+                <Video video={nuage.video} />
+              </motion.div>
+            )}
+
+            {/* 9. Mini-quiz */}
+            <motion.div {...apparait}>
+              <Quiz questions={nuage.quiz} onTermine={quizFini} />
+            </motion.div>
+
+            {/* 10. Ce que j'ai retenu */}
+            <motion.div {...apparait}>{pret && <NotesLecture id={nuage.id} />}</motion.div>
+
+            {/* 11. Nuages liés */}
+            {lies.length > 0 && (
+              <motion.section {...apparait} aria-labelledby="titre-lies">
+                <h2 id="titre-lies" className="mb-3 text-[15px] font-semibold">
+                  Nuages liés
+                </h2>
+                <ul className="flex flex-wrap gap-2">
+                  {lies.map((l) => (
+                    <li key={l.id}>
+                      <Link
+                        href={`/nuage/${l.id}/`}
+                        className="bouton bouton-secondaire !gap-1.5 !px-4 !text-[14px]"
+                        style={{ background: `color-mix(in srgb, ${TYPE_INFO[l.type].teinte} 16%, var(--bouton-sec-fond))` }}
+                      >
+                        <IconeNuagePetit /> {l.titre}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </motion.section>
+            )}
+
+            {/* 12. Sources, toujours à la toute fin */}
+            <motion.div {...apparait} id="sources" className="scroll-mt-24">
+              {sources}
+            </motion.div>
+          </div>
+
+          {/* 13. Pied de page */}
+          <p className="mt-6 text-center text-[11.5px] text-[var(--encre-douce)]">
+            {pret && lecture ? (
+              <>
+                Lu le {dateFr(lecture.derniere)} · {ordinal(lecture.fois)} lecture
+                {joursAvantRevision !== null &&
+                  (joursAvantRevision > 0
+                    ? ` · prochaine révision dans ${joursAvantRevision} jour${joursAvantRevision > 1 ? "s" : ""}`
+                    : " · à revoir aujourd'hui")}
+              </>
+            ) : (
+              "Pas encore lu · la lecture compte après 20 secondes sur la page"
+            )}
+          </p>
+        </main>
+      </div>
     </GlossaireProvider>
   );
 }

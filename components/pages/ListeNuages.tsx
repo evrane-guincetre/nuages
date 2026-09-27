@@ -2,8 +2,18 @@
 
 import Link from "next/link";
 import type { NuageResume } from "@/content/schema";
-import { TYPE_INFO, dateCourte } from "@/lib/types";
+import { dateCourte } from "@/lib/types";
 import { aReviser, useHydrate, useNuages } from "@/lib/store";
+import TypeNuage from "@/components/ui/TypeNuage";
+import { PastilleStatut } from "./Statut";
+
+export function Vide({ children }: { children: React.ReactNode }) {
+  return (
+    <p className="carte rounded-[var(--rayon-carte)] p-8 text-center font-serif text-[1.2rem] text-[var(--encre-douce)] italic">
+      {children}
+    </p>
+  );
+}
 
 // Liste compacte : image, titre, statut (lu / pas lu) et date de dernière lecture
 export default function ListeNuages({ nuages, vide }: { nuages: NuageResume[]; vide?: string }) {
@@ -11,9 +21,7 @@ export default function ListeNuages({ nuages, vide }: { nuages: NuageResume[]; v
   const lectures = useNuages((s) => s.lectures);
   const revisions = useNuages((s) => s.revisions);
 
-  if (!nuages.length) {
-    return <p className="verre rounded-3xl p-8 text-center text-[var(--encre-douce)]">{vide ?? "Aucun nuage pour l'instant."}</p>;
-  }
+  if (!nuages.length) return <Vide>{vide ?? "Aucun nuage pour l'instant."}</Vide>;
 
   return (
     <ul className="flex flex-col gap-2">
@@ -24,25 +32,17 @@ export default function ListeNuages({ nuages, vide }: { nuages: NuageResume[]; v
           <li key={n.id}>
             <Link
               href={`/nuage/${n.id}/`}
-              className="verre flex items-center gap-3 rounded-2xl p-2 pr-4 transition hover:brightness-105"
+              className="carte flex min-h-[72px] items-center gap-3 rounded-[var(--rayon-moyen)] p-2 pr-4 transition hover:-translate-y-0.5"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={n.vignette} alt="" loading="lazy" className="h-14 w-14 shrink-0 rounded-xl object-cover" />
+              <img src={n.vignette} alt="" loading="lazy" className="h-14 w-14 shrink-0 rounded-[12px] object-cover" />
               <span className="min-w-0 flex-1">
-                <span className="teinte-texte block text-[10px] font-semibold tracking-wider uppercase" style={{ color: TYPE_INFO[n.type].teinte }}>
-                  {TYPE_INFO[n.type].label} · {n.epoque}
-                </span>
-                <span className="block truncate font-serif text-lg leading-tight">{n.titre}</span>
+                <TypeNuage type={n.type} suffixe={n.epoque} />
+                <span className="block truncate font-serif text-[1.2rem] leading-tight font-semibold">{n.titre}</span>
               </span>
-              <span className="shrink-0 text-right text-xs">
-                {revoir ? (
-                  <span className="rounded-full bg-violet-200 px-2 py-0.5 font-semibold text-violet-900">↻ à revoir</span>
-                ) : l ? (
-                  <span className="rounded-full bg-amber-200 px-2 py-0.5 font-semibold text-amber-900">✓ lu</span>
-                ) : (
-                  <span className="text-[var(--encre-douce)]">pas lu</span>
-                )}
-                {l && <span className="mt-1 block text-[var(--encre-douce)]">le {dateCourte(l.derniere)}</span>}
+              <span className="flex shrink-0 flex-col items-end gap-1 text-right text-[11.5px] text-[var(--encre-douce)]">
+                {revoir || l ? <PastilleStatut revoir={revoir} lu={!!l} /> : <span>pas lu</span>}
+                {l && <span>le {dateCourte(l.derniere)}</span>}
               </span>
             </Link>
           </li>

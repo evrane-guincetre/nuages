@@ -14,7 +14,7 @@
     "largeur": 817,
     "hauteur": 1000
   },
-  "minute": "En 1637, René Descartes publie sans nom d'auteur le *Discours de la méthode*. Il y cherche une vérité absolument certaine, sur laquelle bâtir toute la connaissance.\n\nPour la trouver, il décide de douter de tout ce qui peut être mis en doute. Nos sens nous trompent parfois. Et toutes les pensées que nous avons éveillés peuvent aussi nous venir en dormant : comment être sûr de ne pas rêver ? Descartes fait donc comme si tout ce qu'il croyait n'était pas plus vrai que ses songes.\n\nMais au moment même où il doute, il pense. Et s'il pense, il faut bien qu'il soit quelque chose. D'où la formule : « je pense, donc je suis ». Cette vérité est, écrit-il, « si ferme et si assurée » que les suppositions les plus extravagantes des [[sceptiques]] ne peuvent pas l'ébranler. Il en fait « le premier principe de la philosophie ».\n\nLa version latine, *[[cogito]], ergo sum*, n'apparaît qu'en 1644, dans les *Principes de la philosophie*.",
+  "minute": "En 1637, René Descartes publie sans nom d'auteur le *Discours de la méthode*. Il y cherche une vérité absolument certaine, sur laquelle bâtir toute la connaissance.\n\nPour la trouver, il décide de douter de tout ce qui peut être mis en doute. Nos sens nous trompent parfois. Et toutes les pensées que nous avons éveillés peuvent aussi nous venir en dormant : comment être sûr de ne pas rêver ? Descartes fait donc comme si tout ce qu'il croyait n'était pas plus vrai que ses songes.\n\nMais au moment même où il doute, il pense. Et s'il pense, il faut bien qu'il soit quelque chose. D'où la formule : ==« je pense, donc je suis »==. Cette vérité est, écrit-il, « si ferme et si assurée » que les suppositions les plus extravagantes des [[sceptiques]] ne peuvent pas l'ébranler. Il en fait « le premier principe de la philosophie ».\n\nLa version latine, *[[cogito]], ergo sum*, n'apparaît qu'en 1644, dans les *Principes de la philosophie*.",
   "approfondissement": [
     {
       "intertitre": "Descartes en quelques dates",
@@ -41,7 +41,8 @@
     },
     {
       "intertitre": "« Je suis, j'existe »",
-      "texte": "Détail surprenant : la célèbre formule « je pense, donc je suis » n'apparaît pas telle quelle dans les *Méditations*. Dans la deuxième méditation, Descartes écrit plutôt que la proposition « je suis, j'existe » est nécessairement vraie chaque fois qu'il la prononce ou la conçoit dans son esprit.\n\nPourquoi cette nuance ? Parce que le « donc » laisse croire à un raisonnement en plusieurs étapes, un [[syllogisme]]. Or, dans ses réponses aux objections publiées avec les *Méditations*, Descartes explique que cette vérité est reconnue « par une simple intuition de l'esprit ». Les commentateurs discutent encore de ce point : Descartes refuse-t-il toute forme de déduction, ou seulement la forme du syllogisme ?"
+      "texte": "Détail surprenant : la célèbre formule « je pense, donc je suis » n'apparaît pas telle quelle dans les *Méditations*. Dans la deuxième méditation, Descartes écrit plutôt que la proposition « je suis, j'existe » est nécessairement vraie chaque fois qu'il la prononce ou la conçoit dans son esprit.\n\nPourquoi cette nuance ? Parce que le « donc » laisse croire à un raisonnement en plusieurs étapes, un [[syllogisme]]. Or, dans ses réponses aux objections publiées avec les *Méditations*, Descartes explique que cette vérité est reconnue « par une simple intuition de l'esprit ». Les commentateurs discutent encore de ce point : Descartes refuse-t-il toute forme de déduction, ou seulement la forme du syllogisme ?",
+      "saviez_vous": "La formule latine *cogito, ergo sum* ne paraît qu'en 1644 : en 1637, Descartes l'avait d'abord écrite en français."
     },
     {
       "intertitre": "Une première pierre",
@@ -59,36 +60,81 @@
   "quiz": [
     {
       "question": "Dans quel livre la phrase « je pense, donc je suis » apparaît-elle en français ?",
-      "choix": ["Les Méditations", "Le Discours de la méthode", "Les Passions de l'âme", "La Géométrie"],
+      "choix": [
+        "Les Méditations",
+        "Le Discours de la méthode",
+        "Les Passions de l'âme",
+        "La Géométrie"
+      ],
       "reponse": 1,
       "explication": "Dans le Discours de la méthode (1637), quatrième partie. La version latine apparaît en 1644 dans les Principes."
     },
     {
       "question": "Pourquoi Descartes doute-t-il même de ce qu'il perçoit ?",
-      "choix": ["Parce qu'il avait une mauvaise vue", "Parce que les pensées de la veille peuvent aussi venir en rêve", "Parce que l'Église le lui demandait", "Parce qu'il refusait toute science"],
+      "choix": [
+        "Parce qu'il avait une mauvaise vue",
+        "Parce que les pensées de la veille peuvent aussi venir en rêve",
+        "Parce que l'Église le lui demandait",
+        "Parce qu'il refusait toute science"
+      ],
       "reponse": 1,
       "explication": "Les mêmes pensées que nous avons éveillés peuvent nous venir en dormant : on ne peut donc pas s'y fier sans examen."
     },
     {
       "question": "Quelle formule Descartes emploie-t-il dans la deuxième méditation ?",
-      "choix": ["« Je doute, donc je suis »", "« Je suis, j'existe »", "« Je rêve, donc je suis »", "« Je sens, donc je suis »"],
+      "choix": [
+        "« Je doute, donc je suis »",
+        "« Je suis, j'existe »",
+        "« Je rêve, donc je suis »",
+        "« Je sens, donc je suis »"
+      ],
       "reponse": 1,
       "explication": "Dans les Méditations, il écrit que la proposition « je suis, j'existe » est nécessairement vraie chaque fois qu'il la conçoit."
     }
   ],
   "glossaire": [
-    { "mot": "cogito", "definition": "« Je pense » en latin ; désigne la première certitude de Descartes : je pense, donc je suis." },
-    { "mot": "sceptiques", "definition": "Philosophes qui doutent qu'on puisse atteindre une connaissance certaine." },
-    { "mot": "doute méthodique", "definition": "Doute volontaire et provisoire, utilisé comme méthode pour trouver une vérité certaine." },
-    { "mot": "malin génie", "definition": "Hypothèse de Descartes : un être tout-puissant et trompeur qui nous ferait nous tromper sur tout." },
-    { "mot": "syllogisme", "definition": "Raisonnement en trois temps : deux prémisses et une conclusion (ex. : tout homme est mortel ; Socrate est un homme ; donc Socrate est mortel)." }
+    {
+      "mot": "cogito",
+      "definition": "« Je pense » en latin ; désigne la première certitude de Descartes : je pense, donc je suis."
+    },
+    {
+      "mot": "sceptiques",
+      "definition": "Philosophes qui doutent qu'on puisse atteindre une connaissance certaine."
+    },
+    {
+      "mot": "doute méthodique",
+      "definition": "Doute volontaire et provisoire, utilisé comme méthode pour trouver une vérité certaine."
+    },
+    {
+      "mot": "malin génie",
+      "definition": "Hypothèse de Descartes : un être tout-puissant et trompeur qui nous ferait nous tromper sur tout."
+    },
+    {
+      "mot": "syllogisme",
+      "definition": "Raisonnement en trois temps : deux prémisses et une conclusion (ex. : tout homme est mortel ; Socrate est un homme ; donc Socrate est mortel)."
+    }
   ],
   "epoque": "XVIIe siècle",
-  "dates": { "debut": 1637 },
+  "dates": {
+    "debut": 1637
+  },
   "region": "France",
-  "themes": ["connaissance", "esprit", "métaphysique"],
-  "tags": ["France", "Descartes", "doute", "connaissance", "rationalisme"],
-  "lies": ["caverne-de-platon", "socrate"],
+  "themes": [
+    "connaissance",
+    "esprit",
+    "métaphysique"
+  ],
+  "tags": [
+    "France",
+    "Descartes",
+    "doute",
+    "connaissance",
+    "rationalisme"
+  ],
+  "lies": [
+    "caverne-de-platon",
+    "socrate"
+  ],
   "sources": [
     {
       "titre": "René Descartes",

@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: "Le ciel entier" };
 export default function PageCielEntier() {
   const nuages = getResumes();
   return (
-    <PageCadre titre="Le ciel entier" sousTitre="Tous les nuages, à explorer librement." large>
+    <PageCadre titre="Tout le ciel" sousTitre="Tous les nuages, à explorer librement." large onglets="categories">
       <Suspense>
         <Archive nuages={nuages} />
       </Suspense>

@@ -82,17 +82,17 @@ export default function MenuNuage({
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.14 }}
         onPointerDown={(e) => e.stopPropagation()}
-        className="verre absolute overflow-hidden rounded-2xl p-1.5"
-        style={{ left: gauche, top: haut, width: largeur, background: "var(--verre-fort)", transformOrigin: "top left" }}
+        className="carte absolute overflow-hidden rounded-[var(--rayon-moyen)] p-1.5"
+        style={{ left: gauche, top: haut, width: largeur, background: "var(--carte-forte)", transformOrigin: "top left" }}
       >
-        <p className="truncate px-3 pt-2 pb-1.5 font-serif text-lg">{nuage.titre}</p>
+        <p className="truncate px-3 pt-2 pb-1.5 font-serif text-[1.2rem] font-semibold">{nuage.titre}</p>
         {items.map((it) => (
           <button
             key={it.label}
             type="button"
             role="menuitem"
             onClick={action(it.f)}
-            className="flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left text-sm text-[var(--encre)] hover:bg-white/50 focus:bg-white/50 focus:outline-none dark:hover:bg-white/10 dark:focus:bg-white/10"
+            className="flex min-h-[44px] w-full items-center gap-3 rounded-[12px] px-3 text-left text-[14px] text-[var(--encre)] hover:bg-[var(--carte)] focus:bg-[var(--carte)] focus:outline-none"
           >
             <span className="w-4 text-center opacity-70" aria-hidden>
               {it.icone}

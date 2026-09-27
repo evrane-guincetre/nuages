@@ -1,59 +1,42 @@
 import type { Nuage, NuageImage } from "@/content/schema";
 import { dateFr } from "@/lib/types";
 
-// Toujours en dernier : sources du texte, crédits des images, vidéo
+const lien = "font-medium underline decoration-1 underline-offset-4 hover:decoration-2";
+
+// Toujours à la toute fin : sources du texte, crédits des images, vidéo
 export default function Sources({ nuage }: { nuage: Nuage }) {
-  const images: NuageImage[] = [
-    nuage.image,
-    ...nuage.approfondissement.flatMap((s) => (s.image ? [s.image] : [])),
-  ];
+  const images: NuageImage[] = [nuage.image, ...nuage.approfondissement.flatMap((s) => (s.image ? [s.image] : []))];
   return (
-    <section aria-labelledby="titre-sources" className="verre rounded-[2rem] p-6 text-[15px] sm:p-10">
-      <h2 id="titre-sources" className="font-serif text-2xl">
+    <section aria-labelledby="titre-sources" className="carte rounded-[var(--rayon-carte)] p-5 text-[14px] sm:p-7" style={{ background: "var(--saviez-fond)" }}>
+      <h2 id="titre-sources" className="font-serif text-[1.9rem] font-semibold">
         Sources
       </h2>
-      <p className="mt-1 text-sm text-[var(--encre-douce)]">Vérifié le {dateFr(nuage.verifie_le)}</p>
 
-      <h3 className="mt-6 text-xs font-medium tracking-[0.18em] text-[var(--encre-douce)] uppercase">
-        Sources du texte
-      </h3>
-      <ul className="mt-3 flex flex-col gap-4">
+      <h3 className="surtitre mt-4">Sources du texte</h3>
+      <ul className="mt-2 flex flex-col gap-3.5">
         {nuage.sources.map((s) => (
           <li key={s.url}>
-            <a
-              href={s.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-medium underline decoration-1 underline-offset-4 hover:decoration-2"
-            >
+            <a href={s.url} target="_blank" rel="noopener noreferrer" className={lien} style={{ color: "var(--accent-fonce)" }}>
               {s.titre}
             </a>
-            <span className="text-[var(--encre-douce)]">
-              {" "}
-              — {s.site}, consulté le {dateFr(s.consulte_le)}
-            </span>
-            <p className="mt-0.5 text-sm text-[var(--encre-douce)]">A servi à vérifier : {s.sert_a}</p>
+            <p className="text-[12.5px] text-[var(--encre-douce)]">
+              {s.site} · consulté le {dateFr(s.consulte_le)}
+            </p>
+            <p className="text-[12.5px] text-[var(--encre-douce)]">A servi à : {s.sert_a}</p>
           </li>
         ))}
       </ul>
 
-      <h3 className="mt-8 text-xs font-medium tracking-[0.18em] text-[var(--encre-douce)] uppercase">
-        Crédits des images
-      </h3>
-      <ul className="mt-3 flex flex-col gap-3">
+      <h3 className="surtitre mt-6">Crédits des images</h3>
+      <ul className="mt-2 flex flex-col gap-2.5">
         {images.map((img) => (
-          <li key={img.src}>
-            <a
-              href={img.url_source}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline decoration-1 underline-offset-4 hover:decoration-2"
-            >
+          <li key={img.src} className="text-[12.5px] text-[var(--encre-douce)]">
+            <a href={img.url_source} target="_blank" rel="noopener noreferrer" className={`${lien} text-[var(--encre)]`}>
               {img.legende ?? img.alt}
             </a>
-            <span className="text-[var(--encre-douce)]">
+            <span>
               {" "}
-              — {img.credit} ·{" "}
+              · {img.credit} ·{" "}
               {img.licence_url ? (
                 <a href={img.licence_url} target="_blank" rel="noopener noreferrer" className="underline">
                   {img.licence}
@@ -67,26 +50,16 @@ export default function Sources({ nuage }: { nuage: Nuage }) {
         ))}
       </ul>
 
-      <h3 className="mt-8 text-xs font-medium tracking-[0.18em] text-[var(--encre-douce)] uppercase">
-        Vidéo
-      </h3>
+      <h3 className="surtitre mt-6">Vidéo</h3>
       {nuage.video ? (
-        <p className="mt-3">
-          <a
-            href={nuage.video.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline decoration-1 underline-offset-4 hover:decoration-2"
-          >
+        <p className="mt-2 text-[12.5px] text-[var(--encre-douce)]">
+          <a href={nuage.video.url} target="_blank" rel="noopener noreferrer" className={`${lien} text-[var(--encre)]`}>
             {nuage.video.titre}
-          </a>
-          <span className="text-[var(--encre-douce)]">
-            {" "}
-            — {nuage.video.chaine}, YouTube, vérifiée le {dateFr(nuage.video.verifie_le)}
-          </span>
+          </a>{" "}
+          · {nuage.video.chaine} · YouTube · vérifiée le {dateFr(nuage.video.verifie_le)}
         </p>
       ) : (
-        <p className="mt-3 text-[var(--encre-douce)]">Pas de vidéo pour ce nuage.</p>
+        <p className="mt-2 text-[12.5px] text-[var(--encre-douce)]">Pas de vidéo fiable en français pour ce sujet.</p>
       )}
     </section>
   );

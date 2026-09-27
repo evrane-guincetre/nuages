@@ -1,15 +1,10 @@
 "use client";
 
-import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
+import { createContext, useContext, useState, type ReactNode } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import ReactMarkdown from "react-markdown";
 
 type Entree = { mot: string; definition: string };
-
-const Ctx = createContext<{ ouvrir: (mot: string) => void; connu: (mot: string) => boolean }>({
-  ouvrir: () => {},
-  connu: () => false,
-});
 
 const norm = (s: string) =>
   s
@@ -18,85 +13,102 @@ const norm = (s: string) =>
     .replace(/[̀-ͯ]/g, "")
     .trim();
 
-// Fournit les définitions et affiche une fiche en bas de l'écran
+type Ctx = {
+  trouver: (mot: string) => Entree | undefined;
+  ouvert: string | null;
+  basculer: (mot: string) => void;
+};
+
+const Contexte = createContext<Ctx>({ trouver: () => undefined, ouvert: null, basculer: () => {} });
+
+// Fournit les définitions du glossaire. Un mot-clé cliqué ouvre sa définition
+// dans un encadré juste sous le paragraphe (comme sur la maquette).
 export function GlossaireProvider({ entrees, children }: { entrees: Entree[]; children: ReactNode }) {
-  const [ouvert, setOuvert] = useState<Entree | null>(null);
+  const [ouvert, setOuvert] = useState<string | null>(null);
   const trouver = (mot: string) => entrees.find((e) => norm(e.mot) === norm(mot));
-
-  useEffect(() => {
-    if (!ouvert) return;
-    const f = (e: KeyboardEvent) => e.key === "Escape" && setOuvert(null);
-    window.addEventListener("keydown", f);
-    return () => window.removeEventListener("keydown", f);
-  }, [ouvert]);
-
   return (
-    <Ctx.Provider
-      value={{ ouvrir: (mot) => setOuvert(trouver(mot) ?? null), connu: (mot) => !!trouver(mot) }}
+    <Contexte.Provider
+      value={{ trouver, ouvert, basculer: (mot) => setOuvert((o) => (o && norm(o) === norm(mot) ? null : mot)) }}
     >
       {children}
-      <AnimatePresence>
-        {ouvert && (
-          <motion.div
-            role="dialog"
-            aria-label={`Définition : ${ouvert.mot}`}
-            className="verre fixed inset-x-3 bottom-3 z-50 mx-auto max-w-lg rounded-3xl p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))]"
-            style={{ background: "var(--verre-fort)" }}
-            initial={{ y: 40, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            exit={{ y: 40, opacity: 0 }}
-            transition={{ type: "spring", stiffness: 380, damping: 32 }}
-          >
-            <div className="flex items-start justify-between gap-4">
-              <p className="text-xs font-medium tracking-wider text-[var(--encre-douce)] uppercase">
-                Définition
-              </p>
-              <button
-                type="button"
-                onClick={() => setOuvert(null)}
-                className="-mt-1 -mr-1 rounded-full px-2 text-lg text-[var(--encre-douce)]"
-                aria-label="Fermer"
-              >
-                ×
-              </button>
-            </div>
-            <p className="mt-1 font-serif text-2xl">{ouvert.mot}</p>
-            <p className="mt-2 font-serif text-lg leading-relaxed text-[var(--encre)]">
-              {ouvert.definition}
-            </p>
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </Ctx.Provider>
+    </Contexte.Provider>
   );
 }
 
 function MotCle({ mot, children }: { mot: string; children: ReactNode }) {
-  const { ouvrir, connu } = useContext(Ctx);
-  if (!connu(mot)) return <>{children}</>;
+  const { trouver, ouvert, basculer } = useContext(Contexte);
+  if (!trouver(mot)) return <>{children}</>;
+  const actif = ouvert !== null && norm(ouvert) === norm(mot);
   return (
     <button
       type="button"
-      onClick={() => ouvrir(mot)}
-      className="cursor-help underline decoration-sky-500/60 decoration-dotted decoration-2 underline-offset-4 hover:decoration-solid"
+      onClick={() => basculer(mot)}
+      aria-expanded={actif}
+      className="cursor-help font-semibold underline decoration-dotted decoration-[1.5px] underline-offset-[5px]"
+      style={{ textDecorationColor: "var(--accent)" }}
     >
       {children}
     </button>
   );
 }
 
-// Markdown où [[mot]] ou [[texte affiché|mot du glossaire]] devient un mot-clé cliquable
+// Mots du glossaire présents dans un paragraphe (pour y accrocher la définition)
+type Noeud = { type?: string; tagName?: string; properties?: { href?: string }; children?: Noeud[] };
+function motsDuParagraphe(n: Noeud | undefined, acc: string[] = []): string[] {
+  if (!n) return acc;
+  const href = n.properties?.href;
+  if (n.tagName === "a" && typeof href === "string" && href.startsWith("#g:")) acc.push(decodeURIComponent(href.slice(3)));
+  n.children?.forEach((c) => motsDuParagraphe(c, acc));
+  return acc;
+}
+
+function Paragraphe({ node, children }: { node?: Noeud; children?: ReactNode }) {
+  const { trouver, ouvert } = useContext(Contexte);
+  const mots = motsDuParagraphe(node);
+  const def = ouvert && mots.some((m) => norm(m) === norm(ouvert)) ? trouver(ouvert) : undefined;
+  return (
+    <>
+      <p>{children}</p>
+      <AnimatePresence initial={false}>
+        {def && (
+          <motion.div
+            role="note"
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: "auto" }}
+            exit={{ opacity: 0, height: 0 }}
+            transition={{ duration: 0.25 }}
+            className="overflow-hidden"
+          >
+            <p
+              className="mt-3 mb-1 rounded-[var(--rayon-moyen)] px-4 py-3 font-sans text-[14px] leading-relaxed"
+              style={{ background: "var(--definition-fond)", color: "var(--definition-texte)", border: "1px solid var(--carte-bord)" }}
+            >
+              <strong style={{ color: "var(--or)" }}>
+                {def.mot}
+              </strong>{" "}
+              — {def.definition}
+            </p>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </>
+  );
+}
+
+// Markdown enrichi :
+//  • [[mot]] ou [[texte affiché|mot du glossaire]] → mot-clé cliquable
+//  • ==phrase clé== → surlignage au feutre (B · Carnet)
 export function TexteRiche({ texte }: { texte: string }) {
-  const md = texte.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, affiche: string, mot?: string) => {
-    return `[${affiche}](#g:${encodeURIComponent(mot ?? affiche)})`;
-  });
+  const md = texte
+    .replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, affiche: string, mot?: string) => `[${affiche}](#g:${encodeURIComponent(mot ?? affiche)})`)
+    .replace(/==([^=]+)==/g, (_, phrase: string) => `[${phrase}](#surligne)`);
   return (
     <ReactMarkdown
       components={{
+        p: ({ node, children }) => <Paragraphe node={node as Noeud}>{children}</Paragraphe>,
         a: ({ href, children }) => {
-          if (href?.startsWith("#g:")) {
-            return <MotCle mot={decodeURIComponent(href.slice(3))}>{children}</MotCle>;
-          }
+          if (href === "#surligne") return <mark className="surligne">{children}</mark>;
+          if (href?.startsWith("#g:")) return <MotCle mot={decodeURIComponent(href.slice(3))}>{children}</MotCle>;
           return (
             <a href={href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
               {children}

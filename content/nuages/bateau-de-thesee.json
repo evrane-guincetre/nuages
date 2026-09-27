@@ -15,7 +15,7 @@
     "largeur": 960,
     "hauteur": 640
   },
-  "minute": "Selon la légende, le héros Thésée revint sain et sauf à Athènes avec les jeunes gens qu'il avait accompagnés, à bord d'une galère à trente rames. Les Athéniens conservèrent ce navire pendant des siècles, jusqu'à l'époque de Démétrios de Phalère. Pour l'entretenir, ils retiraient de temps en temps les vieilles planches et les remplaçaient par des neuves.\n\nL'écrivain grec Plutarque raconte que ce bateau devint un exemple célèbre chez les philosophes : les uns disaient qu'il restait le même, les autres que ce n'était plus le même navire.\n\nLa question semble simple, mais elle ne l'est pas. Si l'on change une planche, c'est toujours le même bateau. Et dix ? Et toutes ? À quel moment cesse-t-il d'être « le bateau de Thésée » ?\n\nAu XVIIe siècle, le philosophe anglais Thomas Hobbes complique l'énigme : et si quelqu'un récupérait toutes les vieilles planches pour remonter le navire d'origine ? Lequel des deux serait le vrai ?\n\nDerrière ce casse-tête se cache une grande question : qu'est-ce qui fait qu'une chose reste la même au fil du temps ?",
+  "minute": "Selon la légende, le héros Thésée revint sain et sauf à Athènes avec les jeunes gens qu'il avait accompagnés, à bord d'une galère à trente rames. Les Athéniens conservèrent ce navire pendant des siècles, jusqu'à l'époque de Démétrios de Phalère. Pour l'entretenir, ils retiraient de temps en temps les vieilles planches et les remplaçaient par des neuves.\n\nL'écrivain grec Plutarque raconte que ce bateau devint un exemple célèbre chez les philosophes : les uns disaient qu'il restait le même, les autres que ce n'était plus le même navire.\n\nLa question semble simple, mais elle ne l'est pas. Si l'on change une planche, c'est toujours le même bateau. Et dix ? Et toutes ? À quel moment cesse-t-il d'être « le bateau de Thésée » ?\n\nAu XVIIe siècle, le philosophe anglais Thomas Hobbes complique l'énigme : et si quelqu'un récupérait toutes les vieilles planches pour remonter le navire d'origine ? Lequel des deux serait le vrai ?\n\nDerrière ce casse-tête se cache une grande question : ==qu'est-ce qui fait qu'une chose reste la même au fil du temps ?==",
   "approfondissement": [
     {
       "intertitre": "Ce que raconte Plutarque",
@@ -43,7 +43,8 @@
     },
     {
       "intertitre": "Quelques réponses des philosophes",
-      "texte": "Les philosophes ont proposé plusieurs solutions.\n\n**L'essentialisme méréologique** : un objet est défini par ses parties exactes. Dès qu'on change une planche, ce n'est plus le même bateau. C'est radical, mais cohérent.\n\n**Le [[quadridimensionnalisme]]** : un objet s'étend dans le temps comme une route s'étend dans l'espace. Le bateau a des « parties temporelles » différentes à différents moments, comme une route a des tronçons différents.\n\n**La coïncidence** : avant la séparation, deux bateaux distincts occupaient le même endroit au même moment.\n\n**Le déflationnisme** : il n'y a pas de fait caché à découvrir. Tout dépend de la manière dont nous choisissons d'utiliser le mot « même »."
+      "texte": "Les philosophes ont proposé plusieurs solutions.\n\n**L'essentialisme méréologique** : un objet est défini par ses parties exactes. Dès qu'on change une planche, ce n'est plus le même bateau. C'est radical, mais cohérent.\n\n**Le [[quadridimensionnalisme]]** : un objet s'étend dans le temps comme une route s'étend dans l'espace. Le bateau a des « parties temporelles » différentes à différents moments, comme une route a des tronçons différents.\n\n**La coïncidence** : avant la séparation, deux bateaux distincts occupaient le même endroit au même moment.\n\n**Le déflationnisme** : il n'y a pas de fait caché à découvrir. Tout dépend de la manière dont nous choisissons d'utiliser le mot « même ».",
+      "saviez_vous": "Pour certains philosophes, l'énigme n'a pas de réponse cachée : tout dépendrait de la façon dont nous choisissons d'employer le mot « même »."
     },
     {
       "intertitre": "Et nous, dans tout ça ?",
@@ -61,32 +62,62 @@
   "quiz": [
     {
       "question": "Quel auteur antique raconte que les Athéniens conservaient le navire de Thésée ?",
-      "choix": ["Homère", "Plutarque", "Hobbes", "Aristote"],
+      "choix": [
+        "Homère",
+        "Plutarque",
+        "Hobbes",
+        "Aristote"
+      ],
       "reponse": 1,
       "explication": "C'est Plutarque, dans sa Vie de Thésée (chapitre 23)."
     },
     {
       "question": "Qu'ajoute Thomas Hobbes à l'énigme ?",
-      "choix": ["Le bateau fait naufrage", "Un gardien remonte un second bateau avec les vieilles planches", "Thésée revient réclamer son bateau", "On repeint entièrement le bateau"],
+      "choix": [
+        "Le bateau fait naufrage",
+        "Un gardien remonte un second bateau avec les vieilles planches",
+        "Thésée revient réclamer son bateau",
+        "On repeint entièrement le bateau"
+      ],
       "reponse": 1,
       "explication": "Avec les planches d'origine réassemblées, on obtient deux bateaux candidats au titre de « bateau de Thésée »."
     },
     {
       "question": "Pour l'essentialisme méréologique, le bateau aux planches neuves est-il encore celui de Thésée ?",
-      "choix": ["Oui", "Non"],
+      "choix": [
+        "Oui",
+        "Non"
+      ],
       "reponse": 1,
       "explication": "Non : pour cette position, un objet ne survit pas à la perte d'une seule de ses parties."
     }
   ],
   "glossaire": [
-    { "mot": "quadridimensionnalisme", "definition": "Théorie selon laquelle les objets s'étendent dans le temps comme dans l'espace, et ont des « parties temporelles »." },
-    { "mot": "identité", "definition": "Fait d'être une seule et même chose. Ici : ce qui fait qu'une chose reste la même malgré le changement." }
+    {
+      "mot": "quadridimensionnalisme",
+      "definition": "Théorie selon laquelle les objets s'étendent dans le temps comme dans l'espace, et ont des « parties temporelles »."
+    },
+    {
+      "mot": "identité",
+      "definition": "Fait d'être une seule et même chose. Ici : ce qui fait qu'une chose reste la même malgré le changement."
+    }
   ],
   "epoque": "Antiquité",
   "region": "Grèce",
-  "themes": ["métaphysique", "logique"],
-  "tags": ["Grèce antique", "identité", "métaphysique", "paradoxe"],
-  "lies": ["caverne-de-platon", "cogito"],
+  "themes": [
+    "métaphysique",
+    "logique"
+  ],
+  "tags": [
+    "Grèce antique",
+    "identité",
+    "métaphysique",
+    "paradoxe"
+  ],
+  "lies": [
+    "caverne-de-platon",
+    "cogito"
+  ],
   "sources": [
     {
       "titre": "Plutarch, Life of Theseus (trad. B. Perrin, 1914)",

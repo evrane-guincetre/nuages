@@ -5,7 +5,8 @@ import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { Html } from "@react-three/drei";
 import * as THREE from "three";
 import type { NuageResume } from "@/content/schema";
-import { TYPE_INFO } from "@/lib/types";
+import { TEINTES } from "@/theme/theme";
+import type { EtatCiel } from "@/lib/ciel";
 import Etiquette, { type StatutNuage } from "./Etiquette";
 import Particules, { creerBouffees, type EtatNuage } from "./Particules";
 import { DISTANCE_CAMERA, disposer, type Point } from "./disposition";
@@ -24,7 +25,7 @@ export type ElementCiel = { n: NuageResume; grand: boolean; statut: StatutNuage 
 type Props = {
   elements: ElementCiel[]; // le nuage du jour en premier
   graine: number;
-  couleurCiel: string;
+  ciel: EtatCiel;
   reduit: boolean;
   envol: string | null;
   glisseRef: MutableRefObject<Glisse>;
@@ -63,18 +64,19 @@ function graineDe(id: string): number {
   return h >>> 0;
 }
 
-function couleurDe(ciel: string, el: ElementCiel): THREE.Color {
-  const c = new THREE.Color(ciel);
-  c.lerp(new THREE.Color(TYPE_INFO[el.n.type].teinte), el.grand ? 0.1 : 0.16);
-  if (el.statut.revoir) c.lerp(new THREE.Color("#c4b5fd"), 0.35);
-  else if (el.statut.lu) c.lerp(new THREE.Color("#ffe19a"), 0.3);
+// Couleur d'un nuage 3D : couleur du ciel (theme.ts → CIELS) + léger reflet du type
+function couleurDe(ciel: EtatCiel, el: ElementCiel): THREE.Color {
+  const teintes = TEINTES[ciel.nuit ? "nuit" : "jour"];
+  const c = new THREE.Color(ciel.nuage);
+  c.lerp(new THREE.Color(teintes[el.n.type]), el.grand ? 0.04 : 0.1);
+  if (el.statut.revoir) c.lerp(new THREE.Color(ciel.halo), 0.2);
   return c;
 }
 
 function Contenu({
   elements,
   graine,
-  couleurCiel,
+  ciel,
   reduit,
   envol,
   glisseRef,
@@ -96,7 +98,7 @@ function Contenu({
   );
   const cibles = useMemo(() => {
     const m = new Map<string, Point>();
-    elements.forEach((el, i) => m.set(el.n.id, i === 0 ? [0, portrait ? 0 : 0.4, 0] : points[i - 1]));
+    elements.forEach((el, i) => m.set(el.n.id, i === 0 ? [0, portrait ? (elements.length <= 5 ? 0.7 : 1.8) : 0.4, 0] : points[i - 1]));
     return m;
   }, [elements, points, portrait]);
 
@@ -109,7 +111,7 @@ function Contenu({
       const existant = etats.get(el.n.id);
       if (existant) {
         existant.cible.copy(cible);
-        existant.couleur.copy(couleurDe(couleurCiel, el));
+        existant.couleur.copy(couleurDe(ciel, el));
         existant.sortie = null;
       } else {
         const depart = cible.clone().multiplyScalar(1.4);
@@ -125,7 +127,7 @@ function Contenu({
           survol: 0,
           survolCible: 0,
           vibDebut: -10,
-          couleur: couleurDe(couleurCiel, el),
+          couleur: couleurDe(ciel, el),
           bouffees: creerBouffees(graineDe(el.n.id), el.grand),
         });
       }
@@ -139,7 +141,7 @@ function Contenu({
       }
     }
     invalidate();
-  }, [elements, cibles, couleurCiel, invalidate]);
+  }, [elements, cibles, ciel, invalidate]);
 
   const cible = envol ? cibles.get(envol) ?? null : null;
 
@@ -148,7 +150,8 @@ function Contenu({
       <Camera portrait={portrait} glisseRef={glisseRef} cible={cible} reduit={reduit} limites={limites} />
       <SondeFps onLent={onLent} />
       <Suspense fallback={null}>
-        <Particules etatsRef={etatsRef} reduit={reduit} />
+        <Particules etatsRef={etatsRef} reduit={reduit} opacite={ciel.opacite} />
+        <Halo etatsRef={etatsRef} id={elements[0]?.n.id} couleur={ciel.halo} nuit={ciel.nuit} />
       </Suspense>
       {/* Le tout premier <Html> monté dans la scène reste vide (effet de bord de drei
           au premier rendu du Canvas) : celui-ci, invisible, absorbe ce défaut. */}
@@ -281,7 +284,7 @@ function ZoneNuage({
         <sphereGeometry args={[1, 16, 12]} />
         <meshBasicMaterial colorWrite={false} depthWrite={false} />
       </mesh>
-      <Html portal={calqueRef} center position={[0, grand ? -0.6 : -0.35, 1.5]} zIndexRange={[grand ? 30 : 20, 0]}>
+      <Html portal={calqueRef} center position={[0, 0, 1.2]} zIndexRange={[grand ? 30 : 20, 0]}>
         <Etiquette
           nuage={n}
           grand={grand}
@@ -366,20 +369,73 @@ function Camera({
   return null;
 }
 
-// Mesure les images par seconde au démarrage : trop lent -> version 2D
+// Mesure les images par seconde pendant les 8 premières secondes, par tranches de
+// 2 secondes : si une tranche descend sous 28 images/s, on passe à la version 2D.
 function SondeFps({ onLent }: { onLent: () => void }) {
-  const mesureRef = useRef({ debut: 0, images: 0, fini: false });
+  const mesureRef = useRef({ debut: 0, images: 0, tranches: 0, fini: false });
   useFrame((state) => {
     const m = mesureRef.current;
     if (m.fini) return;
     const t = state.clock.elapsedTime;
-    if (t < 0.8) return;
+    if (t < 1) return;
     if (!m.debut) m.debut = t;
     m.images++;
-    if (t - m.debut > 2.5) {
-      m.fini = true;
-      if (m.images / (t - m.debut) < 30) onLent();
+    if (t - m.debut >= 2) {
+      const fps = m.images / (t - m.debut);
+      m.tranches++;
+      m.debut = t;
+      m.images = 0;
+      if (fps < 28) {
+        m.fini = true;
+        onLent();
+      } else if (m.tranches >= 4) m.fini = true;
     }
   });
   return null;
+}
+
+// Halo lumineux derrière le nuage du jour (pêche le jour, or la nuit)
+let textureHalo: THREE.CanvasTexture | null = null;
+function lireTextureHalo() {
+  if (textureHalo) return textureHalo;
+  const c = document.createElement("canvas");
+  c.width = c.height = 128;
+  const g = c.getContext("2d")!;
+  const d = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+  d.addColorStop(0, "rgba(255,255,255,1)");
+  d.addColorStop(0.35, "rgba(255,255,255,0.45)");
+  d.addColorStop(1, "rgba(255,255,255,0)");
+  g.fillStyle = d;
+  g.fillRect(0, 0, 128, 128);
+  textureHalo = new THREE.CanvasTexture(c);
+  return textureHalo;
+}
+
+function Halo({
+  etatsRef,
+  id,
+  couleur,
+  nuit,
+}: {
+  etatsRef: MutableRefObject<Map<string, EtatNuage>>;
+  id?: string;
+  couleur: string;
+  nuit: boolean;
+}) {
+  const mesh = useRef<THREE.Mesh>(null);
+  const texture = useMemo(() => lireTextureHalo(), []);
+  useFrame(() => {
+    const e = id ? etatsRef.current.get(id) : undefined;
+    const m = mesh.current;
+    if (!m || !e) return;
+    m.position.set(e.centre.x, e.centre.y, e.centre.z - 1.2);
+    const mat = m.material as THREE.MeshBasicMaterial;
+    mat.opacity = (nuit ? 0.42 : 0.6) * e.apparition * (1 + 0.25 * e.survol);
+  });
+  return (
+    <mesh ref={mesh} scale={[13, 8.5, 1]} raycast={() => null} renderOrder={-1}>
+      <planeGeometry args={[1, 1]} />
+      <meshBasicMaterial map={texture} color={couleur} transparent depthWrite={false} blending={THREE.AdditiveBlending} opacity={0} />
+    </mesh>
+  );
 }

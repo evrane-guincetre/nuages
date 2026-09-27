@@ -5,10 +5,12 @@ import { TexteRiche } from "./Glossaire";
 
 const DUREE = 60;
 
-// Lecture 1 minute avec une barre de progression indicative de 60 secondes.
-// Elle avance seulement quand le texte est visible à l'écran.
-export default function Minute({ texte, onFini }: { texte: string; onFini: () => void }) {
-  const bloc = useRef<HTMLElement>(null);
+const minutes = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+
+// Barre de progression indicative de 60 secondes : elle avance seulement quand le
+// texte est visible à l'écran.
+export function useMinuteur(onFini: () => void) {
+  const bloc = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
   const [secondes, setSecondes] = useState(0);
   const fini = secondes >= DUREE;
@@ -16,7 +18,7 @@ export default function Minute({ texte, onFini }: { texte: string; onFini: () =>
   useEffect(() => {
     const el = bloc.current;
     if (!el) return;
-    const obs = new IntersectionObserver(([e]) => setVisible(e.isIntersecting), { threshold: 0.35 });
+    const obs = new IntersectionObserver(([e]) => setVisible(e.isIntersecting), { threshold: 0.3 });
     obs.observe(el);
     return () => obs.disconnect();
   }, []);
@@ -35,32 +37,42 @@ export default function Minute({ texte, onFini }: { texte: string; onFini: () =>
     }
   }, [fini, onFini]);
 
+  return { bloc, secondes };
+}
+
+export function BarreMinute({ secondes }: { secondes: number }) {
   return (
-    <section ref={bloc} aria-labelledby="titre-minute" className="verre rounded-[2rem] p-6 sm:p-10">
-      <div className="mb-5 flex items-center justify-between gap-4">
-        <h2 id="titre-minute" className="text-xs font-medium tracking-[0.18em] text-[var(--encre-douce)] uppercase">
-          Lecture 1 minute
-        </h2>
-        <span className="text-xs tabular-nums text-[var(--encre-douce)]">
-          {fini ? "✓ lu" : `${Math.ceil(DUREE - secondes)} s`}
-        </span>
-      </div>
+    <div className="mt-4">
       <div
-        className="mb-6 h-1 overflow-hidden rounded-full bg-black/5 dark:bg-white/10"
+        className="h-[5px] overflow-hidden rounded-full"
+        style={{ background: "var(--champ-bord)" }}
         role="progressbar"
-        aria-label="Progression indicative de la lecture"
+        aria-label="Progression indicative de la lecture d'une minute"
         aria-valuemin={0}
         aria-valuemax={DUREE}
         aria-valuenow={Math.round(secondes)}
       >
         <div
-          className="h-full rounded-full bg-gradient-to-r from-sky-300 via-sky-400 to-amber-300 transition-[width] duration-300 ease-linear"
-          style={{ width: `${(secondes / DUREE) * 100}%` }}
+          className="h-full rounded-full transition-[width] duration-300 ease-linear"
+          style={{
+            width: `${(secondes / DUREE) * 100}%`,
+            background: "var(--accent)",
+            boxShadow: "0 0 10px var(--accent)",
+          }}
         />
       </div>
-      <div className="lecture">
-        <TexteRiche texte={texte} />
+      <div className="mt-1 flex justify-between text-[11px] tabular-nums text-[var(--encre-douce)]">
+        <span>{minutes(secondes)}</span>
+        <span>{secondes >= DUREE ? "✓ lu" : minutes(DUREE)}</span>
       </div>
-    </section>
+    </div>
+  );
+}
+
+export function TexteMinute({ texte }: { texte: string }) {
+  return (
+    <div className="lecture mt-5">
+      <TexteRiche texte={texte} />
+    </div>
   );
 }

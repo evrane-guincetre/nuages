@@ -15,7 +15,7 @@
     "largeur": 960,
     "hauteur": 720
   },
-  "minute": "Imagine des hommes enchaînés dans une demeure souterraine, une caverne, le dos tourné à l'entrée. Derrière eux, au loin et en hauteur, brûle un feu. Entre le feu et les prisonniers, des gens passent le long d'un petit mur en portant des objets : des figures d'hommes et d'animaux, en pierre ou en bois. Les prisonniers ne voient que les ombres de ces objets sur la paroi. Pour eux, ces ombres sont la réalité.\n\nUn jour, l'un d'eux est libéré. Il se retourne, voit le feu, puis monte vers la sortie. La lumière lui fait mal aux yeux. Peu à peu, il distingue les choses, et finalement le soleil lui-même.\n\nS'il redescendait pour libérer ses anciens compagnons, ceux-ci pourraient aller jusqu'à le tuer.\n\nCette histoire ouvre le livre VII de *La République* de Platon. Elle illustre le passage de l'ignorance à la connaissance. « Ils nous ressemblent », dit Socrate : nous aussi, nous prenons souvent des apparences pour la vérité.",
+  "minute": "Imagine des hommes enchaînés dans une demeure souterraine, une caverne, le dos tourné à l'entrée. Derrière eux, au loin et en hauteur, brûle un feu. Entre le feu et les prisonniers, des gens passent le long d'un petit mur en portant des objets : des figures d'hommes et d'animaux, en pierre ou en bois. Les prisonniers ne voient que les ombres de ces objets sur la paroi. Pour eux, ces ombres sont la réalité.\n\nUn jour, l'un d'eux est libéré. Il se retourne, voit le feu, puis monte vers la sortie. La lumière lui fait mal aux yeux. Peu à peu, il distingue les choses, et finalement le soleil lui-même.\n\nS'il redescendait pour libérer ses anciens compagnons, ceux-ci pourraient aller jusqu'à le tuer.\n\nCette histoire ouvre le livre VII de *La République* de Platon. Elle illustre le passage de l'ignorance à la connaissance. « Ils nous ressemblent », dit Socrate : ==nous aussi, nous prenons souvent des apparences pour la vérité==.",
   "approfondissement": [
     {
       "intertitre": "Le récit, pas à pas",
@@ -34,7 +34,8 @@
         "url_source": "https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.jpg",
         "largeur": 960,
         "hauteur": 1440
-      }
+      },
+      "saviez_vous": "La caverne est la troisième d'une série d'images : juste avant, Platon a proposé l'analogie du Soleil, puis celle de la Ligne."
     },
     {
       "intertitre": "Éduquer, c'est tourner le regard",
@@ -61,34 +62,72 @@
   "quiz": [
     {
       "question": "Que voient les prisonniers sur la paroi de la caverne ?",
-      "choix": ["Des reflets dans l'eau", "Les ombres d'objets portés derrière eux", "Des peintures rupestres", "Le soleil"],
+      "choix": [
+        "Des reflets dans l'eau",
+        "Les ombres d'objets portés derrière eux",
+        "Des peintures rupestres",
+        "Le soleil"
+      ],
       "reponse": 1,
       "explication": "Un feu, derrière eux, projette sur la paroi les ombres des figures portées le long d'un petit mur."
     },
     {
       "question": "Que symbolise le soleil dans l'allégorie ?",
-      "choix": ["Le roi de la cité", "L'Idée du Bien", "Le feu de la caverne", "Les dieux de l'Olympe"],
+      "choix": [
+        "Le roi de la cité",
+        "L'Idée du Bien",
+        "Le feu de la caverne",
+        "Les dieux de l'Olympe"
+      ],
       "reponse": 1,
       "explication": "Le soleil représente l'Idée du Bien, qui rend toutes choses connaissables comme le soleil les rend visibles."
     },
     {
       "question": "Vrai ou faux : pour Platon, éduquer, c'est remplir une tête vide.",
-      "choix": ["Vrai", "Faux"],
+      "choix": [
+        "Vrai",
+        "Faux"
+      ],
       "reponse": 1,
       "explication": "Faux : l'éducation est « l'art de tourner » le regard de l'âme vers ce qui est vrai."
     }
   ],
   "glossaire": [
-    { "mot": "monde sensible", "definition": "Chez Platon, le monde que nous percevons par les sens : changeant, fait d'apparences." },
-    { "mot": "monde intelligible", "definition": "Chez Platon, le monde que l'on connaît par la pensée seule : celui des Idées, stables et vraies." },
-    { "mot": "Idées", "definition": "Chez Platon, les modèles parfaits et éternels des choses (l'Idée du beau, du juste…). On dit aussi « Formes »." },
-    { "mot": "Idée du Bien", "definition": "Chez Platon, l'Idée la plus haute, qui rend toutes les autres connaissables, comme le soleil rend les choses visibles." }
+    {
+      "mot": "monde sensible",
+      "definition": "Chez Platon, le monde que nous percevons par les sens : changeant, fait d'apparences."
+    },
+    {
+      "mot": "monde intelligible",
+      "definition": "Chez Platon, le monde que l'on connaît par la pensée seule : celui des Idées, stables et vraies."
+    },
+    {
+      "mot": "Idées",
+      "definition": "Chez Platon, les modèles parfaits et éternels des choses (l'Idée du beau, du juste…). On dit aussi « Formes »."
+    },
+    {
+      "mot": "Idée du Bien",
+      "definition": "Chez Platon, l'Idée la plus haute, qui rend toutes les autres connaissables, comme le soleil rend les choses visibles."
+    }
   ],
   "epoque": "Antiquité",
   "region": "Grèce",
-  "themes": ["connaissance", "métaphysique", "politique"],
-  "tags": ["Grèce antique", "Platon", "connaissance", "éducation", "politique"],
-  "lies": ["socrate", "cogito"],
+  "themes": [
+    "connaissance",
+    "métaphysique",
+    "politique"
+  ],
+  "tags": [
+    "Grèce antique",
+    "Platon",
+    "connaissance",
+    "éducation",
+    "politique"
+  ],
+  "lies": [
+    "socrate",
+    "cogito"
+  ],
   "sources": [
     {
       "titre": "Plato: The Republic",

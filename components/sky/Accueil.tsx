@@ -6,7 +6,8 @@ import { useRouter } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import type { NuageResume } from "@/content/schema";
 import { nuageDuJour, suggestions } from "@/lib/daily";
-import { aReviser, useHydrate, useNuages, useSession } from "@/lib/store";
+import { aReviser, serie, useHydrate, useNuages, useSession } from "@/lib/store";
+import { IconeActualiser } from "@/components/ui/Icones";
 import { aujourdhui, indexDuJour, msAvantMinuit } from "@/lib/jour";
 import { useCapacites, useMouvementReduit } from "@/lib/perf";
 import { useCiel } from "@/lib/useCiel";
@@ -39,6 +40,7 @@ export default function Accueil({ nuages }: { nuages: NuageResume[] }) {
   const lectures = useNuages((s) => s.lectures);
   const revisionsStock = useNuages((s) => s.revisions);
   const favoris = useNuages((s) => s.favoris);
+  const jours = useNuages((s) => s.jours);
   const masques = useNuages((s) => s.masques);
   const reglages = useNuages((s) => s.reglages);
 
@@ -269,6 +271,8 @@ export default function Accueil({ nuages }: { nuages: NuageResume[] }) {
     : " ";
   const reste = maintenant ? msAvantMinuit(maintenant) : 0;
   const resteTexte = `${Math.floor(reste / 3_600_000)} h ${String(Math.floor((reste % 3_600_000) / 60_000)).padStart(2, "0")}`;
+  const serieJours = serie(jours);
+  const aLire = elements.filter((e) => !e.statut.lu).length;
   const nuageMenu = menu ? nuages.find((n) => n.id === menu.id) : undefined;
   const pret3d = elements.length > 0;
 
@@ -279,7 +283,7 @@ export default function Accueil({ nuages }: { nuages: NuageResume[] }) {
           <Scene3D
             elements={elements}
             graine={graine}
-            couleurCiel={ciel.nuage}
+            ciel={ciel}
             reduit={reduit}
             envol={envol}
             glisseRef={glisseRef}
@@ -308,47 +312,53 @@ export default function Accueil({ nuages }: { nuages: NuageResume[] }) {
         style={{ transform: `translateY(${Math.min(tirage, 140) * 0.6 - 60}px)`, opacity: Math.min(1, tirage / 50) }}
         aria-hidden
       >
-        <div className="verre mt-4 flex items-center gap-2 rounded-full px-4 py-2 text-sm text-[var(--encre)]">
+        <div className="carte mt-4 flex items-center gap-2 rounded-full px-4 py-2 text-sm text-[var(--encre)]">
           <span style={{ display: "inline-block", transform: `rotate(${tirage * 2}deg)` }}>☁︎</span>
           {tirage >= SEUIL_TIRER ? "Relâche pour un nouveau ciel" : "Tire pour un nouveau ciel"}
         </div>
       </div>
 
       <header
-        className={`pointer-events-none absolute top-0 left-0 p-5 pt-[max(1.25rem,env(safe-area-inset-top))] transition-opacity duration-500 sm:p-8 ${envol ? "opacity-0" : ""}`}
+        className={`pointer-events-none absolute top-0 left-0 px-5 pt-[max(1.1rem,env(safe-area-inset-top))] transition-opacity duration-500 sm:px-8 sm:pt-7 ${envol ? "opacity-0" : ""}`}
       >
-        <h1 className="font-serif text-4xl tracking-tight text-[var(--encre)] drop-shadow-sm sm:text-5xl">Nuages</h1>
-        <p className="mt-1 text-sm font-light text-[var(--encre-douce)]">{dateTexte}</p>
+        <h1 className="font-serif text-[2.6rem] leading-none font-semibold italic sm:text-5xl" style={{ color: ciel.nuit ? "var(--or)" : "var(--encre)" }}>
+          Nuages
+        </h1>
+        <p className="mt-1.5 text-[13px] text-[var(--encre)]">
+          {dateTexte}
+          {pret && (
+            <span className="font-semibold" style={{ color: ciel.nuit ? "var(--or)" : "var(--encre)" }}>
+              {" · "}
+              {serieJours > 0
+                ? `${serieJours} ${ciel.nuit ? "nuit" : "jour"}${serieJours > 1 ? "s" : ""} d'affilée`
+                : `${aLire} nuage${aLire > 1 ? "s" : ""} t'attend${aLire > 1 ? "ent" : ""}`}
+            </span>
+          )}
+        </p>
       </header>
 
       <div
-        className={`pointer-events-none absolute inset-x-0 flex flex-col items-center gap-2.5 px-5 transition-opacity duration-500 ${envol ? "opacity-0" : ""}`}
-        style={{ bottom: "calc(var(--barre-bas) + 1rem)" }}
+        className={`pointer-events-none absolute inset-x-0 mx-auto flex max-w-md items-center justify-between gap-3 px-4 transition-opacity duration-500 sm:max-w-xl ${envol ? "opacity-0" : ""}`}
+        style={{ bottom: "calc(var(--barre-bas) + 0.9rem)" }}
       >
         <div className="flex items-center gap-2">
+          <button type="button" onClick={nouveauCiel} className="bouton bouton-principal pointer-events-auto shadow-lg">
+            <IconeActualiser /> Nouveau ciel
+          </button>
           {precedents.length > 0 && (
             <button
               type="button"
               onClick={cielPrecedent}
-              className="verre pointer-events-auto rounded-full px-4 py-3 text-sm text-[var(--encre)] transition hover:brightness-105 active:scale-95"
-              title="Revenir aux nuages d'avant"
+              className="bouton-rond pointer-events-auto"
+              title="Ciel précédent"
+              aria-label="Revenir au ciel précédent"
             >
-              ↶ Ciel précédent
+              <IconeActualiser className="-scale-x-100" />
             </button>
           )}
-          <button
-            type="button"
-            onClick={nouveauCiel}
-            className="pointer-events-auto flex items-center gap-2 rounded-full bg-white/85 px-6 py-3 text-[15px] font-semibold text-slate-800 shadow-[0_10px_30px_-10px_rgba(30,60,140,0.5)] ring-1 ring-white transition hover:bg-white active:scale-95 dark:bg-indigo-200/90 dark:text-indigo-950"
-          >
-            <span aria-hidden>☁︎</span> Nouveau ciel
-          </button>
         </div>
         {pret && (
-          <p className="text-[11px] font-light text-[var(--encre-douce)]">
-            Nouveau nuage du jour dans {resteTexte}
-            {mode === "3d" ? " · glisse pour explorer" : ""}
-          </p>
+          <p className="text-right text-[12px] text-[var(--encre)]">Prochain nuage dans {resteTexte}</p>
         )}
       </div>
 
@@ -367,7 +377,7 @@ export default function Accueil({ nuages }: { nuages: NuageResume[] }) {
         {envol && (
           <motion.div
             className="pointer-events-none absolute inset-0 z-50"
-            style={{ background: "var(--ciel-nuage)" }}
+            style={{ background: "var(--brume)" }}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{

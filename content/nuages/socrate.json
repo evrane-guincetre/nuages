@@ -14,7 +14,7 @@
     "largeur": 960,
     "hauteur": 631
   },
-  "minute": "Socrate naît à Athènes vers 469 av. J.-C. Son père, Sophronisque, est tailleur de pierre ; sa mère, Phénarète, sage-femme. Chose étonnante : il n'a jamais rien écrit. Tout ce que nous savons de lui vient d'autres auteurs, surtout son élève Platon, l'historien Xénophon et le poète comique Aristophane, qui se moque de lui dans sa pièce *Les Nuées*.\n\nSa façon de philosopher est unique. Il discute dans Athènes avec ceux qui se croient savants et les interroge : qu'est-ce que le courage ? qu'est-ce que la justice ? De question en question, ses interlocuteurs découvrent que leurs définitions ne tiennent pas. C'est la [[réfutation]]. Socrate, lui, affirme ne rien savoir d'important, et cette [[ignorance socratique]] fait sa force.\n\nEn 399 av. J.-C., trois citoyens l'accusent d'[[impiété]] et de corrompre la jeunesse. Condamné à mort, il boit la ciguë. Lors de son procès, il aurait déclaré qu'une vie sans examen ne vaut pas d'être vécue.",
+  "minute": "Socrate naît à Athènes vers 469 av. J.-C. Son père, Sophronisque, est tailleur de pierre ; sa mère, Phénarète, sage-femme. Chose étonnante : il n'a jamais rien écrit. Tout ce que nous savons de lui vient d'autres auteurs, surtout son élève Platon, l'historien Xénophon et le poète comique Aristophane, qui se moque de lui dans sa pièce *Les Nuées*.\n\nSa façon de philosopher est unique. Il discute dans Athènes avec ceux qui se croient savants et les interroge : qu'est-ce que le courage ? qu'est-ce que la justice ? De question en question, ses interlocuteurs découvrent que leurs définitions ne tiennent pas. C'est la [[réfutation]]. Socrate, lui, affirme ne rien savoir d'important, et cette [[ignorance socratique]] fait sa force.\n\nEn 399 av. J.-C., trois citoyens l'accusent d'[[impiété]] et de corrompre la jeunesse. Condamné à mort, il boit la ciguë. Lors de son procès, il aurait déclaré qu'==une vie sans examen ne vaut pas d'être vécue==.",
   "approfondissement": [
     {
       "intertitre": "Un philosophe sans livres",
@@ -28,7 +28,8 @@
         "url_source": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg",
         "largeur": 960,
         "hauteur": 1280
-      }
+      },
+      "saviez_vous": "Vers 423 av. J.-C., le poète comique Aristophane met Socrate en scène dans une pièce qui s'appelle… *Les Nuées*."
     },
     {
       "intertitre": "Accoucher les esprits",
@@ -59,37 +60,86 @@
   "quiz": [
     {
       "question": "Qu'a écrit Socrate ?",
-      "choix": ["Les Nuées", "L'Apologie de Socrate", "Rien du tout", "La République"],
+      "choix": [
+        "Les Nuées",
+        "L'Apologie de Socrate",
+        "Rien du tout",
+        "La République"
+      ],
       "reponse": 2,
       "explication": "Socrate n'a jamais rien écrit. Nous le connaissons par Platon, Xénophon et Aristophane (l'auteur des Nuées)."
     },
     {
       "question": "À quel métier Socrate compare-t-il sa méthode dans le Théétète ?",
-      "choix": ["Tailleur de pierre", "Sage-femme", "Médecin", "Juge"],
+      "choix": [
+        "Tailleur de pierre",
+        "Sage-femme",
+        "Médecin",
+        "Juge"
+      ],
       "reponse": 1,
       "explication": "Comme sa mère, sage-femme, il aide à « accoucher », mais des esprits : c'est la maïeutique."
     },
     {
       "question": "De quoi Socrate est-il accusé en 399 av. J.-C. ?",
-      "choix": ["De trahison au profit de Sparte", "D'impiété et de corruption de la jeunesse", "D'avoir volé le trésor d'Athènes", "D'avoir insulté l'oracle de Delphes"],
+      "choix": [
+        "De trahison au profit de Sparte",
+        "D'impiété et de corruption de la jeunesse",
+        "D'avoir volé le trésor d'Athènes",
+        "D'avoir insulté l'oracle de Delphes"
+      ],
       "reponse": 1,
       "explication": "Mélétos, Anytos et Lycon l'accusent de ne pas honorer les dieux de la cité et de corrompre la jeunesse."
     }
   ],
   "glossaire": [
-    { "mot": "réfutation", "definition": "En grec elenchos : examen d'une affirmation par une série de questions, qui montre ses contradictions." },
-    { "mot": "ignorance socratique", "definition": "Attitude de Socrate qui affirme ne rien savoir d'important : il est conscient des limites de son savoir." },
-    { "mot": "impiété", "definition": "Manque de respect envers les dieux ; à Athènes, c'était un crime (en grec asebeia)." },
-    { "mot": "maïeutique", "definition": "« Art de l'accouchement » : méthode de Socrate qui aide l'autre à faire naître ses propres idées, puis vérifie si elles sont vraies." },
-    { "mot": "ironie socratique", "definition": "Manière de Socrate de se dire ignorant et de laisser parler les autres, pour mieux révéler leurs contradictions." },
-    { "mot": "daimonion", "definition": "Voix intérieure, d'origine divine selon Socrate, qui le détournait de certaines actions." }
+    {
+      "mot": "réfutation",
+      "definition": "En grec elenchos : examen d'une affirmation par une série de questions, qui montre ses contradictions."
+    },
+    {
+      "mot": "ignorance socratique",
+      "definition": "Attitude de Socrate qui affirme ne rien savoir d'important : il est conscient des limites de son savoir."
+    },
+    {
+      "mot": "impiété",
+      "definition": "Manque de respect envers les dieux ; à Athènes, c'était un crime (en grec asebeia)."
+    },
+    {
+      "mot": "maïeutique",
+      "definition": "« Art de l'accouchement » : méthode de Socrate qui aide l'autre à faire naître ses propres idées, puis vérifie si elles sont vraies."
+    },
+    {
+      "mot": "ironie socratique",
+      "definition": "Manière de Socrate de se dire ignorant et de laisser parler les autres, pour mieux révéler leurs contradictions."
+    },
+    {
+      "mot": "daimonion",
+      "definition": "Voix intérieure, d'origine divine selon Socrate, qui le détournait de certaines actions."
+    }
   ],
   "epoque": "Antiquité",
-  "dates": { "debut": -469, "fin": -399 },
+  "dates": {
+    "debut": -469,
+    "fin": -399
+  },
   "region": "Grèce",
-  "themes": ["éthique", "connaissance", "sagesse"],
-  "tags": ["Grèce antique", "Athènes", "méthode", "éthique", "procès"],
-  "lies": ["caverne-de-platon", "cogito"],
+  "themes": [
+    "éthique",
+    "connaissance",
+    "sagesse"
+  ],
+  "tags": [
+    "Grèce antique",
+    "Athènes",
+    "méthode",
+    "éthique",
+    "procès"
+  ],
+  "lies": [
+    "caverne-de-platon",
+    "cogito"
+  ],
   "sources": [
     {
       "titre": "Socrates",

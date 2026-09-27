@@ -12,7 +12,7 @@ export default function Favoris({ nuages }: { nuages: NuageResume[] }) {
 
   if (pret && !liste.length) {
     return (
-      <p className="verre rounded-3xl p-8 text-center text-[var(--encre-douce)]">
+      <p className="carte rounded-[var(--rayon-carte)] p-8 text-center text-[var(--encre-douce)]">
         Aucun favori pour l&apos;instant. Ajoute un nuage avec le bouton ★ de sa page, ou par un clic droit (appui long sur
         téléphone) dans le <Link href="/" className="underline underline-offset-4">ciel</Link>.
       </p>

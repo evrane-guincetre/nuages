@@ -40,7 +40,7 @@ export const REGLAGES_DEFAUT: Reglages = {
   affichage: "auto",
   animations: "systeme",
   texte: 1,
-  nombre: 7,
+  nombre: 6,
   types: [...TYPES],
   revisions: true,
 };

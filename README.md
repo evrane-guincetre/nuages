@@ -11,18 +11,20 @@ Le site est entièrement statique : pas de serveur, pas de base de données, pas
 - Glisser le ciel pour explorer. Un clic (ou un toucher) ouvre un nuage : la caméra le traverse puis la page de lecture apparaît.
 - Clic droit (PC) ou appui long (téléphone) sur un nuage : ouvrir, ajouter aux favoris, marquer comme lu, partager le lien, ne plus proposer ce sujet.
 - « Nouveau ciel » : les suggestions s'éloignent et d'autres arrivent. Le nuage du jour reste. « Ciel précédent » revient au ciel d'avant. Sur téléphone, on peut aussi tirer le ciel vers le bas depuis le haut de l'écran.
-- Les nuages déjà lus sont dorés (✓). Les nuages à réviser sont mauves (↻) et indiquent quand on les a vus pour la dernière fois.
-- « Nouveau nuage du jour dans X h » en bas de l'écran.
+- Chaque nuage est une étiquette en forme de nuage (HTML) posée sur un nuage 3D. « Lu » s'affiche à côté du type ; un nuage à réviser porte « À revoir · vu le [date] » (contour corail le jour, pointillés dorés la nuit).
+- En haut : date du jour et série de jours d'affilée. En bas : « Nouveau ciel » et « Prochain nuage dans X h ».
 - Version 2D automatique si l'appareil n'a pas WebGL ou s'il est trop lent.
 
 **Page de lecture**
-- Bouton « ⋯ » : favoris, partager, taille du texte, écouter le texte (voix du navigateur, en français), aller aux sources.
-- « Lu le … » si le nuage a déjà été lu.
-- Zone « Ce que j'ai retenu » : notes enregistrées automatiquement pendant la frappe.
+- Ordre des sections (guide de design) : barre du haut (retour, favori, « ⋯ »), image avec crédit, badges, titre, barre de 60 s, texte « 1 minute », boutons « Écouter » et « Aller plus loin », sections détaillées (encadrés « Le saviez-vous ? », mots-clés qui ouvrent leur définition sous le paragraphe), vidéo, mini-quiz (une question à la fois), « Ce que j'ai retenu », nuages liés, **sources toujours à la fin**, puis « Lu le … · 1re lecture · prochaine révision dans X jours ».
+- « ⋯ » : partager, taille du texte, écouter le texte (voix du navigateur, en français), aller aux sources.
+- Zone « Ce que j'ai retenu » lignée comme un cahier, enregistrée automatiquement pendant la frappe.
 - Une lecture est comptée après 20 secondes sur la page, à la fin de la minute de lecture ou à la fin du quiz (une fois par visite).
 
-**Menu principal** (barre en haut sur PC, onglets en bas sur téléphone)
-- Ciel, Le ciel entier (recherche et filtres), Catégories (types, époques, thèmes, avec progression), Frise, Favoris, Progression (série de jours, nuages lus, quiz réussis, époques explorées, calendrier), Mon historique, Mes notes (recherche, export et import en Markdown), Réglages.
+**Menu principal** : 5 entrées (Ciel, Catégories, Notes, Progrès, Réglages), barre en verre en haut sur PC et en bas sur téléphone.
+- Catégories a des onglets : Catégories (types, époques, thèmes, avec progression), Tout le ciel (recherche et filtres), Frise, Favoris.
+- Progrès a des onglets : Progression (série, nuages lus, quiz réussis, époques explorées, calendrier) et Historique.
+- Notes : recherche, export et import en Markdown.
 
 **Réglages**
 - Ciel selon l'heure ou fixé (aube, jour, coucher de soleil, nuit).
@@ -32,6 +34,20 @@ Le site est entièrement statique : pas de serveur, pas de base de données, pas
 - Sauvegarde complète à exporter et restaurer (pour changer de téléphone). Réinitialisation de la progression.
 
 **Hors ligne** : l'application s'installe sur l'écran d'accueil (PWA) et fonctionne sans réseau, sauf les vidéos. Toutes les pages et les vignettes sont mises en cache à la première visite ; les grandes images sont gardées dès qu'on les a vues.
+
+## Design et thème
+
+Le design suit « Nuages-guide-design.pdf » :
+- **jour** (aube et journée) = version A · Aube : ciel pêche → lavande → bleu, nuages blancs, accents corail ;
+- **coucher de soleil** = transition entre A et C (lavande, rose, orangé) ;
+- **nuit** = version C · Nuit étoilée : bleu nuit, étoiles, lune, touches dorées. Elle sert aussi de mode sombre ;
+- de la version B · Carnet : seulement le surlignage des phrases clés et la zone de notes lignée.
+
+Polices : **Cormorant Garamond** (titres et texte de lecture, en 500, 21 px sur téléphone) et **Outfit** (interface).
+
+**Tout le design se règle dans `theme/theme.ts`** : couleurs du ciel pour chaque moment, couleurs de l'interface (jour et nuit), couleurs par type de sujet, polices, tailles, rayons, ombres et transparences. Ce fichier est transformé en variables CSS (`theme/css.ts`) que lisent toutes les pages et la scène 3D. Changer une couleur = une seule ligne à modifier. Le passage du jour à la nuit se fait en fondu de 3,5 secondes.
+
+Dans le texte d'un nuage : `[[mot]]` crée un mot-clé du glossaire et `==phrase==` la surligne. Le champ optionnel `saviez_vous` d'une section crée l'encadré « Le saviez-vous ? » (uniquement avec une information confirmée par les sources du nuage).
 
 ## Comment les nuages changent chaque jour
 
@@ -73,6 +89,7 @@ components/ui/        menu principal, confettis, messages, fond
 content/nuages/       un fichier JSON par nuage
 content/schema.ts     format exact d'un nuage (vérifié au build)
 lib/                  jour (heure de Paris), tirage du ciel, mémoire locale, ciel selon l'heure
+theme/                thème jour / nuit (theme.ts) et génération des variables CSS (css.ts)
 public/images/<id>/   images WebP en 480, 960 et 1600 px
 scripts/image.ts      téléchargement d'une image libre depuis Wikimedia Commons
 scripts/sw.ts         génération du service worker (hors ligne)

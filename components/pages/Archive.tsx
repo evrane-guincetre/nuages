@@ -10,7 +10,7 @@ import CarteNuage from "./CarteNuage";
 type Statut = "tous" | "non-lus" | "lus" | "a-revoir" | "favoris";
 
 const selectCls =
-  "verre rounded-full px-3.5 py-2 text-sm text-[var(--encre)] focus:outline-none focus:ring-2 focus:ring-sky-400/60";
+  "champ !pr-3 text-[14px]";
 
 // « Le ciel entier » : tous les nuages, avec recherche et filtres
 export default function Archive({ nuages }: { nuages: NuageResume[] }) {
@@ -56,7 +56,7 @@ export default function Archive({ nuages }: { nuages: NuageResume[] }) {
           onChange={(e) => setTexte(e.target.value)}
           placeholder="Rechercher un philosophe, une idée, un mot…"
           aria-label="Rechercher"
-          className="verre w-full rounded-full px-5 py-3 text-[15px] text-[var(--encre)] placeholder:text-[var(--encre-douce)] focus:outline-none focus:ring-2 focus:ring-sky-400/60"
+          className="champ w-full text-[15px]"
         />
         <div className="flex flex-wrap gap-2">
           <select value={type} onChange={(e) => setType(e.target.value)} className={selectCls} aria-label="Type">
@@ -123,7 +123,7 @@ export default function Archive({ nuages }: { nuages: NuageResume[] }) {
           ))}
         </div>
       ) : (
-        <p className="verre rounded-3xl p-8 text-center text-[var(--encre-douce)]">Aucun nuage ne correspond.</p>
+        <p className="carte rounded-[var(--rayon-carte)] p-8 text-center text-[var(--encre-douce)]">Aucun nuage ne correspond.</p>
       )}
     </>
   );

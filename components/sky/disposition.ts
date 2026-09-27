@@ -2,7 +2,7 @@ import { aleatoire } from "@/lib/daily";
 
 export type Point = [number, number, number];
 
-export const DISTANCE_CAMERA = { portrait: 21, paysage: 15.5 };
+export const DISTANCE_CAMERA = { portrait: 25, paysage: 15.5 };
 
 // Place les suggestions autour du nuage du jour (au centre). Les positions ne
 // dépendent que du nombre de nuages, de l'orientation de l'écran et de la graine
@@ -17,12 +17,17 @@ export function disposer(
   const points: Point[] = [];
 
   if (portrait) {
-    // Téléphone : colonne en zigzag au-dessus et au-dessous du nuage du jour
+    // Téléphone (comme la maquette) : deux colonnes, une rangée au-dessus du nuage
+    // du jour et les autres en dessous ; un nuage seul dans sa rangée est centré.
+    // Peu de rangées sous le nuage du jour : l'ensemble descend un peu pour rester centré
+    const rangees = Math.ceil(nombre / 2);
+    const decalageY = rangees <= 2 ? -1.1 : 0;
     for (let i = 0; i < nombre; i++) {
-      const rang = Math.floor(i / 2) + 1;
-      const sens = i % 2 === 0 ? 1 : -1;
-      const cote = Math.floor(i / 2) % 2 === 0 ? 1 : -1;
-      points.push([cote * sens * (1.2 + rand() * 0.5), sens * (rang * 3.3 - 0.2 + rand() * 0.4), profondeur(i)]);
+      const rang = Math.floor(i / 2);
+      const seul = i % 2 === 0 && i === nombre - 1;
+      const x = seul ? 0 : (i % 2 === 0 ? -1 : 1) * 2.6;
+      const y = rang === 0 ? 6 : -2.4 - (rang - 1) * 3.9;
+      points.push([x + (rand() - 0.5) * 0.3, y + decalageY + (rand() - 0.5) * 0.3, -0.4 - rand() * 1]);
     }
   } else {
     // Écran large : une couronne, ou deux au-delà de 6 suggestions
@@ -49,7 +54,7 @@ export function disposer(
   return {
     points,
     limites: portrait
-      ? { x: 3, y: Math.max(3, maxY - 4) }
+      ? { x: 1.5, y: Math.max(2, maxY - 5) }
       : { x: Math.max(7, maxX - 5), y: Math.max(5, maxY - 1) },
   };
 }
