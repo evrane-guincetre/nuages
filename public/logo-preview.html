@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Nuages · 3 idées de logo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet" />
+<style>
+  :root { --nuit: #0B1230; --nuit2: #2B3470; --or: #F2C572; --nuage: #F4F0FF; --encre: #2B2740; --peche: #FBE1D3; --lavande: #F1DDEB; --bleu: #D8E7F7; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Outfit, system-ui, sans-serif; background: #0e1535; color: #E9E6F7; }
+  header { padding: 40px 24px 8px; max-width: 1100px; margin: auto; }
+  h1 { font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 600; font-size: 44px; margin: 0; color: var(--or); }
+  header p { color: #C9C5E8; font-weight: 300; max-width: 720px; }
+  section { max-width: 1100px; margin: 28px auto; padding: 24px; border-radius: 22px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.14); }
+  h2 { font-family: "Cormorant Garamond", serif; font-size: 34px; font-style: italic; font-weight: 600; margin: 0 0 4px; color: var(--or); }
+  .idee { color: #C9C5E8; font-weight: 300; margin: 0 0 20px; }
+  .rang { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; }
+  .case { display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 12px; color: #C9C5E8; }
+  .grand { width: 230px; height: 230px; border-radius: 18px; display: grid; place-items: center; }
+  .grand.nuit { background: linear-gradient(#0B1230, #18224F 55%, #2B3470); }
+  .grand.jour { background: linear-gradient(#FBE1D3, #F1DDEB 55%, #D8E7F7); }
+  .grand svg { width: 170px; height: 170px; }
+  .icone { border-radius: 22.5%; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+  .tel { width: 150px; padding: 18px 0; border-radius: 26px; background: linear-gradient(160deg,#465a8f,#a88fb5); display: grid; place-items: center; gap: 6px; font-size: 11px; color: #fff; }
+  .onglet { display: flex; align-items: center; gap: 8px; background: #dfe3ea; color: #222; border-radius: 10px 10px 0 0; padding: 8px 14px; font-size: 13px; }
+  .onglet.sombre { background: #35363a; color: #eee; }
+  .entete { display: flex; align-items: center; gap: 10px; padding: 14px 18px; border-radius: 16px; }
+  .entete.nuit { background: #0B1230; }
+  .entete.jour { background: linear-gradient(90deg, #FBE1D3, #F1DDEB); }
+  .mot { font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 600; font-size: 34px; line-height: 1; }
+  .entete.nuit .mot { color: var(--or); }
+  .entete.jour .mot { color: var(--encre); }
+  .pixel { image-rendering: auto; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Nuages · 3 idées de symbole</h1>
+  <p>Chaque idée est montrée en grand (nuit et jour), en icône de téléphone (512 px réduit et 60 px), dans l'en-tête du site, puis en favicon (32 px et 16 px, taille réelle). Dis-moi laquelle tu préfères : 1, 2 ou 3.</p>
+</header>
+
+<div id="idees"></div>
+
+<script>
+// Nuage commun (forme simple, lisible à 16 px)
+const NUAGE = "M16 50H48A9 9 0 0 0 51 33A13 13 0 0 0 27 24A11 11 0 0 0 13 40A5.5 5.5 0 0 0 16 50Z";
+
+// Chaque symbole est dessiné dans un carré 64 × 64. mode = "nuit" | "jour"
+const IDEES = [
+  {
+    titre: "1 · Nuage et croissant",
+    texte: "Un croissant de lune doré se lève derrière le nuage : le rendez-vous du soir avec un nouveau sujet. Le plus proche de la maquette C.",
+    svg: (m, id) => `
+      <defs><mask id="croissant-${id}"><rect width="64" height="64" fill="#fff"/><circle cx="50" cy="12" r="10.5" fill="#000"/></mask></defs>
+      <circle cx="43.5" cy="18" r="12.5" fill="${m === "nuit" ? "#F2C572" : "#C4533A"}" mask="url(#croissant-${id})"/>
+      <path d="${NUAGE}" transform="translate(-3 4)" fill="${m === "nuit" ? "#F4F0FF" : "#2B2740"}"/>`,
+  },
+  {
+    titre: "2 · Bulle de pensée étoilée",
+    texte: "Le nuage devient une bulle de pensée (deux petites bulles en bas à gauche), avec une étincelle dorée : une idée qui s'allume. Le lien le plus direct avec la philosophie.",
+    svg: (m) => `
+      <path d="${NUAGE}" transform="translate(1 -4)" fill="${m === "nuit" ? "#F4F0FF" : "#2B2740"}"/>
+      <circle cx="15" cy="53" r="3.6" fill="${m === "nuit" ? "#F4F0FF" : "#2B2740"}"/>
+      <circle cx="8.5" cy="59" r="2.3" fill="${m === "nuit" ? "#F4F0FF" : "#2B2740"}"/>
+      <path d="M52 3.5 54.4 10.1 61 12.5 54.4 14.9 52 21.5 49.6 14.9 43 12.5 49.6 10.1Z" fill="${m === "nuit" ? "#F2C572" : "#C4533A"}"/>`,
+  },
+  {
+    titre: "3 · Astre voilé",
+    texte: "Un disque (soleil le jour, lune la nuit) à moitié caché par le nuage. Le même symbole raconte le jour et la nuit, comme le ciel de l'appli. Le plus simple en tout petit.",
+    svg: (m, id) => `
+      <defs><radialGradient id="astre-${id}" cx="0.4" cy="0.35" r="0.7">
+        <stop offset="0" stop-color="${m === "nuit" ? "#FFE3A3" : "#F6B48F"}"/><stop offset="1" stop-color="${m === "nuit" ? "#F2C572" : "#E08A6E"}"/></radialGradient></defs>
+      <circle cx="33" cy="26" r="17" fill="url(#astre-${id})"/>
+      <path d="${NUAGE}" transform="translate(0 6)" fill="${m === "nuit" ? "#F4F0FF" : "#2B2740"}"/>`,
+  },
+];
+
+let n = 0;
+const symbole = (idee, mode, taille, extra = "") =>
+  `<svg viewBox="0 0 64 64" width="${taille}" height="${taille}" ${extra}>${idee.svg(mode, "s" + n++)}</svg>`;
+
+// Icône d'appli : fond bleu nuit, symbole dans les 70 % du centre
+const icone = (idee, taille) =>
+  `<svg viewBox="0 0 64 64" width="${taille}" height="${taille}" class="icone">
+     <defs><linearGradient id="fond-${n}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1230"/><stop offset=".55" stop-color="#18224F"/><stop offset="1" stop-color="#2B3470"/></linearGradient></defs>
+     <rect width="64" height="64" fill="url(#fond-${n})"/>
+     <circle cx="12" cy="13" r=".8" fill="#fff" opacity=".8"/><circle cx="56" cy="50" r=".7" fill="#F2C572" opacity=".8"/>
+     <g transform="translate(9.6 9.6) scale(.7)">${idee.svg("nuit", "i" + n++)}</g>
+   </svg>`;
+
+document.getElementById("idees").innerHTML = IDEES.map((idee) => `
+  <section>
+    <h2>${idee.titre}</h2>
+    <p class="idee">${idee.texte}</p>
+    <div class="rang">
+      <div class="case"><div class="grand nuit">${symbole(idee, "nuit", 170)}</div>Nuit</div>
+      <div class="case"><div class="grand jour">${symbole(idee, "jour", 170)}</div>Jour</div>
+      <div class="case">${icone(idee, 180)}Icône (512 px, réduite)</div>
+      <div class="case"><div class="tel">${icone(idee, 60)}<span>Nuages</span></div>Écran d'accueil (60 px)</div>
+    </div>
+    <div class="rang" style="margin-top:22px">
+      <div class="case"><div class="entete nuit">${symbole(idee, "nuit", 40)}<span class="mot">Nuages</span></div>En-tête du site, nuit</div>
+      <div class="case"><div class="entete jour">${symbole(idee, "jour", 40)}<span class="mot">Nuages</span></div>En-tête du site, jour</div>
+      <div class="case"><div class="onglet">${icone(idee, 32)} Nuages</div>Onglet 32 px</div>
+      <div class="case"><div class="onglet">${icone(idee, 16)} Nuages</div>Onglet 16 px (clair)</div>
+      <div class="case"><div class="onglet sombre">${icone(idee, 16)} Nuages</div>Onglet 16 px (sombre)</div>
+    </div>
+  </section>`).join("");
+</script>
+</body>
+</html>
