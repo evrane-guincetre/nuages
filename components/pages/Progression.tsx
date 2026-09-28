@@ -41,7 +41,7 @@ export default function Progression({ nuages }: { nuages: NuageResume[] }) {
   const lus = nuages.filter((n) => lusStock[n.id]);
   const quizFaits = Object.values(quiz);
   const quizReussis = quizFaits.filter((q) => q.meilleur === q.total);
-  const epoquesLues = new Set(lus.map((n) => n.epoque));
+  const epoquesLues = new Set(lus.map((n) => n.epoque).filter((e) => e !== "Intemporel"));
   const epoquesDispo = EPOQUES.filter((e) => nuages.some((n) => n.epoque === e));
   const totalOuvertures = Object.values(ouverts).reduce((t, o) => t + o.fois, 0);
   const dus = nuages.filter((n) => aReviser(revisions[n.id], auj));

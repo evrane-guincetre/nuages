@@ -80,11 +80,10 @@
     }
   ],
   "glossaire": [],
-  "epoque": "XVIIe siècle",
-  "dates": {
-    "debut": 1623,
-    "fin": 1662
-  },
+  "date_debut": 1623,
+  "date_fin": 1662,
+  "date_affichee": "Pascal, 1623 – 1662",
+  "afficher_date": true,
   "region": "France",
   "themes": [
     "religion",

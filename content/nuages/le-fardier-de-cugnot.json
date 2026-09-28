@@ -85,11 +85,10 @@
       "definition": "Roue dentée qu'un cliquet oblige à tourner dans un seul sens ; utilisée en horlogerie."
     }
   ],
-  "epoque": "Lumières",
-  "dates": {
-    "debut": 1769,
-    "fin": 1771
-  },
+  "date_debut": 1769,
+  "date_fin": 1771,
+  "date_affichee": "1769 – 1771",
+  "afficher_date": true,
   "region": "France",
   "themes": [
     "automobile",

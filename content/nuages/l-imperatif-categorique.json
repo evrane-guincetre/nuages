@@ -93,11 +93,9 @@
       "definition": "Le fait de se donner à soi-même sa propre loi ; chez Kant, la raison qui se donne la loi morale."
     }
   ],
-  "epoque": "Lumières",
-  "dates": {
-    "debut": 1785,
-    "fin": 1797
-  },
+  "date_debut": 1785,
+  "date_affichee": "1785",
+  "afficher_date": true,
   "region": "Allemagne",
   "themes": [
     "éthique",
@@ -137,6 +135,13 @@
       "site": "Wikisource (texte de Kant)",
       "consulte_le": "2026-09-27",
       "sert_a": "objection de Benjamin Constant (1797) sur les assassins et l'ami réfugié, droit à la vérité, réponse de Kant : la véracité, devoir formel envers chacun, « quelque grave inconvénient qu'il en puisse résulter »"
+    },
+    {
+      "titre": "Immanuel Kant",
+      "url": "https://plato.stanford.edu/entries/kant/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-28",
+      "sert_a": "date des Fondements de la métaphysique des mœurs (1785), pour la frise"
     }
   ],
   "verifie_le": "2026-09-27"

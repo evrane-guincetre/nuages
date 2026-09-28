@@ -50,36 +50,80 @@
   "quiz": [
     {
       "question": "De quel futur roi Aristote a-t-il été le précepteur ?",
-      "choix": ["Périclès", "Alexandre le Grand", "Jules César", "Marc Aurèle"],
+      "choix": [
+        "Périclès",
+        "Alexandre le Grand",
+        "Jules César",
+        "Marc Aurèle"
+      ],
       "reponse": 1,
       "explication": "En 343 av. J.-C., il devient le précepteur du fils du roi de Macédoine, le futur Alexandre le Grand."
     },
     {
       "question": "Pour Aristote, entre quels excès se situe le courage ?",
-      "choix": ["La peur et la colère", "La lâcheté et la témérité", "La prudence et la sagesse"],
+      "choix": [
+        "La peur et la colère",
+        "La lâcheté et la témérité",
+        "La prudence et la sagesse"
+      ],
       "reponse": 1,
       "explication": "Chaque vertu est un juste milieu : le courage se tient entre la lâcheté et la témérité."
     },
     {
       "question": "Comment s'appelle l'école fondée par Aristote ?",
-      "choix": ["L'Académie", "Le Jardin", "Le Lycée"],
+      "choix": [
+        "L'Académie",
+        "Le Jardin",
+        "Le Lycée"
+      ],
       "reponse": 2,
       "explication": "Il fonde le Lycée en 335 av. J.-C., dans un lieu consacré à Apollon Lykeios."
     }
   ],
   "glossaire": [
-    { "mot": "Lycée", "definition": "École fondée par Aristote à Athènes en 335 av. J.-C., dans un lieu consacré à Apollon Lykeios." },
-    { "mot": "syllogisme", "definition": "Raisonnement en trois temps (deux prémisses, une conclusion) dont la conclusion découle nécessairement des prémisses." },
-    { "mot": "péripatéticiens", "definition": "Nom donné aux disciples d'Aristote et à son école, le Lycée." },
-    { "mot": "causes", "definition": "Chez Aristote, les quatre explications d'une chose : sa matière, sa forme, ce qui l'a produite et sa fin." },
-    { "mot": "eudaimonia", "definition": "Mot grec pour le bonheur ou l'épanouissement : une vie réussie, faite d'actions conformes à la vertu." }
+    {
+      "mot": "Lycée",
+      "definition": "École fondée par Aristote à Athènes en 335 av. J.-C., dans un lieu consacré à Apollon Lykeios."
+    },
+    {
+      "mot": "syllogisme",
+      "definition": "Raisonnement en trois temps (deux prémisses, une conclusion) dont la conclusion découle nécessairement des prémisses."
+    },
+    {
+      "mot": "péripatéticiens",
+      "definition": "Nom donné aux disciples d'Aristote et à son école, le Lycée."
+    },
+    {
+      "mot": "causes",
+      "definition": "Chez Aristote, les quatre explications d'une chose : sa matière, sa forme, ce qui l'a produite et sa fin."
+    },
+    {
+      "mot": "eudaimonia",
+      "definition": "Mot grec pour le bonheur ou l'épanouissement : une vie réussie, faite d'actions conformes à la vertu."
+    }
   ],
-  "epoque": "Antiquité",
-  "dates": { "debut": -384, "fin": -322 },
+  "date_debut": -384,
+  "date_fin": -322,
+  "date_affichee": "384 – 322 av. J.-C.",
+  "afficher_date": true,
   "region": "Grèce",
-  "themes": ["logique", "éthique", "politique", "sciences"],
-  "tags": ["Grèce antique", "Lycée", "vertu", "logique"],
-  "lies": ["platon", "socrate", "qu-est-ce-que-le-bonheur"],
+  "themes": [
+    "logique",
+    "éthique",
+    "politique",
+    "sciences"
+  ],
+  "tags": [
+    "Grèce antique",
+    "Lycée",
+    "vertu",
+    "logique"
+  ],
+  "lies": [
+    "platon",
+    "socrate",
+    "qu-est-ce-que-le-bonheur"
+  ],
   "sources": [
     {
       "titre": "Aristotle",

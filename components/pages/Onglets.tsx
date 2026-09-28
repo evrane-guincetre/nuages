@@ -7,7 +7,7 @@ const GROUPES: Record<string, { href: string; label: string }[]> = {
   categories: [
     { href: "/categories/", label: "Catégories" },
     { href: "/ciel-entier/", label: "Tout le ciel" },
-    { href: "/frise/", label: "Frise" },
+    { href: "/categories/epoques/", label: "Époques" },
     { href: "/favoris/", label: "Favoris" },
   ],
   progres: [
@@ -22,7 +22,11 @@ export default function Onglets({ groupe }: { groupe: keyof typeof GROUPES }) {
   return (
     <nav aria-label="Sous-rubriques" className="-mx-1 mb-6 flex gap-2 overflow-x-auto px-1 pb-1">
       {GROUPES[groupe].map((o) => {
-        const actif = chemin.startsWith(o.href.replace(/\/$/, ""));
+        // L'onglet actif est celui dont l'adresse correspond le mieux (Époques plutôt que Catégories)
+        const meilleur = GROUPES[groupe]
+          .filter((x) => chemin.startsWith(x.href.replace(/\/$/, "")))
+          .sort((a, b) => b.href.length - a.href.length)[0];
+        const actif = meilleur?.href === o.href;
         return (
           <Link
             key={o.href}

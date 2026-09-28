@@ -87,11 +87,10 @@
       "definition": "Organisation où le produit avance devant des ouvriers qui, chacun à son poste, effectuent toujours la même opération."
     }
   ],
-  "epoque": "XXe siècle",
-  "dates": {
-    "debut": 1908,
-    "fin": 1927
-  },
+  "date_debut": 1908,
+  "date_fin": 1927,
+  "date_affichee": "1908 – 1927",
+  "afficher_date": true,
   "region": "États-Unis",
   "themes": [
     "automobile",

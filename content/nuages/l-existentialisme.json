@@ -93,11 +93,9 @@
       "definition": "Le fait de vivre selon ses propres choix, en assumant sa liberté, au lieu de se conformer aux autres."
     }
   ],
-  "epoque": "XXe siècle",
-  "dates": {
-    "debut": 1943,
-    "fin": 1960
-  },
+  "date_debut": 1943,
+  "date_affichee": "dès 1943",
+  "afficher_date": true,
   "region": "France",
   "themes": [
     "éthique",

@@ -1,7 +1,15 @@
 import { EPOQUES, THEMES, TYPES, type NuageResume } from "@/content/schema";
 import { TYPE_INFO, slug } from "./types";
+import { LIBELLE_EPOQUE, ancreEpoque } from "./frise";
 
-export type Categorie = { slug: string; label: string; teinte?: string; ids: string[] };
+export type Categorie = {
+  slug: string;
+  label: string;
+  teinte?: string;
+  ids: string[];
+  href?: string; // lien à la place de la liste /categories/<slug>/
+  page?: false; // pas de page de liste propre
+};
 export type GroupeCategories = { titre: string; items: Categorie[] };
 
 const majuscule = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
@@ -20,11 +28,16 @@ export function categories(nuages: NuageResume[]): GroupeCategories[] {
     },
     {
       titre: "Époques",
-      items: EPOQUES.map((e) => ({
-        slug: `epoque-${slug(e)}`,
-        label: e,
-        ids: nuages.filter((n) => n.epoque === e).map((n) => n.id),
-      })),
+      // Chaque époque ouvre la frise directement à sa place
+      items: [
+        { slug: "epoques", label: "Toutes les époques", ids: nuages.map((n) => n.id), href: "/categories/epoques/", page: false as const },
+        ...[...EPOQUES, "Intemporel" as const].map((e) => ({
+          slug: `epoque-${slug(e === "Intemporel" ? "Intemporels" : e)}`,
+          label: LIBELLE_EPOQUE[e],
+          ids: nuages.filter((n) => n.epoque === e).map((n) => n.id),
+          href: `/categories/epoques/#${ancreEpoque(e)}`,
+        })),
+      ],
     },
     {
       titre: "Grands thèmes",
@@ -37,6 +50,9 @@ export function categories(nuages: NuageResume[]): GroupeCategories[] {
   ];
 }
 
+// Catégories qui ont leur propre page de liste
 export function toutesCategories(nuages: NuageResume[]): Categorie[] {
-  return categories(nuages).flatMap((g) => g.items);
+  return categories(nuages)
+    .flatMap((g) => g.items)
+    .filter((c) => c.page !== false);
 }

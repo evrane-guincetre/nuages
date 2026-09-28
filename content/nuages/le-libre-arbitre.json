@@ -97,8 +97,8 @@
       "definition": "Situation imaginaire qu'on examine par le raisonnement pour tester une idée."
     }
   ],
-  "epoque": "Contemporain",
-  "region": "Europe",
+  "afficher_date": false,
+  "region": "Monde",
   "themes": [
     "métaphysique",
     "éthique",

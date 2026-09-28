@@ -86,11 +86,9 @@
       "definition": "Ne rien affirmer ni nier tant qu'on n'est pas certain."
     }
   ],
-  "epoque": "XVIIe siècle",
-  "dates": {
-    "debut": 1641,
-    "fin": 1641
-  },
+  "date_debut": 1641,
+  "date_affichee": "1641",
+  "afficher_date": true,
   "region": "France",
   "themes": [
     "connaissance",

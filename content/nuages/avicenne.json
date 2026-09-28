@@ -80,12 +80,11 @@
       "definition": "Ce qu'est une chose, sa définition, indépendamment du fait qu'elle existe ou non."
     }
   ],
-  "epoque": "Moyen Âge",
-  "dates": {
-    "debut": 980,
-    "fin": 1037
-  },
-  "region": "Asie centrale et Perse",
+  "date_debut": 980,
+  "date_fin": 1037,
+  "date_affichee": "v. 980 – 1037",
+  "afficher_date": true,
+  "region": "Perse",
   "themes": [
     "métaphysique",
     "esprit",

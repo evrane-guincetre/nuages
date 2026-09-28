@@ -68,11 +68,9 @@
     }
   ],
   "glossaire": [],
-  "epoque": "XIXe siècle",
-  "dates": {
-    "debut": 1886,
-    "fin": 1888
-  },
+  "date_debut": 1886,
+  "date_affichee": "1886",
+  "afficher_date": true,
   "region": "Allemagne",
   "themes": [
     "automobile",

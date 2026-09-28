@@ -80,11 +80,10 @@
     }
   ],
   "glossaire": [],
-  "epoque": "XXe siècle",
-  "dates": {
-    "debut": 1908,
-    "fin": 1986
-  },
+  "date_debut": 1908,
+  "date_fin": 1986,
+  "date_affichee": "1908 – 1986",
+  "afficher_date": true,
   "region": "France",
   "themes": [
     "éthique",

@@ -93,11 +93,10 @@
       "definition": "Idéal d'une bibliothèque qui rassemblerait tous les livres et tout le savoir du monde."
     }
   ],
-  "epoque": "Antiquité",
-  "dates": {
-    "debut": -284,
-    "fin": 391
-  },
+  "date_debut": -284,
+  "date_fin": -246,
+  "date_affichee": "ouverte entre 284 et 246 av. J.-C.",
+  "afficher_date": true,
   "region": "Égypte",
   "themes": [
     "histoire",

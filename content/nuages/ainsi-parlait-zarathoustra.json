@@ -80,11 +80,10 @@
     }
   ],
   "glossaire": [],
-  "epoque": "XIXe siècle",
-  "dates": {
-    "debut": 1883,
-    "fin": 1885
-  },
+  "date_debut": 1883,
+  "date_fin": 1885,
+  "date_affichee": "1883 – 1885",
+  "afficher_date": true,
   "region": "Allemagne",
   "themes": [
     "éthique",

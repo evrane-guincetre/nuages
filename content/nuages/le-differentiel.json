@@ -76,11 +76,9 @@
       "definition": "Système qui empêche les roues motrices de patiner, en réduisant la puissance du moteur ou en freinant la roue qui patine."
     }
   ],
-  "epoque": "XIXe siècle",
-  "dates": {
-    "debut": 1827,
-    "fin": 1828
-  },
+  "date_debut": 1827,
+  "date_affichee": "1827",
+  "afficher_date": true,
   "region": "France",
   "themes": [
     "automobile",

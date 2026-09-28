@@ -89,12 +89,11 @@
       "definition": "La philosophie de Thomas d'Aquin et de ses disciples."
     }
   ],
-  "epoque": "Moyen Âge",
-  "dates": {
-    "debut": 1225,
-    "fin": 1274
-  },
-  "region": "Europe",
+  "date_debut": 1225,
+  "date_fin": 1274,
+  "date_affichee": "v. 1225 – 1274",
+  "afficher_date": true,
+  "region": "Italie",
   "themes": [
     "religion",
     "métaphysique",

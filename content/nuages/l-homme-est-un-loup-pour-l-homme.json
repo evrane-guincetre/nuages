@@ -82,12 +82,10 @@
       "definition": "Accord par lequel des individus acceptent de former une société politique et de se soumettre à des règles communes."
     }
   ],
-  "epoque": "XVIIe siècle",
-  "dates": {
-    "debut": 1642,
-    "fin": 1651
-  },
-  "region": "Europe",
+  "date_debut": 1642,
+  "date_affichee": "1642",
+  "afficher_date": true,
+  "region": "Angleterre",
   "themes": [
     "politique",
     "société",

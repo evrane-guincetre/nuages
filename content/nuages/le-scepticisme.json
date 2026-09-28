@@ -86,11 +86,9 @@
       "definition": "Forme de scepticisme développée dans l'Académie de Platon par Arcésilas puis Carnéade."
     }
   ],
-  "epoque": "Antiquité",
-  "dates": {
-    "debut": -360,
-    "fin": 210
-  },
+  "date_debut": -360,
+  "date_affichee": "v. 360 av. J.-C.",
+  "afficher_date": false,
   "region": "Grèce",
   "themes": [
     "connaissance",

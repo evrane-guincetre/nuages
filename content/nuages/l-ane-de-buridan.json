@@ -71,11 +71,10 @@
     }
   ],
   "glossaire": [],
-  "epoque": "Moyen Âge",
-  "dates": {
-    "debut": 1300,
-    "fin": 1361
-  },
+  "date_debut": 1300,
+  "date_fin": 1358,
+  "date_affichee": "v. 1300 – apr. 1358",
+  "afficher_date": true,
   "region": "France",
   "themes": [
     "métaphysique",

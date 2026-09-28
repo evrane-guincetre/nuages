@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { EPOQUES, THEMES, TYPES, type NuageResume } from "@/content/schema";
 import { TYPE_INFO, pourRecherche } from "@/lib/types";
+import { LIBELLE_EPOQUE } from "@/lib/frise";
 import { aReviser, useHydrate, useNuages } from "@/lib/store";
 import CarteNuage from "./CarteNuage";
 
@@ -71,9 +72,10 @@ export default function Archive({ nuages }: { nuages: NuageResume[] }) {
             <option value="">Toutes les époques</option>
             {EPOQUES.map((e) => (
               <option key={e} value={e}>
-                {e}
+                {LIBELLE_EPOQUE[e]}
               </option>
             ))}
+            <option value="Intemporel">Intemporels</option>
           </select>
           <select value={theme} onChange={(e) => setTheme(e.target.value)} className={selectCls} aria-label="Thème">
             <option value="">Tous les thèmes</option>

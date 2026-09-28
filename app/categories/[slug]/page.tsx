@@ -35,6 +35,14 @@ export default async function PageCategorie({ params }: PageProps<"/categories/[
             ← Catégories
           </Link>{" "}
           · {liste.length} nuage{liste.length > 1 ? "s" : ""}
+          {c.href && (
+            <>
+              {" · "}
+              <Link href={c.href} className="underline underline-offset-4">
+                Voir sur la frise
+              </Link>
+            </>
+          )}
         </>
       }
     >

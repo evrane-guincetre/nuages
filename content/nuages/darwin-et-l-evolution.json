@@ -95,11 +95,9 @@
       "definition": "Mécanisme par lequel les individus porteurs de variations utiles survivent et se reproduisent mieux, et les transmettent à leur descendance."
     }
   ],
-  "epoque": "XIXe siècle",
-  "dates": {
-    "debut": 1809,
-    "fin": 1882
-  },
+  "date_debut": 1859,
+  "date_affichee": "1859",
+  "afficher_date": true,
   "region": "Angleterre",
   "themes": [
     "sciences",

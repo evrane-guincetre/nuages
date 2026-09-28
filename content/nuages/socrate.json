@@ -118,11 +118,10 @@
       "definition": "Voix intérieure, d'origine divine selon Socrate, qui le détournait de certaines actions."
     }
   ],
-  "epoque": "Antiquité",
-  "dates": {
-    "debut": -469,
-    "fin": -399
-  },
+  "date_debut": -469,
+  "date_fin": -399,
+  "date_affichee": "v. 469 – 399 av. J.-C.",
+  "afficher_date": true,
   "region": "Grèce",
   "themes": [
     "éthique",

@@ -77,7 +77,7 @@
       "definition": "Barres qui relient les roues gauche et droite d'un même essieu et limitent l'inclinaison de la voiture en virage."
     }
   ],
-  "epoque": "Contemporain",
+  "afficher_date": false,
   "region": "Monde",
   "themes": [
     "automobile",

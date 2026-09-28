@@ -108,11 +108,10 @@
       "definition": "Vote par lequel les Athéniens pouvaient bannir un citoyen jugé dangereux pour la cité."
     }
   ],
-  "epoque": "Antiquité",
-  "dates": {
-    "debut": -508,
-    "fin": -322
-  },
+  "date_debut": -508,
+  "date_fin": -322,
+  "date_affichee": "508 – 322 av. J.-C.",
+  "afficher_date": true,
   "region": "Grèce",
   "themes": [
     "politique",

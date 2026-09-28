@@ -50,7 +50,7 @@ export default function ListeCategories({ groupes, tous }: { groupes: GroupeCate
               return (
                 <Link
                   key={c.slug}
-                  href={`/categories/${c.slug}/`}
+                  href={c.href ?? `/categories/${c.slug}/`}
                   className={`carte flex flex-col gap-2 rounded-[var(--rayon-carte)] p-4 transition hover:-translate-y-0.5 ${vide ? "opacity-55" : ""}`}
                 >
                   <span className="flex items-baseline justify-between gap-3">

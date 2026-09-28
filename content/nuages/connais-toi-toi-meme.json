@@ -88,6 +88,7 @@
     }
   ],
   "epoque": "Antiquité",
+  "afficher_date": false,
   "region": "Grèce",
   "themes": [
     "connaissance",

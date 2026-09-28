@@ -82,10 +82,10 @@
     }
   ],
   "epoque": "Renaissance",
-  "dates": {
-    "debut": 1350,
-    "fin": 1600
-  },
+  "date_debut": 1350,
+  "date_fin": 1600,
+  "date_affichee": "v. 1350 – 1600",
+  "afficher_date": true,
   "region": "Europe",
   "themes": [
     "histoire",

@@ -93,11 +93,10 @@
       "definition": "Le fait de se suffire à soi-même, sans dépendre des autres ni des conventions."
     }
   ],
-  "epoque": "Antiquité",
-  "dates": {
-    "debut": -404,
-    "fin": -323
-  },
+  "date_debut": -404,
+  "date_fin": -323,
+  "date_affichee": "v. 404 – 323 av. J.-C.",
+  "afficher_date": true,
   "region": "Grèce",
   "themes": [
     "éthique",

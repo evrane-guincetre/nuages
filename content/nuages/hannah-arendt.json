@@ -80,11 +80,10 @@
       "definition": "Chez Arendt, le fait que chaque naissance apporte quelqu'un de nouveau, capable de commencer quelque chose."
     }
   ],
-  "epoque": "XXe siècle",
-  "dates": {
-    "debut": 1906,
-    "fin": 1975
-  },
+  "date_debut": 1906,
+  "date_fin": 1975,
+  "date_affichee": "1906 – 1975",
+  "afficher_date": true,
   "region": "Allemagne et États-Unis",
   "themes": [
     "politique",
@@ -108,7 +107,7 @@
       "url": "https://plato.stanford.edu/entries/arendt/",
       "site": "Stanford Encyclopedia of Philosophy",
       "consulte_le": "2026-09-27",
-      "sert_a": "dates, naissance à Hanovre, fuite en 1933 et arrivée à New York en 1941, Les Origines du totalitarisme (1951), Condition de l'homme moderne (1958), Eichmann à Jérusalem (1963), action, natalité et pluralité, participation et délibération, incapacité de penser d'Eichmann, La Vie de l'esprit inachevée"
+      "sert_a": "dates (1906-1975), dates, naissance à Hanovre, fuite en 1933 et arrivée à New York en 1941, Les Origines du totalitarisme (1951), Condition de l'homme moderne (1958), Eichmann à Jérusalem (1963), action, natalité et pluralité, participation et délibération, incapacité de penser d'Eichmann, La Vie de l'esprit inachevée"
     },
     {
       "titre": "Hannah Arendt (1906—1975)",

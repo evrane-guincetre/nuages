@@ -89,11 +89,10 @@
       "definition": "Idée selon laquelle il n'existe pas de point de vue absolu : on connaît le monde à travers des perspectives."
     }
   ],
-  "epoque": "XIXe siècle",
-  "dates": {
-    "debut": 1844,
-    "fin": 1900
-  },
+  "date_debut": 1844,
+  "date_fin": 1900,
+  "date_affichee": "1844 – 1900",
+  "afficher_date": true,
   "region": "Allemagne",
   "themes": [
     "éthique",

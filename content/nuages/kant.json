@@ -101,11 +101,10 @@
       "definition": "Chez Kant, l'union parfaite de la vertu et du bonheur, que la raison espère sans pouvoir la connaître."
     }
   ],
-  "epoque": "Lumières",
-  "dates": {
-    "debut": 1724,
-    "fin": 1804
-  },
+  "date_debut": 1724,
+  "date_fin": 1804,
+  "date_affichee": "1724 – 1804",
+  "afficher_date": true,
   "region": "Allemagne",
   "themes": [
     "connaissance",

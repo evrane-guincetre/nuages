@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { nuageSchema, type Nuage, type NuageResume } from "@/content/schema";
+import { epoqueDe, nuageSchema, reperesSchema, type Nuage, type NuageResume, type Repere } from "@/content/schema";
 
 const DIR = path.join(process.cwd(), "content", "nuages");
 
@@ -19,7 +19,10 @@ export function getNuages(): Nuage[] {
     if (`${parsed.data.id}.json` !== file) {
       throw new Error(`Le fichier ${file} doit s'appeler ${parsed.data.id}.json`);
     }
-    return parsed.data;
+    const n = parsed.data;
+    // Époque : celle écrite dans le fichier, sinon calculée depuis date_debut, sinon « Intemporel »
+    const epoque = n.epoque ?? (n.date_debut !== undefined ? epoqueDe(n.date_debut) : "Intemporel");
+    return { ...n, epoque } as Nuage;
   });
   cache = nuages.sort((a, b) => a.ordre - b.ordre);
   return cache;
@@ -39,11 +42,20 @@ export function toResume(n: Nuage): NuageResume {
     epoque: n.epoque,
     tags: n.tags,
     region: n.region,
-    dates: n.dates,
+    date_debut: n.date_debut,
+    date_fin: n.date_fin,
+    date_affichee: n.date_affichee,
+    afficher_date: n.afficher_date,
     themes: n.themes,
     vignette: `${n.image.src}-480.webp`,
     alt: n.image.alt,
   };
+}
+
+// Repères historiques de la frise, du plus ancien au plus récent
+export function getReperes(): Repere[] {
+  const raw = JSON.parse(fs.readFileSync(path.join(process.cwd(), "content", "reperes.json"), "utf8"));
+  return reperesSchema.parse(raw).sort((a, b) => a.annee - b.annee);
 }
 
 export function getResumes(): NuageResume[] {

@@ -127,6 +127,17 @@ export const THEMES = {
     logoAstre: "#C4533A",
     logoMot: "#2B2740",
     etoiles: "0",
+    // Frise : bandes douces des époques (tons d'aube), de l'Antiquité aux Intemporels
+    bande1: "rgba(255, 186, 150, 0.34)",
+    bande2: "rgba(240, 168, 190, 0.3)",
+    bande3: "rgba(212, 178, 232, 0.34)",
+    bande4: "rgba(186, 198, 242, 0.36)",
+    bande5: "rgba(250, 212, 136, 0.36)",
+    bande6: "rgba(166, 212, 236, 0.36)",
+    bande7: "rgba(180, 224, 202, 0.36)",
+    bande8: "rgba(246, 196, 166, 0.34)",
+    bande9: "rgba(200, 196, 220, 0.3)",
+    bandeHalo: "rgba(255, 255, 255, 0)",
   },
   nuit: {
     encre: "#E9E6F7",
@@ -179,6 +190,17 @@ export const THEMES = {
     logoAstre: "#F2C572",
     logoMot: "#F2C572",
     etoiles: "1",
+    // Frise : bandes nocturnes, avec un halo doré
+    bande1: "rgba(242, 197, 114, 0.18)",
+    bande2: "rgba(179, 164, 230, 0.18)",
+    bande3: "rgba(231, 163, 195, 0.16)",
+    bande4: "rgba(141, 182, 234, 0.18)",
+    bande5: "rgba(242, 197, 114, 0.22)",
+    bande6: "rgba(127, 198, 212, 0.16)",
+    bande7: "rgba(143, 203, 175, 0.16)",
+    bande8: "rgba(240, 165, 140, 0.16)",
+    bande9: "rgba(233, 230, 247, 0.1)",
+    bandeHalo: "rgba(242, 197, 114, 0.28)",
   },
 } satisfies Record<"jour" | "nuit", Record<string, string>>;
 

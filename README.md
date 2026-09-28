@@ -23,7 +23,8 @@ Le site est entièrement statique : pas de serveur, pas de base de données, pas
 - La mémoire distingue les **ouvertures** (notées toutes seules, pour l'historique) et le statut **lu** (date de la coche). Les révisions espacées partent de la date de la coche ; un nuage à revoir se valide avec « Je l'ai relu ». Les données des versions précédentes sont migrées sans perte (les nuages déjà lus restent lus).
 
 **Menu principal** : 5 entrées (Ciel, Catégories, Notes, Progrès, Réglages), barre en verre en haut sur PC et en bas sur téléphone.
-- Catégories a des onglets : Catégories (types, époques, thèmes, avec progression), Tout le ciel (recherche et filtres), Frise, Favoris.
+- Catégories a des onglets : Catégories (« Tous les sujets », types, époques, thèmes, avec progression), Tout le ciel (recherche et filtres), Époques, Favoris.
+- **Époques** (`/categories/epoques/`) : une seule frise verticale et continue, de l'Antiquité à l'époque contemporaine, puis les « Intemporels » (nuages sans date). Chaque époque a son adresse (`#antiquite`, `#moyen-age`…) : cliquer sur une époque dans Catégories ouvre la frise à sa place. Pastilles des époques (celle visible est mise en valeur), titre d'époque collé en haut, boutons « Début » et « Aujourd'hui », repères de siècles, repères historiques sourcés (`content/reperes.json`), filtres par type, statut (lu, pas lu, à revoir) et région, case « lu » sur chaque nuage. Au retour d'un nuage, la frise revient à la même position. L'ancienne adresse `/frise/` redirige ici.
 - Progrès a des onglets : Progression (série, nuages lus, quiz réussis, époques explorées, calendrier) et Historique.
 - Notes : recherche, export et import en Markdown.
 

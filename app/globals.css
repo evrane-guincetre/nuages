@@ -543,3 +543,317 @@ body:has(.page-lecture) .astre {
   background: var(--succes);
   border-color: var(--succes);
 }
+
+/* ── Frise des époques ─────────────────────────────────────────────────────── */
+
+.frise {
+  --frise-top: 0px;
+  --frise-x: 22px; /* position de la ligne (téléphone : à gauche) */
+}
+
+@media (min-width: 768px) {
+  .frise {
+    --frise-top: 5rem;
+    --frise-x: 50%;
+  }
+}
+
+.frise-barre {
+  position: sticky;
+  top: var(--frise-top);
+  z-index: 20;
+  margin: 0 -1rem 1.25rem;
+  padding: max(0.6rem, env(safe-area-inset-top)) 1rem 0.6rem;
+  background: var(--carte-forte);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: var(--ombre);
+}
+
+@media (min-width: 768px) {
+  .frise-barre {
+    margin: 0 0 1.5rem;
+    padding: 0.7rem 0.9rem;
+    border-radius: var(--rayon-carte);
+    border: 1px solid var(--carte-bord);
+  }
+}
+
+.frise-choix {
+  height: 2.25rem;
+  padding: 0 0.8rem;
+  border-radius: 999px;
+  font-size: 13px;
+  max-width: 11.5rem;
+}
+
+.frise-saut {
+  height: 2.25rem;
+  padding: 0 0.8rem;
+  border-radius: 999px;
+  font-size: 12.5px;
+  white-space: nowrap;
+  color: var(--encre);
+  background: var(--bouton-sec-fond);
+  border: 1px solid var(--bouton-sec-bord);
+}
+
+.frise-section {
+  scroll-margin-top: calc(var(--frise-top) + var(--frise-barre, 6rem));
+  background: linear-gradient(to right, color-mix(in srgb, var(--bande) 55%, transparent), transparent 75%);
+  border-radius: var(--rayon-grand);
+}
+
+@media (min-width: 768px) {
+  .frise-section {
+    background: radial-gradient(ellipse 45% 100% at 50% 50%, color-mix(in srgb, var(--bande) 60%, transparent), transparent);
+  }
+}
+
+.frise-ligne {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--frise-x);
+  width: 2px;
+  transform: translateX(-1px);
+  background: linear-gradient(to bottom, transparent, var(--encre-douce) 3%, var(--encre-douce) 97%, transparent);
+  opacity: 0.35;
+}
+
+.frise-bande {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--frise-x);
+  width: 26px;
+  transform: translateX(-13px);
+  border-radius: 13px;
+  background: linear-gradient(to bottom, transparent, var(--bande) 5%, var(--bande) 95%, transparent);
+  box-shadow: 0 0 22px var(--bande-halo);
+  pointer-events: none;
+}
+
+.frise-titre {
+  position: sticky;
+  top: calc(var(--frise-top) + var(--frise-barre, 6rem) + 0.4rem);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  width: max-content;
+  max-width: calc(100% - 3rem);
+  margin: 0 0 1rem 2.75rem;
+  padding: 0.5rem 1rem;
+  border-radius: var(--rayon-moyen);
+  background: var(--fond-lecture);
+  border: 1px solid var(--carte-bord);
+  box-shadow: var(--ombre);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+@media (min-width: 768px) {
+  .frise-titre {
+    margin: 0 auto 1.25rem;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+.frise-vide {
+  padding-left: 3rem;
+  margin-bottom: 0.75rem;
+  font-size: 13.5px;
+  color: var(--encre-douce);
+}
+
+.frise-siecle {
+  position: relative;
+  padding-left: 3rem;
+  margin: 0.4rem 0 0.1rem;
+}
+
+.frise-siecle span {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--encre-douce);
+  background: var(--carte);
+  border: 1px solid var(--carte-bord);
+}
+
+.frise-repere {
+  position: relative;
+  padding-left: 3rem;
+  font-size: 12.5px;
+  font-style: italic;
+  color: var(--encre-douce);
+}
+
+.frise-repere-point {
+  position: absolute;
+  left: var(--frise-x);
+  top: 0.45em;
+  width: 9px;
+  height: 9px;
+  transform: translateX(-4.5px) rotate(45deg);
+  background: var(--fond-lecture);
+  border: 1.5px solid var(--encre-douce);
+}
+
+@media (min-width: 768px) {
+  .frise-siecle,
+  .frise-repere,
+  .frise-vide {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .frise-repere-texte {
+    display: inline-block;
+    max-width: 44%;
+    padding: 0.2rem 0.75rem;
+    border-radius: 999px;
+    background: var(--carte);
+    transform: translateX(calc(50% + 1.5rem));
+  }
+
+  .frise-repere-point {
+    top: 0.55em;
+  }
+}
+
+.frise-nuage {
+  position: relative;
+  padding-left: 3rem;
+}
+
+.frise-accroche {
+  position: absolute;
+  top: 50%;
+  left: var(--frise-x);
+  transform: translate(-16px, -50%);
+  z-index: 1;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.15));
+}
+
+@media (min-width: 768px) {
+  .frise-nuage {
+    width: 50%;
+    padding-left: 0;
+  }
+
+  .frise-gauche {
+    padding-right: 2.75rem;
+  }
+
+  .frise-droite {
+    margin-left: 50%;
+    padding-left: 2.75rem;
+  }
+
+  .frise-gauche .frise-accroche {
+    left: auto;
+    right: 0;
+    transform: translate(16px, -50%);
+  }
+
+  .frise-droite .frise-accroche {
+    left: 0;
+  }
+}
+
+.frise-carte {
+  transition: transform 0.2s ease;
+}
+
+.frise-carte:hover {
+  transform: translateY(-2px);
+}
+
+.frise-region {
+  padding: 0 0.4rem;
+  border-radius: 999px;
+  border: 1px solid var(--champ-bord);
+  font-size: 10.5px;
+}
+
+.frise-coche {
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  transform: translateY(-50%);
+  border-radius: 999px;
+  font-size: 14px;
+  color: var(--encre-douce);
+  border: 1.5px solid var(--champ-bord);
+  background: var(--carte);
+  transition: background 0.2s, color 0.2s;
+}
+
+.frise-coche:hover {
+  border-color: var(--succes);
+}
+
+.frise-coche[data-coche] {
+  color: #fff;
+  background: var(--succes);
+  border-color: var(--succes);
+}
+
+.apparait {
+  transition:
+    opacity 0.5s ease,
+    transform 0.5s ease;
+}
+
+.frise[data-anime] .apparait:not(.visible) {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+/* Filtres de la frise : repliés sur téléphone, toujours visibles sur PC */
+.frise-filtres {
+  display: none;
+}
+
+.frise-filtres.ouvert {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  padding: 0.6rem 1rem 0.8rem;
+  background: var(--carte-forte);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: var(--ombre);
+}
+
+@media (min-width: 768px) {
+  .frise-filtres,
+  .frise-filtres.ouvert {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    position: static;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}

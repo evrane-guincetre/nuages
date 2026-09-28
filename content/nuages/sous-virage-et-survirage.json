@@ -88,7 +88,7 @@
       "definition": "Comportement d'une voiture dont l'arrière glisse en premier : elle tourne plus que prévu et peut partir en tête-à-queue."
     }
   ],
-  "epoque": "Contemporain",
+  "afficher_date": false,
   "region": "Monde",
   "themes": [
     "automobile",

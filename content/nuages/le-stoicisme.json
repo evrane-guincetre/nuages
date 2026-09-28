@@ -51,34 +51,74 @@
   "quiz": [
     {
       "question": "D'où vient le mot « stoïcisme » ?",
-      "choix": ["D'un philosophe nommé Stoïkos", "Du portique (stoa) où enseignait Zénon", "D'un mot grec signifiant « calme »"],
+      "choix": [
+        "D'un philosophe nommé Stoïkos",
+        "Du portique (stoa) où enseignait Zénon",
+        "D'un mot grec signifiant « calme »"
+      ],
       "reponse": 1,
       "explication": "Zénon enseignait sous la Stoa Poikilè, le « Portique peint » d'Athènes."
     },
     {
       "question": "Pour les stoïciens, qu'est-ce qui est vraiment bon ?",
-      "choix": ["La santé", "La richesse", "La vertu", "La réputation"],
+      "choix": [
+        "La santé",
+        "La richesse",
+        "La vertu",
+        "La réputation"
+      ],
       "reponse": 2,
       "explication": "Seule la vertu est bonne ; la santé ou la richesse sont des « indifférents »."
     },
     {
       "question": "Lequel de ces philosophes était un ancien esclave ?",
-      "choix": ["Sénèque", "Épictète", "Marc Aurèle"],
+      "choix": [
+        "Sénèque",
+        "Épictète",
+        "Marc Aurèle"
+      ],
       "reponse": 1,
       "explication": "Épictète, auteur du Manuel, était un ancien esclave ; Marc Aurèle était empereur."
     }
   ],
   "glossaire": [
-    { "mot": "indifférents", "definition": "Chez les stoïciens, ce qui n'est ni bon ni mauvais en soi (santé, richesse, réputation…), par opposition à la vertu." },
-    { "mot": "Chrysippe", "definition": "Troisième chef de l'école stoïcienne (vers 230-206 av. J.-C.), qui en a organisé toute la doctrine." },
-    { "mot": "passions", "definition": "Chez les stoïciens, émotions excessives (peur, désir démesuré…) nées d'un jugement faux et désobéissant à la raison." },
-    { "mot": "apatheia", "definition": "État du sage libéré des passions ; ce n'est pas l'absence de toute sensibilité." }
+    {
+      "mot": "indifférents",
+      "definition": "Chez les stoïciens, ce qui n'est ni bon ni mauvais en soi (santé, richesse, réputation…), par opposition à la vertu."
+    },
+    {
+      "mot": "Chrysippe",
+      "definition": "Troisième chef de l'école stoïcienne (vers 230-206 av. J.-C.), qui en a organisé toute la doctrine."
+    },
+    {
+      "mot": "passions",
+      "definition": "Chez les stoïciens, émotions excessives (peur, désir démesuré…) nées d'un jugement faux et désobéissant à la raison."
+    },
+    {
+      "mot": "apatheia",
+      "definition": "État du sage libéré des passions ; ce n'est pas l'absence de toute sensibilité."
+    }
   ],
-  "epoque": "Antiquité",
+  "date_debut": -300,
+  "date_affichee": "v. 300 av. J.-C.",
+  "afficher_date": true,
   "region": "Grèce et Rome",
-  "themes": ["éthique", "sagesse"],
-  "tags": ["Grèce antique", "Rome", "vertu", "émotions", "Épictète"],
-  "lies": ["pensees-pour-moi-meme", "epicure", "qu-est-ce-que-le-bonheur"],
+  "themes": [
+    "éthique",
+    "sagesse"
+  ],
+  "tags": [
+    "Grèce antique",
+    "Rome",
+    "vertu",
+    "émotions",
+    "Épictète"
+  ],
+  "lies": [
+    "pensees-pour-moi-meme",
+    "epicure",
+    "qu-est-ce-que-le-bonheur"
+  ],
   "sources": [
     {
       "titre": "Stoicism",

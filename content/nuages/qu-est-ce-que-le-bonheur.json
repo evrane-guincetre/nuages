@@ -85,7 +85,7 @@
       "definition": "Tendance à revenir, après un événement heureux ou malheureux, vers son niveau de bonheur habituel."
     }
   ],
-  "epoque": "Antiquité",
+  "afficher_date": false,
   "region": "Monde",
   "themes": [
     "éthique",

@@ -11,6 +11,7 @@ const pages = [
   "/ciel-entier/",
   "/categories/",
   "/frise/",
+  "/categories/epoques/",
   "/favoris/",
   "/progression/",
   "/historique/",

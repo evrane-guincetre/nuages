@@ -92,11 +92,9 @@
       "definition": "Chez Rawls, l'idée que les inégalités ne sont justes que si elles améliorent la situation des plus défavorisés."
     }
   ],
-  "epoque": "XXe siècle",
-  "dates": {
-    "debut": 1971,
-    "fin": 1971
-  },
+  "date_debut": 1971,
+  "date_affichee": "1971",
+  "afficher_date": true,
   "region": "États-Unis",
   "themes": [
     "politique",

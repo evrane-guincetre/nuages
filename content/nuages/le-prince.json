@@ -89,11 +89,10 @@
       "definition": "Chez Machiavel, les qualités souples qui permettent à un dirigeant de s'adapter aux circonstances et de garder le pouvoir."
     }
   ],
-  "epoque": "Renaissance",
-  "dates": {
-    "debut": 1469,
-    "fin": 1527
-  },
+  "date_debut": 1513,
+  "date_fin": 1532,
+  "date_affichee": "écrit en 1513, publié en 1532",
+  "afficher_date": true,
   "region": "Italie",
   "themes": [
     "politique",

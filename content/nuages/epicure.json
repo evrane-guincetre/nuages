@@ -50,36 +50,78 @@
   "quiz": [
     {
       "question": "Pour Épicure, qu'est-ce que le vrai plaisir ?",
-      "choix": ["Les festins et le luxe", "L'absence de douleur et de trouble", "La gloire", "La richesse"],
+      "choix": [
+        "Les festins et le luxe",
+        "L'absence de douleur et de trouble",
+        "La gloire",
+        "La richesse"
+      ],
       "reponse": 1,
       "explication": "Le vrai plaisir est de ne pas souffrir dans son corps et de ne pas être troublé dans son esprit : c'est l'ataraxie."
     },
     {
       "question": "Dans quelle famille Épicure range-t-il le désir de célébrité ?",
-      "choix": ["Naturel et nécessaire", "Naturel mais non nécessaire", "Désir vide"],
+      "choix": [
+        "Naturel et nécessaire",
+        "Naturel mais non nécessaire",
+        "Désir vide"
+      ],
       "reponse": 2,
       "explication": "La richesse, la gloire et l'immortalité sont des désirs vides : ils n'ont pas de limite."
     },
     {
       "question": "Vrai ou faux : pour Épicure, les dieux punissent les humains.",
-      "choix": ["Vrai", "Faux"],
+      "choix": [
+        "Vrai",
+        "Faux"
+      ],
       "reponse": 1,
       "explication": "Faux : les dieux existent mais ne s'occupent pas des affaires humaines."
     }
   ],
   "glossaire": [
-    { "mot": "Jardin", "definition": "Propriété achetée par Épicure à Athènes vers 306 av. J.-C., où il vivait et enseignait avec ses amis ; par extension, son école." },
-    { "mot": "ataraxie", "definition": "Absence de trouble de l'âme : la tranquillité d'esprit, but de la vie selon Épicure." },
-    { "mot": "aponie", "definition": "Absence de douleur physique." },
-    { "mot": "Lucrèce", "definition": "Poète latin du Ier siècle av. J.-C., disciple d'Épicure, auteur de De la nature des choses." },
-    { "mot": "atomes", "definition": "Chez Démocrite et Épicure, particules minuscules et insécables dont tout est fait, et qui se déplacent dans le vide." }
+    {
+      "mot": "Jardin",
+      "definition": "Propriété achetée par Épicure à Athènes vers 306 av. J.-C., où il vivait et enseignait avec ses amis ; par extension, son école."
+    },
+    {
+      "mot": "ataraxie",
+      "definition": "Absence de trouble de l'âme : la tranquillité d'esprit, but de la vie selon Épicure."
+    },
+    {
+      "mot": "aponie",
+      "definition": "Absence de douleur physique."
+    },
+    {
+      "mot": "Lucrèce",
+      "definition": "Poète latin du Ier siècle av. J.-C., disciple d'Épicure, auteur de De la nature des choses."
+    },
+    {
+      "mot": "atomes",
+      "definition": "Chez Démocrite et Épicure, particules minuscules et insécables dont tout est fait, et qui se déplacent dans le vide."
+    }
   ],
-  "epoque": "Antiquité",
-  "dates": { "debut": -341, "fin": -270 },
+  "date_debut": -341,
+  "date_fin": -270,
+  "date_affichee": "341 – v. 270 av. J.-C.",
+  "afficher_date": true,
   "region": "Grèce",
-  "themes": ["éthique", "sagesse"],
-  "tags": ["Grèce antique", "plaisir", "bonheur", "mort", "amitié"],
-  "lies": ["le-stoicisme", "qu-est-ce-que-le-bonheur", "aristote"],
+  "themes": [
+    "éthique",
+    "sagesse"
+  ],
+  "tags": [
+    "Grèce antique",
+    "plaisir",
+    "bonheur",
+    "mort",
+    "amitié"
+  ],
+  "lies": [
+    "le-stoicisme",
+    "qu-est-ce-que-le-bonheur",
+    "aristote"
+  ],
   "sources": [
     {
       "titre": "Epicurus",

@@ -85,12 +85,11 @@
       "definition": "Arbre coudé qui transforme le mouvement de va-et-vient des pistons en mouvement de rotation."
     }
   ],
-  "epoque": "XIXe siècle",
-  "dates": {
-    "debut": 1862,
-    "fin": 1876
-  },
-  "region": "Europe",
+  "date_debut": 1862,
+  "date_fin": 1876,
+  "date_affichee": "1862 – 1876",
+  "afficher_date": true,
+  "region": "France et Allemagne",
   "themes": [
     "automobile",
     "sciences"

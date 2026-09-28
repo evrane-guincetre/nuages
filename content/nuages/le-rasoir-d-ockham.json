@@ -92,12 +92,11 @@
       "definition": "Principe qui consiste à supposer le moins possible de sortes de choses pour expliquer les faits."
     }
   ],
-  "epoque": "Moyen Âge",
-  "dates": {
-    "debut": 1287,
-    "fin": 1347
-  },
-  "region": "Europe",
+  "date_debut": 1287,
+  "date_fin": 1347,
+  "date_affichee": "v. 1287 – v. 1347",
+  "afficher_date": true,
+  "region": "Angleterre",
   "themes": [
     "logique",
     "connaissance",

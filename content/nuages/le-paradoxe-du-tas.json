@@ -86,11 +86,10 @@
       "definition": "Théorie selon laquelle les mots vagues ont des frontières précises, mais inconnaissables pour nous."
     }
   ],
-  "epoque": "Antiquité",
-  "dates": {
-    "debut": -350,
-    "fin": -350
-  },
+  "date_debut": -400,
+  "date_fin": -301,
+  "date_affichee": "IVe siècle av. J.-C.",
+  "afficher_date": true,
   "region": "Grèce",
   "themes": [
     "logique",
@@ -114,7 +113,7 @@
       "url": "https://plato.stanford.edu/entries/sorites-paradox/",
       "site": "Stanford Encyclopedia of Philosophy",
       "consulte_le": "2026-09-27",
-      "sert_a": "Eubulide et l'école de Mégare au IVe siècle, sens de sôros, forme de l'argument, exemples de mots vagues, arme des sceptiques contre les stoïciens, tolérance, marche forcée, épistémicisme (Williamson), degrés de vérité, supervaluationnisme, contextualisme"
+      "sert_a": "Eubulide et l'école de Mégare au IVe siècle, sens de sôros, forme de l'argument, exemples de mots vagues, arme des sceptiques contre les stoïciens, tolérance, marche forcée, épistémicisme (Williamson), degrés de vérité, supervaluationnisme, contextualisme, Eubulide au IVe siècle av. J.-C. (date de la frise)"
     },
     {
       "titre": "Ancient Logic",

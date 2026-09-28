@@ -86,7 +86,9 @@
       "definition": "En chinois pu : le bloc de bois non taillé, image de la simplicité et de l'authenticité."
     }
   ],
-  "epoque": "Antiquité",
+  "date_debut": -300,
+  "date_affichee": "v. 300 av. J.-C.",
+  "afficher_date": false,
   "region": "Chine",
   "themes": [
     "sagesse",

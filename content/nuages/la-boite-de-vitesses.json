@@ -80,7 +80,7 @@
       "definition": "Organe hydraulique d'une boîte automatique qui permet de démarrer en douceur et augmente le couple."
     }
   ],
-  "epoque": "Contemporain",
+  "afficher_date": false,
   "region": "Monde",
   "themes": [
     "automobile",

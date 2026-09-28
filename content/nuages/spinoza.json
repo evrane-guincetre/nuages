@@ -93,11 +93,10 @@
       "definition": "Mot latin pour « effort » : chez Spinoza, la tendance de chaque chose à persévérer dans son être."
     }
   ],
-  "epoque": "XVIIe siècle",
-  "dates": {
-    "debut": 1632,
-    "fin": 1677
-  },
+  "date_debut": 1632,
+  "date_fin": 1677,
+  "date_affichee": "1632 – 1677",
+  "afficher_date": true,
   "region": "Pays-Bas",
   "themes": [
     "métaphysique",

@@ -90,11 +90,9 @@
       "definition": "Chez Beauvoir, l'enfermement dans des tâches répétitives et passives, par opposition à la transcendance, qui ouvre sur des projets."
     }
   ],
-  "epoque": "XXe siècle",
-  "dates": {
-    "debut": 1949,
-    "fin": 1949
-  },
+  "date_debut": 1949,
+  "date_affichee": "1949",
+  "afficher_date": true,
   "region": "France",
   "themes": [
     "société",

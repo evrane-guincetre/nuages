@@ -93,11 +93,10 @@
       "definition": "Mode de vente où l'acheteur s'engage à l'avance et paie un ouvrage au fur et à mesure de sa parution."
     }
   ],
-  "epoque": "Lumières",
-  "dates": {
-    "debut": 1751,
-    "fin": 1772
-  },
+  "date_debut": 1751,
+  "date_fin": 1772,
+  "date_affichee": "1751 – 1772",
+  "afficher_date": true,
   "region": "France",
   "themes": [
     "connaissance",

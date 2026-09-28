@@ -1,0 +1,350 @@
+[
+  {
+    "annee": -776,
+    "date_affichee": "776 av. J.-C.",
+    "texte": "Premiers Jeux olympiques à Olympie, selon la tradition",
+    "source": {
+      "titre": "Archaeological Site of Olympia",
+      "url": "https://whc.unesco.org/en/list/517/",
+      "site": "UNESCO, Centre du patrimoine mondial",
+      "consulte_le": "2026-09-28",
+      "sert_a": "Jeux olympiques tenus à Olympie tous les quatre ans à partir de 776 av. J.-C."
+    }
+  },
+  {
+    "annee": -399,
+    "date_affichee": "399 av. J.-C.",
+    "texte": "Procès et mort de Socrate à Athènes",
+    "source": {
+      "titre": "Socrates",
+      "url": "https://plato.stanford.edu/entries/socrates/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-28",
+      "sert_a": "vie de Socrate (469-399 av. J.-C.), procès et condamnation"
+    }
+  },
+  {
+    "annee": -221,
+    "date_affichee": "221 av. J.-C.",
+    "texte": "Qin Shi Huang unifie la Chine et devient le premier empereur",
+    "source": {
+      "titre": "Quin Shi Huang-Di",
+      "url": "https://www.encyclopedia.com/people/history/historians-miscellaneous-biographies/quin-shi-huang-di",
+      "site": "Encyclopedia.com (Gale)",
+      "consulte_le": "2026-09-28",
+      "sert_a": "unification de la Chine en 221 av. J.-C. par le premier empereur Qin"
+    }
+  },
+  {
+    "annee": 476,
+    "date_affichee": "476",
+    "texte": "Fin de l'Empire romain d'Occident",
+    "source": {
+      "titre": "Romulus Augustulus",
+      "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/romulus-augustulus",
+      "site": "Encyclopedia.com (Columbia Encyclopedia)",
+      "consulte_le": "2026-09-28",
+      "sert_a": "Romulus Augustulus, dernier empereur romain d'Occident (475-476)"
+    }
+  },
+  {
+    "annee": 800,
+    "date_affichee": "800",
+    "texte": "Charlemagne est couronné empereur à Rome",
+    "source": {
+      "titre": "Charlemagne",
+      "url": "https://www.encyclopedia.com/people/history/french-history-biographies/charlemagne",
+      "site": "Encyclopedia.com (New Catholic Encyclopedia)",
+      "consulte_le": "2026-09-28",
+      "sert_a": "empereur de 800 à 814, couronné par le pape Léon III le jour de Noël"
+    }
+  },
+  {
+    "annee": 1215,
+    "date_affichee": "1215",
+    "texte": "Le roi Jean d'Angleterre scelle la Magna Carta",
+    "source": {
+      "titre": "Magna Carta",
+      "url": "https://www.archives.gov/exhibits/featured-documents/magna-carta",
+      "site": "National Archives (États-Unis)",
+      "consulte_le": "2026-09-28",
+      "sert_a": "sceau apposé par le roi Jean à Runnymede le 15 juin 1215"
+    }
+  },
+  {
+    "annee": 1453,
+    "date_affichee": "1453",
+    "texte": "Les Ottomans prennent Constantinople",
+    "source": {
+      "titre": "Constantinople, Fall of",
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/constantinople-fall",
+      "site": "Encyclopedia.com (Gale)",
+      "consulte_le": "2026-09-28",
+      "sert_a": "prise de Constantinople le 29 mai 1453"
+    }
+  },
+  {
+    "annee": 1455,
+    "date_affichee": "v. 1455",
+    "texte": "Bible de Gutenberg, premier grand livre imprimé en Europe",
+    "source": {
+      "titre": "The Gutenberg Bible at the Library of Congress",
+      "url": "https://guides.loc.gov/gutenberg",
+      "site": "Bibliothèque du Congrès (États-Unis)",
+      "consulte_le": "2026-09-28",
+      "sert_a": "Bible imprimée à Mayence en 1454/1455, première grande bible typographique d'Europe"
+    }
+  },
+  {
+    "annee": 1492,
+    "date_affichee": "1492",
+    "texte": "Christophe Colomb aborde aux Bahamas",
+    "source": {
+      "titre": "Christopher Columbus",
+      "url": "https://www.encyclopedia.com/people/history/explorers-travelers-and-conquerors-biographies/christopher-columbus",
+      "site": "Encyclopedia.com (Gale)",
+      "consulte_le": "2026-09-28",
+      "sert_a": "financement en avril 1492 et arrivée à Guanahani (Bahamas) le 12 octobre"
+    }
+  },
+  {
+    "annee": 1517,
+    "date_affichee": "1517",
+    "texte": "Luther publie ses 95 thèses",
+    "source": {
+      "titre": "Martin Luther",
+      "url": "https://plato.stanford.edu/entries/luther/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-28",
+      "sert_a": "publication des 95 thèses le 31 octobre 1517 à Wittenberg"
+    }
+  },
+  {
+    "annee": 1543,
+    "date_affichee": "1543",
+    "texte": "Copernic publie Des révolutions des orbes célestes",
+    "source": {
+      "titre": "Nicolaus Copernicus",
+      "url": "https://plato.stanford.edu/entries/copernicus/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-28",
+      "sert_a": "impression de Sur les révolutions achevée en 1543 (exemplaire reçu le 24 mai 1543)"
+    }
+  },
+  {
+    "annee": 1610,
+    "date_affichee": "1610",
+    "texte": "Galilée publie Le Messager céleste",
+    "source": {
+      "titre": "Galileo Galilei",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-28",
+      "sert_a": "Sidereus nuncius paru en mars 1610"
+    }
+  },
+  {
+    "annee": 1633,
+    "date_affichee": "1633",
+    "texte": "Galilée condamné par l'Inquisition",
+    "source": {
+      "titre": "Galileo Galilei",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-28",
+      "sert_a": "condamnation de Galilée en juin 1633"
+    }
+  },
+  {
+    "annee": 1648,
+    "date_affichee": "1648",
+    "texte": "Traités de Westphalie : fin de la guerre de Trente Ans",
+    "source": {
+      "titre": "Westphalia, Peace of (1648)",
+      "url": "https://www.encyclopedia.com/history/modern-europe/treaties-and-alliances/peace-westphalia",
+      "site": "Encyclopedia.com (Gale)",
+      "consulte_le": "2026-09-28",
+      "sert_a": "traités de Münster et d'Osnabrück signés le 24 octobre 1648, fin de la guerre de Trente Ans"
+    }
+  },
+  {
+    "annee": 1687,
+    "date_affichee": "1687",
+    "texte": "Newton publie les Principia",
+    "source": {
+      "titre": "Newton's Philosophiae Naturalis Principia Mathematica",
+      "url": "https://plato.stanford.edu/entries/newton-principia/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-28",
+      "sert_a": "première édition des Principia à Londres en 1687"
+    }
+  },
+  {
+    "annee": 1776,
+    "date_affichee": "1776",
+    "texte": "Déclaration d'indépendance des États-Unis",
+    "source": {
+      "titre": "The Declaration of Independence: A History",
+      "url": "https://www.archives.gov/founding-docs/declaration-history",
+      "site": "National Archives (États-Unis)",
+      "consulte_le": "2026-09-28",
+      "sert_a": "adoption de la Déclaration le 4 juillet 1776"
+    }
+  },
+  {
+    "annee": 1789,
+    "date_affichee": "1789",
+    "texte": "Déclaration des droits de l'homme et du citoyen",
+    "source": {
+      "titre": "La Déclaration des droits de l'homme et du citoyen",
+      "url": "https://www.elysee.fr/la-presidence/la-declaration-des-droits-de-l-homme-et-du-citoyen",
+      "site": "Présidence de la République",
+      "consulte_le": "2026-09-28",
+      "sert_a": "Déclaration votée du 20 au 26 août 1789"
+    }
+  },
+  {
+    "annee": 1792,
+    "date_affichee": "1792",
+    "texte": "Mary Wollstonecraft défend les droits des femmes",
+    "source": {
+      "titre": "Mary Wollstonecraft",
+      "url": "https://plato.stanford.edu/entries/wollstonecraft/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-28",
+      "sert_a": "Défense des droits de la femme (1792)"
+    }
+  },
+  {
+    "annee": 1848,
+    "date_affichee": "1848",
+    "texte": "Abolition de l'esclavage dans les colonies françaises",
+    "source": {
+      "titre": "27 avril 1848 - L'abolition de l'esclavage",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-republique/l-abolition-de-l-esclavage",
+      "site": "Assemblée nationale",
+      "consulte_le": "2026-09-28",
+      "sert_a": "décret d'abolition promulgué le 27 avril 1848"
+    }
+  },
+  {
+    "annee": 1868,
+    "date_affichee": "1868",
+    "texte": "Restauration Meiji : le Japon se transforme",
+    "source": {
+      "titre": "Meiji Restoration",
+      "url": "https://www.encyclopedia.com/history/asia-and-africa/japanese-history/meiji-restoration",
+      "site": "Encyclopedia.com (Gale)",
+      "consulte_le": "2026-09-28",
+      "sert_a": "restauration Meiji de 1868"
+    }
+  },
+  {
+    "annee": 1895,
+    "date_affichee": "1895",
+    "texte": "Première séance payante du cinématographe Lumière",
+    "source": {
+      "titre": "Le Cinématographe",
+      "url": "https://www.institut-lumiere.org/musee/les-freres-lumiere-et-leurs-inventions/cinematographe.html",
+      "site": "Institut Lumière (Lyon)",
+      "consulte_le": "2026-09-28",
+      "sert_a": "projections de 1895 et première commerciale du 28 décembre"
+    }
+  },
+  {
+    "annee": 1914,
+    "date_affichee": "1914",
+    "texte": "Début de la Première Guerre mondiale",
+    "source": {
+      "titre": "La Première Guerre mondiale",
+      "url": "https://www.defense.gouv.fr/terre/mieux-nous-connaitre/histoire-larmee-terre/larmee-terre-travers-ses-batailles/premiere-guerre-mondiale",
+      "site": "Ministère des Armées",
+      "consulte_le": "2026-09-28",
+      "sert_a": "guerre commencée le 3 août 1914 et achevée le 11 novembre 1918"
+    }
+  },
+  {
+    "annee": 1945,
+    "date_affichee": "1945",
+    "texte": "Naissance de l'Organisation des Nations unies",
+    "source": {
+      "titre": "History of the United Nations",
+      "url": "https://www.un.org/en/about-us/history-of-the-un",
+      "site": "Nations unies",
+      "consulte_le": "2026-09-28",
+      "sert_a": "ONU officiellement créée le 24 octobre 1945"
+    }
+  },
+  {
+    "annee": 1948,
+    "date_affichee": "1948",
+    "texte": "Déclaration universelle des droits de l'homme",
+    "source": {
+      "titre": "History of the Declaration",
+      "url": "https://www.un.org/en/about-us/udhr/history-of-the-declaration",
+      "site": "Nations unies",
+      "consulte_le": "2026-09-28",
+      "sert_a": "adoption par l'Assemblée générale le 10 décembre 1948"
+    }
+  },
+  {
+    "annee": 1969,
+    "date_affichee": "1969",
+    "texte": "Premiers pas humains sur la Lune",
+    "source": {
+      "titre": "July 20, 1969: One Giant Leap For Mankind",
+      "url": "https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/",
+      "site": "NASA",
+      "consulte_le": "2026-09-28",
+      "sert_a": "Neil Armstrong pose le premier pied humain sur la Lune le 20 juillet 1969"
+    }
+  },
+  {
+    "annee": 1989,
+    "date_affichee": "1989",
+    "texte": "Chute du mur de Berlin",
+    "source": {
+      "titre": "The day the Berlin Wall fell in November 1989",
+      "url": "https://www.bundesregierung.de/breg-en/issues/the-day-the-berlin-wall-fell-in-november-1989-404490",
+      "site": "Gouvernement fédéral allemand",
+      "consulte_le": "2026-09-28",
+      "sert_a": "annonce du 9 novembre 1989 et ouverture de la frontière"
+    }
+  },
+  {
+    "annee": 2001,
+    "date_affichee": "2001",
+    "texte": "Attentats du 11 septembre aux États-Unis",
+    "source": {
+      "titre": "9/11 Commission",
+      "url": "https://www.archives.gov/research/9-11",
+      "site": "National Archives (États-Unis)",
+      "consulte_le": "2026-09-28",
+      "sert_a": "attentats du 11 septembre 2001"
+    }
+  },
+  {
+    "annee": 2015,
+    "date_affichee": "2015",
+    "texte": "Accord de Paris sur le climat",
+    "source": {
+      "titre": "The Paris Agreement",
+      "url": "https://www.un.org/en/climatechange/paris-agreement",
+      "site": "Nations unies",
+      "consulte_le": "2026-09-28",
+      "sert_a": "accord conclu à la COP21 le 12 décembre 2015"
+    }
+  },
+  {
+    "annee": 2020,
+    "date_affichee": "2020",
+    "texte": "L'OMS qualifie le Covid-19 de pandémie",
+    "source": {
+      "titre": "WHO Director-General's opening remarks at the media briefing on COVID-19 - 11 March 2020",
+      "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020",
+      "site": "Organisation mondiale de la santé",
+      "consulte_le": "2026-09-28",
+      "sert_a": "qualification de pandémie le 11 mars 2020"
+    }
+  }
+]

@@ -60,35 +60,76 @@
   "quiz": [
     {
       "question": "Comment s'appelle l'école fondée par Platon vers 387 av. J.-C. ?",
-      "choix": ["Le Lycée", "L'Académie", "Le Jardin", "Le Portique"],
+      "choix": [
+        "Le Lycée",
+        "L'Académie",
+        "Le Jardin",
+        "Le Portique"
+      ],
       "reponse": 1,
       "explication": "L'Académie tire son nom du bois sacré dédié au héros Académos, près duquel elle était installée."
     },
     {
       "question": "Qui mène la discussion dans presque tous les dialogues de Platon ?",
-      "choix": ["Platon lui-même", "Aristote", "Socrate", "Homère"],
+      "choix": [
+        "Platon lui-même",
+        "Aristote",
+        "Socrate",
+        "Homère"
+      ],
       "reponse": 2,
       "explication": "Socrate est le personnage principal ; Platon ne parle jamais en son propre nom."
     },
     {
       "question": "Pour Platon, comment connaît-on les Idées ?",
-      "choix": ["Par les yeux", "Par la raison", "Par les rêves"],
+      "choix": [
+        "Par les yeux",
+        "Par la raison",
+        "Par les rêves"
+      ],
       "reponse": 1,
       "explication": "Les Idées sont éternelles et immuables : on ne les voit pas, on les saisit par la raison."
     }
   ],
   "glossaire": [
-    { "mot": "Académie", "definition": "École fondée par Platon à Athènes vers 387 av. J.-C., près du bois sacré du héros Académos." },
-    { "mot": "dialogues", "definition": "Œuvres de Platon écrites sous forme de conversations, le plus souvent menées par Socrate." },
-    { "mot": "Idées", "definition": "Chez Platon, réalités éternelles et parfaites (le Beau, le Bien…) dont les choses sensibles ne sont que des copies. On dit aussi « Formes »." },
-    { "mot": "allégorie de la caverne", "definition": "Récit de La République où des prisonniers prennent des ombres pour la réalité : une image du chemin vers la vérité." }
+    {
+      "mot": "Académie",
+      "definition": "École fondée par Platon à Athènes vers 387 av. J.-C., près du bois sacré du héros Académos."
+    },
+    {
+      "mot": "dialogues",
+      "definition": "Œuvres de Platon écrites sous forme de conversations, le plus souvent menées par Socrate."
+    },
+    {
+      "mot": "Idées",
+      "definition": "Chez Platon, réalités éternelles et parfaites (le Beau, le Bien…) dont les choses sensibles ne sont que des copies. On dit aussi « Formes »."
+    },
+    {
+      "mot": "allégorie de la caverne",
+      "definition": "Récit de La République où des prisonniers prennent des ombres pour la réalité : une image du chemin vers la vérité."
+    }
   ],
-  "epoque": "Antiquité",
-  "dates": { "debut": -428, "fin": -348 },
+  "date_debut": -428,
+  "date_fin": -348,
+  "date_affichee": "v. 428 – 348 av. J.-C.",
+  "afficher_date": true,
   "region": "Grèce",
-  "themes": ["métaphysique", "connaissance", "politique"],
-  "tags": ["Grèce antique", "Athènes", "Idées", "Académie"],
-  "lies": ["socrate", "caverne-de-platon", "aristote"],
+  "themes": [
+    "métaphysique",
+    "connaissance",
+    "politique"
+  ],
+  "tags": [
+    "Grèce antique",
+    "Athènes",
+    "Idées",
+    "Académie"
+  ],
+  "lies": [
+    "socrate",
+    "caverne-de-platon",
+    "aristote"
+  ],
   "sources": [
     {
       "titre": "Plato",

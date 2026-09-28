@@ -77,7 +77,7 @@
       "definition": "En physique quantique, l'impossibilité de connaître simultanément et exactement certaines grandeurs, comme la position et la vitesse."
     }
   ],
-  "epoque": "Contemporain",
+  "afficher_date": false,
   "region": "Monde",
   "themes": [
     "connaissance",

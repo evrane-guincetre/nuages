@@ -28,17 +28,37 @@ Chaque nuage est un fichier JSON dans `content/nuages/<id>.json`. Le format exac
 | `video` | facultatif : `youtube_id`, `titre`, `chaine`, `duree`, `url`, `verifie_le` |
 | `quiz` | 2 ou 3 questions : `question`, `choix` (2 à 4), `reponse` (numéro du bon choix, en commençant à 0), `explication` |
 | `glossaire` | mots-clés et leur définition |
-| `epoque` | `Antiquité`, `Moyen Âge`, `Renaissance`, `XVIIe siècle`, `Lumières`, `XIXe siècle`, `XXe siècle` ou `Contemporain` |
-| `dates` | pour la frise : `{ "debut": -427, "fin": -347 }` (années négatives avant J.-C.) |
-| `region`, `themes`, `tags` | lieu, grands thèmes (liste fixe dans `content/schema.ts`) et mots-clés libres |
+| `date_debut`, `date_fin` | années pour placer le nuage sur la frise (négatives avant J.-C., pas d'année 0). `date_fin` est facultative. Vies d'un philosophe, parution d'un livre, période d'un courant, date d'un événement |
+| `date_affichee` | la date telle qu'on l'écrit : `"v. 470 – 399 av. J.-C."`, `"1843"`, `"XVIIIe siècle"`. Les nombres doivent correspondre à `date_debut` / `date_fin` |
+| `afficher_date` | `true` pour montrer `date_affichee` sur la frise et la page de lecture, `false` pour seulement placer le nuage |
+| `epoque` | **facultatif** : l'époque est calculée à partir de `date_debut` (Antiquité jusqu'à 476, Moyen Âge 476–1492, Renaissance 1492–1600, puis XVIIe, Lumières (1700–1800), XIXe, XXe, Contemporain dès 2000). À écrire seulement pour corriger un cas particulier (ex. l'humanisme, commencé vers 1350, rangé en Renaissance) ou pour placer un nuage **sans date** à l'époque de son origine. Sans date ni époque, le nuage va dans « Intemporels » |
+| `region` | lieu court : `Grèce`, `Chine`, `Inde`, `France`, `Allemagne`… (affiché en badge et utilisé par le filtre de la frise) |
+| `themes`, `tags` | grands thèmes (liste fixe dans `content/schema.ts`) et mots-clés libres |
 | `lies` | 2 à 4 identifiants d'autres nuages |
 | `sources` | `titre`, `url`, `site`, `consulte_le`, `sert_a` |
 | `verifie_le` | date de vérification |
+
+**Dates : on n'invente rien.** Chaque année doit être confirmée par une des sources du nuage (le dire dans `sert_a`). Date incertaine : écrire « v. » (vers) dans `date_affichee`. Aucune date sûre : laisser les champs de date vides.
 
 Dans les textes (Markdown) :
 - `*italique*` et `**gras**` ;
 - `[[mot]]` ou `[[texte affiché|mot du glossaire]]` : mot-clé cliquable (il doit exister dans `glossaire`) ;
 - `==phrase clé==` : phrase surlignée (une ou deux par nuage, pas plus).
+
+## Repères historiques de la frise
+
+`content/reperes.json` contient les repères discrets de la frise (3 à 5 par époque, non cliquables) :
+
+```json
+{
+  "annee": -399,
+  "date_affichee": "399 av. J.-C.",
+  "texte": "Procès et mort de Socrate à Athènes",
+  "source": { "titre": "Socrates", "url": "https://plato.stanford.edu/entries/socrates/", "site": "Stanford Encyclopedia of Philosophy", "consulte_le": "2026-09-28", "sert_a": "…" }
+}
+```
+
+Chaque repère est vérifié dans une source fiable (pas Wikipédia), réellement ouverte. Les sources des repères sont listées en bas de la frise.
 
 ## Ajouter une image
 
@@ -55,7 +75,7 @@ npm run check-content              # tout, y compris les liens en ligne
 npm run check-content -- --rapide  # sans les vérifications réseau
 ```
 
-Le script contrôle : le format, les longueurs de texte, les 2 sources minimum (hors Wikipédia), les liens qui répondent, les images et leurs crédits, les vidéos, le quiz, le glossaire, les nuages liés et les doublons. Il faut **0 erreur** avant de publier. Les avertissements sont à relire à la main (par exemple un site qui refuse les robots).
+Le script contrôle : le format, les longueurs de texte, les 2 sources minimum (hors Wikipédia), les liens qui répondent, les images et leurs crédits, les vidéos, le quiz, le glossaire, les nuages liés, les doublons, les dates (pas d'année 0, fin après début, `date_affichee` cohérente, « av. J.-C. » au bon endroit) et les repères historiques (format, source, liens). Il faut **0 erreur** avant de publier. Les avertissements sont à relire à la main (par exemple un site qui refuse les robots).
 
 Ensuite : `npm run build` puis un commit sur `main`.
 

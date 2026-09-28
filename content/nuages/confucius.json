@@ -96,11 +96,10 @@
       "definition": "En chinois xiao : le respect et le dévouement dus aux parents."
     }
   ],
-  "epoque": "Antiquité",
-  "dates": {
-    "debut": -551,
-    "fin": -479
-  },
+  "date_debut": -551,
+  "date_fin": -479,
+  "date_affichee": "v. 551 – 479 av. J.-C.",
+  "afficher_date": true,
   "region": "Chine",
   "themes": [
     "éthique",

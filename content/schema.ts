@@ -109,10 +109,16 @@ export const nuageSchema = z.object({
     .min(2)
     .max(3),
   glossaire: z.array(z.object({ mot: z.string(), definition: z.string().min(10) })),
-  epoque: z.enum(EPOQUES),
-  // Pour la frise : années de début et de fin (négatives avant J.-C.)
-  dates: z.object({ debut: z.number().int(), fin: z.number().int().optional() }).optional(),
-  region: z.string().min(2),
+  // Frise : années de début et de fin (négatives avant J.-C., pas d'année 0).
+  // Sans date_debut ni epoque, le nuage est rangé dans les « Intemporels ».
+  date_debut: z.number().int().optional(),
+  date_fin: z.number().int().optional(),
+  date_affichee: z.string().min(1).optional(), // ex. « v. 470 – 399 av. J.-C. », « 1843 », « XVIIIe siècle »
+  afficher_date: z.boolean(),
+  // Calculée à partir de date_debut ; à écrire seulement pour corriger un cas
+  // particulier ou pour placer un nuage sans date à l'époque de son origine
+  epoque: z.enum(EPOQUES).optional(),
+  region: z.string().min(2), // ex. « Grèce », « Chine », « France »
   themes: z.array(z.enum(THEMES)).min(1),
   tags: z.array(z.string()).min(1),
   lies: z.array(z.string()),
@@ -120,14 +126,61 @@ export const nuageSchema = z.object({
   verifie_le: date,
 });
 
-export type Nuage = z.infer<typeof nuageSchema>;
-export type NuageImage = z.infer<typeof imageSchema>;
 export type NuageType = (typeof TYPES)[number];
 export type Theme = (typeof THEMES)[number];
 export type Epoque = (typeof EPOQUES)[number];
+export type EpoqueNuage = Epoque | "Intemporel";
+
+// Limites des époques (première année de chacune, les autres commencent là où la précédente finit)
+export const DEBUT_EPOQUE: Record<Epoque, number> = {
+  Antiquité: -800,
+  "Moyen Âge": 476,
+  Renaissance: 1492,
+  "XVIIe siècle": 1600,
+  Lumières: 1700,
+  "XIXe siècle": 1800,
+  "XXe siècle": 1900,
+  Contemporain: 2000,
+};
+
+export function epoqueDe(annee: number): Epoque {
+  let e: Epoque = EPOQUES[0];
+  for (const x of EPOQUES) if (annee >= DEBUT_EPOQUE[x]) e = x;
+  return e;
+}
+
+// Tel qu'écrit dans le fichier JSON
+export type NuageBrut = z.infer<typeof nuageSchema>;
+// Tel qu'utilisé par le site : l'époque est toujours connue (ou « Intemporel »)
+export type Nuage = Omit<NuageBrut, "epoque"> & { epoque: EpoqueNuage };
+export type NuageImage = z.infer<typeof imageSchema>;
 
 // Version légère envoyée au navigateur pour le ciel et l'archive
 export type NuageResume = Pick<
   Nuage,
-  "id" | "ordre" | "type" | "titre" | "accroche" | "epoque" | "tags" | "region" | "dates" | "themes"
+  | "id"
+  | "ordre"
+  | "type"
+  | "titre"
+  | "accroche"
+  | "epoque"
+  | "tags"
+  | "region"
+  | "date_debut"
+  | "date_fin"
+  | "date_affichee"
+  | "afficher_date"
+  | "themes"
 > & { vignette: string; alt: string };
+
+// Repères historiques de la frise (content/reperes.json) : non cliquables,
+// chacun vérifié avec une source fiable
+export const repereSchema = z.object({
+  annee: z.number().int(),
+  date_affichee: z.string().min(1), // ex. « 399 av. J.-C. »
+  texte: z.string().min(5).max(70), // ex. « Procès de Socrate »
+  source: sourceSchema,
+});
+
+export const reperesSchema = z.array(repereSchema);
+export type Repere = z.infer<typeof repereSchema>;

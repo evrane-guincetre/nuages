@@ -81,7 +81,7 @@
       "definition": "Ensemble des pièces qui commandent l'ouverture et la fermeture des soupapes."
     }
   ],
-  "epoque": "Contemporain",
+  "afficher_date": false,
   "region": "Monde",
   "themes": [
     "automobile",

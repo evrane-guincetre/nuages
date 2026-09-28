@@ -85,12 +85,11 @@
       "definition": "Chez Camus, le divorce entre notre besoin de sens et un monde qui ne nous répond pas."
     }
   ],
-  "epoque": "XXe siècle",
-  "dates": {
-    "debut": 1913,
-    "fin": 1960
-  },
-  "region": "France et Algérie",
+  "date_debut": 1913,
+  "date_fin": 1960,
+  "date_affichee": "Camus, 1913 – 1960",
+  "afficher_date": true,
+  "region": "France",
   "themes": [
     "sagesse",
     "métaphysique",

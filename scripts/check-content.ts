@@ -8,7 +8,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { nuageSchema, type Nuage } from "../content/schema";
+import { EPOQUES, epoqueDe, nuageSchema, reperesSchema, type NuageBrut as Nuage, type Repere } from "../content/schema";
 
 const DOSSIER = path.join(process.cwd(), "content", "nuages");
 const PUBLIC = path.join(process.cwd(), "public");
@@ -56,6 +56,42 @@ async function lienRepond(url: string): Promise<{ ok: boolean; statut: number | 
     }
   }
   return { ok: false, statut: "?" };
+}
+
+// Années : pas d'année 0, fin après début, texte affiché cohérent avec les années
+function datesOk(id: string, debut?: number, fin?: number, affichee?: string) {
+  if (debut === 0 || fin === 0) err(id, "l'année 0 n'existe pas (1 av. J.-C. = -1, 1 apr. J.-C. = 1)");
+  if (debut !== undefined && fin !== undefined && fin < debut) err(id, "date_fin avant date_debut");
+  if (!affichee || debut === undefined) return;
+  const annees = [debut, fin].filter((a): a is number => a !== undefined).map(Math.abs);
+  for (const m of affichee.matchAll(/\d+/g)) {
+    if (!annees.includes(Number(m[0]))) err(id, `date affichée « ${affichee} » : ${m[0]} ne correspond ni au début ni à la fin`);
+  }
+  if (debut < 0 && !/av\. J\.-C\./.test(affichee)) err(id, `date affichée « ${affichee} » : il manque « av. J.-C. »`);
+  if (debut > 0 && /av\. J\.-C\./.test(affichee)) err(id, `date affichée « ${affichee} » : « av. J.-C. » pour une année après J.-C.`);
+}
+
+function lireReperes(): Repere[] {
+  const fichier = path.join(process.cwd(), "content", "reperes.json");
+  if (!fs.existsSync(fichier)) {
+    avert("repères", "content/reperes.json absent");
+    return [];
+  }
+  const r = reperesSchema.safeParse(JSON.parse(fs.readFileSync(fichier, "utf8")));
+  if (!r.success) {
+    err("reperes.json", "format invalide :\n    " + r.error.issues.map((i) => `${i.path.join(".")} → ${i.message}`).join("\n    "));
+    return [];
+  }
+  for (const x of r.data) {
+    const id = `repère ${x.date_affichee}`;
+    datesOk(id, x.annee, undefined, x.date_affichee);
+    if (/wikipedia\.org/.test(x.source.url)) err(id, "source Wikipédia : il faut une source fiable indépendante");
+  }
+  for (const e of EPOQUES) {
+    const n = r.data.filter((x) => epoqueDe(x.annee) === e).length;
+    if (n > 5) avert("repères", `${e} : ${n} repères (5 au plus pour rester discret)`);
+  }
+  return r.data;
 }
 
 async function parLots<T>(items: T[], n: number, f: (x: T) => Promise<void>) {
@@ -116,8 +152,18 @@ async function main() {
     for (const t of textes) if ((t.match(/==/g) ?? []).length % 2) err(n.id, "surlignage == non fermé");
 
     // Dates pour la frise
-    if (n.type === "philosophe" && !n.dates) avert(n.id, "philosophe sans dates (absent de la frise)");
+    datesOk(n.id, n.date_debut, n.date_fin, n.date_affichee);
+    if (n.date_fin !== undefined && n.date_debut === undefined) err(n.id, "date_fin sans date_debut");
+    if (n.date_affichee && n.date_debut === undefined) err(n.id, "date_affichee sans date_debut (impossible de placer le nuage)");
+    if (n.afficher_date && !n.date_affichee) err(n.id, "afficher_date est vrai mais date_affichee est vide");
+    if (n.date_debut !== undefined && !n.date_affichee) avert(n.id, "date_debut sans date_affichee");
+    if (n.type === "philosophe" && n.date_debut === undefined) avert(n.id, "philosophe sans date_debut");
+    if (n.epoque && n.date_debut !== undefined && n.epoque === epoqueDe(n.date_debut))
+      avert(n.id, `« epoque » inutile : ${n.epoque} est déjà calculée depuis date_debut`);
   }
+
+  // Repères historiques de la frise
+  const reperes = lireReperes();
 
   // Doublons et liens entre nuages
   const ids = new Set(nuages.map((n) => n.id));
@@ -141,6 +187,7 @@ async function main() {
   // Vérifications en ligne : sources, pages des images, vidéos
   if (!RAPIDE) {
     const liens: { id: string; url: string; quoi: string }[] = [];
+    reperes.forEach((r) => liens.push({ id: `repère ${r.date_affichee}`, url: r.source.url, quoi: "source" }));
     for (const n of nuages) {
       n.sources.forEach((s) => liens.push({ id: n.id, url: s.url, quoi: "source" }));
       if (n.video) liens.push({ id: n.id, url: `https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=${n.video.youtube_id}`, quoi: "vidéo" });
@@ -153,7 +200,7 @@ async function main() {
     });
   }
 
-  console.log(`\n${nuages.length} nuages vérifiés${RAPIDE ? " (sans les liens en ligne)" : ""}.`);
+  console.log(`\n${nuages.length} nuages et ${reperes.length} repères vérifiés${RAPIDE ? " (sans les liens en ligne)" : ""}.`);
   if (avertissements.length) console.log(`\n${avertissements.length} avertissement(s) :\n${avertissements.join("\n")}`);
   if (erreurs.length) {
     console.log(`\n${erreurs.length} erreur(s) :\n${erreurs.join("\n")}\n`);

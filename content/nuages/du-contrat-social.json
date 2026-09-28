@@ -93,12 +93,10 @@
       "definition": "Le pouvoir suprême de décider dans un État ; pour Rousseau, il appartient au peuple."
     }
   ],
-  "epoque": "Lumières",
-  "dates": {
-    "debut": 1712,
-    "fin": 1778
-  },
-  "region": "France et Suisse",
+  "date_debut": 1762,
+  "date_affichee": "1762",
+  "afficher_date": true,
+  "region": "France",
   "themes": [
     "politique",
     "société",

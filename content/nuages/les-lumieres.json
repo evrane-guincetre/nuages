@@ -73,10 +73,10 @@
   ],
   "glossaire": [],
   "epoque": "Lumières",
-  "dates": {
-    "debut": 1680,
-    "fin": 1789
-  },
+  "date_debut": 1680,
+  "date_fin": 1789,
+  "date_affichee": "v. 1680 – 1789",
+  "afficher_date": true,
   "region": "Europe",
   "themes": [
     "politique",

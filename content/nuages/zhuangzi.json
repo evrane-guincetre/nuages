@@ -82,11 +82,10 @@
       "definition": "Le « non-agir » du taoïsme : agir sans forcer, spontanément, en suivant le cours naturel des choses."
     }
   ],
-  "epoque": "Antiquité",
-  "dates": {
-    "debut": -369,
-    "fin": -298
-  },
+  "date_debut": -369,
+  "date_fin": -298,
+  "date_affichee": "v. 369 – 298 av. J.-C.",
+  "afficher_date": true,
   "region": "Chine",
   "themes": [
     "sagesse",

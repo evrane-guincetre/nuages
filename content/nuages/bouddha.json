@@ -85,11 +85,10 @@
       "definition": "Dans le bouddhisme, la fin de la souffrance : l'état où cessent l'avidité, l'aversion et l'illusion."
     }
   ],
-  "epoque": "Antiquité",
-  "dates": {
-    "debut": -490,
-    "fin": -410
-  },
+  "date_debut": -490,
+  "date_fin": -410,
+  "date_affichee": "v. 490 – 410 av. J.-C.",
+  "afficher_date": true,
   "region": "Inde",
   "themes": [
     "sagesse",

@@ -42,34 +42,70 @@
   "quiz": [
     {
       "question": "Dans quelle langue Marc Aurèle a-t-il écrit ses Pensées ?",
-      "choix": ["En latin", "En grec", "En hébreu"],
+      "choix": [
+        "En latin",
+        "En grec",
+        "En hébreu"
+      ],
       "reponse": 1,
       "explication": "Bien qu'empereur romain, il écrit ses notes en grec, la langue de la philosophie."
     },
     {
       "question": "Pour qui Marc Aurèle écrivait-il ce texte ?",
-      "choix": ["Pour le Sénat", "Pour ses soldats", "Pour lui-même", "Pour son fils"],
+      "choix": [
+        "Pour le Sénat",
+        "Pour ses soldats",
+        "Pour lui-même",
+        "Pour son fils"
+      ],
       "reponse": 2,
       "explication": "Ce sont des notes personnelles, jamais destinées à être publiées : le titre grec signifie « À soi-même »."
     },
     {
       "question": "Quel philosophe a le plus influencé Marc Aurèle ?",
-      "choix": ["Épicure", "Épictète", "Platon"],
+      "choix": [
+        "Épicure",
+        "Épictète",
+        "Platon"
+      ],
       "reponse": 1,
       "explication": "Sa principale influence est le stoïcien Épictète."
     }
   ],
   "glossaire": [
-    { "mot": "stoïcisme", "definition": "École philosophique fondée à Athènes vers 300 av. J.-C. : seule la vertu est un bien, il faut vivre en accord avec la nature et la raison." },
-    { "mot": "Épictète", "definition": "Philosophe stoïcien né vers 55, ancien esclave, dont l'enseignement est rassemblé dans le Manuel et les Entretiens." },
-    { "mot": "logos", "definition": "Pour les stoïciens, la raison qui organise l'univers et dont participe la raison humaine." }
+    {
+      "mot": "stoïcisme",
+      "definition": "École philosophique fondée à Athènes vers 300 av. J.-C. : seule la vertu est un bien, il faut vivre en accord avec la nature et la raison."
+    },
+    {
+      "mot": "Épictète",
+      "definition": "Philosophe stoïcien né vers 55, ancien esclave, dont l'enseignement est rassemblé dans le Manuel et les Entretiens."
+    },
+    {
+      "mot": "logos",
+      "definition": "Pour les stoïciens, la raison qui organise l'univers et dont participe la raison humaine."
+    }
   ],
-  "epoque": "Antiquité",
-  "dates": { "debut": 171, "fin": 175 },
-  "region": "Empire romain",
-  "themes": ["éthique", "sagesse"],
-  "tags": ["Rome", "stoïcisme", "empereur", "journal"],
-  "lies": ["le-stoicisme", "epicure", "qu-est-ce-que-le-bonheur"],
+  "date_debut": 171,
+  "date_fin": 175,
+  "date_affichee": "v. 171 – 175",
+  "afficher_date": true,
+  "region": "Rome",
+  "themes": [
+    "éthique",
+    "sagesse"
+  ],
+  "tags": [
+    "Rome",
+    "stoïcisme",
+    "empereur",
+    "journal"
+  ],
+  "lies": [
+    "le-stoicisme",
+    "epicure",
+    "qu-est-ce-que-le-bonheur"
+  ],
   "sources": [
     {
       "titre": "Marcus Aurelius",

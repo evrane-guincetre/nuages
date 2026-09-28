@@ -46,35 +46,72 @@
   "quiz": [
     {
       "question": "Qui a imaginé le dilemme du tramway en 1967 ?",
-      "choix": ["Judith Jarvis Thomson", "Philippa Foot", "Emmanuel Kant", "John Rawls"],
+      "choix": [
+        "Judith Jarvis Thomson",
+        "Philippa Foot",
+        "Emmanuel Kant",
+        "John Rawls"
+      ],
       "reponse": 1,
       "explication": "Philippa Foot le propose en 1967 ; Judith Jarvis Thomson le développe ensuite et lui donne son nom."
     },
     {
       "question": "Que répondent la plupart des gens dans la version de la passerelle ?",
-      "choix": ["Ils poussent l'homme", "Ils refusent de le pousser", "Ils ne savent pas"],
+      "choix": [
+        "Ils poussent l'homme",
+        "Ils refusent de le pousser",
+        "Ils ne savent pas"
+      ],
       "reponse": 1,
       "explication": "Très peu accepteraient de pousser l'homme, alors que la plupart actionneraient le levier."
     },
     {
       "question": "Quelle préférence la Moral Machine a-t-elle trouvée presque partout ?",
-      "choix": ["Épargner les animaux avant les humains", "Épargner le plus grand nombre", "Épargner les personnes âgées avant les jeunes"],
+      "choix": [
+        "Épargner les animaux avant les humains",
+        "Épargner le plus grand nombre",
+        "Épargner les personnes âgées avant les jeunes"
+      ],
       "reponse": 1,
       "explication": "Les participants préfèrent épargner les humains, le plus grand nombre et les plus jeunes."
     }
   ],
   "glossaire": [
-    { "mot": "expérience de pensée", "definition": "Situation imaginaire qu'on examine par le raisonnement pour tester une idée ou une intuition." },
-    { "mot": "doctrine du double effet", "definition": "Idée selon laquelle causer un mal comme effet secondaire d'une bonne action n'est pas aussi grave que le causer volontairement." },
-    { "mot": "devoirs négatifs", "definition": "Devoirs de ne pas faire quelque chose (ne pas nuire), par opposition aux devoirs positifs (aider, porter secours)." },
-    { "mot": "Moral Machine", "definition": "Jeu en ligne du MIT qui a recueilli, dans le monde entier, les choix des gens face à des dilemmes de voitures autonomes." }
+    {
+      "mot": "expérience de pensée",
+      "definition": "Situation imaginaire qu'on examine par le raisonnement pour tester une idée ou une intuition."
+    },
+    {
+      "mot": "doctrine du double effet",
+      "definition": "Idée selon laquelle causer un mal comme effet secondaire d'une bonne action n'est pas aussi grave que le causer volontairement."
+    },
+    {
+      "mot": "devoirs négatifs",
+      "definition": "Devoirs de ne pas faire quelque chose (ne pas nuire), par opposition aux devoirs positifs (aider, porter secours)."
+    },
+    {
+      "mot": "Moral Machine",
+      "definition": "Jeu en ligne du MIT qui a recueilli, dans le monde entier, les choix des gens face à des dilemmes de voitures autonomes."
+    }
   ],
-  "epoque": "XXe siècle",
-  "dates": { "debut": 1967 },
-  "region": "Royaume-Uni et États-Unis",
-  "themes": ["éthique"],
-  "tags": ["morale", "dilemme", "conséquences", "voitures autonomes"],
-  "lies": ["bateau-de-thesee", "le-libre-arbitre", "qu-est-ce-que-le-bonheur"],
+  "date_debut": 1967,
+  "date_affichee": "1967",
+  "afficher_date": true,
+  "region": "Royaume-Uni",
+  "themes": [
+    "éthique"
+  ],
+  "tags": [
+    "morale",
+    "dilemme",
+    "conséquences",
+    "voitures autonomes"
+  ],
+  "lies": [
+    "bateau-de-thesee",
+    "le-libre-arbitre",
+    "qu-est-ce-que-le-bonheur"
+  ],
   "sources": [
     {
       "titre": "Could There Be A Solution To The Trolley Problem?",

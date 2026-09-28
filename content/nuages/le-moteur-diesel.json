@@ -81,11 +81,10 @@
       "definition": "Inflammation du carburant provoquée par la chaleur de l'air fortement comprimé, sans étincelle."
     }
   ],
-  "epoque": "XIXe siècle",
-  "dates": {
-    "debut": 1893,
-    "fin": 1897
-  },
+  "date_debut": 1893,
+  "date_fin": 1897,
+  "date_affichee": "1893 – 1897",
+  "afficher_date": true,
   "region": "Allemagne",
   "themes": [
     "automobile",

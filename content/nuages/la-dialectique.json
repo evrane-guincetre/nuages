@@ -81,10 +81,10 @@
   ],
   "glossaire": [],
   "epoque": "XIXe siècle",
-  "dates": {
-    "debut": 1770,
-    "fin": 1831
-  },
+  "date_debut": 1770,
+  "date_fin": 1831,
+  "date_affichee": "Hegel, 1770 – 1831",
+  "afficher_date": true,
   "region": "Allemagne",
   "themes": [
     "logique",

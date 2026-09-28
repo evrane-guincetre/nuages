@@ -81,7 +81,7 @@
       "definition": "Chez Sartre, le fait de se mentir à soi-même pour fuir sa liberté, par exemple en se réduisant à son rôle."
     }
   ],
-  "epoque": "Contemporain",
+  "afficher_date": false,
   "region": "Monde",
   "themes": [
     "esprit",

@@ -85,12 +85,10 @@
       "definition": "Du latin nihil, « rien » : la doctrine selon laquelle les valeurs n'ont pas de fondement et la vie n'a pas de sens en elle-même."
     }
   ],
-  "epoque": "XIXe siècle",
-  "dates": {
-    "debut": 1862,
-    "fin": 1917
-  },
-  "region": "Europe",
+  "date_debut": 1862,
+  "date_affichee": "1862",
+  "afficher_date": true,
+  "region": "Russie et Europe",
   "themes": [
     "éthique",
     "métaphysique",

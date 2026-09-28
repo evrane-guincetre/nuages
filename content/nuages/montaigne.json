@@ -94,11 +94,10 @@
       "definition": "Tendance à juger les autres peuples à partir des valeurs et des habitudes de son propre groupe."
     }
   ],
-  "epoque": "Renaissance",
-  "dates": {
-    "debut": 1533,
-    "fin": 1592
-  },
+  "date_debut": 1533,
+  "date_fin": 1592,
+  "date_affichee": "1533 – 1592",
+  "afficher_date": true,
   "region": "France",
   "themes": [
     "sagesse",

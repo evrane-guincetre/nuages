@@ -162,7 +162,10 @@ export default function Lecture({
             <span className="badge" style={{ background: `color-mix(in srgb, ${info.teinte} 22%, transparent)`, borderColor: `color-mix(in srgb, ${info.teinte} 45%, transparent)` }}>
               {info.label}
             </span>
-            <span className="badge">{nuage.epoque}</span>
+            <span className="badge">
+              {nuage.epoque}
+              {nuage.afficher_date && nuage.date_affichee && ` · ${nuage.date_affichee}`}
+            </span>
           </div>
           <h1 className="mt-3 font-serif text-[2.55rem] leading-[1.05] font-semibold sm:text-[3.1rem]">{nuage.titre}</h1>
           <p className="mt-2 text-[12.5px] text-[var(--encre-douce)]">
