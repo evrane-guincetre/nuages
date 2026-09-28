@@ -11,6 +11,7 @@ import Confettis from "@/components/ui/Confettis";
 import Annonce from "@/components/ui/Annonce";
 import Navigation from "@/components/ui/Navigation";
 import ServiceWorker from "@/components/ui/ServiceWorker";
+import HorsLigne from "@/components/ui/HorsLigne";
 import "./globals.css";
 
 // Polices du thème (theme/theme.ts → POLICES)
@@ -86,6 +87,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {children}
         <Navigation />
         <ServiceWorker />
+        <HorsLigne />
         <Confettis />
         <Annonce />
       </body>

@@ -47,3 +47,4 @@ Prompt.txt
 
 # généré à chaque build
 public/sw.js
+public/hors-ligne.json

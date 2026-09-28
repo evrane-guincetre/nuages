@@ -9,6 +9,7 @@ import { aujourdhui, indexDuJour } from "@/lib/jour";
 import { telecharger } from "@/lib/fichier";
 import { annoncer } from "@/components/ui/Annonce";
 import Logo from "@/components/ui/Logo";
+import ReglagesHorsLigne from "./ReglagesHorsLigne";
 
 function Section({ titre, children }: { titre: string; children: React.ReactNode }) {
   return (
@@ -213,6 +214,10 @@ export default function Reglages({ nuages }: { nuages: NuageResume[] }) {
             </ul>
           </div>
         )}
+      </Section>
+
+      <Section titre="Hors ligne">
+        <ReglagesHorsLigne />
       </Section>
 
       <Section titre="Contenu">

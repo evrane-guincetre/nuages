@@ -36,6 +36,7 @@ export type Reglages = {
   nombre: number; // nuages sur l'accueil, nuage du jour compris (4 à 10)
   types: NuageType[]; // types de sujets proposés
   revisions: boolean;
+  horsLigne: "complet" | "textes"; // hors ligne : avec les grandes images ou textes seulement
 };
 
 export const REGLAGES_DEFAUT: Reglages = {
@@ -46,6 +47,7 @@ export const REGLAGES_DEFAUT: Reglages = {
   nombre: 6,
   types: [...TYPES],
   revisions: true,
+  horsLigne: "complet",
 };
 
 export type Donnees = {

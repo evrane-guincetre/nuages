@@ -2,10 +2,26 @@
 
 import { useState } from "react";
 import type { Nuage } from "@/content/schema";
+import { useEnLigne } from "@/lib/horsligne";
 
 // Miniature d'abord ; le lecteur YouTube (sans cookies) ne se charge qu'au clic
 export default function Video({ video }: { video: NonNullable<Nuage["video"]> }) {
   const [lance, setLance] = useState(false);
+  const enLigne = useEnLigne();
+  if (!enLigne && !lance)
+    return (
+      <section aria-label={`Vidéo : ${video.titre}`}>
+        <div
+          className="grid aspect-video w-full place-items-center rounded-[var(--rayon-carte)] p-6 text-center text-[14px] text-[var(--encre-douce)]"
+          style={{ border: "1px dashed var(--carte-bord)", background: "var(--carte)" }}
+        >
+          Vidéo disponible avec une connexion
+        </div>
+        <p className="mt-2 text-[12.5px] text-[var(--encre-douce)]">
+          Vidéo · {video.titre} · {video.chaine}
+        </p>
+      </section>
+    );
   return (
     <section aria-label={`Vidéo : ${video.titre}`}>
       <div className="relative aspect-video w-full overflow-hidden rounded-[var(--rayon-carte)] bg-black/80" style={{ border: "1px solid var(--carte-bord)" }}>

@@ -857,3 +857,55 @@ body:has(.page-lecture) .astre {
     -webkit-backdrop-filter: none;
   }
 }
+
+/* Hors ligne : bandeau discret en haut (en bas sur PC), message de mise à jour en bas */
+.zone-hors-ligne {
+  position: fixed;
+  inset-inline: 0;
+  bottom: calc(var(--barre-bas) + 4.25rem);
+  z-index: 65;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+@media (min-width: 768px) {
+  .zone-hors-ligne {
+    bottom: 1.25rem;
+  }
+}
+
+.bandeau-hors-ligne,
+.message-maj {
+  border-radius: 999px;
+  white-space: nowrap;
+  color: var(--encre);
+  background: var(--carte-forte);
+  border: 1px solid var(--carte-bord);
+  box-shadow: var(--ombre);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.bandeau-hors-ligne {
+  padding: 0.35rem 0.9rem;
+  font-size: 12.5px;
+}
+
+.message-maj {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--barre-bas) + 1rem);
+  z-index: 66;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  translate: -50% 0;
+  padding: 0.6rem 1.1rem;
+  font-size: 14px;
+}
+
+/* Page de lecture (pas de barre de menu en bas) : le bandeau se pose tout en bas */
+body:has(.page-lecture) .zone-hors-ligne {
+  bottom: calc(env(safe-area-inset-bottom) + 0.75rem);
+}

@@ -35,7 +35,13 @@ Le site est entièrement statique : pas de serveur, pas de base de données, pas
 - Sujets masqués (à rétablir), nombre de nuages jamais lus.
 - Sauvegarde complète à exporter et restaurer (pour changer de téléphone). Réinitialisation de la progression.
 
-**Hors ligne** : l'application s'installe sur l'écran d'accueil (PWA) et fonctionne sans réseau, sauf les vidéos. Toutes les pages et les vignettes sont mises en cache à la première visite ; les grandes images sont gardées dès qu'on les a vues.
+**Hors ligne** : l'application s'installe sur l'écran d'accueil (PWA) et fonctionne entièrement sans réseau, sauf les vidéos (« Vidéo disponible avec une connexion »).
+- À la première visite, le service worker (`public/sw.js`, généré par `scripts/sw.ts` depuis `scripts/sw-modele.js`) garde toutes les pages : textes, quiz, sources, glossaires, frise et repères, plus les vignettes.
+- Ensuite, les grandes images (960 px) de tous les nuages se téléchargent en arrière-plan (sauf si l'appareil demande d'économiser les données). Elles sont dans un cache à part (`nuages-images`), gardé d'une version à l'autre. Hors ligne, si une taille d'image manque, une autre taille déjà enregistrée la remplace.
+- Réglages > Hors ligne : « Disponible hors ligne : X / Y nuages », place utilisée, « Textes et images » ou « Textes seulement », « Tout télécharger pour le hors ligne » et « Libérer l'espace » (supprime les grandes images, jamais les textes ni les données).
+- Sans connexion : petit bandeau « Hors ligne : tes nuages restent disponibles » ; ciel, catégories, frise, historique, notes, favoris, quiz, case « lu » et chronomètre fonctionnent et s'enregistrent sur l'appareil. Le nuage du jour et le compte à rebours sont calculés avec la date de l'appareil.
+- Quand une nouvelle version est publiée, elle s'installe en silence au retour de la connexion, puis un message « Nouveaux nuages disponibles » (ou « Nuages mis à jour ») propose d'afficher la nouvelle version. Les données de l'utilisateur ne sont jamais touchées.
+- `public/hors-ligne.json` (généré au build) liste les nuages et leurs grandes images.
 
 ## Design et thème
 

@@ -2,9 +2,13 @@
 const VERSION = "__VERSION__";
 const PAGES = __PAGES__;
 const FICHIERS = __FICHIERS__;
+const NUAGES = __NUAGES__; // nombre de nuages de cette version
 const CACHE = `nuages-${VERSION}`;
+// Grandes images téléchargées pour le hors ligne : gardées d'une version à l'autre
+const CACHE_IMAGES = "nuages-images";
 
-// Installation : met en cache toutes les pages, leurs scripts et les vignettes
+// Installation : met en cache toutes les pages (textes, quiz, sources, glossaire),
+// leurs scripts, les vignettes et la liste du hors ligne
 self.addEventListener("install", (event) => {
   event.waitUntil(
     (async () => {
@@ -53,27 +57,36 @@ self.addEventListener("install", (event) => {
         );
         aTraiter = suivants;
       }
-      await Promise.all(FICHIERS.map((url) => cache.add(url).catch(() => undefined)));
+      await Promise.all(FICHIERS.map((url) => cache.add(new Request(url, { cache: "reload" })).catch(() => undefined)));
       await self.skipWaiting();
     })()
   );
 });
 
-// Activation : supprime les anciennes versions du cache
+// Activation : supprime les anciennes versions du site (jamais les images
+// téléchargées ni les données de l'utilisateur, qui restent dans le navigateur)
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     (async () => {
+      let miseAJour = false;
       for (const cle of await caches.keys()) {
-        if (cle.startsWith("nuages-") && cle !== CACHE) await caches.delete(cle);
+        if (cle.startsWith("nuages-") && cle !== CACHE && cle !== CACHE_IMAGES) {
+          await caches.delete(cle);
+          miseAJour = true;
+        }
       }
       await self.clients.claim();
+      // Prévient les pages ouvertes qu'une nouvelle version est prête
+      if (miseAJour) {
+        for (const c of await self.clients.matchAll({ type: "window" })) c.postMessage({ type: "mise-a-jour", nuages: NUAGES });
+      }
     })()
   );
 });
 
+// Cherche dans tous les caches de Nuages (site + images téléchargées)
 async function depuisCache(requete) {
-  const cache = await caches.open(CACHE);
-  return (await cache.match(requete, { ignoreSearch: true })) || undefined;
+  return (await caches.match(requete, { ignoreSearch: true })) || undefined;
 }
 
 // Réseau d'abord (contenu à jour), cache si hors ligne
@@ -90,16 +103,34 @@ async function reseauDabord(requete, secours) {
   }
 }
 
-// Cache d'abord (fichiers qui ne changent jamais : scripts versionnés, images)
-async function cacheDabord(requete) {
+// Cache d'abord (fichiers qui ne changent jamais : scripts versionnés, icônes)
+async function cacheDabord(requete, nomCache = CACHE) {
   const trouve = await depuisCache(requete);
   if (trouve) return trouve;
   const rep = await fetch(requete);
   if (rep.ok) {
-    const cache = await caches.open(CACHE);
+    const cache = await caches.open(nomCache);
     cache.put(requete, rep.clone());
   }
   return rep;
+}
+
+// Images : cache d'abord ; hors ligne, une autre taille déjà enregistrée
+// de la même image (1600 → 960 → 480) plutôt qu'une image cassée
+async function image(requete) {
+  const url = new URL(requete.url);
+  try {
+    return await cacheDabord(requete, CACHE_IMAGES);
+  } catch {
+    const m = url.pathname.match(/^(.*)-(480|960|1600)\.webp$/);
+    if (m) {
+      for (const t of ["1600", "960", "480"]) {
+        const autre = await depuisCache(`${m[1]}-${t}.webp`);
+        if (autre) return autre;
+      }
+    }
+    return Response.error();
+  }
 }
 
 self.addEventListener("fetch", (event) => {
@@ -114,7 +145,11 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(reseauDabord(new Request(page), "/"));
     return;
   }
-  if (/^\/(_next\/static|images|textures|icons)\//.test(url.pathname)) {
+  if (url.pathname.startsWith("/images/")) {
+    event.respondWith(image(req));
+    return;
+  }
+  if (/^\/(_next\/static|textures|icons)\//.test(url.pathname)) {
     event.respondWith(cacheDabord(req));
     return;
   }
