@@ -1,0 +1,131 @@
+{
+  "id": "nietzsche",
+  "ordre": 56,
+  "type": "philosophe",
+  "titre": "Nietzsche",
+  "accroche": "« Dieu est mort. » Le philosophe à la moustache a voulu secouer toutes nos certitudes sur la morale.",
+  "image": {
+    "src": "/images/nietzsche/portrait-1882",
+    "alt": "Photographie noir et blanc de Friedrich Nietzsche de trois quarts, avec une épaisse moustache, le regard tourné vers le haut",
+    "legende": "Friedrich Nietzsche photographié par Gustav Schultze à Naumburg, en septembre 1882",
+    "credit": "Gustav Schultze",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Nietzsche1882.jpg",
+    "largeur": 960,
+    "hauteur": 1281
+  },
+  "minute": "Friedrich Nietzsche naît en 1844 à Röcken, en Allemagne, où son père est pasteur. Brillant, il devient à 24 ans professeur de philologie classique à l'université de Bâle : le plus jeune jamais nommé à ce poste.\n\nMalade, il doit quitter l'université en 1879. Il mène alors une vie d'errance, à la recherche de climats plus doux, et publie presque un livre par an : *Le Gai Savoir*, *Ainsi parlait Zarathoustra*, *Par-delà bien et mal*…\n\nSa phrase la plus célèbre, « Dieu est mort », ne veut pas dire que Dieu a existé puis disparu. Elle constate que la foi chrétienne ne peut plus servir de fondement à nos valeurs. ==Si Dieu est mort, d'où viendra désormais le sens de nos vies et de notre morale ?==\n\nNietzsche critique la morale traditionnelle, qu'il accuse de rabaisser la vie. Il rêve d'hommes capables de créer de nouvelles valeurs.\n\nEn janvier 1889, il s'effondre à Turin. Il vit encore onze ans, sans plus écrire, et meurt en 1900.",
+  "approfondissement": [
+    {
+      "intertitre": "L'insensé à la lanterne",
+      "texte": "Dans *Le Gai Savoir* (1882), Nietzsche met en scène un fou qui court sur la place publique, en plein jour, avec une lanterne allumée, en criant : « Je cherche Dieu ! » Les passants, qui ne croient plus en Dieu, se moquent de lui.\n\nAlors le fou leur annonce une nouvelle terrible : c'est nous qui avons tué Dieu. Il décrit une humanité qui a perdu ses repères, comme une Terre détachée de son soleil. Puis il jette sa lanterne à terre : il vient trop tôt : l'événement est immense, mais les hommes n'en ont pas encore mesuré les conséquences.",
+      "citation": {
+        "texte": "Dieu est mort ! Dieu reste mort ! Et c'est nous qui l'avons tué !",
+        "auteur": "Friedrich Nietzsche",
+        "reference": "Le Gai Savoir, § 125 (trad. Henri Albert, 1901)"
+      }
+    },
+    {
+      "intertitre": "D'où vient notre morale ?",
+      "texte": "Dans la *Généalogie de la morale* (1887), Nietzsche cherche l'origine de nos valeurs. Selon lui, la morale européenne est née d'une « révolte des esclaves » : les faibles, pleins de ressentiment, ont qualifié de « mauvaises » les qualités des forts, et de « bonnes » leur propre faiblesse.\n\nNietzsche s'en prend aussi à la pitié et à la compassion, qu'il juge nuisibles à la vie. Il valorise au contraire la puissance, comprise comme la capacité de surmonter les résistances et de grandir : c'est la [[volonté de puissance]].",
+      "saviez_vous": "Nietzsche fut un ami proche du compositeur Richard Wagner, avant une rupture douloureuse. Son premier livre, La Naissance de la tragédie (1872), faisait de la musique de Wagner l'espoir d'une renaissance culturelle."
+    },
+    {
+      "intertitre": "Voir avec d'autres yeux",
+      "texte": "Nietzsche défend le [[perspectivisme]] : il n'existe pas de point de vue unique et absolu sur le monde, et multiplier les regards enrichit notre compréhension.\n\nIl propose aussi une épreuve étonnante, l'« éternel retour » : pourriez-vous vouloir revivre votre vie à l'identique, une infinité de fois ? Celui qui pourrait dire oui aime vraiment la vie. Enfin, il imagine le « surhumain », un type d'homme supérieur, capable de créer lui-même de nouvelles valeurs."
+    },
+    {
+      "intertitre": "Une œuvre détournée",
+      "texte": "Sa vie personnelle est souvent douloureuse. Au début des années 1880, il se lie avec le philosophe Paul Rée et une brillante étudiante russe, Lou Salomé : tous trois rêvent de vivre ensemble en communauté intellectuelle. Mais Nietzsche demande Lou en mariage, elle refuse, et part pour Berlin avec Rée.\n\nPendant sa maladie, sa sœur Elisabeth prend le contrôle de ses écrits. Elle publie notamment un recueil de notes sous le titre *La Volonté de puissance*, un livre que Nietzsche avait projeté mais jamais écrit. Ce montage donne une image trompeuse de sa pensée. Il est aussi marqué par les fortes convictions antisémites d'Elisabeth, qui avaient profondément affligé son frère.\n\nAujourd'hui, une édition critique rigoureuse de ses manuscrits permet de lire Nietzsche sans ces déformations. Des chercheurs pensent que sa maladie était peut-être due à une tumeur au cerveau à croissance lente."
+    }
+  ],
+  "video": {
+    "youtube_id": "3bByU_IgvsY",
+    "titre": "NIETZSCHE - La morale d'esclave",
+    "chaine": "Le Précepteur",
+    "duree": "32 min",
+    "url": "https://www.youtube.com/watch?v=3bByU_IgvsY",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Que signifie « Dieu est mort » chez Nietzsche ?",
+      "choix": [
+        "Que Dieu a existé puis est mort",
+        "Que la foi chrétienne ne peut plus fonder nos valeurs",
+        "Que les églises vont fermer"
+      ],
+      "reponse": 1,
+      "explication": "C'est un constat culturel : nos valeurs ont perdu leur fondement."
+    },
+    {
+      "question": "Qu'est-ce que la « révolte des esclaves » en morale ?",
+      "choix": [
+        "Une révolte historique à Rome",
+        "Le renversement par lequel les faibles ont appelé « mauvaises » les qualités des forts",
+        "Un roman de Nietzsche"
+      ],
+      "reponse": 1,
+      "explication": "Pour Nietzsche, la morale européenne est née du ressentiment."
+    },
+    {
+      "question": "Qui a publié La Volonté de puissance après la maladie de Nietzsche ?",
+      "choix": [
+        "Richard Wagner",
+        "Sa sœur Elisabeth",
+        "Lou Salomé"
+      ],
+      "reponse": 1,
+      "explication": "Un montage de notes qui donne une image trompeuse de sa pensée."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "volonté de puissance",
+      "definition": "Chez Nietzsche, la tendance de la vie à croître, à se dépasser et à surmonter les résistances."
+    },
+    {
+      "mot": "perspectivisme",
+      "definition": "Idée selon laquelle il n'existe pas de point de vue absolu : on connaît le monde à travers des perspectives."
+    }
+  ],
+  "epoque": "XIXe siècle",
+  "dates": {
+    "debut": 1844,
+    "fin": 1900
+  },
+  "region": "Allemagne",
+  "themes": [
+    "éthique",
+    "religion",
+    "sagesse"
+  ],
+  "tags": [
+    "Dieu est mort",
+    "morale",
+    "volonté de puissance",
+    "XIXe siècle"
+  ],
+  "lies": [
+    "spinoza",
+    "kant",
+    "diogene"
+  ],
+  "sources": [
+    {
+      "titre": "Friedrich Nietzsche",
+      "url": "https://plato.stanford.edu/entries/nietzsche/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "naissance à Röcken en 1844, père pasteur luthérien, professeur à Bâle à 24 ans (le plus jeune), amitié et rupture avec Wagner, Naissance de la tragédie (1872), démission en 1879, vie errante, livres de 1882 à 1888, effondrement à Turin en janvier 1889, silence et mort en 1900, tumeur possible, amitié avec Rée et Lou Salomé et demande en mariage refusée, sœur Elisabeth et La Volonté de puissance, antisémitisme d'Elisabeth, édition critique, critique de la morale et « révolte des esclaves », critique de la pitié, volonté de puissance, perspectivisme, éternel retour, surhumain"
+    },
+    {
+      "titre": "Le Gai Savoir, livre troisième (trad. Henri Albert, 1901)",
+      "url": "https://fr.wikisource.org/wiki/Le_Gai_Savoir/Livre_troisi%C3%A8me",
+      "site": "Wikisource (texte de Nietzsche)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "fragment 125 « L'insensé » : lanterne en plein jour, « Je cherche Dieu ! », moqueries, « nous l'avons tué », Terre détachée de son soleil, lanterne brisée et « Je viens trop tôt », citation"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

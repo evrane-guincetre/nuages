@@ -1,0 +1,122 @@
+{
+  "id": "simone-de-beauvoir",
+  "ordre": 57,
+  "type": "philosophe",
+  "titre": "Simone de Beauvoir",
+  "accroche": "Philosophe, romancière, militante : elle a montré que la liberté se vit toujours dans une situation concrète, surtout pour les femmes.",
+  "image": {
+    "src": "/images/simone-de-beauvoir/pekin-1955",
+    "alt": "Photographie noir et blanc : Simone de Beauvoir, chignon et manteau clair, assise à côté de Jean-Paul Sartre, en imperméable et lunettes, dans une tribune",
+    "legende": "Simone de Beauvoir et Jean-Paul Sartre à Pékin, le 1er octobre 1955",
+    "credit": "Liu Dong'ao",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Simone_de_Beauvoir_%26_Jean-Paul_Sartre_in_Beijing_1955.jpg",
+    "largeur": 960,
+    "hauteur": 1124
+  },
+  "minute": "Simone de Beauvoir naît à Paris le 9 janvier 1908, dans une famille bourgeoise et catholique. Étudiante brillante, elle réussit en 1929 l'agrégation de philosophie, à 21 ans, deuxième derrière Jean-Paul Sartre. Elle devient alors la plus jeune professeure de philosophie de France.\n\nAvec Sartre, elle forme un couple célèbre et libre : ils ne se marieront jamais, mais resteront liés toute leur vie.\n\nElle est à la fois philosophe et romancière. Son roman *Les Mandarins* reçoit le prix Goncourt en 1954. Mais son livre le plus célèbre est *Le Deuxième Sexe* (1949), avec cette phrase : « On ne naît pas femme, on le devient. »\n\n==Pour Beauvoir, être libre ne se joue jamais dans l'abstrait : c'est toujours dans une situation concrète, parmi les autres, que se pose la question de la liberté.==\n\nMilitante, elle s'engage pour le droit à l'avortement et contre la torture pendant la guerre d'Algérie. Elle meurt le 14 avril 1986.",
+  "approfondissement": [
+    {
+      "intertitre": "Un pacte avec Sartre",
+      "texte": "En 1929, Beauvoir et Sartre concluent un pacte célèbre : ils seront des amours « nécessaires », tout en s'autorisant des amours « contingentes », qu'ils se raconteront. Ce couple ouvert était très audacieux pour l'époque ; il a aussi été critiqué, notamment pour son éthique amoureuse.\n\nBeauvoir vit d'autres histoires, dont une grande passion avec l'écrivain américain Nelson Algren. Mais le pacte avec Sartre ne sera jamais rompu. Longtemps, on l'a présentée comme une simple disciple de Sartre ; les chercheurs, et surtout les chercheuses féministes, ont depuis montré qu'elle était une philosophe à part entière.",
+      "saviez_vous": "Beauvoir refusait de se dire philosophe : elle se présentait comme écrivain, malgré sa formation philosophique très poussée."
+    },
+    {
+      "intertitre": "La guerre et la morale",
+      "texte": "Dans les années 1930, Beauvoir enseigne la philosophie. En 1941, sous l'Occupation, les nazis la révoquent de son poste. Cette période la transforme : elle s'intéresse de plus en plus à la morale et au lien entre la liberté et les circonstances.\n\nDans *L'Invitée* (1943), l'héroïne, Françoise, voit son couple menacé par une jeune femme, Xavière, et finit par la tuer : un roman sur la liberté, la violence et le rapport aux autres. Suivent le roman *Le Sang des autres* (1945) et ses premiers essais philosophiques, *Pyrrhus et Cinéas* (1944) puis *Pour une morale de l'ambiguïté* (1947). Elle y développe une morale existentialiste fondée sur la liberté et la responsabilité : vouloir être moral et vouloir être libre, écrit-elle, c'est une seule et même décision."
+    },
+    {
+      "intertitre": "Une intellectuelle engagée",
+      "texte": "Après la guerre, Beauvoir anime la revue *Les Temps modernes*, grand lieu des débats de gauche. Dans les années 1960, elle dénonce publiquement la torture de Djamila Boupacha, une militante algérienne, et l'indifférence face à la torture pratiquée par l'armée française pendant la guerre d'Algérie.\n\nEn 1971, elle rédige et signe le « Manifeste des 343 », dans lequel 343 femmes déclarent avoir avorté, alors que l'avortement est encore illégal en France. En 1972, elle se déclare ouvertement féministe, et participe à la création de la revue *Questions féministes*.",
+      "citation": {
+        "texte": "On ne naît pas femme : on le devient.",
+        "auteur": "Simone de Beauvoir",
+        "reference": "Le Deuxième Sexe (1949)"
+      }
+    },
+    {
+      "intertitre": "Écrire sa vie",
+      "texte": "Beauvoir a raconté sa propre existence dans une autobiographie en quatre volumes, où le récit personnel se mêle à la réflexion philosophique. Ses romans, eux aussi, transposent souvent des épisodes de sa vie : *Les Mandarins* racontent le monde des intellectuels de gauche à la fin de la Seconde Guerre mondiale.\n\nEn 1970, dans *La Vieillesse*, elle s'attaque à un autre sujet tabou : la manière dont la société traite les personnes âgées comme des « autres ». Son œuvre a durablement marqué l'existentialisme, la philosophie politique et la pensée féministe."
+    }
+  ],
+  "video": {
+    "youtube_id": "t_6MlFfIfHU",
+    "titre": "Qui était Simone De Beauvoir ? | Archive INA",
+    "chaine": "INA Société",
+    "duree": "3 min",
+    "url": "https://www.youtube.com/watch?v=t_6MlFfIfHU",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Pour quel roman Beauvoir a-t-elle reçu le prix Goncourt ?",
+      "choix": [
+        "L'Invitée",
+        "Les Mandarins",
+        "Le Deuxième Sexe"
+      ],
+      "reponse": 1,
+      "explication": "Les Mandarins reçoivent le Goncourt en 1954."
+    },
+    {
+      "question": "Quel texte Beauvoir a-t-elle rédigé et signé en 1971 ?",
+      "choix": [
+        "Le Manifeste des 343, pour le droit à l'avortement",
+        "Le Manifeste du surréalisme",
+        "La Déclaration des droits de la femme"
+      ],
+      "reponse": 0,
+      "explication": "343 femmes y déclarent avoir avorté, alors que c'est encore illégal en France."
+    },
+    {
+      "question": "Quelle était la nature de son lien avec Sartre ?",
+      "choix": [
+        "Ils étaient mariés",
+        "Un couple libre, fondé sur un pacte, sans mariage",
+        "Ils ne se connaissaient pas"
+      ],
+      "reponse": 1,
+      "explication": "Amours « nécessaires » et amours « contingentes » : le pacte de 1929."
+    }
+  ],
+  "glossaire": [],
+  "epoque": "XXe siècle",
+  "dates": {
+    "debut": 1908,
+    "fin": 1986
+  },
+  "region": "France",
+  "themes": [
+    "éthique",
+    "société",
+    "politique"
+  ],
+  "tags": [
+    "féminisme",
+    "existentialisme",
+    "liberté",
+    "engagement"
+  ],
+  "lies": [
+    "sommes-nous-vraiment-libres",
+    "du-contrat-social",
+    "montaigne"
+  ],
+  "sources": [
+    {
+      "titre": "Simone de Beauvoir",
+      "url": "https://plato.stanford.edu/entries/beauvoir/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates, famille bourgeoise catholique, agrégation de 1929 derrière Sartre, pacte d'amours nécessaires et contingentes, Nelson Algren, critiques du couple, image de simple disciple et travaux féministes, refus de se dire philosophe, enseignement et révocation par les nazis en 1941, tournant vers la morale, romans et essais de 1941 à 1947, Les Temps modernes, Djamila Boupacha et torture en Algérie, Manifeste des 343 (1971), déclaration féministe de 1972, revue Questions féministes, intrigue de L'Invitée, Les Mandarins et le Goncourt, La Vieillesse (1970)"
+    },
+    {
+      "titre": "Simone de Beauvoir (1908—1986)",
+      "url": "https://iep.utm.edu/beauvoir/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "naissance le 9 janvier 1908, plus jeune professeure de philosophie de France à 21 ans, couple non marié avec Sartre, Le Deuxième Sexe et « on ne naît pas femme », morale de l'ambiguïté et phrase sur la liberté et la morale, Goncourt 1954, autobiographie en quatre volumes, mort le 14 avril 1986"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

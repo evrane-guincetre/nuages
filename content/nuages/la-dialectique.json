@@ -1,0 +1,129 @@
+{
+  "id": "la-dialectique",
+  "ordre": 63,
+  "type": "concept",
+  "titre": "La dialectique",
+  "accroche": "Et si les contradictions n'étaient pas des impasses, mais le moteur même de la pensée ?",
+  "image": {
+    "src": "/images/la-dialectique/hegel",
+    "alt": "Portrait peint du philosophe Hegel âgé, cheveux gris, regard sérieux, vêtu de sombre avec un col blanc",
+    "legende": "Jakob Schlesinger, portrait de Georg Wilhelm Friedrich Hegel, 1831",
+    "credit": "Jakob Schlesinger",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Hegel_by_Schlesinger.jpg",
+    "largeur": 960,
+    "hauteur": 1215
+  },
+  "minute": "Chez Platon, dont les œuvres sont des dialogues, la dialectique est la méthode qui, par la discussion et le raisonnement seul, permet de s'élever jusqu'aux idées les plus hautes, jusqu'au Bien.\n\nAu XIXe siècle, le philosophe allemand Hegel donne au mot un sens nouveau. Pour lui, la dialectique est le mouvement même de la pensée et de la réalité. Une idée, prise isolément, se révèle incomplète ; elle se retourne en son contraire ; puis une idée plus riche surgit, qui réunit les deux.\n\nHegel utilise pour cela un mot allemand intraduisible, *aufheben*, qui signifie à la fois « supprimer » et « conserver » : on dépasse une opposition tout en gardant ce qu'elle avait de vrai.\n\n==Pour Hegel, la contradiction n'est pas une erreur à éviter : c'est ce qui fait avancer la pensée.==\n\nAttention à un cliché : le célèbre schéma « thèse, antithèse, synthèse » n'est pas de Hegel. Il vient du philosophe Fichte.",
+  "approfondissement": [
+    {
+      "intertitre": "La dialectique de Platon",
+      "texte": "Dans *La République*, Platon fait de la dialectique la plus haute des études : les autres sciences, comme les mathématiques, n'en sont que le « prélude ». Le dialecticien, écrit-il, est celui qui sait « donner ou entendre la raison de chaque chose ».\n\nPlaton la compare à la vue qui s'exerce d'abord sur les animaux, puis s'élève vers les astres et enfin jusqu'au soleil. De même, celui qui pratique la dialectique s'élève, sans l'aide des sens, par la raison seule, jusqu'à l'essence des choses, et ne s'arrête qu'après avoir saisi l'essence du Bien.",
+      "citation": {
+        "texte": "N'est-ce pas là ce que tu appelles la marche dialectique ?",
+        "auteur": "Platon",
+        "reference": "La République, livre VII (trad. Victor Cousin)"
+      }
+    },
+    {
+      "intertitre": "Les trois moments chez Hegel",
+      "texte": "Hegel décrit trois moments. D'abord, l'entendement fixe une idée dans une définition stable, mais partielle. Ensuite vient le moment dialectique proprement dit : cette définition montre ses limites et passe dans son contraire. Enfin, le moment « spéculatif » saisit l'unité des deux opposés dans une idée plus riche.\n\nSon exemple le plus célèbre se trouve dans sa *Logique*. Pensez l'« être » pur, sans aucune détermination : il est si vide qu'il ne se distingue pas du « néant ». Le passage de l'un à l'autre, c'est le « devenir », la première idée vraiment concrète.",
+      "saviez_vous": "Hegel reprochait à la dialectique de Platon de n'aboutir parfois qu'à des conclusions arbitraires ; la sienne devait au contraire suivre un développement nécessaire."
+    },
+    {
+      "intertitre": "Le maître et l'esclave",
+      "texte": "Dans la *Phénoménologie de l'esprit*, Hegel imagine la rencontre de deux consciences qui veulent chacune être reconnues. Elles s'affrontent dans une lutte à mort. L'une accepte de risquer sa vie et devient le maître ; l'autre, par peur de mourir, se soumet et devient l'esclave.\n\nMais le retournement est dialectique. La reconnaissance obtenue par le maître est insuffisante, car elle vient de quelqu'un qu'il ne considère pas comme son égal. L'esclave, lui, par le travail, transforme le monde et se transforme lui-même : il y gagne une forme d'indépendance. Une vraie reconnaissance, conclut Hegel, doit être mutuelle.\n\nCe passage a beaucoup inspiré les penseurs d'inspiration marxiste, qui y voient un modèle de la lutte entre classes sociales."
+    },
+    {
+      "intertitre": "Une logique qui dérange",
+      "texte": "La dialectique de Hegel a suscité bien des critiques. Le philosophe Karl Popper lui reproche d'accepter les contradictions, ce qui ruinerait toute logique. D'autres répondent que les contradictions de Hegel concernent des aspects différents d'une même chose. Le logicien Graham Priest a même construit des logiques qui acceptent certaines « vraies contradictions », en partie inspirées par Hegel.\n\nHegel lui-même se méfiait des applications mécaniques de schémas en trois temps : pour lui, la dialectique suit le mouvement propre de chaque idée, pas une recette. Le mouvement mène vers des idées toujours plus larges, jusqu'à ce que Hegel appelle l'« Absolu », qui contient toutes les étapes précédentes."
+    }
+  ],
+  "video": {
+    "youtube_id": "ztLfA9RBq5s",
+    "titre": "HEGEL - La dialectique",
+    "chaine": "Le Précepteur",
+    "duree": "49 min",
+    "url": "https://www.youtube.com/watch?v=ztLfA9RBq5s",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Que signifie le mot allemand aufheben chez Hegel ?",
+      "choix": [
+        "Détruire définitivement",
+        "À la fois supprimer et conserver",
+        "Répéter"
+      ],
+      "reponse": 1,
+      "explication": "On dépasse une opposition en gardant ce qu'elle avait de vrai."
+    },
+    {
+      "question": "Le schéma « thèse, antithèse, synthèse » vient de…",
+      "choix": [
+        "Hegel",
+        "Fichte",
+        "Platon"
+      ],
+      "reponse": 1,
+      "explication": "Hegel n'a jamais adopté ce vocabulaire de Fichte."
+    },
+    {
+      "question": "Dans la dialectique du maître et de l'esclave, comment l'esclave gagne-t-il en indépendance ?",
+      "choix": [
+        "En fuyant",
+        "Par le travail, qui transforme le monde et le transforme lui-même",
+        "En devenant le maître"
+      ],
+      "reponse": 1,
+      "explication": "En transformant son environnement, il se réalise lui-même."
+    }
+  ],
+  "glossaire": [],
+  "epoque": "XIXe siècle",
+  "dates": {
+    "debut": 1770,
+    "fin": 1831
+  },
+  "region": "Allemagne",
+  "themes": [
+    "logique",
+    "métaphysique",
+    "histoire"
+  ],
+  "tags": [
+    "Hegel",
+    "contradiction",
+    "Platon",
+    "reconnaissance"
+  ],
+  "lies": [
+    "la-republique",
+    "kant",
+    "socrate"
+  ],
+  "sources": [
+    {
+      "titre": "Hegel's Dialectics",
+      "url": "https://plato.stanford.edu/entries/hegel-dialectics/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dialectique chez Hegel et différence avec les dialogues de Platon, trois moments (entendement, dialectique, spéculatif), aufheben (supprimer et conserver), être, néant et devenir, « thèse-antithèse-synthèse » de Fichte jamais adopté par Hegel, méfiance envers les schémas formels, critique de la dialectique platonicienne, objection de Popper, contradictions sous des aspects différents, logique de Graham Priest, mouvement vers l'Absolu"
+    },
+    {
+      "titre": "Hegel: Social and Political Thought",
+      "url": "https://iep.utm.edu/hegelsoc/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates de Hegel, dialectique du maître et de l'esclave dans la Phénoménologie, lutte pour la reconnaissance, lutte à mort, reconnaissance insuffisante du maître, travail de l'esclave, reconnaissance mutuelle, lecture marxiste comme modèle de la lutte des classes"
+    },
+    {
+      "titre": "La République (trad. Victor Cousin), livre VII",
+      "url": "https://fr.wikisource.org/wiki/La_R%C3%A9publique_(trad._Cousin)/Livre_septi%C3%A8me",
+      "site": "Wikisource (texte de Platon)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dialectique qui couronne les autres études, « donner ou entendre la raison de chaque chose », comparaison avec la vue qui s'élève jusqu'au soleil, raison seule jusqu'à l'essence du bien, citation"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

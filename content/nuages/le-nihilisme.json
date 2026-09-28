@@ -1,0 +1,135 @@
+{
+  "id": "le-nihilisme",
+  "ordre": 64,
+  "type": "concept",
+  "titre": "Le nihilisme",
+  "accroche": "Et si rien n'avait de valeur ni de sens ? Le mot vient du latin nihil, « rien », et hante la pensée depuis le XIXe siècle.",
+  "image": {
+    "src": "/images/le-nihilisme/tourgueniev",
+    "alt": "Portrait peint de l'écrivain Ivan Tourgueniev, homme âgé aux cheveux et à la barbe blancs, le regard pensif",
+    "legende": "Ilia Répine, portrait d'Ivan Tourgueniev, 1874 : l'écrivain qui a rendu célèbre le mot « nihiliste »",
+    "credit": "Ilia Répine",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Turgenev_by_Repin.jpg",
+    "largeur": 960,
+    "hauteur": 1252
+  },
+  "minute": "Le [[nihilisme]] est l'idée que toutes les valeurs sont sans fondement, que rien ne peut être vraiment connu, et que la vie n'a pas de sens en elle-même. Le mot vient du latin *nihil*, « rien ».\n\nIl devient célèbre en 1862 grâce à un roman russe, *Pères et Enfants*, d'Ivan Tourgueniev. Son héros, Bazarov, se présente comme un « nihiliste » : il ne s'incline devant aucune autorité et rejette tout principe qu'il n'a pas examiné lui-même.\n\nC'est surtout Nietzsche qui en fait un grand problème philosophique. Pour lui, le nihilisme survient quand « les valeurs les plus hautes se dévalorisent » : Dieu, la vérité, la morale perdent leur force. ==Nietzsche y voyait la plus grande crise qui attendait la civilisation occidentale.==\n\nMais il ne voulait pas en rester là : il fallait, selon lui, surmonter le nihilisme en apprenant à dire « oui » à la vie.\n\nAu XXe siècle, la question traverse toute la philosophie, de l'existentialisme jusqu'à nos jours.",
+  "approfondissement": [
+    {
+      "intertitre": "Bazarov, le premier nihiliste",
+      "texte": "Dans *Pères et Enfants*, le jeune Arcade présente son ami Bazarov à son père et à son oncle. « C'est un nihiliste », annonce-t-il. Le père devine l'origine du mot : un homme qui « ne veut rien reconnaître » ? L'oncle ironise : plutôt un homme qui « ne respecte rien ».\n\nArcade corrige : un nihiliste est quelqu'un qui envisage tout d'un point de vue critique, qui n'accepte aucun principe sans l'avoir examiné, quel que soit son prestige. Le titre du roman l'annonce : la scène oppose deux générations, les pères et les fils.",
+      "citation": {
+        "texte": "Un nihiliste est un homme qui ne s'incline devant aucune autorité, qui n'accepte aucun principe, sans examen.",
+        "auteur": "Ivan Tourgueniev",
+        "reference": "Pères et Enfants, chapitre V (traduction de 1863)"
+      }
+    },
+    {
+      "intertitre": "Un mot et un mouvement",
+      "texte": "Le mot existait avant Tourgueniev : au début du XIXe siècle, le philosophe Friedrich Jacobi l'employait déjà pour critiquer l'idéalisme transcendantal, la philosophie issue de Kant. Mais c'est le roman qui le rend populaire.\n\nEn Russie, « nihilisme » finit par désigner un mouvement révolutionnaire, assez peu organisé, qui refuse l'autorité de l'État, de l'Église et de la famille. Il s'étend en gros des années 1860 jusqu'à 1917. L'anarchiste Mikhaïl Bakounine en avait donné le mot d'ordre dès 1842 : « la passion de détruire est aussi une passion créatrice ».",
+      "saviez_vous": "Dès 1927, le philosophe Martin Heidegger écrivait que le nihilisme, sous des formes variées et cachées, était déjà devenu « l'état normal de l'homme »."
+    },
+    {
+      "intertitre": "Trois formes de nihilisme",
+      "texte": "Les philosophes distinguent plusieurs sortes de nihilisme. Le nihilisme de la connaissance nie qu'on puisse atteindre la vérité. Le nihilisme moral affirme qu'il n'existe pas de valeurs morales absolues : elles ne seraient que le produit de la société. Enfin, le nihilisme existentiel soutient que la vie n'a ni sens ni valeur en elle-même.\n\nPour Nietzsche, le danger est double : soit un raisonnement ronge toutes les valeurs, soit l'on juge que nos idéaux les plus hauts sont impossibles à réaliser, et l'on en conclut que le monde tel qu'il est ne devrait pas exister. Son projet consiste à la fois à démolir les valeurs qui empêchent d'aimer la vie, et à trouver celles qui permettent de l'affirmer."
+    },
+    {
+      "intertitre": "Vivre après le nihilisme",
+      "texte": "Les existentialistes du XXe siècle ont affronté la question de front. Albert Camus voyait dans le nihilisme le problème le plus troublant de son siècle ; il voit dans Sisyphe, condamné à une lutte éternelle et inutile, l'image même de l'existence humaine. Leur réponse : l'engagement passionné et une forme de courage stoïque.\n\nÀ la fin du siècle, certains penseurs adoptent une autre attitude : au lieu de vivre l'absence de fondement comme une crise, ils la considèrent comme un aspect ordinaire de la vie moderne. Le nihilisme n'est plus alors un drame, mais une situation avec laquelle il faut composer."
+    }
+  ],
+  "video": {
+    "youtube_id": "wRBWjwfiekc",
+    "titre": "NIETZSCHE - Le nihilisme",
+    "chaine": "Le Précepteur",
+    "duree": "34 min",
+    "url": "https://www.youtube.com/watch?v=wRBWjwfiekc",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "De quel mot latin vient « nihilisme » ?",
+      "choix": [
+        "Nihil, « rien »",
+        "Nihilus, « nuage »",
+        "Nobilis, « noble »"
+      ],
+      "reponse": 0,
+      "explication": "Le nihilisme est, au sens propre, une philosophie du « rien »."
+    },
+    {
+      "question": "Quel roman a rendu célèbre le mot « nihiliste » ?",
+      "choix": [
+        "Crime et Châtiment",
+        "Pères et Enfants, de Tourgueniev",
+        "Guerre et Paix"
+      ],
+      "reponse": 1,
+      "explication": "Son héros, Bazarov, se présente comme un nihiliste (1862)."
+    },
+    {
+      "question": "Pour Nietzsche, quand le nihilisme survient-il ?",
+      "choix": [
+        "Quand les valeurs les plus hautes se dévalorisent",
+        "Quand on devient riche",
+        "Quand on lit trop"
+      ],
+      "reponse": 0,
+      "explication": "Dieu, la vérité, la morale perdent leur force : c'est la crise du nihilisme."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "nihilisme",
+      "definition": "Du latin nihil, « rien » : la doctrine selon laquelle les valeurs n'ont pas de fondement et la vie n'a pas de sens en elle-même."
+    }
+  ],
+  "epoque": "XIXe siècle",
+  "dates": {
+    "debut": 1862,
+    "fin": 1917
+  },
+  "region": "Europe",
+  "themes": [
+    "éthique",
+    "métaphysique",
+    "société"
+  ],
+  "tags": [
+    "Nietzsche",
+    "valeurs",
+    "sens de la vie",
+    "Russie"
+  ],
+  "lies": [
+    "nietzsche",
+    "ainsi-parlait-zarathoustra",
+    "l-existentialisme",
+    "le-scepticisme"
+  ],
+  "sources": [
+    {
+      "titre": "Nihilism",
+      "url": "https://iep.utm.edu/nihilism/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "définition, latin nihil, Jacobi au début du XIXe siècle, popularisation par Pères et Enfants (1862) et Bazarov, mouvement révolutionnaire russe (vers 1860-1917) contre l'État, l'Église et la famille, Nietzsche et la plus grande crise, trois formes (connaissance, morale, existentielle), Bakounine (1842), Heidegger en 1927, Camus et Sisyphe, engagement passionné et stoïcisme des existentialistes, indifférence des penseurs de la fin du XXe siècle"
+    },
+    {
+      "titre": "Friedrich Nietzsche",
+      "url": "https://plato.stanford.edu/entries/nietzsche/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "crise du nihilisme, « les valeurs les plus hautes se dévalorisent », deux formes de dévalorisation, affirmation de la vie comme rejet du nihilisme, double projet"
+    },
+    {
+      "titre": "Pères et Enfants, chapitre V (traduction de 1863, préface de Prosper Mérimée)",
+      "url": "https://fr.wikisource.org/wiki/P%C3%A8res_et_Enfants/05",
+      "site": "Wikisource (texte de Tourgueniev)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "présentation de Bazarov par Arcade, réactions du père et de l'oncle, définition du nihiliste et citation"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

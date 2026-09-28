@@ -1,0 +1,132 @@
+{
+  "id": "le-deuxieme-sexe",
+  "ordre": 61,
+  "type": "livre",
+  "titre": "Le Deuxième Sexe",
+  "accroche": "« On ne naît pas femme : on le devient. » En 1949, un livre de philosophie bouleverse la façon de penser la condition des femmes.",
+  "image": {
+    "src": "/images/le-deuxieme-sexe/beauvoir-1955",
+    "alt": "Photographie noir et blanc de Simone de Beauvoir, les cheveux relevés, en manteau clair, le regard tourné vers le côté",
+    "legende": "Simone de Beauvoir en 1955, six ans après la parution du Deuxième Sexe",
+    "credit": "Liu Dong'ao",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.fr",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Simone_de_Beauvoir_in_Beijing_1955.jpg",
+    "largeur": 530,
+    "hauteur": 792
+  },
+  "minute": "En 1946, dans un café parisien, Simone de Beauvoir se pose une question simple : qu'est-ce que cela a signifié, pour moi, d'être une femme ? D'abord, la question lui semble sans importance. Puis elle comprend que le monde autour d'elle a toujours été un monde d'hommes.\n\nTrois ans plus tard, en 1949, elle publie *Le Deuxième Sexe*, en deux tomes. Sa thèse centrale : dans nos sociétés, l'homme est pensé comme l'être essentiel, et la femme comme l'« [[Autre]] », définie par rapport à lui.\n\nSa phrase la plus célèbre, « On ne naît pas femme : on le devient », signifie qu'être une femme n'est pas un simple fait biologique. ==On devient femme en vivant une destinée imposée par la société, par l'histoire, l'économie et les mythes.==\n\nÀ sa sortie, le livre fait scandale. Mais il deviendra un texte fondateur de la pensée féministe, encore lu et discuté aujourd'hui.",
+  "approfondissement": [
+    {
+      "intertitre": "Le mythe de l'éternel féminin",
+      "texte": "Le premier tome étudie l'histoire et les mythes ; le second décrit l'expérience vécue des femmes. Au cœur du premier, Beauvoir analyse le mythe de l'« éternel féminin » : un idéal impossible à atteindre, qui enferme les femmes et les empêche d'exister comme des individus.\n\nSelon elle, ce mythe condamne les femmes à l'[[immanence]] : des tâches répétitives, passives, fermées. Il leur interdit la transcendance, c'est-à-dire les projets par lesquels on agit sur le monde et on se dépasse. Les femmes deviennent alors des sujets divisés : capables de créer, mais repoussées dans la répétition.",
+      "saviez_vous": "L'idée du livre est venue à Beauvoir en 1946, au café des Deux Magots, à Paris, après la lecture de L'Âge d'homme de Michel Leiris."
+    },
+    {
+      "intertitre": "« Le sexe faible » ?",
+      "texte": "Beauvoir applique au corps la méthode de la phénoménologie : mettre de côté nos évidences pour les examiner. On dit, par exemple, que les femmes sont plus faibles. Mais sur quel critère ? La force du haut du corps ? La taille moyenne ? Et si l'on prenait la longévité comme signe de force, les femmes seraient-elles encore le « sexe faible » ?\n\nUn peu de réflexion montre que ce prétendu « fait » repose sur des critères choisis. Beauvoir ne nie pas la biologie, ni les différences entre les sexes. Mais elle refuse que ces différences servent à justifier la domination des femmes.",
+      "citation": {
+        "texte": "On ne naît pas femme : on le devient.",
+        "auteur": "Simone de Beauvoir",
+        "reference": "Le Deuxième Sexe (1949)"
+      }
+    },
+    {
+      "intertitre": "Égales et différentes",
+      "texte": "Beauvoir sort d'une alternative piégée : faut-il dire que les femmes et les hommes sont égaux, ou qu'ils sont différents ? Pour elle, il faut dire les deux. Elle défend l'égalité, tout en reconnaissant la réalité de la différence sexuelle.\n\nSon féminisme est un féminisme de la liberté : femmes et hommes doivent pouvoir vivre à la fois la part répétitive de l'existence et les projets qui les dépassent, et se traiter en égaux. Sa phrase célèbre est souvent vue comme l'origine de la distinction entre le sexe biologique et le « genre », construit par la société ; les féministes débattent encore de la portée exacte de cette idée."
+    },
+    {
+      "intertitre": "Du scandale au texte fondateur",
+      "texte": "Les premiers lecteurs du *Deuxième Sexe* y ont surtout vu un livre sexuellement scandaleux. Les féministes de la « deuxième vague » ont compris autre chose : ce n'était pas la décence qui était attaquée, mais l'injustice faite aux femmes. Le livre a nourri leurs revendications et montré les liens entre la vie privée et les décisions politiques.\n\nLa première traduction anglaise, parue en 1953, a longtemps déformé sa pensée. Réalisée par un zoologiste sans formation philosophique, elle supprimait environ 15 % du texte et traduisait mal ses concepts. Une nouvelle traduction complète est parue en 2010."
+    }
+  ],
+  "video": {
+    "youtube_id": "J3AW5eQEs68",
+    "titre": "SIMONE DE BEAUVOIR - Le féminisme existentialiste",
+    "chaine": "Le Précepteur",
+    "duree": "38 min",
+    "url": "https://www.youtube.com/watch?v=J3AW5eQEs68",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Que signifie « On ne naît pas femme : on le devient » ?",
+      "choix": [
+        "Que les femmes n'existent pas à la naissance",
+        "Qu'être femme n'est pas un simple fait biologique, mais une destinée façonnée par la société",
+        "Qu'il faut attendre l'âge adulte"
+      ],
+      "reponse": 1,
+      "explication": "Beauvoir vise les arguments qui font de « la femme » un simple fait de nature."
+    },
+    {
+      "question": "Selon Beauvoir, comment la femme est-elle pensée dans nos sociétés ?",
+      "choix": [
+        "Comme l'être essentiel",
+        "Comme l'« Autre », définie par rapport à l'homme",
+        "Comme l'égale de l'homme"
+      ],
+      "reponse": 1,
+      "explication": "C'est la thèse centrale du livre : l'homme est l'essentiel, la femme l'Autre."
+    },
+    {
+      "question": "Que reproche-t-on à la première traduction anglaise du livre ?",
+      "choix": [
+        "D'avoir ajouté des chapitres",
+        "D'avoir supprimé environ 15 % du texte et mal traduit ses concepts",
+        "D'avoir changé le titre"
+      ],
+      "reponse": 1,
+      "explication": "Une nouvelle traduction complète est parue en 2010."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "Autre",
+      "definition": "Chez Beauvoir, la position de celle qu'on définit par rapport à un sujet principal, l'homme, et non pour elle-même."
+    },
+    {
+      "mot": "immanence",
+      "definition": "Chez Beauvoir, l'enfermement dans des tâches répétitives et passives, par opposition à la transcendance, qui ouvre sur des projets."
+    }
+  ],
+  "epoque": "XXe siècle",
+  "dates": {
+    "debut": 1949,
+    "fin": 1949
+  },
+  "region": "France",
+  "themes": [
+    "société",
+    "politique",
+    "éthique"
+  ],
+  "tags": [
+    "féminisme",
+    "Beauvoir",
+    "égalité",
+    "genre"
+  ],
+  "lies": [
+    "simone-de-beauvoir",
+    "l-existentialisme",
+    "sommes-nous-vraiment-libres"
+  ],
+  "sources": [
+    {
+      "titre": "Simone de Beauvoir",
+      "url": "https://plato.stanford.edu/entries/beauvoir/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "idée du livre en 1946 aux Deux Magots après L'Âge d'homme de Leiris, question « qu'est-ce que cela a signifié pour moi d'être une femme ? », monde masculin, mythes de la féminité, femme comme Autre et homme comme être essentiel, deux tomes (histoire et mythes, expérience vécue), mythe de l'éternel féminin, immanence et transcendance, exemple du « sexe faible » et de la longévité, féminisme de la liberté, égalité et différence, citation et distinction sexe-genre débattue, destinée sociale imposée, réception scandaleuse puis féministe, traduction anglaise de 1953 (environ 15 % supprimés) et nouvelle traduction de 2010"
+    },
+    {
+      "titre": "Simone de Beauvoir (1908—1986)",
+      "url": "https://iep.utm.edu/beauvoir/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Le Deuxième Sexe (1949) comme texte fondateur de la philosophie féministe, citation, femme reléguée au rang d'« Autre » de l'homme"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

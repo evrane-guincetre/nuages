@@ -1,0 +1,128 @@
+{
+  "id": "l-absurde",
+  "ordre": 65,
+  "type": "concept",
+  "titre": "L'absurde",
+  "accroche": "Nous cherchons un sens à tout, et le monde ne nous répond pas. Albert Camus a appelé ce divorce l'absurde.",
+  "image": {
+    "src": "/images/l-absurde/sisyphe",
+    "alt": "Tableau sombre : un homme musclé, courbé, porte sur ses épaules un énorme rocher en gravissant une pente",
+    "legende": "Titien, Sisyphe (musée du Prado, Madrid)",
+    "credit": "Titien",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Titian_-_Sisyphus_-_Madrid_-_Prado.jpg",
+    "largeur": 960,
+    "hauteur": 1112
+  },
+  "minute": "Nous voulons comprendre le monde, trouver de l'ordre, de l'unité, un sens à notre vie. Mais le monde reste silencieux : il ne répond pas à nos questions. Et nous mourrons malgré tous nos efforts.\n\nC'est ce que l'écrivain Albert Camus appelle l'[[absurde]]. L'absurde n'est ni dans l'homme seul, ni dans le monde seul : il naît de leur rencontre.\n\nDans *Le Mythe de Sisyphe*, au début des années 1940, Camus pose une question brutale : si la vie n'a pas de sens, faut-il encore la vivre ?\n\nSa réponse est non au suicide, mais aussi non aux fausses consolations, comme l'espoir d'une autre vie. Il propose de vivre lucidement, dans la « révolte », sans rien s'inventer.\n\nSon modèle est Sisyphe, le héros grec condamné à pousser éternellement un rocher en haut d'une montagne, d'où il retombe toujours. ==« Il faut imaginer Sisyphe heureux », conclut Camus : heureux parce qu'il assume son sort sans illusion.==",
+  "approfondissement": [
+    {
+      "intertitre": "Le seul problème sérieux",
+      "texte": "*Le Mythe de Sisyphe* s'ouvre sur une phrase choc : il n'y a qu'un problème philosophique vraiment sérieux, c'est le suicide. Autrement dit : juger si la vie vaut ou ne vaut pas la peine d'être vécue.\n\nCamus décrit une sensibilité très répandue à son époque : le monde n'est pas raisonnable. Nous avons la nostalgie de l'unité, nous voudrions tout comprendre, mais il existe un fossé entre ce que nous croyons savoir et ce que nous savons vraiment.",
+      "citation": {
+        "texte": "Il faut imaginer Sisyphe heureux.",
+        "auteur": "Albert Camus",
+        "reference": "Le Mythe de Sisyphe"
+      }
+    },
+    {
+      "intertitre": "Ni suicide, ni espoir",
+      "texte": "Face à l'absurde, il existe selon Camus deux réponses tentantes. La première est le suicide. La seconde est l'espoir : croire en une autre vie, qu'il faudrait « mériter », ou vivre pour une grande idée qui dépasserait la vie et lui donnerait un sens.\n\nCamus refuse les deux. Il propose de vivre sans échappatoire, avec intégrité, en maintenant la tension entre notre désir de sens et le silence du monde. La mort étant « l'absurdité la plus évidente », il invite même à mourir « irréconcilié ». Une vie sans consolation, donc, mais lucide et révoltée.",
+      "saviez_vous": "Camus refusait l'étiquette d'existentialiste : il préférait se présenter simplement comme un écrivain, plutôt que comme un philosophe."
+    },
+    {
+      "intertitre": "Contre les existentialistes",
+      "texte": "Camus part du même constat que Nietzsche : « Dieu est mort ». Mais *Le Mythe de Sisyphe* est écrit explicitement contre certains existentialistes, comme Kierkegaard, Jaspers ou Heidegger. Il partage leur point de départ, l'absurdité de la condition humaine, mais leur reproche de finir par s'en échapper : ils trouvent, dit-il, une raison d'espérer dans ce qui les écrase. Ce « saut » vers l'espérance lui semble religieux.\n\nIl s'éloignera aussi de Sartre, en particulier sur les questions politiques, après la publication de *L'Homme révolté* (1951), où il critique les révolutions qui justifient la violence au nom d'un sens de l'histoire."
+    },
+    {
+      "intertitre": "L'écrivain de l'absurde",
+      "texte": "Camus (1913-1960) est aussi romancier et dramaturge. Son premier grand roman, *L'Étranger* (1942), a pour héros Meursault. Avant cela, dans *Noces* (1938), des essais lyriques, il célébrait déjà les joies du corps et des sens comme réponse à la mort. Dans *La Peste* (1947), des habitants font face à une épidémie avec une simple « honnêteté » ordinaire, sans grands discours ; le roman a retrouvé de nombreux lecteurs pendant la pandémie de Covid-19.\n\nAu début de la Seconde Guerre mondiale, la tuberculose l'empêche d'être soldat. Il s'engage ensuite dans la Résistance et publie clandestinement, en 1943 et 1944, des « Lettres à un ami allemand », où il se demande si l'on a le droit de tuer. En 1957, à 43 ans, il reçoit le prix Nobel de littérature. Il meurt dans un accident de voiture le 4 janvier 1960."
+    }
+  ],
+  "video": {
+    "youtube_id": "kAm_I8nwjnc",
+    "titre": "CAMUS - L'absurde",
+    "chaine": "Le Précepteur",
+    "duree": "40 min",
+    "url": "https://www.youtube.com/watch?v=kAm_I8nwjnc",
+    "verifie_le": "2026-09-28"
+  },
+  "quiz": [
+    {
+      "question": "Selon Camus, où naît l'absurde ?",
+      "choix": [
+        "Dans le monde seul",
+        "Dans l'homme seul",
+        "Dans la rencontre entre notre besoin de sens et le silence du monde"
+      ],
+      "reponse": 2,
+      "explication": "« L'absurde n'est ni dans l'homme ni dans le monde, mais dans leur présence commune. »"
+    },
+    {
+      "question": "Quelle est, selon Camus, la bonne réponse à l'absurde ?",
+      "choix": [
+        "Le suicide",
+        "L'espoir d'une autre vie",
+        "La révolte lucide, sans fausse consolation"
+      ],
+      "reponse": 2,
+      "explication": "Vivre sans échappatoire, en maintenant la tension entre notre désir et le monde."
+    },
+    {
+      "question": "Comment Camus conclut-il Le Mythe de Sisyphe ?",
+      "choix": [
+        "« Il faut imaginer Sisyphe heureux »",
+        "« Sisyphe doit abandonner »",
+        "« Dieu sauvera Sisyphe »"
+      ],
+      "reponse": 0,
+      "explication": "Heureux parce qu'il assume son sort sans illusion."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "absurde",
+      "definition": "Chez Camus, le divorce entre notre besoin de sens et un monde qui ne nous répond pas."
+    }
+  ],
+  "epoque": "XXe siècle",
+  "dates": {
+    "debut": 1913,
+    "fin": 1960
+  },
+  "region": "France et Algérie",
+  "themes": [
+    "sagesse",
+    "métaphysique",
+    "éthique"
+  ],
+  "tags": [
+    "Camus",
+    "sens de la vie",
+    "révolte",
+    "Sisyphe"
+  ],
+  "lies": [
+    "le-nihilisme",
+    "l-existentialisme",
+    "le-stoicisme",
+    "qu-est-ce-que-le-bonheur"
+  ],
+  "sources": [
+    {
+      "titre": "Albert Camus",
+      "url": "https://plato.stanford.edu/entries/camus/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-28",
+      "sert_a": "absurde comme conflit entre besoin de sens et silence du monde, suicide comme seul problème sérieux, « il faut imaginer Sisyphe heureux », monde non raisonnable et nostalgie d'unité, fossé entre ce que l'on croit savoir et ce que l'on sait, suicide et espoir, vivre sans échappatoire dans la révolte, mourir irréconcilié, « Dieu est mort » et Nietzsche, critique des existentialistes (Kierkegaard, Jaspers, Heidegger) et de leur espoir, L'Homme révolté (1951) et la critique des révolutions, La Peste et la Covid-19, Noces (1938), tuberculose, Résistance et Lettres à un ami allemand (1943-1944)"
+    },
+    {
+      "titre": "Albert Camus (1913—1960)",
+      "url": "https://iep.utm.edu/camus/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-28",
+      "sert_a": "absurde né de la présence commune de l'homme et du monde, Sisyphe, révolte, refus de l'étiquette existentialiste, écrivain plutôt que philosophe, L'Étranger (1942), La Peste (1947), prix Nobel en 1957 à 43 ans, mort dans un accident de voiture le 4 janvier 1960"
+    }
+  ],
+  "verifie_le": "2026-09-28"
+}

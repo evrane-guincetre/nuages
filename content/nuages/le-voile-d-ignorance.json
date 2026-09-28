@@ -1,0 +1,142 @@
+{
+  "id": "le-voile-d-ignorance",
+  "ordre": 62,
+  "type": "experience",
+  "titre": "Le voile d'ignorance de Rawls",
+  "accroche": "Si vous deviez inventer les règles d'une société sans savoir si vous y serez riche ou pauvre, lesquelles choisiriez-vous ?",
+  "image": {
+    "src": "/images/le-voile-d-ignorance/rawls-1971",
+    "alt": "Photographie noir et blanc du philosophe John Rawls en 1971, homme aux cheveux courts, en veste et cravate",
+    "legende": "John Rawls en 1971, l'année de la parution de Théorie de la justice (photo de son fils Alec Rawls)",
+    "credit": "Alec Rawls",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:John_Rawls_(1971_photo_portrait).jpg",
+    "largeur": 960,
+    "hauteur": 1344
+  },
+  "minute": "Imaginez que vous deviez fixer les règles d'une société, avec d'autres personnes. Mais il y a une condition : un « voile » vous cache tout de votre future place. Vous ne savez pas si vous serez riche ou pauvre, homme ou femme, en bonne santé ou non, doué ou non.\n\nC'est l'[[expérience de pensée]] imaginée par le philosophe américain John Rawls dans *Théorie de la justice* (1971). Il l'appelle la « position originelle ».\n\nDerrière ce [[voile d'ignorance]], impossible de choisir des règles qui vous avantagent personnellement, puisque vous ne savez pas qui vous serez. ==Le voile oblige à choisir de façon impartiale, comme si l'on pouvait être n'importe qui.==\n\nSelon Rawls, des personnes raisonnables choisiraient alors deux principes : garantir à tous les mêmes libertés de base, et n'accepter des inégalités que si elles profitent aussi aux plus défavorisés.\n\nAprès tout, le plus défavorisé, ce pourrait être vous.",
+  "approfondissement": [
+    {
+      "intertitre": "Ce que le voile cache, et ce qu'il laisse voir",
+      "texte": "Derrière le voile, les participants ignorent leur place dans la société, leur classe sociale, leur fortune, leur origine, leur sexe, leurs talents naturels, et même leur propre idée de ce qu'est une vie réussie.\n\nEn revanche, ils connaissent les faits généraux sur les êtres humains et les sociétés : l'économie, la psychologie, la biologie. Ils savent comment fonctionne le monde, mais pas quelle place ils y occuperont.\n\nL'expérience est entièrement imaginaire. Rawls s'inscrit dans la longue tradition du [[contrat social]], mais contrairement à certains auteurs anciens, il ne prétend pas décrire un événement historique.",
+      "saviez_vous": "Rawls avait perdu sa foi chrétienne pendant la Seconde Guerre mondiale, où il servait comme fantassin, en voyant le caractère arbitraire de la mort au combat et en découvrant les horreurs de la Shoah."
+    },
+    {
+      "intertitre": "Les deux principes de justice",
+      "texte": "Premier principe : chacun doit avoir les mêmes libertés de base.\n\nSecond principe : les inégalités économiques et sociales ne sont acceptables que si deux conditions sont réunies. Les positions doivent être ouvertes à tous, avec une réelle égalité des chances. Et ces inégalités doivent profiter aux plus défavorisés : c'est le [[principe de différence]]. Autrement dit, que certains gagnent plus que d'autres n'est juste que si cela améliore aussi la situation de ceux qui ont le moins.\n\nRawls appelle sa théorie « la justice comme équité »."
+    },
+    {
+      "intertitre": "Assurer le pire",
+      "texte": "Pourquoi ces principes ? Rawls invoque une règle de prudence, dite du « maximin » : quand on ne sait pas ce qui va nous arriver, et que les enjeux sont graves, on choisit la solution dont la pire issue est la moins mauvaise.\n\nC'est ce qui, selon lui, fait préférer ses principes à l'utilitarisme, qui cherche le plus grand bonheur total. L'utilitarisme pourrait sacrifier certains au profit du plus grand nombre ; derrière le voile, personne ne voudrait prendre ce risque."
+    },
+    {
+      "intertitre": "Critiques et héritage",
+      "texte": "Le penseur John Harsanyi a répondu que des personnes rationnelles derrière le voile choisiraient plutôt de maximiser le bien-être moyen. D'autres critiques jugent le voile trop épais : sans rien savoir de soi, pourrait-on vraiment décider ? D'autres encore trouvent impossible de raisonner sans connaître ses propres buts dans la vie.\n\nNé à Baltimore, Rawls a enseigné plus de trente ans à Harvard. Dans les années 1960, il s'oppose à la conscription pour la guerre du Viêt Nam, qu'il juge discriminatoire envers les Noirs et les pauvres. Sa méthode, l'« équilibre réfléchi », consiste à ajuster principes généraux et jugements particuliers jusqu'à ce qu'ils forment un tout cohérent. Il a prolongé sa théorie dans *Libéralisme politique* (1993), puis *Le Droit des peuples* (1999), consacré aux relations entre les nations. Son livre de 1971 a relancé la tradition du contrat social et reste l'un des plus discutés de la philosophie politique."
+    }
+  ],
+  "video": {
+    "youtube_id": "3mEz4UXEIps",
+    "titre": "#filosofix: «LE VOILE D'IGNORANCE» (Français)",
+    "chaine": "SRF Kultur Sternstunden",
+    "duree": "3 min",
+    "url": "https://www.youtube.com/watch?v=3mEz4UXEIps",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Que cache le voile d'ignorance ?",
+      "choix": [
+        "Les lois de l'économie",
+        "La place que chacun occupera dans la société",
+        "Le nom du philosophe"
+      ],
+      "reponse": 1,
+      "explication": "On ignore sa richesse, son sexe, ses talents, sa conception de la vie bonne."
+    },
+    {
+      "question": "Que dit le principe de différence ?",
+      "choix": [
+        "Que tout le monde doit gagner la même chose",
+        "Que les inégalités ne sont acceptables que si elles profitent aux plus défavorisés",
+        "Que les plus doués doivent décider"
+      ],
+      "reponse": 1,
+      "explication": "C'est le cœur de la « justice comme équité »."
+    },
+    {
+      "question": "Qu'est-ce que la règle du « maximin » ?",
+      "choix": [
+        "Choisir la solution dont la pire issue est la moins mauvaise",
+        "Maximiser son gain personnel",
+        "Choisir au hasard"
+      ],
+      "reponse": 0,
+      "explication": "Une règle de prudence quand on ignore ce qui va nous arriver."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "expérience de pensée",
+      "definition": "Situation imaginaire qu'on examine par le raisonnement pour tester une idée."
+    },
+    {
+      "mot": "voile d'ignorance",
+      "definition": "Chez Rawls, la situation imaginaire où l'on choisit les règles d'une société sans savoir quelle place on y occupera."
+    },
+    {
+      "mot": "contrat social",
+      "definition": "Accord par lequel des individus acceptent de former une société politique et de se soumettre à des règles communes."
+    },
+    {
+      "mot": "principe de différence",
+      "definition": "Chez Rawls, l'idée que les inégalités ne sont justes que si elles améliorent la situation des plus défavorisés."
+    }
+  ],
+  "epoque": "XXe siècle",
+  "dates": {
+    "debut": 1971,
+    "fin": 1971
+  },
+  "region": "États-Unis",
+  "themes": [
+    "politique",
+    "éthique",
+    "société"
+  ],
+  "tags": [
+    "justice",
+    "égalité",
+    "Rawls",
+    "contrat social"
+  ],
+  "lies": [
+    "qu-est-ce-que-la-justice",
+    "du-contrat-social",
+    "le-dilemme-du-tramway",
+    "l-imperatif-categorique"
+  ],
+  "sources": [
+    {
+      "titre": "Original Position",
+      "url": "https://plato.stanford.edu/entries/original-position/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "position originelle comme point de vue juste et impartial, ce que le voile cache (place, classe, richesse, statut, origine, sexe, talents) et ce qu'il laisse connaître (faits généraux), deux principes, principe de différence, règle du maximin contre l'utilitarisme, critiques (indétermination, Harsanyi et l'utilité moyenne, impossibilité psychologique)"
+    },
+    {
+      "titre": "John Rawls",
+      "url": "https://plato.stanford.edu/entries/rawls/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates, naissance à Baltimore, opposition à la conscription pour le Viêt Nam, équilibre réfléchi, enseignement à Harvard pendant plus de trente ans, perte de la foi comme fantassin pendant la Seconde Guerre mondiale, justice comme équité et Théorie de la justice (1971), Libéralisme politique (1993), Le Droit des peuples (1999), libertés de base égales"
+    },
+    {
+      "titre": "John Rawls (1921—2002)",
+      "url": "https://iep.utm.edu/rawls/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "expérience de pensée du voile d'ignorance, contrat social entièrement hypothétique contrairement à Locke, Théorie de la justice qui relance la tradition du contrat social"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

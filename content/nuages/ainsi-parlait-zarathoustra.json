@@ -1,0 +1,122 @@
+{
+  "id": "ainsi-parlait-zarathoustra",
+  "ordre": 60,
+  "type": "livre",
+  "titre": "Ainsi parlait Zarathoustra",
+  "accroche": "Un prophète descend de sa montagne pour annoncer aux hommes une nouvelle : « Je vous enseigne le Surhumain. »",
+  "image": {
+    "src": "/images/ainsi-parlait-zarathoustra/insel-1908",
+    "alt": "Page d'un livre allemand ancien, avec des frises décoratives dorées et un poème en lignes courtes numérotées de un à douze",
+    "legende": "Une page de l'édition illustrée d'Also sprach Zarathustra publiée par Insel en 1908 : le chant de minuit, « Ô homme ! Prends garde ! »",
+    "credit": "Insel-Verlag, 1908 (Internet Archive)",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Also_sprach_Zarathustra_-_ein_Buch_f%C3%BCr_alle_und_keinen_(Insel-Verlag,_1908)_(IA_alsosprachzarath00niet_0)_(page_123_crop).jpg",
+    "largeur": 960,
+    "hauteur": 1532
+  },
+  "minute": "*Ainsi parlait Zarathoustra* est le livre le plus étrange de Nietzsche. Publié entre 1883 et 1885, ce n'est pas un traité, mais une sorte de récit poétique, avec des paraboles et des discours.\n\nLe héros, Zarathoustra, a passé dix ans seul dans la montagne, avec son aigle et son serpent. Un matin, il décide de redescendre parmi les hommes pour partager sa sagesse. En chemin, il s'étonne qu'un vieil ermite n'ait pas encore appris que « Dieu est mort ».\n\nArrivé en ville, il annonce : « Je vous enseigne le Surhumain. L'homme est quelque chose qui doit être surmonté. » ==Le Surhumain est un idéal : un être capable de créer lui-même ses valeurs, maintenant que Dieu n'est plus là pour les garantir.==\n\nMais la foule rit de lui. Elle préfère le « dernier homme », qui ne désire plus rien de grand et se contente d'un petit bonheur tranquille.\n\nLe livre développe aussi l'une des idées les plus mystérieuses de Nietzsche : l'éternel retour.",
+  "approfondissement": [
+    {
+      "intertitre": "Une corde tendue au-dessus de l'abîme",
+      "texte": "Zarathoustra parle sur une place où la foule attend un danseur de corde. L'image lui sert : l'homme, dit-il, est lui-même une corde tendue entre la bête et le Surhumain, au-dessus d'un abîme. Il est dangereux d'avancer, de rester en route, de regarder en arrière.\n\nLe danseur commence son numéro, mais un bouffon le dépasse en sautant par-dessus lui. Le danseur perd l'équilibre et s'écrase aux pieds de Zarathoustra. Zarathoustra le rassure : il n'y a ni diable ni enfer. « Tu as fait du danger ton métier, il n'y a là rien de méprisable », lui dit-il, et il promet de l'enterrer de ses mains.",
+      "citation": {
+        "texte": "L'homme est une corde tendue entre la bête et le Surhumain, — une corde sur l'abîme.",
+        "auteur": "Friedrich Nietzsche",
+        "reference": "Ainsi parlait Zarathoustra, prologue, 4 (trad. Henri Albert, 1903)"
+      }
+    },
+    {
+      "intertitre": "Le dernier homme",
+      "texte": "Face à la foule, Zarathoustra décrit ce qu'il y a de plus méprisable : le « dernier homme ». Amour, création, désir ? Il ne sait plus ce que c'est. Il veut juste du confort et de la chaleur, fuit tout ce qui est difficile, et cligne de l'œil en disant : « Nous avons inventé le bonheur. »\n\nJuste avant, Zarathoustra avait lancé un avertissement : « Il faut porter encore en soi un chaos, pour pouvoir mettre au monde une étoile dansante. » Le dernier homme, lui, ne met plus rien au monde.\n\nC'est la crainte de Nietzsche : qu'après la mort de Dieu, les hommes ne cherchent plus rien de grand, et se contentent d'une vie tiède et sans ambition.",
+      "saviez_vous": "Au lieu d'être horrifiée, la foule réclame à Zarathoustra : « Donne-nous ce dernier homme ! » Plus tôt déjà, il avait compris qu'il n'était pas « la bouche qu'il faut à ces oreilles »."
+    },
+    {
+      "intertitre": "Chameau, lion, enfant",
+      "texte": "Dans l'un de ses premiers discours, Zarathoustra décrit les trois métamorphoses de l'esprit. D'abord, l'esprit est un chameau : il s'agenouille et se charge des fardeaux les plus lourds, les devoirs et les valeurs transmises.\n\nPuis, dans le désert, il devient lion. Il affronte le grand dragon qui s'appelle « Tu dois », et lui oppose « Je veux ». Le lion ne peut pas encore créer de nouvelles valeurs, mais il conquiert la liberté de le faire.\n\nEnfin, le lion devient enfant : « innocence et oubli, un renouveau et un jeu ». L'enfant peut dire oui à la vie et créer du nouveau."
+    },
+    {
+      "intertitre": "L'éternel retour",
+      "texte": "La pensée de l'« éternel retour », que Nietzsche présente déjà à la fin du *Gai Savoir* avant d'en faire un thème central de *Zarathoustra*, est une épreuve. Imaginez que votre vie doive revenir, exactement identique, une infinité de fois. Pourriez-vous l'accepter, et même la vouloir ?\n\nPour Nietzsche, notre vie n'est vraiment bonne que si, en imaginant son retour dans le moindre détail, nous pouvons l'affirmer telle qu'elle est."
+    }
+  ],
+  "video": {
+    "youtube_id": "ayYsIGVEqqg",
+    "titre": "NIETZSCHE - L'éternel retour",
+    "chaine": "Le Précepteur",
+    "duree": "41 min",
+    "url": "https://www.youtube.com/watch?v=ayYsIGVEqqg",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Quelles sont les trois métamorphoses de l'esprit ?",
+      "choix": [
+        "Chameau, lion, enfant",
+        "Aigle, serpent, homme",
+        "Enfant, adulte, vieillard"
+      ],
+      "reponse": 0,
+      "explication": "Le chameau porte les fardeaux, le lion conquiert la liberté, l'enfant crée."
+    },
+    {
+      "question": "Qu'est-ce que le « dernier homme » ?",
+      "choix": [
+        "Le dernier survivant sur Terre",
+        "Un homme qui ne désire plus rien de grand et se contente d'un petit bonheur",
+        "Le Surhumain"
+      ],
+      "reponse": 1,
+      "explication": "« Nous avons inventé le bonheur », disent les derniers hommes en clignant de l'œil."
+    },
+    {
+      "question": "Comment s'appelle le dragon que combat le lion ?",
+      "choix": [
+        "« Je veux »",
+        "« Tu dois »",
+        "« Dieu est mort »"
+      ],
+      "reponse": 1,
+      "explication": "Sur chacune de ses écailles brille une valeur ancienne : « Tu dois ! »"
+    }
+  ],
+  "glossaire": [],
+  "epoque": "XIXe siècle",
+  "dates": {
+    "debut": 1883,
+    "fin": 1885
+  },
+  "region": "Allemagne",
+  "themes": [
+    "éthique",
+    "sagesse",
+    "esthétique"
+  ],
+  "tags": [
+    "Nietzsche",
+    "Surhumain",
+    "éternel retour",
+    "valeurs"
+  ],
+  "lies": [
+    "nietzsche",
+    "l-existentialisme",
+    "qu-est-ce-que-le-bonheur"
+  ],
+  "sources": [
+    {
+      "titre": "Ainsi parlait Zarathoustra (trad. Henri Albert, 1903) : prologue et « Les trois métamorphoses »",
+      "url": "https://fr.wikisource.org/wiki/Ainsi_parlait_Zarathoustra/Premi%C3%A8re_partie/Le_prologue_de_Zarathoustra",
+      "site": "Wikisource (texte de Nietzsche)",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dix ans dans la montagne avec l'aigle et le serpent, ermite qui ignore que Dieu est mort, danseur de corde et citations sur le Surhumain et la corde, bouffon, chute du danseur et paroles de Zarathoustra au mourant, « étoile dansante », dernier homme et « Nous avons inventé le bonheur », réaction de la foule, chameau, lion, dragon « Tu dois » et enfant"
+    },
+    {
+      "titre": "Friedrich Nietzsche",
+      "url": "https://plato.stanford.edu/entries/nietzsche/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "publication de 1883 à 1885, Surhumain créateur de nouvelles valeurs, éternel retour introduit à la fin du Gai Savoir (§ 341) et repris dans Zarathoustra, vie affirmée si l'on peut vouloir son retour"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

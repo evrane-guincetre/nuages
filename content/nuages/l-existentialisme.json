@@ -1,0 +1,136 @@
+{
+  "id": "l-existentialisme",
+  "ordre": 59,
+  "type": "courant",
+  "titre": "L'existentialisme",
+  "accroche": "« L'existence précède l'essence » : personne n'est défini d'avance, c'est à chacun de se faire par ses choix.",
+  "image": {
+    "src": "/images/l-existentialisme/flore",
+    "alt": "Terrasse animée du Café de Flore, à Paris, avec son auvent blanc, ses petites tables rondes et sa façade couverte de plantes",
+    "legende": "Le Café de Flore, boulevard Saint-Germain, à Paris : après la guerre, c'est dans les cafés parisiens que l'existentialisme a pris son essor",
+    "credit": "Arnaud 25",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Flore.jpg",
+    "largeur": 960,
+    "hauteur": 720
+  },
+  "minute": "Un coupe-papier est fabriqué pour un usage précis : avant même d'exister, sa définition, son « essence », est déjà dans la tête de l'artisan. Pour l'être humain, dit Jean-Paul Sartre, c'est l'inverse : il existe d'abord, et c'est ensuite, par ses choix et ses actes, qu'il se définit.\n\n==C'est le cœur de l'existentialisme : « l'existence précède l'essence ». Aucune nature humaine ne nous dit d'avance qui être.==\n\nCette liberté est vertigineuse. Nous sommes responsables de ce que nous faisons de nous-mêmes, sans excuse possible. D'où l'[[angoisse]]. Et la tentation de fuir cette liberté en se mentant à soi-même : c'est la « mauvaise foi ».\n\nLe mot « existentialisme » apparaît en 1943, lancé par le philosophe Gabriel Marcel, puis repris par Sartre. Après la Seconde Guerre mondiale, le mouvement fait de Paris son centre : on en discute dans les cafés, et toute une génération s'interroge sur la mort, la liberté et le sens de la vie.",
+  "approfondissement": [
+    {
+      "intertitre": "Des précurseurs au XIXe siècle",
+      "texte": "L'existentialisme a des racines plus anciennes. Au XIXe siècle, Søren Kierkegaard insiste sur la vérité vécue, subjective, « une vérité qui soit vérité pour moi », et fait de l'angoisse une dimension essentielle de l'existence. Friedrich Nietzsche, avec la « mort de Dieu », pose la question de l'origine de nos valeurs quand plus rien ne les garantit d'en haut.\n\nAu XXe siècle, Martin Heidegger publie *Être et Temps* (1927), un livre fondateur pour ce courant, qu'il refusera pourtant d'appeler existentialiste.",
+      "saviez_vous": "Albert Camus et Martin Heidegger, souvent classés parmi les existentialistes, ont tous deux refusé cette étiquette."
+    },
+    {
+      "intertitre": "Abraham et l'homme du souterrain",
+      "texte": "Deux figures littéraires annoncent l'existentialisme. Dans *Crainte et tremblement* (1843), Kierkegaard relit l'histoire biblique d'Abraham, à qui Dieu demande de sacrifier son fils Isaac. Abraham doit « sauter » dans un paradoxe, au-delà de la morale commune : pour Kierkegaard, la foi est un engagement personnel, solitaire, qui ne se laisse pas comprendre par la raison.\n\nEn 1864, le romancier russe Dostoïevski invente, dans les *Carnets du sous-sol*, un anti-héros qui se révolte contre l'idée que tout, en l'homme, serait déterminé par des lois, comme une simple « touche de piano ». Pour lui, la liberté de choisir sa vie est la valeur la plus haute, même s'il en fait un usage absurde."
+    },
+    {
+      "intertitre": "Sartre, Beauvoir et les autres",
+      "texte": "Jean-Paul Sartre publie en 1943 *L'Être et le Néant*, le grand traité de l'existentialisme français. En octobre 1945, à Paris, il donne une conférence qui fait événement, publiée sous le titre *L'existentialisme est un humanisme*.\n\nAutour de lui, Simone de Beauvoir applique ces idées à la condition des femmes dans *Le Deuxième Sexe* (1949). Maurice Merleau-Ponty participe aussi à ce mouvement. Albert Camus, de son côté, développe une philosophie de l'absurde.",
+      "citation": {
+        "texte": "Nous sommes condamnés à être libres.",
+        "auteur": "Jean-Paul Sartre",
+        "reference": "L'existentialisme est un humanisme (1946)"
+      }
+    },
+    {
+      "intertitre": "Les grands thèmes",
+      "texte": "L'existentialisme tourne autour de quelques idées fortes. La liberté radicale : nous choisissons sans cesse, même quand nous croyons ne pas choisir. La responsabilité : aucune loi divine ni aucune nature ne peut justifier nos actes à notre place. L'[[authenticité]] : vivre selon ses propres choix, au lieu de suivre la foule. Et la situation : nous sommes toujours libres dans un contexte concret, avec un corps, une histoire, des autres.\n\nLa mauvaise foi, à l'inverse, consiste à se cacher derrière un rôle, une habitude ou une prétendue nature, pour ne pas assumer sa liberté."
+    },
+    {
+      "intertitre": "Une influence immense",
+      "texte": "L'existentialisme ne s'est pas limité à la philosophie. Il a marqué la littérature, le théâtre, le cinéma et la psychologie du XXe siècle. Plusieurs existentialistes étaient aussi romanciers : leurs idées passaient autant par la fiction que par les traités.\n\nSon influence recule à partir des années 1960, avec l'essor d'autres courants, comme le structuralisme. Mais ses questions restent vivantes : qui suis-je, si rien ne me définit d'avance ?"
+    }
+  ],
+  "video": {
+    "youtube_id": "QilVyHSYD3c",
+    "titre": "SARTRE - Qu'est-ce que l'existentialisme ?",
+    "chaine": "Le Précepteur à l'essentiel",
+    "duree": "8 min",
+    "url": "https://www.youtube.com/watch?v=QilVyHSYD3c",
+    "verifie_le": "2026-09-27"
+  },
+  "quiz": [
+    {
+      "question": "Que signifie « l'existence précède l'essence » ?",
+      "choix": [
+        "Que l'homme est défini avant de naître",
+        "Que l'homme existe d'abord, puis se définit par ses choix",
+        "Que l'essence n'existe pas"
+      ],
+      "reponse": 1,
+      "explication": "Contrairement à un objet fabriqué, l'humain n'a pas de définition préalable."
+    },
+    {
+      "question": "Qui a lancé le mot « existentialisme » en 1943 ?",
+      "choix": [
+        "Jean-Paul Sartre",
+        "Gabriel Marcel",
+        "Albert Camus"
+      ],
+      "reponse": 1,
+      "explication": "Sartre l'a ensuite repris et popularisé."
+    },
+    {
+      "question": "Qu'est-ce que la « mauvaise foi » ?",
+      "choix": [
+        "Mentir aux autres",
+        "Se mentir à soi-même pour fuir sa liberté",
+        "Ne pas croire en Dieu"
+      ],
+      "reponse": 1,
+      "explication": "On se cache derrière un rôle ou une prétendue nature pour ne pas assumer ses choix."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "angoisse",
+      "definition": "Chez les existentialistes, le vertige qu'on éprouve face à sa propre liberté et à sa responsabilité."
+    },
+    {
+      "mot": "authenticité",
+      "definition": "Le fait de vivre selon ses propres choix, en assumant sa liberté, au lieu de se conformer aux autres."
+    }
+  ],
+  "epoque": "XXe siècle",
+  "dates": {
+    "debut": 1943,
+    "fin": 1960
+  },
+  "region": "France",
+  "themes": [
+    "éthique",
+    "métaphysique",
+    "sagesse"
+  ],
+  "tags": [
+    "liberté",
+    "Sartre",
+    "angoisse",
+    "responsabilité"
+  ],
+  "lies": [
+    "sommes-nous-vraiment-libres",
+    "simone-de-beauvoir",
+    "nietzsche",
+    "le-libre-arbitre"
+  ],
+  "sources": [
+    {
+      "titre": "Existentialism",
+      "url": "https://plato.stanford.edu/entries/existentialism/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "mot lancé par Gabriel Marcel en 1943 et popularisé par Sartre, refus de l'étiquette par Camus et Heidegger, « l'existence précède l'essence » et exemple du coupe-papier, précurseurs Kierkegaard et Nietzsche, Heidegger, Sartre, Beauvoir, Merleau-Ponty, Camus, angoisse, liberté et responsabilité, « condamnés à être libres », authenticité, mauvaise foi, absurde, Paris d'après-guerre et ses cafés, Abraham et le saut de la foi dans Crainte et tremblement (1843), homme du souterrain de Dostoïevski (1864) et « touche de piano »"
+    },
+    {
+      "titre": "Existentialism",
+      "url": "https://iep.utm.edu/existent/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "Kierkegaard et la vérité « pour moi », angoisse, Être et Temps (1927), L'Être et le Néant (1943), conférence d'octobre 1945 à Paris, Le Deuxième Sexe (1949), Camus et l'absurde, situation concrète, critique de la foule, influence sur la littérature, le théâtre, le cinéma et la psychologie, recul dans les années 1960 avec le structuralisme"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}

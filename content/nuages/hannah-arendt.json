@@ -1,0 +1,122 @@
+{
+  "id": "hannah-arendt",
+  "ordre": 58,
+  "type": "philosophe",
+  "titre": "Hannah Arendt",
+  "accroche": "En assistant au procès d'un criminel nazi, elle découvre que le pire mal peut venir d'hommes ordinaires qui ne pensent pas.",
+  "image": {
+    "src": "/images/hannah-arendt/heidelberg",
+    "alt": "Carte d'étudiante ancienne de l'université de Heidelberg, avec la photo d'une jeune femme aux cheveux bruns, des tampons et des signatures manuscrites",
+    "legende": "Carte d'étudiante de Hannah Arendt à l'université de Heidelberg",
+    "credit": "Photo : Albert Labrède",
+    "licence": "Domaine public",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Hannah_Arendt_Heidelberg_University.jpg",
+    "largeur": 784,
+    "hauteur": 994
+  },
+  "minute": "Hannah Arendt naît en 1906 à Hanovre, en Allemagne, dans une famille juive non religieuse. Elle étudie la philosophie auprès de Martin Heidegger, puis de Karl Jaspers, sous la direction duquel elle écrit une thèse sur l'amour chez saint Augustin.\n\nEn 1933, les nazis arrivent au pouvoir. Craignant les persécutions, elle fuit à Paris. Pendant la guerre, elle est internée dans un camp, avant de fuir vers les États-Unis en 1941. Elle ne deviendra citoyenne américaine qu'en 1951.\n\nSon œuvre cherche à comprendre ce qu'est la politique, et ce qui l'a détruite au XXe siècle : le totalitarisme.\n\nEn 1961, elle assiste à Jérusalem au procès du criminel nazi Adolf Eichmann. Elle n'y voit pas un monstre, mais un homme incapable de penser par lui-même. ==C'est la « banalité du mal » : des crimes immenses peuvent être commis par des gens ordinaires qui ne réfléchissent pas.==\n\nL'idée fait scandale. Elle reste l'une des plus discutées du siècle.",
+  "approfondissement": [
+    {
+      "intertitre": "Une vie d'exil",
+      "texte": "Enfant, Hannah Arendt grandit à Königsberg, puis à Berlin. Étudiante à Marbourg, elle suit les cours de Martin Heidegger, avec qui elle a une brève liaison. Elle part ensuite à Heidelberg étudier auprès de Karl Jaspers, qui restera son ami toute sa vie.\n\nÀ Paris, après 1933, elle se lie avec le philosophe Walter Benjamin et Raymond Aron. Au début de la guerre, elle est détenue dans un camp comme « ressortissante ennemie ». Elle s'enfuit en 1941 avec son mari, Heinrich Blücher, vers New York. Elle y écrit pour un journal en langue allemande et travaille dans l'édition, avant d'enseigner dans de grandes universités américaines. Elle meurt en 1975.",
+      "saviez_vous": "Après avoir fui l'Allemagne, Hannah Arendt n'obtient une nouvelle nationalité, américaine, qu'en 1951, l'année même de la parution des Origines du totalitarisme."
+    },
+    {
+      "intertitre": "Comprendre le totalitarisme",
+      "texte": "En 1951 paraît son premier grand livre politique, *Les Origines du totalitarisme*. Elle y étudie le régime nazi et le régime stalinien. Leur nouveauté, selon elle : la terreur n'y est plus seulement un moyen de gouverner, elle devient une fin en soi.\n\nElle commence ce travail dès 1944, alors qu'elle vit à New York. Elle écrira ensuite beaucoup d'autres livres politiques : sur la révolution, sur la liberté, sur la crise de la culture, et même un texte controversé sur le mouvement pour les droits civiques des Noirs américains."
+    },
+    {
+      "intertitre": "Travailler, fabriquer, agir",
+      "texte": "Dans *Condition de l'homme moderne* (1958), Arendt distingue trois grandes activités humaines. Le [[travail]] répond aux besoins de la vie biologique : manger, se nourrir, recommencer chaque jour. L'œuvre fabrique des objets durables, qui forment un monde commun. Enfin, l'[[action]], la plus haute, consiste à agir et à parler avec les autres, en public.\n\nL'action repose sur deux faits. La pluralité : nous sommes tous différents. Et la [[natalité]] : chaque naissance apporte au monde quelqu'un de nouveau, capable de commencer quelque chose d'inédit. Arendt valorise ainsi la participation directe des citoyens et la délibération publique."
+    },
+    {
+      "intertitre": "La banalité du mal",
+      "texte": "En 1961, Arendt couvre le procès d'Adolf Eichmann pour le magazine américain *The New Yorker*. Ses articles deviennent en 1963 un livre : *Eichmann à Jérusalem. Rapport sur la banalité du mal*.\n\nEichmann, conclut-elle, n'a pas commis ses crimes par méchanceté profonde, mais par une absence de pensée : une incapacité à se mettre à la place des autres. Le livre provoque une violente controverse.\n\nDans ses dernières années, elle cherche ce qui peut résister au mal : la capacité de juger par soi-même, en pensant « du point de vue de tous les autres ». Son livre *La Vie de l'esprit*, sur la pensée et le jugement, reste inachevé à sa mort."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que désigne la « banalité du mal » ?",
+      "choix": [
+        "Le fait que le mal est rare",
+        "Des crimes immenses commis par des gens ordinaires qui ne pensent pas",
+        "Une émission de télévision"
+      ],
+      "reponse": 1,
+      "explication": "Eichmann n'était pas un monstre, mais un homme incapable de penser par lui-même."
+    },
+    {
+      "question": "Quelle est l'activité la plus haute selon Arendt ?",
+      "choix": [
+        "Le travail",
+        "L'œuvre",
+        "L'action"
+      ],
+      "reponse": 2,
+      "explication": "Agir et parler avec les autres, en public, est pour elle le cœur de la politique."
+    },
+    {
+      "question": "Où Arendt se réfugie-t-elle en 1941 ?",
+      "choix": [
+        "À Londres",
+        "À New York",
+        "À Jérusalem"
+      ],
+      "reponse": 1,
+      "explication": "Elle y vit et enseigne jusqu'à sa mort en 1975."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "travail",
+      "definition": "Chez Arendt, l'activité qui répond aux besoins biologiques, toujours à recommencer."
+    },
+    {
+      "mot": "action",
+      "definition": "Chez Arendt, le fait d'agir et de parler avec les autres dans l'espace public : l'activité politique par excellence."
+    },
+    {
+      "mot": "natalité",
+      "definition": "Chez Arendt, le fait que chaque naissance apporte quelqu'un de nouveau, capable de commencer quelque chose."
+    }
+  ],
+  "epoque": "XXe siècle",
+  "dates": {
+    "debut": 1906,
+    "fin": 1975
+  },
+  "region": "Allemagne et États-Unis",
+  "themes": [
+    "politique",
+    "éthique",
+    "histoire"
+  ],
+  "tags": [
+    "totalitarisme",
+    "mal",
+    "exil",
+    "politique"
+  ],
+  "lies": [
+    "la-democratie-athenienne",
+    "l-homme-est-un-loup-pour-l-homme",
+    "simone-de-beauvoir"
+  ],
+  "sources": [
+    {
+      "titre": "Hannah Arendt",
+      "url": "https://plato.stanford.edu/entries/arendt/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "dates, naissance à Hanovre, fuite en 1933 et arrivée à New York en 1941, Les Origines du totalitarisme (1951), Condition de l'homme moderne (1958), Eichmann à Jérusalem (1963), action, natalité et pluralité, participation et délibération, incapacité de penser d'Eichmann, La Vie de l'esprit inachevée"
+    },
+    {
+      "titre": "Hannah Arendt (1906—1975)",
+      "url": "https://iep.utm.edu/arendt/",
+      "site": "Internet Encyclopedia of Philosophy",
+      "consulte_le": "2026-09-27",
+      "sert_a": "famille juive non religieuse, Königsberg et Berlin, Heidegger à Marbourg et liaison, Jaspers à Heidelberg, thèse sur l'amour chez Augustin, Paris, Benjamin et Aron, camp d'« étrangers ennemis », fuite avec Blücher en 1941, journal Aufbau et édition, citoyenneté en 1951, universités américaines, procès Eichmann pour le New Yorker (1961), livre de 1963, terreur comme fin en soi, travail, œuvre et action, absence de pensée et de jugement, juger du point de vue des autres"
+    }
+  ],
+  "verifie_le": "2026-09-27"
+}
