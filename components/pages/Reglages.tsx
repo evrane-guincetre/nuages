@@ -53,7 +53,7 @@ function Choix<T extends string>({
 export default function Reglages({ nuages }: { nuages: NuageResume[] }) {
   const pret = useHydrate();
   const r = useNuages((s) => s.reglages);
-  const lectures = useNuages((s) => s.lectures);
+  const lus = useNuages((s) => s.lus);
   const masques = useNuages((s) => s.masques);
   const { changerReglages, demasquer, reinitialiserProgression, restaurer } = useNuages.getState();
   const [confirmer, setConfirmer] = useState(false);
@@ -65,7 +65,7 @@ export default function Reglages({ nuages }: { nuages: NuageResume[] }) {
     window.__ciel?.(); // ciel, taille du texte et animations s'appliquent tout de suite
   };
 
-  const jamaisLus = nuages.filter((n) => !lectures[n.id]).length;
+  const jamaisLus = nuages.filter((n) => !lus[n.id]).length;
   const n = nuages.length;
   const position = ((indexDuJour() % n) + n) % n; // rang du nuage du jour dans l'ordre fixé
   const joursRestants = n - 1 - position;
@@ -77,16 +77,16 @@ export default function Reglages({ nuages }: { nuages: NuageResume[] }) {
   };
 
   const exporterTout = () => {
-    const { lectures, revisions, favoris, masques, notes, jours, reglages } = useNuages.getState();
-    const donnees: Donnees = { lectures, revisions, favoris, masques, notes, jours, reglages };
-    telecharger(`nuages-sauvegarde-${aujourdhui()}.json`, JSON.stringify({ app: "nuages", version: 2, donnees }, null, 2), "application/json");
+    const { ouverts, lus, quiz, revisions, favoris, masques, notes, jours, reglages } = useNuages.getState();
+    const donnees: Donnees = { ouverts, lus, quiz, revisions, favoris, masques, notes, jours, reglages };
+    telecharger(`nuages-sauvegarde-${aujourdhui()}.json`, JSON.stringify({ app: "nuages", version: 3, donnees }, null, 2), "application/json");
   };
 
   const importerTout = async (f: File) => {
     try {
       const data = JSON.parse(await f.text());
       const d = data?.donnees ?? data?.state;
-      if (!d || typeof d !== "object" || !("lectures" in d || "notes" in d)) throw new Error();
+      if (!d || typeof d !== "object" || !("lectures" in d || "lus" in d || "notes" in d)) throw new Error();
       restaurer(d);
       window.__ciel?.();
       annoncer("Sauvegarde restaurée ✓");

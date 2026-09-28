@@ -18,7 +18,7 @@ export function Vide({ children }: { children: React.ReactNode }) {
 // Liste compacte : image, titre, statut (lu / pas lu) et date de dernière lecture
 export default function ListeNuages({ nuages, vide }: { nuages: NuageResume[]; vide?: string }) {
   const pret = useHydrate();
-  const lectures = useNuages((s) => s.lectures);
+  const lus = useNuages((s) => s.lus);
   const revisions = useNuages((s) => s.revisions);
 
   if (!nuages.length) return <Vide>{vide ?? "Aucun nuage pour l'instant."}</Vide>;
@@ -26,7 +26,7 @@ export default function ListeNuages({ nuages, vide }: { nuages: NuageResume[]; v
   return (
     <ul className="flex flex-col gap-2">
       {nuages.map((n) => {
-        const l = pret ? lectures[n.id] : undefined;
+        const l = pret ? lus[n.id] : undefined;
         const revoir = pret && aReviser(revisions[n.id]);
         return (
           <li key={n.id}>
@@ -42,7 +42,7 @@ export default function ListeNuages({ nuages, vide }: { nuages: NuageResume[]; v
               </span>
               <span className="flex shrink-0 flex-col items-end gap-1 text-right text-[11.5px] text-[var(--encre-douce)]">
                 {revoir || l ? <PastilleStatut revoir={revoir} lu={!!l} /> : <span>pas lu</span>}
-                {l && <span>le {dateCourte(l.derniere)}</span>}
+                {l && <span>le {dateCourte(l)}</span>}
               </span>
             </Link>
           </li>

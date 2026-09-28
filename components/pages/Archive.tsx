@@ -16,7 +16,7 @@ const selectCls =
 export default function Archive({ nuages }: { nuages: NuageResume[] }) {
   const params = useSearchParams();
   const pret = useHydrate();
-  const lectures = useNuages((s) => s.lectures);
+  const lus = useNuages((s) => s.lus);
   const revisions = useNuages((s) => s.revisions);
   const favoris = useNuages((s) => s.favoris);
 
@@ -32,7 +32,7 @@ export default function Archive({ nuages }: { nuages: NuageResume[] }) {
     if (epoque && n.epoque !== epoque) return false;
     if (theme && !n.themes.includes(theme as (typeof THEMES)[number]) && !n.tags.includes(theme)) return false;
     if (pret && statut !== "tous") {
-      const lu = !!lectures[n.id];
+      const lu = !!lus[n.id];
       if (statut === "lus" && !lu) return false;
       if (statut === "non-lus" && lu) return false;
       if (statut === "a-revoir" && !aReviser(revisions[n.id])) return false;

@@ -488,3 +488,58 @@ body:has(.page-lecture) .astre {
 .deja-demarre #demarrage {
   transition: none;
 }
+
+/* Fin des 60 secondes : la barre s'illumine doucement */
+.minute-finie {
+  animation: minute-halo 2.4s ease-in-out infinite;
+}
+
+@keyframes minute-halo {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+  50% {
+    box-shadow: 0 0 14px 2px color-mix(in srgb, var(--accent) 55%, transparent);
+  }
+}
+
+.minute-proposition {
+  animation: minute-apparait 0.6s ease-out both;
+}
+
+@keyframes minute-apparait {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Case « J'ai lu ce nuage » */
+.case-lu {
+  color: var(--encre);
+  background: var(--carte);
+  border: 1px solid var(--carte-bord);
+}
+
+.case-lu:hover {
+  border-color: var(--accent);
+}
+
+.case-lu-boite {
+  border: 2px solid var(--encre-douce);
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.case-lu[data-coche] {
+  background: var(--succes-fond);
+  border-color: var(--succes);
+}
+
+.case-lu[data-coche] .case-lu-boite {
+  color: #fff;
+  background: var(--succes);
+  border-color: var(--succes);
+}

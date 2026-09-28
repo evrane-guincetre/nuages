@@ -30,18 +30,20 @@ function Tuile({ valeur, label, detail }: { valeur: React.ReactNode; label: stri
 
 export default function Progression({ nuages }: { nuages: NuageResume[] }) {
   const pret = useHydrate();
-  const lectures = useNuages((s) => s.lectures);
+  const lusStock = useNuages((s) => s.lus);
+  const ouverts = useNuages((s) => s.ouverts);
+  const quiz = useNuages((s) => s.quiz);
   const revisions = useNuages((s) => s.revisions);
   const jours = useNuages((s) => s.jours);
   if (!pret) return null;
 
   const auj = aujourdhui();
-  const lus = nuages.filter((n) => lectures[n.id]);
-  const quizFaits = Object.values(lectures).filter((l) => l.quiz);
-  const quizReussis = quizFaits.filter((l) => l.quiz!.meilleur === l.quiz!.total);
+  const lus = nuages.filter((n) => lusStock[n.id]);
+  const quizFaits = Object.values(quiz);
+  const quizReussis = quizFaits.filter((q) => q.meilleur === q.total);
   const epoquesLues = new Set(lus.map((n) => n.epoque));
   const epoquesDispo = EPOQUES.filter((e) => nuages.some((n) => n.epoque === e));
-  const totalLectures = Object.values(lectures).reduce((t, l) => t + l.fois, 0);
+  const totalOuvertures = Object.values(ouverts).reduce((t, o) => t + o.fois, 0);
   const dus = nuages.filter((n) => aReviser(revisions[n.id], auj));
   const aVenir = nuages
     .filter((n) => revisions[n.id] && !aReviser(revisions[n.id], auj))
@@ -57,14 +59,14 @@ export default function Progression({ nuages }: { nuages: NuageResume[] }) {
     <div className="flex flex-col gap-8">
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         <Tuile valeur={serie(jours)} label="jours d'affilée" detail={`Record : ${meilleureSerie(jours)}`} />
-        <Tuile valeur={`${lus.length}/${nuages.length}`} label="nuages lus" detail={`${totalLectures} lecture${totalLectures > 1 ? "s" : ""} en tout`} />
+        <Tuile valeur={`${lus.length}/${nuages.length}`} label="nuages lus" detail={`${totalOuvertures} ouverture${totalOuvertures > 1 ? "s" : ""} en tout`} />
         <Tuile valeur={quizReussis.length} label="quiz réussis" detail={`sur ${quizFaits.length} tenté${quizFaits.length > 1 ? "s" : ""}`} />
         <Tuile valeur={`${epoquesLues.size}/${epoquesDispo.length}`} label="époques explorées" />
       </div>
 
       <section className="carte rounded-[var(--rayon-carte)] p-5">
         <h2 className="mb-3 font-serif text-[1.4rem] font-semibold">Ces 12 dernières semaines</h2>
-        <p className="mb-3 text-xs text-[var(--encre-douce)]">Chaque case est un jour ; case colorée = au moins un nuage lu.</p>
+        <p className="mb-3 text-xs text-[var(--encre-douce)]">Chaque case est un jour ; case colorée = au moins un nuage marqué comme lu.</p>
         <div className="grid w-max grid-flow-col gap-1" style={{ gridTemplateRows: "repeat(7, 16px)", gridTemplateColumns: "repeat(12, 16px)" }}>
           {cases.map((j) => (
             <span
@@ -98,7 +100,7 @@ export default function Progression({ nuages }: { nuages: NuageResume[] }) {
         <div className="carte flex flex-col gap-3 rounded-[var(--rayon-carte)] p-5">
           {TYPES.map((t) => {
             const tous = nuages.filter((n) => n.type === t);
-            const l = tous.filter((n) => lectures[n.id]).length;
+            const l = tous.filter((n) => lusStock[n.id]).length;
             return (
               <div key={t} className="flex flex-col gap-1">
                 <span className="flex justify-between text-sm">

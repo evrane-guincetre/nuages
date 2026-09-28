@@ -1,16 +1,17 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
 import type { Nuage, NuageResume } from "@/content/schema";
 import { TYPE_INFO, dateFr } from "@/lib/types";
-import { serie, useHydrate, useNuages } from "@/lib/store";
+import { useHydrate, useNuages } from "@/lib/store";
 import { aujourdhui, ecartJours } from "@/lib/jour";
 import { texteParle, useVoix } from "@/lib/voix";
 import { annoncer } from "@/components/ui/Annonce";
 import { lancerConfettis } from "@/components/ui/Confettis";
+import CaseLu, { basculerLu } from "./CaseLu";
 import FondBrume from "@/components/ui/FondBrume";
 import { IconeChevron, IconeCoeur, IconeHautParleur, IconeNuagePetit, IconeRetour } from "@/components/ui/Icones";
 import { GlossaireProvider } from "./Glossaire";
@@ -28,11 +29,6 @@ const apparait = {
   viewport: { once: true, margin: "-40px" },
   transition: { duration: 0.6, ease: "easeOut" },
 } as const;
-
-// Temps passé sur la page (visible) avant de compter une lecture
-const TEMPS_LECTURE = 20_000;
-
-const ordinal = (n: number) => (n === 1 ? "1re" : `${n}e`);
 
 // Page de lecture, dans l'ordre du guide de design :
 // barre du haut · image · badges et titre · barre de 60 s · texte 1 minute ·
@@ -53,45 +49,23 @@ export default function Lecture({
   const pret = useHydrate();
   const voix = useVoix();
   const [plusLoin, setPlusLoin] = useState(false);
-  const enregistrerLecture = useNuages((s) => s.enregistrerLecture);
   const enregistrerQuiz = useNuages((s) => s.enregistrerQuiz);
-  const lecture = useNuages((s) => s.lectures[nuage.id]);
+  const ouverture = useNuages((s) => s.ouverts[nuage.id]);
+  const lu = useNuages((s) => s.lus[nuage.id]);
   const revision = useNuages((s) => s.revisions[nuage.id]);
   const favori = useNuages((s) => s.favoris.includes(nuage.id));
-  const compteRef = useRef(false);
+  const ouvertRef = useRef(false);
 
-  // Une lecture est comptée une seule fois par visite
-  const lire = useCallback(() => {
-    if (compteRef.current) return;
-    compteRef.current = true;
-    const { nouveauJour } = enregistrerLecture(nuage.id);
-    if (nouveauJour) {
-      const n = serie(useNuages.getState().jours);
-      lancerConfettis(n > 1 ? `Série : ${n} jours d'affilée ☁︎` : "Premier nuage du jour ☁︎");
-    }
-  }, [enregistrerLecture, nuage.id]);
-
-  const { bloc, secondes } = useMinuteur(lire);
-
-  // …après 20 secondes passées sur la page (onglet visible)
+  // Chaque ouverture est notée toute seule (historique) ; « lu » ne se coche qu'à la main
   useEffect(() => {
-    let cumul = 0;
-    let depuis = document.visibilityState === "visible" ? Date.now() : 0;
-    const tic = setInterval(() => {
-      if (document.visibilityState === "visible" && depuis) {
-        cumul += Date.now() - depuis;
-        depuis = Date.now();
-        if (cumul >= TEMPS_LECTURE) {
-          lire();
-          clearInterval(tic);
-        }
-      } else depuis = document.visibilityState === "visible" ? Date.now() : 0;
-    }, 1000);
-    return () => clearInterval(tic);
-  }, [lire]);
+    if (!pret || ouvertRef.current) return;
+    ouvertRef.current = true;
+    useNuages.getState().enregistrerOuverture(nuage.id);
+  }, [pret, nuage.id]);
+
+  const { bloc, secondes } = useMinuteur();
 
   const quizFini = (score: number, total: number) => {
-    lire();
     enregistrerQuiz(nuage.id, score, total);
     if (score === total) lancerConfettis("Quiz réussi !");
   };
@@ -151,7 +125,7 @@ export default function Lecture({
             >
               <IconeCoeur plein={pret && favori} />
             </button>
-            <MenuLecture id={nuage.id} titre={nuage.titre} voix={voix} texteAudio={texteAudio} />
+            <MenuLecture id={nuage.id} titre={nuage.titre} lu={pret && !!lu} voix={voix} texteAudio={texteAudio} />
           </div>
         </nav>
 
@@ -197,8 +171,9 @@ export default function Lecture({
 
           {/* 4. Barre de 60 secondes + 5. texte « 1 minute » */}
           <div ref={bloc}>
-            <BarreMinute secondes={secondes} />
+            <BarreMinute secondes={secondes} lu={pret && !!lu} onMarquer={() => basculerLu(nuage.id)} />
             <TexteMinute texte={nuage.minute} />
+            <CaseLu id={nuage.id} className="mt-5" />
           </div>
 
           {/* 6. Écouter / Aller plus loin */}
@@ -253,6 +228,9 @@ export default function Lecture({
               </motion.section>
             )}
 
+            {/* Rappel de la case « lu », juste avant les sources */}
+            <CaseLu id={nuage.id} className="justify-center" />
+
             {/* 12. Sources, toujours à la toute fin */}
             <motion.div {...apparait} id="sources" className="scroll-mt-24">
               {sources}
@@ -261,16 +239,18 @@ export default function Lecture({
 
           {/* 13. Pied de page */}
           <p className="mt-6 text-center text-[11.5px] text-[var(--encre-douce)]">
-            {pret && lecture ? (
+            {pret && ouverture && (
               <>
-                Lu le {dateFr(lecture.derniere)} · {ordinal(lecture.fois)} lecture
-                {joursAvantRevision !== null &&
+                {ouverture.fois > 1 ? `Ouvert ${ouverture.fois} fois` : "Première ouverture"}
+                {lu
+                  ? ` · lu le ${dateFr(lu)}`
+                  : " · pas encore marqué comme lu"}
+                {lu &&
+                  joursAvantRevision !== null &&
                   (joursAvantRevision > 0
                     ? ` · prochaine révision dans ${joursAvantRevision} jour${joursAvantRevision > 1 ? "s" : ""}`
                     : " · à revoir aujourd'hui")}
               </>
-            ) : (
-              "Pas encore lu · la lecture compte après 20 secondes sur la page"
             )}
           </p>
         </main>

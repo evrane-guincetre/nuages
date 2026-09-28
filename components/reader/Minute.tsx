@@ -7,9 +7,9 @@ const DUREE = 60;
 
 const minutes = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 
-// Barre de progression indicative de 60 secondes : elle avance seulement quand le
-// texte est visible à l'écran.
-export function useMinuteur(onFini: () => void) {
+// Chronomètre indicatif de 60 secondes : il avance seulement quand le texte est
+// visible à l'écran. Il ne change pas le statut « lu ».
+export function useMinuteur() {
   const bloc = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
   const [secondes, setSecondes] = useState(0);
@@ -29,22 +29,17 @@ export function useMinuteur(onFini: () => void) {
     return () => clearInterval(t);
   }, [visible, fini]);
 
-  const signale = useRef(false);
-  useEffect(() => {
-    if (fini && !signale.current) {
-      signale.current = true;
-      onFini();
-    }
-  }, [fini, onFini]);
-
   return { bloc, secondes };
 }
 
-export function BarreMinute({ secondes }: { secondes: number }) {
+// Barre de 60 s : simple repère. À la fin elle s'illumine et propose de marquer
+// le nuage comme lu, sans jamais le cocher à la place du lecteur.
+export function BarreMinute({ secondes, lu, onMarquer }: { secondes: number; lu: boolean; onMarquer: () => void }) {
+  const fini = secondes >= DUREE;
   return (
     <div className="mt-4">
       <div
-        className="h-[5px] overflow-hidden rounded-full"
+        className={`h-[5px] overflow-hidden rounded-full ${fini && !lu ? "minute-finie" : ""}`}
         style={{ background: "var(--champ-bord)" }}
         role="progressbar"
         aria-label="Progression indicative de la lecture d'une minute"
@@ -61,9 +56,17 @@ export function BarreMinute({ secondes }: { secondes: number }) {
           }}
         />
       </div>
-      <div className="mt-1 flex justify-between text-[11px] tabular-nums text-[var(--encre-douce)]">
+      <div className="mt-1 flex min-h-[18px] items-center justify-between text-[11px] tabular-nums text-[var(--encre-douce)]">
         <span>{minutes(secondes)}</span>
-        <span>{secondes >= DUREE ? "✓ lu" : minutes(DUREE)}</span>
+        {fini && lu ? (
+          <span>✓ lu</span>
+        ) : fini ? (
+          <button type="button" onClick={onMarquer} className="minute-proposition font-semibold text-[var(--encre)] underline underline-offset-2">
+            Marquer comme lu ?
+          </button>
+        ) : (
+          <span>{minutes(DUREE)}</span>
+        )}
       </div>
     </div>
   );

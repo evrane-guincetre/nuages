@@ -19,7 +19,7 @@ export function periode(d: NonNullable<NuageResume["dates"]>): string {
 // Frise verticale : les nuages datés, rangés par époque puis par date
 export default function Frise({ nuages }: { nuages: NuageResume[] }) {
   const pret = useHydrate();
-  const lectures = useNuages((s) => s.lectures);
+  const lus = useNuages((s) => s.lus);
   const dates = nuages.filter((n) => n.dates).sort((a, b) => a.dates!.debut - b.dates!.debut);
 
   return (
@@ -56,7 +56,7 @@ export default function Frise({ nuages }: { nuages: NuageResume[] }) {
                 <ol className="flex flex-col gap-5">
                   {items.map((n, i) => {
                     const gauche = i % 2 === 0;
-                    const lu = pret && !!lectures[n.id];
+                    const lu = pret && !!lus[n.id];
                     return (
                       <motion.li
                         key={n.id}

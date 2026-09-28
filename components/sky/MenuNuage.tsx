@@ -6,6 +6,7 @@ import type { NuageResume } from "@/content/schema";
 import { useNuages } from "@/lib/store";
 import { annoncer } from "@/components/ui/Annonce";
 import { partagerLien } from "@/lib/partage";
+import { basculerLu } from "@/components/reader/CaseLu";
 
 // Menu d'un nuage de l'accueil (clic droit sur PC, appui long sur mobile)
 export default function MenuNuage({
@@ -22,8 +23,8 @@ export default function MenuNuage({
   onFermer: () => void;
 }) {
   const favori = useNuages((s) => s.favoris.includes(nuage.id));
-  const lu = useNuages((s) => !!s.lectures[nuage.id]);
-  const { basculerFavori, enregistrerLecture, masquer } = useNuages.getState();
+  const lu = useNuages((s) => !!s.lus[nuage.id]);
+  const { basculerFavori, masquer } = useNuages.getState();
   const boite = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -54,12 +55,9 @@ export default function MenuNuage({
       },
     },
     {
-      label: lu ? "Marquer comme relu" : "Marquer comme lu",
-      icone: "✓",
-      f: () => {
-        enregistrerLecture(nuage.id);
-        annoncer("Marqué comme lu ✓");
-      },
+      label: lu ? "Marquer comme non lu" : "Marquer comme lu",
+      icone: lu ? "○" : "✓",
+      f: () => basculerLu(nuage.id),
     },
     { label: "Partager le lien", icone: "⤴", f: () => partagerLien(nuage.titre, `/nuage/${nuage.id}/`) },
     {

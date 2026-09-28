@@ -6,16 +6,19 @@ import { useNuages } from "@/lib/store";
 import { ECHELLES_TEXTE } from "@/lib/ciel";
 import { partagerLien } from "@/lib/partage";
 import type { Voix } from "@/lib/voix";
+import { basculerLu } from "./CaseLu";
 
-// Bouton « ⋯ » de la page de lecture : partager, taille du texte, écouter, sources
+// Bouton « ⋯ » de la page de lecture : lu / non lu, partager, taille du texte, écouter, sources
 export default function MenuLecture({
   id,
   titre,
+  lu,
   voix,
   texteAudio,
 }: {
   id: string;
   titre: string;
+  lu: boolean;
   voix: Voix;
   texteAudio: string;
 }) {
@@ -68,6 +71,17 @@ export default function MenuLecture({
             className="carte absolute top-12 right-0 z-50 w-64 rounded-[var(--rayon-moyen)] p-1.5"
             style={{ background: "var(--carte-forte)", transformOrigin: "top right" }}
           >
+            <button
+              type="button"
+              role="menuitem"
+              className={item}
+              onClick={() => {
+                basculerLu(id);
+                setOuvert(false);
+              }}
+            >
+              <span className="w-4 text-center">{lu ? "○" : "✓"}</span> {lu ? "Marquer comme non lu" : "Marquer comme lu"}
+            </button>
             <button
               type="button"
               role="menuitem"

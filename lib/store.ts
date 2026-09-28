@@ -12,12 +12,15 @@ export { aujourdhui };
 // Délais de révision après chaque lecture réussie : 3 j, 1 semaine, 1 mois, 3 mois
 export const INTERVALLES = [3, 7, 30, 90];
 
-export type Lecture = {
-  premiere: string; // date et heure ISO
-  derniere: string;
+// Ouvertures d'un nuage (enregistrées toutes seules, pour l'historique)
+export type Ouverture = {
   fois: number;
-  quiz?: { score: number; total: number; date: string; meilleur: number };
+  dates: string[]; // dates et heures ISO, les plus récentes en dernier (30 au plus)
 };
+
+export type ScoreQuiz = { score: number; total: number; date: string; meilleur: number };
+
+const MAX_DATES = 30;
 
 export type Revision = { etape: number; prochaine: string };
 
@@ -46,17 +49,22 @@ export const REGLAGES_DEFAUT: Reglages = {
 };
 
 export type Donnees = {
-  lectures: Record<string, Lecture>;
+  ouverts: Record<string, Ouverture>;
+  lus: Record<string, string>; // date et heure ISO où la case « J'ai lu ce nuage » a été cochée
+  quiz: Record<string, ScoreQuiz>;
   revisions: Record<string, Revision>;
   favoris: string[];
   masques: string[]; // sujets à ne plus proposer
   notes: Record<string, Note>;
-  jours: string[]; // jours (heure de Paris) où au moins un nuage a été lu
+  jours: string[]; // jours (heure de Paris) où au moins un nuage a été marqué comme lu
   reglages: Reglages;
 };
 
 type Actions = {
-  enregistrerLecture: (id: string) => { nouveauJour: boolean };
+  enregistrerOuverture: (id: string) => void;
+  // Coche « lu » ; sur un nuage déjà lu et à revoir, compte comme une relecture
+  marquerLu: (id: string) => { nouveauJour: boolean };
+  marquerNonLu: (id: string) => void;
   enregistrerQuiz: (id: string, score: number, total: number) => void;
   basculerFavori: (id: string) => void;
   masquer: (id: string) => void;
@@ -69,7 +77,9 @@ type Actions = {
 };
 
 const VIDE: Omit<Donnees, "reglages"> = {
-  lectures: {},
+  ouverts: {},
+  lus: {},
+  quiz: {},
   revisions: {},
   favoris: [],
   masques: [],
@@ -77,54 +87,103 @@ const VIDE: Omit<Donnees, "reglages"> = {
   jours: [],
 };
 
+type LectureV2 = { premiere: string; derniere: string; fois: number; quiz?: ScoreQuiz };
+
+// Version 1 : { lus: {id: jour}, quiz: {id: {...}}, favoris, jours, affichage }
+function depuisV1(a: Record<string, unknown>): Record<string, unknown> {
+  const lus = (a.lus ?? {}) as Record<string, string>;
+  const quiz = (a.quiz ?? {}) as Record<string, { score: number; total: number; date: string }>;
+  const lectures: Record<string, LectureV2> = {};
+  const revisions: Record<string, Revision> = {};
+  for (const [id, jour] of Object.entries(lus)) {
+    const q = quiz[id];
+    lectures[id] = {
+      premiere: `${jour}T12:00:00.000Z`,
+      derniere: `${jour}T12:00:00.000Z`,
+      fois: 1,
+      quiz: q ? { ...q, meilleur: q.score } : undefined,
+    };
+    revisions[id] = { etape: 0, prochaine: ajouterJours(jour, INTERVALLES[0]) };
+  }
+  return {
+    lectures,
+    revisions,
+    favoris: (a.favoris as string[]) ?? [],
+    jours: (a.jours as string[]) ?? [],
+    reglages: { ...REGLAGES_DEFAUT, affichage: (a.affichage as Reglages["affichage"]) ?? "auto" },
+  };
+}
+
+// Version 2 : une seule fiche « lectures » par nuage, remplie automatiquement.
+// Tout nuage qui y figure était considéré comme lu : il reste lu, à la date
+// de sa première lecture, et ses révisions sont gardées telles quelles.
+function versV3(a: Record<string, unknown>): Partial<Donnees> {
+  if (!a.lectures) return a as Partial<Donnees>;
+  const { lectures, ...reste } = a as { lectures: Record<string, LectureV2> } & Record<string, unknown>;
+  const ouverts: Record<string, Ouverture> = {};
+  const lus: Record<string, string> = {};
+  const quiz: Record<string, ScoreQuiz> = {};
+  for (const [id, l] of Object.entries(lectures)) {
+    ouverts[id] = { fois: l.fois, dates: [...new Set([l.premiere, l.derniere])] };
+    lus[id] = l.premiere;
+    if (l.quiz) quiz[id] = l.quiz;
+  }
+  return { ...(reste as Partial<Donnees>), ouverts, lus, quiz };
+}
+
 export const useNuages = create<Donnees & Actions>()(
   persist(
     (set, get) => ({
       ...VIDE,
       reglages: REGLAGES_DEFAUT,
 
-      enregistrerLecture: (id) => {
-        const maintenant = new Date().toISOString();
+      enregistrerOuverture: (id) =>
+        set(({ ouverts }) => {
+          const o = ouverts[id];
+          const dates = [...(o?.dates ?? []), new Date().toISOString()].slice(-MAX_DATES);
+          return { ouverts: { ...ouverts, [id]: { fois: (o?.fois ?? 0) + 1, dates } } };
+        }),
+
+      marquerLu: (id) => {
         const jour = aujourdhui();
-        const { lectures, revisions, jours } = get();
-        const ancienne = lectures[id];
+        const { lus, revisions, jours } = get();
         const nouveauJour = !jours.includes(jour);
 
-        // Révision espacée : une relecture à l'échéance fait passer à l'étape suivante
+        // Révision espacée : elle part de la date où la case est cochée.
+        // Déjà lu et arrivé à l'échéance : la relecture fait passer à l'étape suivante.
         const r = revisions[id];
         let revision = r;
-        if (!r) revision = { etape: 0, prochaine: ajouterJours(jour, INTERVALLES[0]) };
+        if (!lus[id] || !r) revision = { etape: 0, prochaine: ajouterJours(jour, INTERVALLES[0]) };
         else if (jour >= r.prochaine) {
           const etape = Math.min(r.etape + 1, INTERVALLES.length - 1);
           revision = { etape, prochaine: ajouterJours(jour, INTERVALLES[etape]) };
         }
 
         set({
-          lectures: {
-            ...lectures,
-            [id]: {
-              ...ancienne,
-              premiere: ancienne?.premiere ?? maintenant,
-              derniere: maintenant,
-              fois: (ancienne?.fois ?? 0) + 1,
-            },
-          },
-          revisions: { ...revisions, [id]: revision! },
+          lus: lus[id] ? lus : { ...lus, [id]: new Date().toISOString() },
+          revisions: { ...revisions, [id]: revision },
           jours: nouveauJour ? [...jours, jour] : jours,
         });
         return { nouveauJour };
       },
 
+      marquerNonLu: (id) =>
+        set(({ lus, revisions }) => {
+          const l = { ...lus };
+          const r = { ...revisions };
+          delete l[id];
+          delete r[id];
+          return { lus: l, revisions: r };
+        }),
+
       enregistrerQuiz: (id, score, total) => {
-        const { lectures, revisions } = get();
-        const l = lectures[id];
-        if (!l) return;
+        const { quiz, lus, revisions } = get();
         const jour = aujourdhui();
-        const meilleur = Math.max(score, l.quiz?.meilleur ?? 0);
-        // Quiz raté (moins des deux tiers) : la révision recommence au délai le plus court
-        const rate = score < (total * 2) / 3;
+        const meilleur = Math.max(score, quiz[id]?.meilleur ?? 0);
+        // Quiz raté (moins des deux tiers) sur un nuage lu : la révision recommence au délai le plus court
+        const rate = !!lus[id] && score < (total * 2) / 3;
         set({
-          lectures: { ...lectures, [id]: { ...l, quiz: { score, total, date: jour, meilleur } } },
+          quiz: { ...quiz, [id]: { score, total, date: jour, meilleur } },
           revisions: rate
             ? { ...revisions, [id]: { etape: 0, prochaine: ajouterJours(jour, INTERVALLES[0]) } }
             : revisions,
@@ -165,44 +224,21 @@ export const useNuages = create<Donnees & Actions>()(
 
       changerReglages: (r) => set(({ reglages }) => ({ reglages: { ...reglages, ...r } })),
 
-      reinitialiserProgression: () => set({ lectures: {}, revisions: {}, jours: [] }),
+      reinitialiserProgression: () => set({ ouverts: {}, lus: {}, quiz: {}, revisions: {}, jours: [] }),
 
-      restaurer: (d) =>
-        set({
-          ...VIDE,
-          ...d,
-          reglages: { ...REGLAGES_DEFAUT, ...(d.reglages ?? {}) },
-        }),
+      // Accepte aussi les sauvegardes des versions précédentes
+      restaurer: (d) => {
+        const v3 = versV3(d as Record<string, unknown>);
+        set({ ...VIDE, ...v3, reglages: { ...REGLAGES_DEFAUT, ...(v3.reglages ?? {}) } });
+      },
     }),
     {
       name: "nuages-v1",
-      version: 2,
-      // Version 1 : { lus: {id: date}, quiz: {id: {...}}, favoris, jours, affichage }
+      version: 3,
       migrate: (ancien, version) => {
-        const a = (ancien ?? {}) as Record<string, unknown>;
-        if (version >= 2) return a as unknown as Donnees & Actions;
-        const lus = (a.lus ?? {}) as Record<string, string>;
-        const quiz = (a.quiz ?? {}) as Record<string, { score: number; total: number; date: string }>;
-        const lectures: Record<string, Lecture> = {};
-        const revisions: Record<string, Revision> = {};
-        for (const [id, jour] of Object.entries(lus)) {
-          const q = quiz[id];
-          lectures[id] = {
-            premiere: `${jour}T12:00:00.000Z`,
-            derniere: `${jour}T12:00:00.000Z`,
-            fois: 1,
-            quiz: q ? { ...q, meilleur: q.score } : undefined,
-          };
-          revisions[id] = { etape: 0, prochaine: ajouterJours(jour, INTERVALLES[0]) };
-        }
-        return {
-          ...VIDE,
-          lectures,
-          revisions,
-          favoris: (a.favoris as string[]) ?? [],
-          jours: (a.jours as string[]) ?? [],
-          reglages: { ...REGLAGES_DEFAUT, affichage: (a.affichage as Reglages["affichage"]) ?? "auto" },
-        } as Donnees & Actions;
+        let a = (ancien ?? {}) as Record<string, unknown>;
+        if (version < 2) a = depuisV1(a);
+        return versV3(a) as Donnees & Actions;
       },
       // Complète les réglages ajoutés dans une version plus récente
       merge: (persiste, actuel) => {

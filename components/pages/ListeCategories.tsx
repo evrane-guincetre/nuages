@@ -19,8 +19,8 @@ export function Barre({ valeur, total, teinte }: { valeur: number; total: number
 // Toutes les catégories avec le nombre de nuages, le nombre de lus et une barre
 export default function ListeCategories({ groupes, tous }: { groupes: GroupeCategories[]; tous: string[] }) {
   const pret = useHydrate();
-  const lectures = useNuages((s) => s.lectures);
-  const tousLus = pret ? tous.filter((id) => lectures[id]).length : 0;
+  const lusStock = useNuages((s) => s.lus);
+  const tousLus = pret ? tous.filter((id) => lusStock[id]).length : 0;
 
   return (
     <div className="flex flex-col gap-10">
@@ -45,7 +45,7 @@ export default function ListeCategories({ groupes, tous }: { groupes: GroupeCate
           <h2 className="mb-3 font-serif text-[1.7rem] font-semibold">{g.titre}</h2>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {g.items.map((c) => {
-              const lus = pret ? c.ids.filter((id) => lectures[id]).length : 0;
+              const lus = pret ? c.ids.filter((id) => lusStock[id]).length : 0;
               const vide = c.ids.length === 0;
               return (
                 <Link

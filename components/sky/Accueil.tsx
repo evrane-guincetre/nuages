@@ -38,7 +38,8 @@ export default function Accueil({ nuages }: { nuages: NuageResume[] }) {
   const capacites = useCapacites();
   const minute = useMinute();
 
-  const lectures = useNuages((s) => s.lectures);
+  const lus = useNuages((s) => s.lus);
+  const ouverts = useNuages((s) => s.ouverts);
   const revisionsStock = useNuages((s) => s.revisions);
   const favoris = useNuages((s) => s.favoris);
   const jours = useNuages((s) => s.jours);
@@ -80,7 +81,7 @@ export default function Accueil({ nuages }: { nuages: NuageResume[] }) {
   if (!tirageCiel && nuageJour && jour) {
     const t = suggestions(nuages, {
       exclure: new Set([nuageJour.id, ...masques]),
-      lus: new Set(Object.keys(lectures)),
+      lus: new Set(Object.keys(lus)),
       aReviser: reglages.revisions
         ? Object.keys(revisionsStock).filter((id) => aReviser(revisionsStock[id], jour))
         : [],
@@ -101,9 +102,9 @@ export default function Accueil({ nuages }: { nuages: NuageResume[] }) {
     const parId = new Map(nuages.map((n) => [n.id, n]));
     const rev = new Set(tirageCiel.revisions);
     const statut = (id: string) => ({
-      lu: !!lectures[id],
+      lu: !!lus[id],
       revoir: rev.has(id),
-      vuLe: lectures[id]?.derniere,
+      vuLe: ouverts[id]?.dates.at(-1) ?? lus[id],
       favori: favoris.includes(id),
     });
     elements.push({ n: nuageJour, grand: true, statut: statut(nuageJour.id) });

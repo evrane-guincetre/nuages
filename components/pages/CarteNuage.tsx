@@ -9,7 +9,7 @@ import { PastilleStatut } from "./Statut";
 
 // Carte d'un nuage dans les grilles (image, type, titre et statut de lecture)
 export default function CarteNuage({ nuage, pret }: { nuage: NuageResume; pret: boolean }) {
-  const lecture = useNuages((s) => s.lectures[nuage.id]);
+  const lu = useNuages((s) => s.lus[nuage.id]);
   const revision = useNuages((s) => s.revisions[nuage.id]);
   const favori = useNuages((s) => s.favoris.includes(nuage.id));
   const revoir = pret && aReviser(revision);
@@ -29,7 +29,7 @@ export default function CarteNuage({ nuage, pret }: { nuage: NuageResume; pret: 
         )}
         {pret && (
           <span className="absolute top-2 right-2">
-            <PastilleStatut revoir={revoir} lu={!!lecture} />
+            <PastilleStatut revoir={revoir} lu={!!lu} />
           </span>
         )}
       </span>
@@ -37,7 +37,7 @@ export default function CarteNuage({ nuage, pret }: { nuage: NuageResume; pret: 
         <TypeNuage type={nuage.type} court />
         <span className="font-serif text-[1.2rem] leading-tight font-semibold">{nuage.titre}</span>
         <span className="mt-auto pt-1 text-[11.5px] text-[var(--encre-douce)]">
-          {pret && lecture ? `Lu le ${dateCourte(lecture.derniere)}` : nuage.epoque}
+          {pret && lu ? `Lu le ${dateCourte(lu)}` : nuage.epoque}
         </span>
       </span>
     </Link>

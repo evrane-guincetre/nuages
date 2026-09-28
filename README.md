@@ -19,7 +19,8 @@ Le site est entièrement statique : pas de serveur, pas de base de données, pas
 - Ordre des sections (guide de design) : barre du haut (retour, favori, « ⋯ »), image avec crédit, badges, titre, barre de 60 s, texte « 1 minute », boutons « Écouter » et « Aller plus loin », sections détaillées (encadrés « Le saviez-vous ? », mots-clés qui ouvrent leur définition sous le paragraphe), vidéo, mini-quiz (une question à la fois), « Ce que j'ai retenu », nuages liés, **sources toujours à la fin**, puis « Lu le … · 1re lecture · prochaine révision dans X jours ».
 - « ⋯ » : partager, taille du texte, écouter le texte (voix du navigateur, en français), aller aux sources.
 - Zone « Ce que j'ai retenu » lignée comme un cahier, enregistrée automatiquement pendant la frappe.
-- Une lecture est comptée après 20 secondes sur la page, à la fin de la minute de lecture ou à la fin du quiz (une fois par visite).
+- Statut « lu » manuel : la case « J'ai lu ce nuage » (sous le texte « 1 minute », rappelée avant les sources), le menu « ⋯ » de lecture ou le menu d'un nuage du ciel (clic droit / appui long). Le chronomètre de 60 s n'est qu'un repère : à la fin, la barre s'illumine et propose « Marquer comme lu ? » sans rien cocher.
+- La mémoire distingue les **ouvertures** (notées toutes seules, pour l'historique) et le statut **lu** (date de la coche). Les révisions espacées partent de la date de la coche ; un nuage à revoir se valide avec « Je l'ai relu ». Les données des versions précédentes sont migrées sans perte (les nuages déjà lus restent lus).
 
 **Menu principal** : 5 entrées (Ciel, Catégories, Notes, Progrès, Réglages), barre en verre en haut sur PC et en bas sur téléphone.
 - Catégories a des onglets : Catégories (types, époques, thèmes, avec progression), Tout le ciel (recherche et filtres), Frise, Favoris.
