@@ -66,6 +66,41 @@
       "explication": "Chef des ateliers du Conservatoire des arts et métiers, il l'imagine pour un chariot à vapeur."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Dans un virage, la roue située à l’___ du virage parcourt un chemin plus long : elle doit donc tourner plus vite.",
+      "choix": [
+        "extérieur",
+        "intérieur",
+        "arrière",
+        "avant"
+      ],
+      "reponse": 0,
+      "explication": "Si les deux roues motrices étaient reliées par un axe rigide, l'une d'elles devrait glisser sur la route à chaque virage."
+    },
+    {
+      "phrase": "Le différentiel est un ensemble d'___ qui laisse les deux roues d'un essieu tourner à des vitesses différentes.",
+      "choix": [
+        "engrenages",
+        "ressorts",
+        "courroies de cuir",
+        "pistons"
+      ],
+      "reponse": 0,
+      "explication": "Dans un différentiel classique, chaque roue reçoit la moitié de la force, mais tourne à la vitesse que lui impose la trajectoire."
+    },
+    {
+      "phrase": "L'ingénieur français Onésiphore Pecqueur imagine le différentiel dès 1827 pour un chariot à ___.",
+      "choix": [
+        "vapeur",
+        "essence",
+        "chevaux",
+        "voile"
+      ],
+      "reponse": 0,
+      "explication": "La toute première automobile à essence, la Benz de 1886, possédait déjà un différentiel."
+    }
+  ],
   "glossaire": [
     {
       "mot": "différentiel",

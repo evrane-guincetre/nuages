@@ -66,6 +66,41 @@
       "explication": "Elle y vit et enseigne jusqu'à sa mort en 1975."
     }
   ],
+  "complete": [
+    {
+      "phrase": "En 1933, quand les nazis arrivent au pouvoir, Hannah Arendt fuit à ___.",
+      "choix": [
+        "Paris",
+        "Londres",
+        "Jérusalem",
+        "Rome"
+      ],
+      "reponse": 0,
+      "explication": "Internée dans un camp pendant la guerre, elle fuit ensuite vers les États-Unis en 1941 ; elle n'y deviendra citoyenne qu'en 1951."
+    },
+    {
+      "phrase": "Son œuvre cherche à comprendre ce qui a détruit la politique au XXe siècle : le ___.",
+      "choix": [
+        "totalitarisme",
+        "capitalisme",
+        "nationalisme",
+        "colonialisme"
+      ],
+      "reponse": 0,
+      "explication": "Les Origines du totalitarisme paraissent en 1951, l'année même où elle obtient la nationalité américaine."
+    },
+    {
+      "phrase": "Au procès d'Eichmann, Arendt ne voit pas un monstre, mais un homme incapable de ___ par lui-même.",
+      "choix": [
+        "penser",
+        "obéir",
+        "parler",
+        "se défendre"
+      ],
+      "reponse": 0,
+      "explication": "C'est la « banalité du mal » : des crimes immenses peuvent être commis par des gens ordinaires qui ne réfléchissent pas."
+    }
+  ],
   "glossaire": [
     {
       "mot": "travail",

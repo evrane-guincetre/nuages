@@ -79,6 +79,41 @@
       "explication": "C'est l'essence même de chaque chose, selon Spinoza."
     }
   ],
+  "complete": [
+    {
+      "phrase": "En 1656, Spinoza est exclu de sa communauté et gagne ensuite sa vie en polissant des ___ pour instruments d'optique.",
+      "choix": [
+        "lentilles",
+        "miroirs d'argent",
+        "pierres précieuses",
+        "horloges"
+      ],
+      "reponse": 0,
+      "explication": "On lui reprochait des « hérésies abominables » : c'était le herem le plus sévère jamais prononcé par sa communauté."
+    },
+    {
+      "phrase": "Sa philosophie tient en deux mots latins : Deus, sive Natura, « Dieu, c'est-à-dire la ___ ».",
+      "choix": [
+        "Nature",
+        "Raison",
+        "Loi",
+        "Bonté"
+      ],
+      "reponse": 0,
+      "explication": "Dieu n'est pas un juge qui récompense et punit : c'est la Nature tout entière, qui agit par nécessité."
+    },
+    {
+      "phrase": "Pour Spinoza, être libre, c'est vivre guidé par la raison plutôt que par les ___.",
+      "choix": [
+        "passions",
+        "lois",
+        "prêtres",
+        "habitudes"
+      ],
+      "reponse": 0,
+      "explication": "Son grand livre, l'Éthique, ne paraît qu'après sa mort, en 1677."
+    }
+  ],
   "glossaire": [
     {
       "mot": "herem",

@@ -67,6 +67,41 @@
       "explication": "Le Bouddha rejette à la fois les plaisirs des sens et l'ascèse extrême."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Hors du palais, Siddhartha voit pour la première fois un vieillard, un ___ et un mort.",
+      "choix": [
+        "malade",
+        "mendiant",
+        "soldat",
+        "enfant"
+      ],
+      "reponse": 0,
+      "explication": "Il comprend que personne n'échappe à la souffrance, et à 29 ans, il quitte tout pour chercher une solution."
+    },
+    {
+      "phrase": "Après des années de privations, il choisit une voie du ___, entre le luxe et la mortification.",
+      "choix": [
+        "milieu",
+        "silence",
+        "désir",
+        "combat"
+      ],
+      "reponse": 0,
+      "explication": "Assis sous un arbre, il médite et atteint l'Éveil : il devient le Bouddha, « l'Éveillé »."
+    },
+    {
+      "phrase": "L'enseignement du Bouddha tient en ___ vérités : la souffrance existe, elle a une cause, elle peut cesser, et un chemin y mène.",
+      "choix": [
+        "quatre",
+        "trois",
+        "sept",
+        "dix"
+      ],
+      "reponse": 0,
+      "explication": "Il enseigne ensuite pendant 45 ans, jusqu'à sa mort."
+    }
+  ],
   "glossaire": [
     {
       "mot": "voie du milieu",

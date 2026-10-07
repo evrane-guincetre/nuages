@@ -91,6 +91,41 @@
       "explication": "Les Idées sont éternelles et immuables : on ne les voit pas, on les saisit par la raison."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Vers 387 av. J.-C., Platon fonde l'___, près d'un bois sacré dédié au héros Académos.",
+      "choix": [
+        "Académie",
+        "Lycée",
+        "Portique",
+        "Jardin"
+      ],
+      "reponse": 0,
+      "explication": "Son élève le plus célèbre s'appelle Aristote."
+    },
+    {
+      "phrase": "Platon écrit des ___ où Socrate interroge ses amis : lui-même ne parle jamais en son propre nom.",
+      "choix": [
+        "dialogues",
+        "lettres",
+        "poèmes",
+        "traités"
+      ],
+      "reponse": 0,
+      "explication": "La condamnation à mort de Socrate, en 399 av. J.-C., l'avait profondément bouleversé."
+    },
+    {
+      "phrase": "Pour Platon, les Idées éternelles, comme le Beau ou le Bien, se saisissent par la ___.",
+      "choix": [
+        "raison",
+        "vue",
+        "prière",
+        "mémoire des sens"
+      ],
+      "reponse": 0,
+      "explication": "Le vrai savoir consiste à s'élever des apparences changeantes jusqu'à ces Idées."
+    }
+  ],
   "glossaire": [
     {
       "mot": "Académie",

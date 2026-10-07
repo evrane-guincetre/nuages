@@ -75,6 +75,41 @@
       "explication": "Son brevet de 1862 a fait annuler celui d'Otto en 1886."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Premier temps, l'___ : le piston descend et aspire un mélange d'air et d'essence.",
+      "choix": [
+        "admission",
+        "échappement",
+        "compression",
+        "explosion"
+      ],
+      "reponse": 0,
+      "explication": "Viennent ensuite la compression, la combustion et l'échappement, puis tout recommence."
+    },
+    {
+      "phrase": "Au troisième temps, une étincelle de la ___ enflamme le mélange et repousse violemment le piston.",
+      "choix": [
+        "bougie",
+        "batterie",
+        "dynamo",
+        "soupape"
+      ],
+      "reponse": 0,
+      "explication": "Seul ce troisième temps produit de la force : les trois autres préparent ou terminent le travail."
+    },
+    {
+      "phrase": "Le principe du quatre-temps est breveté en 1862 par Alphonse Beau de Rochas, et mis en œuvre en 1876 par ___.",
+      "choix": [
+        "Nikolaus Otto",
+        "Rudolf Diesel",
+        "Carl Benz",
+        "Henry Ford"
+      ],
+      "reponse": 0,
+      "explication": "Les mécaniciens anglophones résument les quatre temps ainsi : « aspirer, serrer, exploser, souffler »."
+    }
+  ],
   "glossaire": [
     {
       "mot": "cylindre",

@@ -72,6 +72,41 @@
       "explication": "Sans pouvoir commun, c'est la guerre de chacun contre chacun."
     }
   ],
+  "complete": [
+    {
+      "phrase": "La formule vient d'une comédie latine de ___ : La Comédie des ânes.",
+      "choix": [
+        "Plaute",
+        "Cicéron",
+        "Sénèque",
+        "Virgile"
+      ],
+      "reponse": 0,
+      "explication": "Un marchand y refuse de confier son argent à un inconnu : « L'homme est un loup pour l'homme, tant qu'on ne sait pas qui il est. »"
+    },
+    {
+      "phrase": "Pour Hobbes, sans un pouvoir fort pour imposer la paix, les hommes vivraient dans une guerre de ___.",
+      "choix": [
+        "tous contre tous",
+        "cent ans",
+        "religion",
+        "chaque instant"
+      ],
+      "reponse": 0,
+      "explication": "Hobbes a pensé la politique en observant la guerre civile anglaise : pour lui, même le gouvernement le plus dur vaut mieux que cela."
+    },
+    {
+      "phrase": "Hobbes écrit que l'homme est à la fois un ___ pour l'homme, et un loup pour l'homme.",
+      "choix": [
+        "dieu",
+        "frère",
+        "maître",
+        "chien"
+      ],
+      "reponse": 0,
+      "explication": "Entre citoyens d'un même État règnent la justice et la charité ; entre États, la ruse et la violence."
+    }
+  ],
   "glossaire": [
     {
       "mot": "état de nature",

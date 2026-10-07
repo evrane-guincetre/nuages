@@ -1,0 +1,24 @@
+[
+  {
+    "version": "1.1.0",
+    "date": "2026-10-07",
+    "titre": "Complète la suite",
+    "changements": [
+      "Nouveau mini-jeu à la fin de chaque nuage : complète 2 ou 3 phrases à trou pour tester ce que tu as retenu.",
+      "Chaque réponse est expliquée tout de suite, avec ton score à la fin et un bouton pour rejouer.",
+      "Pas envie de jouer ? Le bouton « Passer » t'emmène directement aux sources.",
+      "Cette fenêtre te présente les nouveautés à chaque mise à jour, et tout l'historique est dans Réglages."
+    ]
+  },
+  {
+    "version": "1.0.0",
+    "date": "2026-09-28",
+    "titre": "Bienvenue dans Nuages",
+    "changements": [
+      "Chaque jour, un nouveau nuage de culture générale et de philosophie à lire en une minute dans un ciel animé.",
+      "65 nuages vérifiés avec au moins deux sources, un texte « Aller plus loin » et un mini-quiz.",
+      "Catégories, frise des époques, favoris, notes, historique et révisions pour retenir dans la durée.",
+      "Fonctionne aussi hors ligne, une fois les nuages téléchargés depuis Réglages."
+    ]
+  }
+]

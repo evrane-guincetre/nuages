@@ -86,6 +86,41 @@
       "explication": "Faux : seuls les hommes libres de plus de 18 ans, nés de parents athéniens, étaient citoyens."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Les grandes décisions d'Athènes sont prises par l'Assemblée, réunie en plein air sur la colline de la ___.",
+      "choix": [
+        "Pnyx",
+        "Acropole",
+        "Agora",
+        "Sorbonne"
+      ],
+      "reponse": 0,
+      "explication": "Chaque citoyen peut y venir, y parler et voter, souvent à main levée."
+    },
+    {
+      "phrase": "Les 500 membres du Conseil ne sont pas élus : ils sont ___ pour un an.",
+      "choix": [
+        "tirés au sort",
+        "nommés par le roi",
+        "choisis par les prêtres",
+        "désignés à vie"
+      ],
+      "reponse": 0,
+      "explication": "Pour les Athéniens, le tirage au sort donne à chacun la même chance de gouverner."
+    },
+    {
+      "phrase": "Cette démocratie est réservée à une minorité : les femmes, les ___ et les étrangers n'ont pas le droit de voter.",
+      "choix": [
+        "esclaves",
+        "soldats",
+        "marchands",
+        "paysans"
+      ],
+      "reponse": 0,
+      "explication": "Sont citoyens les hommes d'au moins dix-huit ans, libres et nés de parents athéniens."
+    }
+  ],
   "glossaire": [
     {
       "mot": "Assemblée",

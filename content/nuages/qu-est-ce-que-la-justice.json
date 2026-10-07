@@ -72,6 +72,41 @@
       "explication": "Pour Thrasymaque, la justice n'est que ce qui avantage ceux qui gouvernent."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Pour le droit romain, la justice est « la volonté constante et perpétuelle de rendre à chacun son ___ ».",
+      "choix": [
+        "dû",
+        "bien",
+        "salaire",
+        "rang"
+      ],
+      "reponse": 0,
+      "explication": "La justice n'est donc pas la générosité : ce qui est juste est ce qui est dû, ce qu'on peut réclamer, pas une faveur."
+    },
+    {
+      "phrase": "Pour Aristote, la justice n'est pas toujours l'égalité parfaite : elle peut être une égalité ___.",
+      "choix": [
+        "proportionnelle",
+        "absolue",
+        "divine",
+        "naturelle"
+      ],
+      "reponse": 0,
+      "explication": "D'où son exemple célèbre : la meilleure flûte doit revenir à celui qui en joue le mieux."
+    },
+    {
+      "phrase": "Dans La République, le sophiste ___ soutient que la justice n'est que l'intérêt du plus fort.",
+      "choix": [
+        "Thrasymaque",
+        "Glaucon",
+        "Protagoras",
+        "Gorgias"
+      ],
+      "reponse": 0,
+      "explication": "Et si la justice n'était qu'un mot commode pour les puissants ? Les philosophes n'ont cessé de répondre à cette objection."
+    }
+  ],
   "glossaire": [
     {
       "mot": "impartialité",

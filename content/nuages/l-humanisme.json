@@ -71,6 +71,41 @@
       "explication": "Dieu n'a donné à l'homme aucune place fixe : il peut faire de lui-même ce qu'il veut être."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Les humanistes veulent écrire un latin aussi beau que celui de ___ et retrouver les textes antiques oubliés.",
+      "choix": [
+        "Cicéron",
+        "Homère",
+        "saint Augustin",
+        "Dante"
+      ],
+      "reponse": 0,
+      "explication": "Leur programme, les studia humanitatis, comprend cinq matières : grammaire, poésie, rhétorique, histoire et philosophie morale."
+    },
+    {
+      "phrase": "Le premier grand humaniste est le poète ___, au XIVe siècle.",
+      "choix": [
+        "Pétrarque",
+        "Érasme",
+        "Rabelais",
+        "Montaigne"
+      ],
+      "reponse": 0,
+      "explication": "Après lui, le mouvement part de Florence, gagne toute l'Italie puis l'Europe : on redécouvre des manuscrits et on réapprend le grec."
+    },
+    {
+      "phrase": "À la Renaissance, un humaniste est d'abord un spécialiste des ___ anciennes.",
+      "choix": [
+        "lettres",
+        "religions",
+        "machines",
+        "guerres"
+      ],
+      "reponse": 0,
+      "explication": "Il pense que ces études forment des êtres humains libres et cultivés : le mot n'avait pas encore son sens d'aujourd'hui."
+    }
+  ],
   "glossaire": [
     {
       "mot": "humanistes",

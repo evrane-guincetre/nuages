@@ -72,6 +72,41 @@
       "explication": "Sa principale influence est le stoïcien Épictète."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Marc Aurèle écrit ses Pensées pendant ses campagnes militaires, non pour publier, mais pour ___.",
+      "choix": [
+        "lui-même",
+        "son fils",
+        "le Sénat",
+        "ses soldats"
+      ],
+      "reponse": 0,
+      "explication": "Leur titre grec signifie simplement « À soi-même » : il s'y rappelle les principes du stoïcisme."
+    },
+    {
+      "phrase": "Les Pensées de Marc Aurèle, rédigées en ___, forment douze livres.",
+      "choix": [
+        "grec",
+        "latin",
+        "araméen",
+        "égyptien"
+      ],
+      "reponse": 0,
+      "explication": "Empereur de 161 à 180, il passe une grande partie de son règne en campagne en Europe centrale."
+    },
+    {
+      "phrase": "Marc Aurèle s'entraîne à juger les événements avec calme, depuis un point de vue plus ___ que le sien.",
+      "choix": [
+        "large",
+        "joyeux",
+        "ancien",
+        "religieux"
+      ],
+      "reponse": 0,
+      "explication": "Il médite aussi sur la brièveté de la vie et se rappelle que tout passe."
+    }
+  ],
   "glossaire": [
     {
       "mot": "stoïcisme",

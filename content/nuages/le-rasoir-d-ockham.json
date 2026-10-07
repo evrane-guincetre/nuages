@@ -78,6 +78,41 @@
       "explication": "Pour Ockham, « l'homme » en général n'est qu'un concept : seuls existent les individus."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Le rasoir d'Ockham : quand deux théories expliquent aussi bien les faits, mieux vaut celle qui suppose le ___ de choses.",
+      "choix": [
+        "moins",
+        "plus",
+        "plus ancien",
+        "plus de preuves"
+      ],
+      "reponse": 0,
+      "explication": "On le résume souvent ainsi : il ne faut pas multiplier les êtres sans nécessité."
+    },
+    {
+      "phrase": "Guillaume d'Ockham était un moine ___ anglais du XIVe siècle.",
+      "choix": [
+        "franciscain",
+        "bénédictin",
+        "dominicain",
+        "jésuite"
+      ],
+      "reponse": 0,
+      "explication": "La phrase célèbre ne se trouve nulle part dans ses œuvres, mais l'idée est bien la sienne."
+    },
+    {
+      "phrase": "Le rasoir n'est pas une ___ : il indique quelle hypothèse examiner d'abord, pas laquelle est vraie.",
+      "choix": [
+        "preuve",
+        "méthode",
+        "règle utile",
+        "idée simple"
+      ],
+      "reponse": 0,
+      "explication": "La nature n'est pas obligée d'être simple, mais une explication qui ajoute des causes inutiles a peu de chances d'être la meilleure."
+    }
+  ],
   "glossaire": [
     {
       "mot": "universaux",

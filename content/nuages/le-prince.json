@@ -79,6 +79,41 @@
       "explication": "On ne peut pas empêcher la crue, mais on peut s'y préparer : c'est le rôle de la virtù."
     }
   ],
+  "complete": [
+    {
+      "phrase": "En 1512, la famille des ___ reprend le pouvoir à Florence : Machiavel est chassé, emprisonné, torturé.",
+      "choix": [
+        "Médicis",
+        "Borgia",
+        "Sforza",
+        "Habsbourg"
+      ],
+      "reponse": 0,
+      "explication": "Il écrit pourtant Le Prince en 1513 et le dédie à Laurent de Médicis, de la famille même qui l'a chassé."
+    },
+    {
+      "phrase": "Pour Machiavel, un bon prince n'a pas besoin d'être moralement bon : il doit d'abord savoir ___ le pouvoir.",
+      "choix": [
+        "garder",
+        "partager",
+        "refuser",
+        "transmettre"
+      ],
+      "reponse": 0,
+      "explication": "Machiavel ne décrit pas le souverain idéal des livres de morale : il regarde la politique telle qu'elle est."
+    },
+    {
+      "phrase": "Le prince doit être à la fois ___ pour voir les pièges, et lion pour effrayer les loups.",
+      "choix": [
+        "renard",
+        "aigle",
+        "serpent",
+        "chien"
+      ],
+      "reponse": 0,
+      "explication": "Malgré la réputation du mot « machiavélique », Machiavel était aussi un défenseur passionné des républiques."
+    }
+  ],
   "glossaire": [
     {
       "mot": "machiavélique",

@@ -83,6 +83,41 @@
       "explication": "Puis viennent « Que dois-je faire ? » et « Qu'ai-je à espérer ? »."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Kant passe toute sa vie à ___, en Prusse, sans jamais s'éloigner de sa région.",
+      "choix": [
+        "Königsberg",
+        "Berlin",
+        "Genève",
+        "Iéna"
+      ],
+      "reponse": 0,
+      "explication": "Pendant quinze ans, il y enseigne à l'université sans être payé par elle, avant d'y devenir professeur de logique et de métaphysique."
+    },
+    {
+      "phrase": "La « révolution ___ » de Kant : ce sont les choses, telles que nous les connaissons, qui se règlent sur notre esprit.",
+      "choix": [
+        "copernicienne",
+        "française",
+        "cartésienne",
+        "industrielle"
+      ],
+      "reponse": 0,
+      "explication": "Nous ne connaissons donc jamais les choses telles qu'elles sont en elles-mêmes, mais seulement telles qu'elles nous apparaissent."
+    },
+    {
+      "phrase": "Kant résume la philosophie en trois questions : Que puis-je savoir ? Que dois-je ___ ? Qu'ai-je à espérer ?",
+      "choix": [
+        "faire",
+        "croire",
+        "aimer",
+        "posséder"
+      ],
+      "reponse": 0,
+      "explication": "La première question est celle de la Critique de la raison pure, publiée en 1781, quand Kant a 57 ans."
+    }
+  ],
   "glossaire": [
     {
       "mot": "a priori",

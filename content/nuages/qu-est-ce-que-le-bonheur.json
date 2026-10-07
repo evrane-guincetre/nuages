@@ -71,6 +71,41 @@
       "explication": "Épicure cherche l'absence de douleur dans le corps et de trouble dans l'esprit."
     }
   ],
+  "complete": [
+    {
+      "phrase": "En anglais, happiness vient de hap, qui veut dire la ___.",
+      "choix": [
+        "chance",
+        "joie",
+        "santé",
+        "paix"
+      ],
+      "reponse": 0,
+      "explication": "« Bonheur » peut désigner un état d'esprit, ou une vie qui va bien pour celui qui la vit."
+    },
+    {
+      "phrase": "Pour Aristote, le bonheur est une vie ___, menée selon la vertu.",
+      "choix": [
+        "active",
+        "tranquille",
+        "solitaire",
+        "riche"
+      ],
+      "reponse": 0,
+      "explication": "Pour Épicure, c'est plutôt l'absence de douleur et de trouble ; pour les stoïciens, seule la vertu compte vraiment."
+    },
+    {
+      "phrase": "Les psychologues constatent que nous nous ___ vite aux bonnes comme aux mauvaises nouvelles.",
+      "choix": [
+        "habituons",
+        "attachons",
+        "opposons",
+        "fatiguons"
+      ],
+      "reponse": 0,
+      "explication": "Les relations qui nous soutiennent, des activités qui ont du sens et un peu de sécurité comptent souvent plus que les grandes richesses."
+    }
+  ],
   "glossaire": [
     {
       "mot": "bien-être",

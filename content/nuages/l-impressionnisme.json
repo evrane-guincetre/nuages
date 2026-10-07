@@ -84,6 +84,41 @@
       "explication": "Ils peignent en plein air pour saisir la lumière du moment."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Les impressionnistes veulent peindre dehors, sur le motif, pour saisir la ___ du moment.",
+      "choix": [
+        "lumière",
+        "foule",
+        "vitesse",
+        "nuit"
+      ],
+      "reponse": 0,
+      "explication": "À l'époque, un tableau réussi se peignait en atelier, avec soin, d'après des croquis."
+    },
+    {
+      "phrase": "En 1874, la première exposition se tient dans l'ancien atelier du photographe ___.",
+      "choix": [
+        "Nadar",
+        "Daguerre",
+        "Niépce",
+        "Atget"
+      ],
+      "reponse": 0,
+      "explication": "Monet, Renoir, Degas, Cézanne et d'autres y organisent leur propre exposition, à Paris."
+    },
+    {
+      "phrase": "Monet intitule sa vue du port du Havre à l'aube simplement ___.",
+      "choix": [
+        "Impression",
+        "Soleil levant au port",
+        "Brume",
+        "Matin"
+      ],
+      "reponse": 0,
+      "explication": "Un critique moqueur, Louis Leroy, en tire « L'exposition des impressionnistes » : la moquerie devient le nom du mouvement."
+    }
+  ],
   "glossaire": [
     {
       "mot": "plein air",

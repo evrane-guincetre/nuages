@@ -79,6 +79,41 @@
       "explication": "Toute notre dignité consiste dans la pensée."
     }
   ],
+  "complete": [
+    {
+      "phrase": "« Le cœur a ses raisons, que la raison ne connaît point » se trouve dans les ___ de Pascal.",
+      "choix": [
+        "Pensées",
+        "Essais",
+        "Méditations",
+        "Provinciales"
+      ],
+      "reponse": 0,
+      "explication": "Ce sont des notes rassemblées et publiées après sa mort."
+    },
+    {
+      "phrase": "Pascal écrit : « C'est le cœur qui sent ___, et non la raison. »",
+      "choix": [
+        "Dieu",
+        "l'amour",
+        "la beauté",
+        "le danger"
+      ],
+      "reponse": 0,
+      "explication": "Contrairement à l'usage d'aujourd'hui, Pascal ne pensait donc pas d'abord au coup de foudre amoureux."
+    },
+    {
+      "phrase": "Pour Pascal, le « cœur » désigne une connaissance directe, ___, différente du raisonnement.",
+      "choix": [
+        "intuitive",
+        "scientifique",
+        "mathématique",
+        "apprise par cœur"
+      ],
+      "reponse": 0,
+      "explication": "Grand savant, Pascal n'est pas contre la raison : il pense seulement qu'elle a des limites."
+    }
+  ],
   "glossaire": [],
   "date_debut": 1623,
   "date_fin": 1662,

@@ -92,6 +92,41 @@
       "explication": "Mélétos, Anytos et Lycon l'accusent de ne pas honorer les dieux de la cité et de corrompre la jeunesse."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Socrate n'a jamais rien ___ : on le connaît surtout par Platon, Xénophon et Aristophane.",
+      "choix": [
+        "écrit",
+        "enseigné",
+        "dit en public",
+        "lu"
+      ],
+      "reponse": 0,
+      "explication": "Le poète comique Aristophane se moque même de lui dans une pièce qui s'appelle… Les Nuées."
+    },
+    {
+      "phrase": "Socrate affirme ne rien savoir d'important : cette ___ socratique fait sa force.",
+      "choix": [
+        "ignorance",
+        "modestie feinte",
+        "sagesse divine",
+        "colère"
+      ],
+      "reponse": 0,
+      "explication": "De question en question, ses interlocuteurs découvrent que leurs définitions ne tiennent pas : c'est la réfutation."
+    },
+    {
+      "phrase": "Condamné à mort en 399 av. J.-C., Socrate aurait déclaré qu'une vie sans ___ ne vaut pas d'être vécue.",
+      "choix": [
+        "examen",
+        "amis",
+        "plaisir",
+        "liberté"
+      ],
+      "reponse": 0,
+      "explication": "Accusé d'impiété et de corrompre la jeunesse, il boit la ciguë."
+    }
+  ],
   "glossaire": [
     {
       "mot": "réfutation",

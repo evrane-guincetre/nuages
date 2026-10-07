@@ -79,6 +79,41 @@
       "explication": "Ce qui a une dignité n'a pas d'équivalent : on ne peut pas l'échanger."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Les impératifs ___ dépendent d'un but : « si tu veux réussir ton examen, travaille ».",
+      "choix": [
+        "hypothétiques",
+        "catégoriques",
+        "universels",
+        "moraux"
+      ],
+      "reponse": 0,
+      "explication": "Si je n'ai pas ce but, l'ordre ne me concerne pas. L'impératif catégorique, lui, commande sans condition."
+    },
+    {
+      "phrase": "« Agis uniquement d'après la maxime qui fait que tu peux vouloir en même temps qu'elle devienne une loi ___. »",
+      "choix": [
+        "universelle",
+        "de ton pays",
+        "écrite",
+        "divine"
+      ],
+      "reponse": 0,
+      "explication": "Avant d'agir, je me demande si la règle de mon action pourrait devenir une règle pour tous. Sinon, je ne dois pas le faire."
+    },
+    {
+      "phrase": "Kant demande de traiter l'humanité, en moi comme en autrui, toujours comme une ___, et jamais simplement comme un moyen.",
+      "choix": [
+        "fin",
+        "règle",
+        "chose",
+        "valeur marchande"
+      ],
+      "reponse": 0,
+      "explication": "Pour Kant, l'être humain a une dignité et non un prix. Il pose ce principe en 1785, dans les Fondements de la métaphysique des mœurs."
+    }
+  ],
   "glossaire": [
     {
       "mot": "hypothétiques",

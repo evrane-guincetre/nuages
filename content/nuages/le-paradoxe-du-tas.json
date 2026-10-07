@@ -68,6 +68,41 @@
       "explication": "Pour les épistémicistes, la frontière est précise mais cachée : notre ignorance est inévitable."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Ajouter un seul ___ ne semble jamais suffire à transformer ce qui n'est pas un tas en un tas.",
+      "choix": [
+        "grain",
+        "seau",
+        "kilo",
+        "caillou de plus"
+      ],
+      "reponse": 0,
+      "explication": "En répétant ce raisonnement, on conclut absurdement que même un million de grains ne feraient pas un tas."
+    },
+    {
+      "phrase": "Le paradoxe a été inventé au IVe siècle av. J.-C. par ___, un philosophe grec amateur d'énigmes.",
+      "choix": [
+        "Eubulide de Milet",
+        "Zénon d'Élée",
+        "Héraclite",
+        "Aristote"
+      ],
+      "reponse": 0,
+      "explication": "Eubulide passe aussi pour l'inventeur du paradoxe du Menteur : « je mens », est-ce vrai ou faux ?"
+    },
+    {
+      "phrase": "Le paradoxe touche tous les mots ___, comme « grand », « chauve » ou « enfant ».",
+      "choix": [
+        "vagues",
+        "savants",
+        "étrangers",
+        "anciens"
+      ],
+      "reponse": 0,
+      "explication": "Nous les employons sans difficulté, et pourtant personne ne sait dire où ils s'arrêtent."
+    }
+  ],
   "glossaire": [
     {
       "mot": "sorite",

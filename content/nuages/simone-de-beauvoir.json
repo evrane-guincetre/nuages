@@ -79,6 +79,41 @@
       "explication": "Amours « nécessaires » et amours « contingentes » : le pacte de 1929."
     }
   ],
+  "complete": [
+    {
+      "phrase": "En 1929, à 21 ans, Simone de Beauvoir réussit l'agrégation de philosophie, deuxième derrière ___.",
+      "choix": [
+        "Jean-Paul Sartre",
+        "Albert Camus",
+        "Maurice Merleau-Ponty",
+        "Raymond Aron"
+      ],
+      "reponse": 0,
+      "explication": "Elle devient la plus jeune professeure de philosophie de France. Avec Sartre, elle forme ensuite un couple libre, sans mariage."
+    },
+    {
+      "phrase": "Son roman ___ reçoit le prix Goncourt en 1954.",
+      "choix": [
+        "Les Mandarins",
+        "Le Deuxième Sexe",
+        "L'Invitée",
+        "La Nausée"
+      ],
+      "reponse": 0,
+      "explication": "Philosophe et romancière, elle reste surtout connue pour Le Deuxième Sexe (1949)."
+    },
+    {
+      "phrase": "Pour Beauvoir, la liberté ne se joue jamais dans l'abstrait, mais toujours dans une ___ concrète, parmi les autres.",
+      "choix": [
+        "situation",
+        "prière",
+        "théorie",
+        "solitude"
+      ],
+      "reponse": 0,
+      "explication": "Militante, elle s'engage pour le droit à l'avortement et contre la torture pendant la guerre d'Algérie."
+    }
+  ],
   "glossaire": [],
   "date_debut": 1908,
   "date_fin": 1986,

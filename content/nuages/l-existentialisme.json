@@ -83,6 +83,41 @@
       "explication": "On se cache derrière un rôle ou une prétendue nature pour ne pas assumer ses choix."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Le cœur de l'existentialisme tient en une formule : « l'existence précède l'___ ».",
+      "choix": [
+        "essence",
+        "action",
+        "pensée",
+        "liberté"
+      ],
+      "reponse": 0,
+      "explication": "L'être humain existe d'abord, puis se définit par ses choix et ses actes : aucune nature humaine ne lui dit d'avance qui être."
+    },
+    {
+      "phrase": "Se mentir à soi-même pour fuir sa liberté, c'est ce que Sartre appelle la « ___ ».",
+      "choix": [
+        "mauvaise foi",
+        "fausse modestie",
+        "mauvaise conscience",
+        "lâcheté morale"
+      ],
+      "reponse": 0,
+      "explication": "Être responsable de ce que l'on fait de soi-même, sans excuse possible, provoque de l'angoisse : d'où la tentation de fuir."
+    },
+    {
+      "phrase": "Le mot « existentialisme » apparaît en 1943, lancé par le philosophe ___, puis repris par Sartre.",
+      "choix": [
+        "Gabriel Marcel",
+        "Albert Camus",
+        "Martin Heidegger",
+        "Simone de Beauvoir"
+      ],
+      "reponse": 0,
+      "explication": "Après la guerre, le mouvement fait de Paris son centre. Camus et Heidegger, souvent rangés parmi les existentialistes, ont refusé l'étiquette."
+    }
+  ],
   "glossaire": [
     {
       "mot": "angoisse",

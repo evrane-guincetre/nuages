@@ -66,6 +66,41 @@
       "explication": "Cet organe hydraulique permet de démarrer, augmente le couple et amortit les vibrations."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Sur un petit rapport, comme la première, les roues tournent lentement, mais avec beaucoup de ___.",
+      "choix": [
+        "force",
+        "bruit",
+        "vitesse",
+        "chaleur"
+      ],
+      "reponse": 0,
+      "explication": "C'est parfait pour démarrer. Sur un grand rapport, les roues tournent vite, avec moins de force."
+    },
+    {
+      "phrase": "La boîte de vitesses ne crée pas de puissance : elle échange de la ___ contre de la force, ou l'inverse.",
+      "choix": [
+        "vitesse",
+        "chaleur",
+        "essence",
+        "pression"
+      ],
+      "reponse": 0,
+      "explication": "Elle utilise des engrenages de tailles différentes pour transformer la rotation du moteur."
+    },
+    {
+      "phrase": "Pour démarrer et changer de rapport, l'___ sépare un instant le moteur de la boîte.",
+      "choix": [
+        "embrayage",
+        "accélérateur",
+        "frein moteur",
+        "vilebrequin"
+      ],
+      "reponse": 0,
+      "explication": "Sans lui, il serait impossible de passer d'un engrenage à l'autre pendant que le moteur tourne."
+    }
+  ],
   "glossaire": [
     {
       "mot": "boîte de vitesses",

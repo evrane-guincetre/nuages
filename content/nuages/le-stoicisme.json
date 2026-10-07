@@ -81,6 +81,41 @@
       "explication": "Épictète, auteur du Manuel, était un ancien esclave ; Marc Aurèle était empereur."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Le mot « stoïcisme » vient du ___ (stoa) où Zénon de Kition enseignait à Athènes.",
+      "choix": [
+        "portique",
+        "jardin",
+        "temple",
+        "marché"
+      ],
+      "reponse": 0,
+      "explication": "C'était la Stoa Poikilè, un portique décoré de peintures, vers 300 av. J.-C."
+    },
+    {
+      "phrase": "Pour les stoïciens, la santé, la richesse ou la réputation sont des « ___ » : ni bonnes ni mauvaises en elles-mêmes.",
+      "choix": [
+        "indifférents",
+        "vertus",
+        "vices",
+        "biens"
+      ],
+      "reponse": 0,
+      "explication": "La seule chose vraiment bonne, c'est la vertu : le sage cherche à vivre en accord avec la nature et la raison."
+    },
+    {
+      "phrase": "Épictète résume le stoïcisme : il y a des choses qui ___ de nous, et d'autres qui n'en dépendent pas.",
+      "choix": [
+        "dépendent",
+        "viennent",
+        "parlent",
+        "s'éloignent"
+      ],
+      "reponse": 0,
+      "explication": "Ancien esclave, Épictète fait vivre cette pensée à Rome, comme Sénèque et l'empereur Marc Aurèle."
+    }
+  ],
   "glossaire": [
     {
       "mot": "indifférents",

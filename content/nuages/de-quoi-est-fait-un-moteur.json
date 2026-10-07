@@ -67,6 +67,41 @@
       "explication": "Il emmagasine de l'énergie pendant le temps moteur et la restitue ensuite."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Le bloc moteur, dans lequel sont creusés les cylindres, est fermé en haut par la ___ et en bas par le carter d'huile.",
+      "choix": [
+        "culasse",
+        "bielle",
+        "soupape",
+        "boîte de vitesses"
+      ],
+      "reponse": 0,
+      "explication": "Un joint de culasse assure l'étanchéité entre le bloc et la culasse."
+    },
+    {
+      "phrase": "Le ___, un arbre coudé, transforme le va-et-vient des pistons en rotation.",
+      "choix": [
+        "vilebrequin",
+        "arbre à cames",
+        "carter",
+        "joint de culasse"
+      ],
+      "reponse": 0,
+      "explication": "Chaque piston lui est relié par une bielle."
+    },
+    {
+      "phrase": "Les soupapes laissent entrer le mélange et sortir les gaz brûlés ; elles sont commandées par l'___.",
+      "choix": [
+        "arbre à cames",
+        "embrayage",
+        "carter d'huile",
+        "allumage"
+      ],
+      "reponse": 0,
+      "explication": "L'arbre à cames est lui-même entraîné par le vilebrequin : un moteur est une horlogerie où chaque pièce bouge au bon instant."
+    }
+  ],
   "glossaire": [
     {
       "mot": "joint de culasse",

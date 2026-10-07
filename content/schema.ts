@@ -108,6 +108,27 @@ export const nuageSchema = z.object({
     )
     .min(2)
     .max(3),
+  // Mini-jeu « Complète la suite » (après le quiz) : 2 ou 3 phrases tirées du texte, avec un
+  // ou plusieurs trous `___`. Chaque choix remplit tous les trous ; s'il y en a plusieurs,
+  // les mots d'un même choix sont séparés par « | ». `reponse` = numéro du bon choix (dès 0) ;
+  // l'ordre des boutons est mélangé à chaque partie.
+  complete: z
+    .array(
+      z
+        .object({
+          phrase: z.string().min(10).max(220).includes("___", { message: "la phrase doit contenir au moins un trou ___" }),
+          choix: z.array(z.string().min(1).max(60)).min(3).max(4),
+          reponse: z.number().int().nonnegative(),
+          explication: z.string().min(10).max(320),
+        })
+        .refine((c) => c.reponse < c.choix.length, { message: "la bonne réponse n'existe pas", path: ["reponse"] })
+        .refine((c) => c.choix.every((x) => x.split("|").length === c.phrase.split("___").length - 1), {
+          message: "chaque choix doit remplir tous les trous (mots séparés par « | »)",
+          path: ["choix"],
+        })
+    )
+    .min(2)
+    .max(3),
   glossaire: z.array(z.object({ mot: z.string(), definition: z.string().min(10) })),
   // Frise : années de début et de fin (négatives avant J.-C., pas d'année 0).
   // Sans date_debut ni epoque, le nuage est rangé dans les « Intemporels ».

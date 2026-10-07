@@ -76,6 +76,41 @@
       "explication": "Les participants préfèrent épargner les humains, le plus grand nombre et les plus jeunes."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Pour sauver cinq ouvriers, faut-il tirer le levier de l'___ et envoyer le tramway vers une voie où se trouve un seul ouvrier ?",
+      "choix": [
+        "aiguillage",
+        "frein d'urgence",
+        "alarme",
+        "signal"
+      ],
+      "reponse": 0,
+      "explication": "La plupart des gens répondent oui : mieux vaut une victime que cinq."
+    },
+    {
+      "phrase": "Sur la passerelle, presque tout le monde refuse de ___ l'homme corpulent, alors que le calcul est le même.",
+      "choix": [
+        "pousser",
+        "prévenir",
+        "retenir",
+        "suivre"
+      ],
+      "reponse": 0,
+      "explication": "Une vie contre cinq dans les deux cas : est-ce seulement le résultat qui compte, ou aussi la manière dont on agit ?"
+    },
+    {
+      "phrase": "Le dilemme a été imaginé en 1967 par la philosophe ___, puis développé par Judith Jarvis Thomson.",
+      "choix": [
+        "Philippa Foot",
+        "Hannah Arendt",
+        "Simone de Beauvoir",
+        "Iris Murdoch"
+      ],
+      "reponse": 0,
+      "explication": "C'est Judith Jarvis Thomson qui l'a baptisé « problème du tramway », dans un article de 1976."
+    }
+  ],
   "glossaire": [
     {
       "mot": "expérience de pensée",

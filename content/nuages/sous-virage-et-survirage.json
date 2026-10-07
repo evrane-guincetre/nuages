@@ -78,6 +78,41 @@
       "explication": "Freiner l'avant extérieur crée une rotation qui redresse la voiture."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Quand l'avant glisse d'abord, la voiture « tire tout droit » vers l'extérieur du virage : c'est le ___.",
+      "choix": [
+        "sous-virage",
+        "survirage",
+        "aquaplaning",
+        "tête-à-queue"
+      ],
+      "reponse": 0,
+      "explication": "Elle tourne alors moins que ce que le conducteur demande."
+    },
+    {
+      "phrase": "Si c'est l'arrière qui glisse, l'arrière chasse et la voiture peut partir en ___ : c'est le survirage.",
+      "choix": [
+        "tête-à-queue",
+        "ligne droite",
+        "marche arrière",
+        "dérapage contrôlé avant"
+      ],
+      "reponse": 0,
+      "explication": "Presque toutes les voitures de série sont conçues pour sous-virer légèrement, car une voiture survireuse devient instable."
+    },
+    {
+      "phrase": "L'___ surveille la voiture et freine une roue précise pour corriger le sous-virage ou le survirage.",
+      "choix": [
+        "ESP",
+        "ABS",
+        "embrayage",
+        "GPS"
+      ],
+      "reponse": 0,
+      "explication": "En cas de survirage, c'est surtout la roue avant extérieure qu'il freine."
+    }
+  ],
   "glossaire": [
     {
       "mot": "sous-virage",

@@ -70,6 +70,41 @@
       "explication": "Il y a toujours une petite différence, même invisible, qui fait pencher le choix."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Entre deux tas de foin parfaitement identiques, l'âne ne trouve aucune raison de choisir… et finit par mourir de ___.",
+      "choix": [
+        "faim",
+        "froid",
+        "vieillesse",
+        "peur"
+      ],
+      "reponse": 0,
+      "explication": "La vraie question est celle-ci : faut-il toujours une raison pour choisir, ou sommes-nous capables de décider sans raison ?"
+    },
+    {
+      "phrase": "L'histoire porte le nom de Jean Buridan, un philosophe français du ___ siècle, mais on ne la trouve nulle part dans ses écrits.",
+      "choix": [
+        "XIVe",
+        "XVIIe",
+        "XIIe",
+        "XVIIIe"
+      ],
+      "reponse": 0,
+      "explication": "Elle a sans doute été inventée par ses adversaires pour se moquer de sa théorie de la liberté."
+    },
+    {
+      "phrase": "Bien avant Buridan, ___ parlait déjà d'un homme aussi affamé qu'assoiffé, placé entre à manger et à boire.",
+      "choix": [
+        "Aristote",
+        "Platon",
+        "Spinoza",
+        "Leibniz"
+      ],
+      "reponse": 0,
+      "explication": "Plus tard, Spinoza et Leibniz discuteront eux aussi de cet exemple, chacun à sa manière."
+    }
+  ],
   "glossaire": [],
   "date_debut": 1300,
   "date_fin": 1358,

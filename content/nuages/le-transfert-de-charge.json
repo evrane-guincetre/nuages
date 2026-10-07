@@ -67,6 +67,41 @@
       "explication": "Une roue arrière bloquée ne tient plus la voiture latéralement."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Au freinage, la charge se reporte vers l'___ : la voiture « plonge ».",
+      "choix": [
+        "avant",
+        "arrière",
+        "extérieur",
+        "intérieur"
+      ],
+      "reponse": 0,
+      "explication": "À l'accélération, c'est l'inverse : l'arrière s'écrase et l'avant s'allège."
+    },
+    {
+      "phrase": "Un pneu tient d'autant mieux la route qu'il est ___ : une roue allégée perd plus facilement son adhérence.",
+      "choix": [
+        "appuyé",
+        "gonflé",
+        "neuf",
+        "large"
+      ],
+      "reponse": 0,
+      "explication": "C'est pourquoi des roues arrière trop freinées, alors qu'elles sont allégées, peuvent se bloquer."
+    },
+    {
+      "phrase": "Plus le centre de gravité est ___, plus le transfert de charge est important.",
+      "choix": [
+        "haut",
+        "bas",
+        "à l'avant",
+        "léger"
+      ],
+      "reponse": 0,
+      "explication": "En virage, la charge passe vers les roues situées à l'extérieur de la courbe : la voiture penche."
+    }
+  ],
   "glossaire": [
     {
       "mot": "transfert de charge",

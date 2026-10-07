@@ -79,6 +79,41 @@
       "explication": "Archimède ne demandait qu'un point fixe pour déplacer la Terre."
     }
   ],
+  "complete": [
+    {
+      "phrase": "En 1641, Descartes publie les Méditations sur la philosophie première, d'abord en ___.",
+      "choix": [
+        "latin",
+        "français",
+        "grec",
+        "néerlandais"
+      ],
+      "reponse": 0,
+      "explication": "La traduction française de 1647, faite par le duc de Luynes, a été revue et corrigée par Descartes lui-même."
+    },
+    {
+      "phrase": "Le livre se présente comme ___ méditations, une réflexion menée sur plusieurs jours.",
+      "choix": [
+        "six",
+        "trois",
+        "dix",
+        "douze"
+      ],
+      "reponse": 0,
+      "explication": "Le narrateur, « je », veut se défaire de toutes ses anciennes opinions pour tout rebâtir sur des fondations solides."
+    },
+    {
+      "phrase": "Le livre paraît accompagné d'___ de grands savants de l'époque, et des réponses de Descartes.",
+      "choix": [
+        "objections",
+        "éloges",
+        "dessins",
+        "traductions"
+      ],
+      "reponse": 0,
+      "explication": "C'est un vrai débat publié. Le livre invite aussi le lecteur à faire lui-même, pas à pas, l'expérience du doute."
+    }
+  ],
   "glossaire": [
     {
       "mot": "cogito",

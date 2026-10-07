@@ -79,6 +79,41 @@
       "explication": "« Il faut faire et rechercher le bien, et éviter le mal » : le reste en découle."
     }
   ],
+  "complete": [
+    {
+      "phrase": "À 19 ans, contre l'avis des siens, Thomas d'Aquin entre chez les ___, un ordre voué à la prédication et à l'étude.",
+      "choix": [
+        "dominicains",
+        "franciscains",
+        "bénédictins",
+        "templiers"
+      ],
+      "reponse": 0,
+      "explication": "Il enseignera ensuite la théologie à l'université de Paris."
+    },
+    {
+      "phrase": "Pour Thomas d'Aquin, la raison bien utilisée ne peut pas contredire la ___.",
+      "choix": [
+        "foi",
+        "science",
+        "loi",
+        "nature"
+      ],
+      "reponse": 0,
+      "explication": "Si un philosophe semble le faire, c'est qu'il raisonne mal : Thomas peut donc commenter Aristote sans crainte."
+    },
+    {
+      "phrase": "Dans la Somme ___, restée inachevée, il montre notamment que la raison peut prouver l'existence de Dieu.",
+      "choix": [
+        "théologique",
+        "philosophique",
+        "contre les païens",
+        "des savoirs"
+      ],
+      "reponse": 0,
+      "explication": "Il meurt en 1274 ; l'Église le proclame saint en 1323."
+    }
+  ],
   "glossaire": [
     {
       "mot": "loi naturelle",

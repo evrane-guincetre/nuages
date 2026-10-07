@@ -80,6 +80,41 @@
       "explication": "La tyrannie est la dernière étape de la dégradation des cités, après la timocratie, l'oligarchie et la démocratie."
     }
   ],
+  "complete": [
+    {
+      "phrase": "La République part d'une question : qu'est-ce que la ___ ?",
+      "choix": [
+        "justice",
+        "beauté",
+        "liberté",
+        "vérité"
+      ],
+      "reponse": 0,
+      "explication": "Et une autre : l'homme juste est-il plus heureux que l'injuste ? Socrate en discute notamment avec Glaucon et Adimante."
+    },
+    {
+      "phrase": "Pour mieux voir la justice, Socrate l'examine « en grand », dans une ___ idéale.",
+      "choix": [
+        "cité",
+        "famille",
+        "armée",
+        "école"
+      ],
+      "reponse": 0,
+      "explication": "Chacun y fait ce pour quoi il est fait : les uns produisent, d'autres défendent la cité, et les plus sages gouvernent."
+    },
+    {
+      "phrase": "L'âme humaine a trois parties : la ___, le cœur et les désirs.",
+      "choix": [
+        "raison",
+        "mémoire",
+        "volonté divine",
+        "foi"
+      ],
+      "reponse": 0,
+      "explication": "Être juste, c'est quand chaque partie joue son rôle, avec la raison aux commandes."
+    }
+  ],
   "glossaire": [
     {
       "mot": "justice",

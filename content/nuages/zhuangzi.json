@@ -72,6 +72,41 @@
       "explication": "Pour lui, la vie et la mort se suivent comme les saisons : pleurer serait ne rien comprendre au destin."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Une nuit, Zhuangzi rêve qu'il est un ___, qui voltige, content de son sort.",
+      "choix": [
+        "papillon",
+        "oiseau",
+        "poisson",
+        "dragon"
+      ],
+      "reponse": 0,
+      "explication": "Réveillé, il se demande : suis-je un homme qui a rêvé d'être un papillon, ou un papillon qui rêve d'être un homme ?"
+    },
+    {
+      "phrase": "Pour Zhuangzi, ce qui est vrai ou bon dépend souvent du ___ d'où l'on regarde.",
+      "choix": [
+        "point de vue",
+        "pays",
+        "moment de la journée",
+        "maître"
+      ],
+      "reponse": 0,
+      "explication": "Plutôt que de s'accrocher à des règles figées, il invite à vivre avec souplesse, en accord avec la nature."
+    },
+    {
+      "phrase": "On range Zhuangzi, avec Laozi, parmi les grandes figures du ___.",
+      "choix": [
+        "taoïsme",
+        "confucianisme",
+        "bouddhisme",
+        "légisme"
+      ],
+      "reponse": 0,
+      "explication": "Son livre, plein d'humour et de paradoxes, porte son nom : « Maître Zhuang »."
+    }
+  ],
   "glossaire": [
     {
       "mot": "perspectivisme",

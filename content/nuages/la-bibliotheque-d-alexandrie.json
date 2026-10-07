@@ -79,6 +79,41 @@
       "explication": "Les Pinakes, en 120 livres, classaient les auteurs et les œuvres par genre."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Les livres de la bibliothèque d'Alexandrie étaient écrits sur des rouleaux de ___.",
+      "choix": [
+        "papyrus",
+        "parchemin relié",
+        "papier de riz",
+        "tablettes d'argile"
+      ],
+      "reponse": 0,
+      "explication": "Le papyrus s'abîme avec l'humidité et le temps : sans copies régulières, les livres disparaissent."
+    },
+    {
+      "phrase": "On accuse souvent ___, dont les soldats mettent le feu au port en 48 av. J.-C.",
+      "choix": [
+        "Jules César",
+        "Alexandre le Grand",
+        "Néron",
+        "Cléopâtre"
+      ],
+      "reponse": 0,
+      "explication": "D'autres suspects ont été désignés ensuite : des empereurs romains, des chrétiens, un calife arabe."
+    },
+    {
+      "phrase": "Pour beaucoup d'historiens, il n'y a pas eu un seul grand incendie, mais une ___ disparition.",
+      "choix": [
+        "lente",
+        "soudaine",
+        "mystérieuse",
+        "volontaire"
+      ],
+      "reponse": 0,
+      "explication": "Sans argent ni volonté pour recopier les livres, une bibliothèque meurt d'elle-même."
+    }
+  ],
   "glossaire": [
     {
       "mot": "Mouseion",

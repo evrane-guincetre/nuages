@@ -83,6 +83,41 @@
       "explication": "Diderot le découvre en 1764, trop tard pour tout réimprimer."
     }
   ],
+  "complete": [
+    {
+      "phrase": "En 1747, Denis Diderot et le mathématicien ___ prennent la direction de l'Encyclopédie.",
+      "choix": [
+        "d'Alembert",
+        "Voltaire",
+        "Rousseau",
+        "Montesquieu"
+      ],
+      "reponse": 0,
+      "explication": "Au départ, le libraire Le Breton voulait seulement traduire en français l'encyclopédie anglaise de Chambers."
+    },
+    {
+      "phrase": "Pour décrire les métiers et les techniques, Diderot va lui-même se renseigner dans les ___ parisiens.",
+      "choix": [
+        "ateliers",
+        "salons",
+        "cafés",
+        "théâtres"
+      ],
+      "reponse": 0,
+      "explication": "L'Encyclopédie veut rassembler toutes les connaissances de son temps : les sciences, les arts, et aussi les métiers."
+    },
+    {
+      "phrase": "L'Encyclopédie n'est pas seulement un dictionnaire : c'est une « ___ » pour répandre les idées des Lumières.",
+      "choix": [
+        "machine de guerre",
+        "bibliothèque secrète",
+        "école du peuple",
+        "arme du roi"
+      ],
+      "reponse": 0,
+      "explication": "C'est pourquoi elle est attaquée, condamnée puis interdite de vente : ses auteurs doivent ruser avec la censure pendant vingt ans."
+    }
+  ],
   "glossaire": [
     {
       "mot": "renvois",

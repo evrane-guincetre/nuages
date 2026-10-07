@@ -71,6 +71,41 @@
       "explication": "Le Traité sur la tolérance paraît en 1763, à l'occasion de la mort de Jean Calas."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Pour Kant, les Lumières sont la sortie de l'homme hors de l'état de « ___ » dont il est lui-même responsable.",
+      "choix": [
+        "minorité",
+        "pauvreté",
+        "servitude",
+        "ignorance divine"
+      ],
+      "reponse": 0,
+      "explication": "Il s'agit de l'incapacité de penser par soi-même sans être dirigé par un autre. Kant écrit cette définition en 1784."
+    },
+    {
+      "phrase": "La devise des Lumières est latine : Sapere aude, « aie le ___ de te servir de ta propre intelligence ».",
+      "choix": [
+        "courage",
+        "droit",
+        "temps",
+        "plaisir"
+      ],
+      "reponse": 0,
+      "explication": "Pour les Lumières, personne ne doit penser à notre place : ni un roi, ni un prêtre, ni un livre."
+    },
+    {
+      "phrase": "En France, Voltaire, Diderot ou ___ sont les figures les plus connues des Lumières.",
+      "choix": [
+        "Montesquieu",
+        "Descartes",
+        "Pascal",
+        "Montaigne"
+      ],
+      "reponse": 0,
+      "explication": "Ils défendent la tolérance religieuse, les droits des individus et la séparation des pouvoirs."
+    }
+  ],
   "glossaire": [],
   "epoque": "Lumières",
   "date_debut": 1680,

@@ -92,6 +92,41 @@
       "explication": "Dans les Méditations, il écrit que la proposition « je suis, j'existe » est nécessairement vraie chaque fois qu'il la conçoit."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Pour trouver une vérité certaine, Descartes décide de ___ de tout ce qui peut être mis en doute.",
+      "choix": [
+        "douter",
+        "se moquer",
+        "s'éloigner",
+        "tout oublier"
+      ],
+      "reponse": 0,
+      "explication": "Nos sens nous trompent parfois, et les pensées de la veille peuvent aussi venir en rêve : rien de tout cela n'est absolument sûr."
+    },
+    {
+      "phrase": "Au moment même où il doute, Descartes ___ : et pour cela, il faut bien qu'il soit quelque chose.",
+      "choix": [
+        "pense",
+        "dort",
+        "rêve",
+        "parle"
+      ],
+      "reponse": 0,
+      "explication": "D'où la formule « je pense, donc je suis », dont il fait « le premier principe de la philosophie »."
+    },
+    {
+      "phrase": "La version latine, cogito, ergo sum, n'apparaît qu'en ___, dans les Principes de la philosophie.",
+      "choix": [
+        "1644",
+        "1637",
+        "1600",
+        "1789"
+      ],
+      "reponse": 0,
+      "explication": "En 1637, dans le Discours de la méthode, Descartes avait d'abord écrit la formule en français."
+    }
+  ],
   "glossaire": [
     {
       "mot": "cogito",

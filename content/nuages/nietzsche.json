@@ -79,6 +79,41 @@
       "explication": "Un montage de notes qui donne une image trompeuse de sa pensée."
     }
   ],
+  "complete": [
+    {
+      "phrase": "À 24 ans, Nietzsche devient professeur de ___ classique à l'université de Bâle.",
+      "choix": [
+        "philologie",
+        "théologie",
+        "médecine",
+        "musique"
+      ],
+      "reponse": 0,
+      "explication": "C'était le plus jeune jamais nommé à ce poste. Malade, il doit quitter l'université en 1879."
+    },
+    {
+      "phrase": "« Dieu est mort » constate que la foi chrétienne ne peut plus servir de fondement à nos ___.",
+      "choix": [
+        "valeurs",
+        "sciences",
+        "lois civiles",
+        "rêves"
+      ],
+      "reponse": 0,
+      "explication": "D'où la question : si Dieu est mort, d'où viendra désormais le sens de nos vies et de notre morale ?"
+    },
+    {
+      "phrase": "Nietzsche rêve d'hommes capables de ___ de nouvelles valeurs.",
+      "choix": [
+        "créer",
+        "interdire",
+        "oublier",
+        "copier"
+      ],
+      "reponse": 0,
+      "explication": "Il critique la morale traditionnelle, qu'il accuse de rabaisser la vie."
+    }
+  ],
   "glossaire": [
     {
       "mot": "volonté de puissance",

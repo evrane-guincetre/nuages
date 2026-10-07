@@ -75,6 +75,41 @@
       "explication": "Il naît à Paris en 1858 et étudie ensuite à Munich."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Dans un moteur Diesel, le carburant s'enflamme tout seul au contact de l'air très ___ par la compression.",
+      "choix": [
+        "chaud",
+        "froid",
+        "humide",
+        "pur"
+      ],
+      "reponse": 0,
+      "explication": "Pas besoin de bougie ni d'étincelle : on parle d'allumage par compression."
+    },
+    {
+      "phrase": "Rudolf Diesel est né à ___ en 1858 ; il dépose son brevet en 1893.",
+      "choix": [
+        "Paris",
+        "Munich",
+        "Berlin",
+        "Vienne"
+      ],
+      "reponse": 0,
+      "explication": "En 1897, son moteur atteint un rendement de 26 %, quand les machines à vapeur plafonnaient autour de 10 %."
+    },
+    {
+      "phrase": "Plus lourd et plus cher à fabriquer, le Diesel est aussi plus ___ et moins coûteux à faire fonctionner.",
+      "choix": [
+        "robuste",
+        "bruyant",
+        "léger",
+        "rapide"
+      ],
+      "reponse": 0,
+      "explication": "Il conquiert les navires, les camions, les trains, puis les voitures."
+    }
+  ],
   "glossaire": [
     {
       "mot": "allumage par compression",

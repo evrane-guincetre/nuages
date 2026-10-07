@@ -75,6 +75,41 @@
       "explication": "Pour Hobbes, la liberté est l'absence d'obstacles extérieurs : c'est une position compatibiliste."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Avoir son libre arbitre, c'est être la vraie source de ses actes, et pouvoir, au moment de décider, faire ___.",
+      "choix": [
+        "autrement",
+        "ce qu'on nous dit",
+        "le bien",
+        "n'importe quoi"
+      ],
+      "reponse": 0,
+      "explication": "Cette idée paraît évidente, mais elle pose un gros problème si tout ce qui arrive est causé par ce qui s'est passé avant."
+    },
+    {
+      "phrase": "L'idée que tout est entièrement causé par le passé et par les lois de la nature s'appelle le ___.",
+      "choix": [
+        "déterminisme",
+        "hasard",
+        "fatalisme heureux",
+        "scepticisme"
+      ],
+      "reponse": 0,
+      "explication": "Pour certains philosophes, liberté et déterminisme peuvent aller ensemble ; pour d'autres, le libre arbitre est une illusion."
+    },
+    {
+      "phrase": "Sans libre arbitre, peut-on encore ___ ou féliciter quelqu'un pour ce qu'il a fait ?",
+      "choix": [
+        "blâmer",
+        "comprendre",
+        "aimer",
+        "connaître"
+      ],
+      "reponse": 0,
+      "explication": "C'est tout l'enjeu : la responsabilité morale semble supposer que nous soyons libres."
+    }
+  ],
   "glossaire": [
     {
       "mot": "déterminisme",

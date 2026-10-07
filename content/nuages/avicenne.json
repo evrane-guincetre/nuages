@@ -66,6 +66,41 @@
       "explication": "Selon son autobiographie, un court traité d'al-Farabi lui a enfin fait comprendre le but de la Métaphysique."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Le ___ d'Avicenne sera enseigné en Europe et dans le monde islamique jusqu'au début de l'époque moderne.",
+      "choix": [
+        "Canon de la médecine",
+        "livre de La Guérison",
+        "Discours de la méthode",
+        "traité des Entretiens"
+      ],
+      "reponse": 0,
+      "explication": "Médecin à la cour des souverains, puis vizir, Avicenne mène une vie agitée de ville en ville, mais écrit une œuvre immense."
+    },
+    {
+      "phrase": "Avec l'« homme ___ », Avicenne imagine qu'un homme privé de tous ses sens saurait quand même qu'il existe.",
+      "choix": [
+        "volant",
+        "endormi",
+        "aveugle",
+        "enchaîné"
+      ],
+      "reponse": 0,
+      "explication": "Cette expérience de pensée veut montrer que l'âme a conscience d'elle-même sans passer par le corps."
+    },
+    {
+      "phrase": "L'influence d'Avicenne sur la pensée médiévale n'a été dépassée que par celle d'___.",
+      "choix": [
+        "Aristote",
+        "Platon",
+        "Socrate",
+        "Confucius"
+      ],
+      "reponse": 0,
+      "explication": "Avicenne connaissait Aristote par des traductions en arabe, et il a bâti à partir de lui son propre système."
+    }
+  ],
   "glossaire": [
     {
       "mot": "expérience de pensée",

@@ -78,6 +78,41 @@
       "explication": "Guidé par le bon exemple et les rites, le peuple a honte de mal faire et devient vertueux."
     }
   ],
+  "complete": [
+    {
+      "phrase": "« Confucius » est la forme latine de Kong Fuzi, qui veut dire « ___ Kong ».",
+      "choix": [
+        "Maître",
+        "Prince",
+        "Sage",
+        "Père"
+      ],
+      "reponse": 0,
+      "explication": "Ce nom a été inventé bien plus tard par des missionnaires européens : son vrai nom était Kong Qiu."
+    },
+    {
+      "phrase": "Pour Confucius, la vertu la plus haute est le ren, l'___, la bienveillance envers les autres.",
+      "choix": [
+        "humanité",
+        "obéissance",
+        "richesse",
+        "courage"
+      ],
+      "reponse": 0,
+      "explication": "Elle s'exprime à travers les li, les rites et les règles de politesse."
+    },
+    {
+      "phrase": "Après sa mort, ses disciples rassemblent ses paroles dans un livre : les ___.",
+      "choix": [
+        "Entretiens",
+        "Analectes de Lu",
+        "Dialogues",
+        "Pensées"
+      ],
+      "reponse": 0,
+      "explication": "Ses leçons deviendront la base de l'éducation et de l'État en Chine pendant plus de deux mille ans."
+    }
+  ],
   "glossaire": [
     {
       "mot": "ren",

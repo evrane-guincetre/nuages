@@ -84,6 +84,41 @@
       "explication": "« Chacun appelle barbarie ce qui n'est pas de son usage. »"
     }
   ],
+  "complete": [
+    {
+      "phrase": "Enfant, Montaigne apprend le ___ comme une langue maternelle : personne n'a le droit de lui parler autrement.",
+      "choix": [
+        "latin",
+        "grec",
+        "gascon",
+        "italien"
+      ],
+      "reponse": 0,
+      "explication": "Devenu magistrat à Bordeaux, il s'y lie d'une amitié profonde avec Étienne de La Boétie."
+    },
+    {
+      "phrase": "La devise de Montaigne tient en trois mots : « Que ___-je ? »",
+      "choix": [
+        "sais",
+        "dois",
+        "veux",
+        "crois"
+      ],
+      "reponse": 0,
+      "explication": "Pour lui, l'important n'est pas d'accumuler du savoir, mais d'exercer son propre jugement."
+    },
+    {
+      "phrase": "Les ___, publiés pour la première fois en 1580, ont fait de leur titre un genre littéraire.",
+      "choix": [
+        "Essais",
+        "Pensées",
+        "Maximes",
+        "Méditations"
+      ],
+      "reponse": 0,
+      "explication": "Montaigne y parle de tout, de l'amitié aux cannibales, et surtout de lui-même avec ses contradictions."
+    }
+  ],
   "glossaire": [
     {
       "mot": "Essais",

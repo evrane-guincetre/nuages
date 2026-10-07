@@ -143,6 +143,14 @@ async function main() {
       if (new Set(q.choix).size !== q.choix.length) err(n.id, `quiz ${i + 1} : choix en double`);
     });
 
+    // Mini-jeu « Complète la suite » : la bonne réponse doit se retrouver dans le texte du nuage
+    const texteComplet = norm([n.minute, ...n.approfondissement.flatMap((s) => [s.texte, s.saviez_vous ?? ""])].join(" "));
+    n.complete.forEach((c, i) => {
+      if (new Set(c.choix.map(norm)).size !== c.choix.length) err(n.id, `complète la suite ${i + 1} : choix en double`);
+      const bons = c.choix[c.reponse]?.split("|").map((m) => norm(m.trim())) ?? [];
+      for (const b of bons) if (b && !texteComplet.includes(b)) avert(n.id, `complète la suite ${i + 1} : « ${b} » n'apparaît pas tel quel dans le texte`);
+    });
+
     // Glossaire : chaque [[mot]] doit avoir sa définition
     const textes = [n.minute, ...n.approfondissement.flatMap((s) => [s.texte, s.saviez_vous ?? ""])];
     const definis = new Set(n.glossaire.map((g) => norm(g.mot)));

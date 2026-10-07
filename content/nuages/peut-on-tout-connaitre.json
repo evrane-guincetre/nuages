@@ -71,6 +71,41 @@
       "explication": "Aucun système formel cohérent contenant un peu d'arithmétique ne peut tout prouver."
     }
   ],
+  "complete": [
+    {
+      "phrase": "L'intelligence imaginée par ___ connaîtrait toutes les forces de la nature et pourrait tout calculer.",
+      "choix": [
+        "Laplace",
+        "Descartes",
+        "Newton",
+        "Kant"
+      ],
+      "reponse": 0,
+      "explication": "Pour elle, rien ne serait incertain : l'avenir comme le passé seraient sous ses yeux."
+    },
+    {
+      "phrase": "Selon Heisenberg (1927), on ne peut pas connaître en même temps, parfaitement, la position et la ___ d'une particule.",
+      "choix": [
+        "vitesse",
+        "couleur",
+        "masse",
+        "charge"
+      ],
+      "reponse": 0,
+      "explication": "En 1931, Gödel montre aussi que tout système logique assez riche contient des énoncés ni démontrables ni réfutables."
+    },
+    {
+      "phrase": "Ces limites ne viennent pas d'un manque d'effort ou d'___ : elles semblent inscrites dans la nature même du savoir.",
+      "choix": [
+        "instruments",
+        "argent",
+        "courage",
+        "temps"
+      ],
+      "reponse": 0,
+      "explication": "Faut-il désespérer pour autant ? Savoir où s'arrête notre savoir, c'est aussi une connaissance."
+    }
+  ],
   "glossaire": [
     {
       "mot": "incertitude",

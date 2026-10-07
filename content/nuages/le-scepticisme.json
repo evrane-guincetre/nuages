@@ -72,6 +72,41 @@
       "explication": "Comme l'éponge réussit l'écume par hasard, le sceptique trouve la paix en renonçant à trancher."
     }
   ],
+  "complete": [
+    {
+      "phrase": "En grec, le skeptikos n'est pas d'abord celui qui doute, mais celui qui ___, qui cherche.",
+      "choix": [
+        "examine",
+        "refuse",
+        "croit",
+        "se tait"
+      ],
+      "reponse": 0,
+      "explication": "Le scepticisme antique est une manière de chercher sans jamais s'arrêter à une certitude. Son fondateur, Pyrrhon d'Élis, n'a rien écrit."
+    },
+    {
+      "phrase": "Face à des arguments de même force, le sceptique suspend son jugement : c'est l'___.",
+      "choix": [
+        "épochè",
+        "ataraxie",
+        "aporie",
+        "anamnèse"
+      ],
+      "reponse": 0,
+      "explication": "Comme aucun argument ne l'emporte, il renonce à trancher."
+    },
+    {
+      "phrase": "Pour les sceptiques, ce qui trouble l'esprit, ce n'est pas le doute, mais l'attachement à des ___.",
+      "choix": [
+        "certitudes",
+        "richesses",
+        "plaisirs",
+        "amis"
+      ],
+      "reponse": 0,
+      "explication": "En renonçant à trancher, le sceptique trouve la tranquillité de l'esprit, l'ataraxie."
+    }
+  ],
   "glossaire": [
     {
       "mot": "épochè",

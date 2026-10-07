@@ -80,6 +80,41 @@
       "explication": "Une nouvelle traduction complète est parue en 2010."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Pour Beauvoir, dans nos sociétés, l'homme est pensé comme l'être essentiel, et la femme comme l'« ___ ».",
+      "choix": [
+        "Autre",
+        "égale",
+        "mère",
+        "inconnue"
+      ],
+      "reponse": 0,
+      "explication": "La femme est définie par rapport à l'homme : c'est la thèse centrale du Deuxième Sexe, publié en 1949."
+    },
+    {
+      "phrase": "« On ne naît pas femme : on le ___. »",
+      "choix": [
+        "devient",
+        "choisit",
+        "subit",
+        "reste"
+      ],
+      "reponse": 0,
+      "explication": "Être une femme n'est pas un simple fait biologique : c'est une destinée imposée par la société, l'histoire, l'économie et les mythes."
+    },
+    {
+      "phrase": "L'idée du livre vient à Beauvoir en 1946, dans un ___ parisien.",
+      "choix": [
+        "café",
+        "musée",
+        "théâtre",
+        "amphithéâtre"
+      ],
+      "reponse": 0,
+      "explication": "C'était au café des Deux Magots. À sa sortie, le livre fait scandale, puis devient un texte fondateur de la pensée féministe."
+    }
+  ],
   "glossaire": [
     {
       "mot": "Autre",

@@ -67,6 +67,41 @@
       "explication": "Environ trois quarts de cheval à 400 tours par minute."
     }
   ],
+  "complete": [
+    {
+      "phrase": "La voiture brevetée par Carl Benz en 1886 est un ___ : deux grandes roues à l'arrière, une petite à l'avant.",
+      "choix": [
+        "tricycle",
+        "quadricycle",
+        "fardier",
+        "side-car"
+      ],
+      "reponse": 0,
+      "explication": "Son moteur à un cylindre et à quatre temps, alimenté à l'essence, développe moins d'un cheval."
+    },
+    {
+      "phrase": "Le brevet de Benz est considéré comme l'« acte de ___ » de l'automobile.",
+      "choix": [
+        "naissance",
+        "décès",
+        "propriété",
+        "baptême"
+      ],
+      "reponse": 0,
+      "explication": "Contrairement au fardier de Cugnot, lourd et à vapeur, sa voiture est légère et mue par un moteur à combustion interne."
+    },
+    {
+      "phrase": "En 1888, ___ prend le volant sans prévenir et parcourt une centaine de kilomètres avec ses deux fils.",
+      "choix": [
+        "Bertha Benz",
+        "Henry Ford",
+        "Gottlieb Daimler",
+        "Carl Benz"
+      ],
+      "reponse": 0,
+      "explication": "Elle prouve au monde que l'automobile peut servir. En 2011, l'UNESCO a inscrit le brevet au registre de la Mémoire du monde."
+    }
+  ],
   "glossaire": [],
   "date_debut": 1886,
   "date_affichee": "1886",

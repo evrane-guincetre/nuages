@@ -80,6 +80,41 @@
       "explication": "Sans lien causal avec de vraies cuves, son mot « cuve » ne les désigne pas : la phrase se réfute elle-même."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Même en rêve, deux et trois font cinq : les ___ résistent au doute du rêve.",
+      "choix": [
+        "mathématiques",
+        "souvenirs",
+        "couleurs",
+        "sens"
+      ],
+      "reponse": 0,
+      "explication": "Pour pouvoir douter aussi des mathématiques, Descartes imagine alors un « mauvais génie » aussi rusé que puissant."
+    },
+    {
+      "phrase": "L'hypothèse du malin génie ne prétend pas que ce trompeur ___ : c'est un outil pour trouver ce qui résiste au doute.",
+      "choix": [
+        "existe",
+        "ment",
+        "est méchant",
+        "est Dieu"
+      ],
+      "reponse": 0,
+      "explication": "Descartes précise d'ailleurs qu'il ne suppose pas que Dieu, « très bon » et « source de vérité », le trompe."
+    },
+    {
+      "phrase": "Si le génie me trompe, c'est que j'___ pour être trompé : « Je suis, j'existe ».",
+      "choix": [
+        "existe",
+        "rêve",
+        "obéis",
+        "souffre"
+      ],
+      "reponse": 0,
+      "explication": "C'est la première certitude. Aujourd'hui, on parle plutôt d'un cerveau dans une cuve, relié à un ordinateur."
+    }
+  ],
   "glossaire": [
     {
       "mot": "suspendre son jugement",

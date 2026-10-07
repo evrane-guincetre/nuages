@@ -89,6 +89,41 @@
       "explication": "Une variation, même légère, qui est utile augmente les chances de survivre et de se reproduire."
     }
   ],
+  "complete": [
+    {
+      "phrase": "De 1831 à 1836, Darwin fait le tour du monde comme naturaliste à bord du ___.",
+      "choix": [
+        "HMS Beagle",
+        "Mayflower",
+        "Titanic",
+        "Victory"
+      ],
+      "reponse": 0,
+      "explication": "Dans les îles Galápagos, les pinsons l'intriguent. Il réfléchit ensuite pendant plus de vingt ans avant de publier."
+    },
+    {
+      "phrase": "Pour Darwin, les espèces ne sont pas fixes : elles se transforment lentement, sous l'effet de la sélection ___.",
+      "choix": [
+        "naturelle",
+        "divine",
+        "humaine",
+        "du hasard"
+      ],
+      "reponse": 0,
+      "explication": "Les individus dont les variations sont utiles survivent et se reproduisent mieux, et transmettent ces traits à leurs descendants."
+    },
+    {
+      "phrase": "En 1859, Darwin publie ___, un immense succès et un scandale.",
+      "choix": [
+        "L'Origine des espèces",
+        "La Filiation de l'homme",
+        "Le Voyage du Beagle",
+        "L'Arbre de la vie"
+      ],
+      "reponse": 0,
+      "explication": "Le livre contredit l'idée d'une création de chaque espèce par Dieu. En 1871, Darwin applique sa théorie à l'être humain dans La Filiation de l'homme."
+    }
+  ],
   "glossaire": [
     {
       "mot": "sélection naturelle",

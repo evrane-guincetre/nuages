@@ -74,6 +74,41 @@
       "explication": "Une règle de prudence quand on ignore ce qui va nous arriver."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Derrière le voile d'ignorance, vous ne savez pas quelle ___ vous occuperez dans la société.",
+      "choix": [
+        "place",
+        "langue",
+        "religion d'État",
+        "ville"
+      ],
+      "reponse": 0,
+      "explication": "Riche ou pauvre, homme ou femme, en bonne santé ou non : impossible de choisir des règles qui vous avantagent."
+    },
+    {
+      "phrase": "Rawls appelle cette expérience de pensée la « position ___ », dans Théorie de la justice (1971).",
+      "choix": [
+        "originelle",
+        "neutre",
+        "idéale",
+        "naturelle"
+      ],
+      "reponse": 0,
+      "explication": "Le voile oblige à choisir de façon impartiale, comme si l'on pouvait être n'importe qui."
+    },
+    {
+      "phrase": "Selon Rawls, on n'accepterait des inégalités que si elles profitent aussi aux plus ___.",
+      "choix": [
+        "défavorisés",
+        "méritants",
+        "riches",
+        "nombreux"
+      ],
+      "reponse": 0,
+      "explication": "C'est le second principe. Le premier garantit à tous les mêmes libertés de base. Après tout, le plus défavorisé, ce pourrait être vous."
+    }
+  ],
   "glossaire": [
     {
       "mot": "expérience de pensée",

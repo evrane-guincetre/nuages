@@ -79,6 +79,41 @@
       "explication": "Dieu, la vérité, la morale perdent leur force : c'est la crise du nihilisme."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Le mot « nihilisme » vient du latin nihil, qui veut dire « ___ ».",
+      "choix": [
+        "rien",
+        "nuit",
+        "nouveau",
+        "néant de Dieu"
+      ],
+      "reponse": 0,
+      "explication": "C'est l'idée que toutes les valeurs sont sans fondement et que la vie n'a pas de sens en elle-même."
+    },
+    {
+      "phrase": "Le mot devient célèbre en 1862 avec Pères et Enfants, roman de ___, dont le héros Bazarov se dit « nihiliste ».",
+      "choix": [
+        "Tourgueniev",
+        "Dostoïevski",
+        "Tolstoï",
+        "Pouchkine"
+      ],
+      "reponse": 0,
+      "explication": "Bazarov ne s'incline devant aucune autorité et rejette tout principe qu'il n'a pas examiné lui-même."
+    },
+    {
+      "phrase": "Pour Nietzsche, il fallait surmonter le nihilisme en apprenant à dire « ___ » à la vie.",
+      "choix": [
+        "oui",
+        "adieu",
+        "non",
+        "pardon"
+      ],
+      "reponse": 0,
+      "explication": "Il voyait le nihilisme comme la plus grande crise qui attendait la civilisation occidentale."
+    }
+  ],
   "glossaire": [
     {
       "mot": "nihilisme",

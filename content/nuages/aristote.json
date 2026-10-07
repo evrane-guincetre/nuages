@@ -80,6 +80,41 @@
       "explication": "Il fonde le Lycée en 335 av. J.-C., dans un lieu consacré à Apollon Lykeios."
     }
   ],
+  "complete": [
+    {
+      "phrase": "À dix-sept ans, Aristote entre à l'___ de Platon, à Athènes, et y reste vingt ans.",
+      "choix": [
+        "Académie",
+        "Lycée",
+        "Portique",
+        "école du Jardin"
+      ],
+      "reponse": 0,
+      "explication": "Il y reste jusqu'à la mort de son maître. Plus tard, en 335 av. J.-C., il fonde sa propre école à Athènes : le Lycée."
+    },
+    {
+      "phrase": "Contrairement à Platon, Aristote ne cherche pas la vérité dans un monde d'Idées séparé : il part de ce que l'on ___.",
+      "choix": [
+        "observe",
+        "imagine",
+        "révèle par la prière",
+        "rêve"
+      ],
+      "reponse": 0,
+      "explication": "Sa curiosité est immense : il étudie même les animaux comme un véritable biologiste."
+    },
+    {
+      "phrase": "Pour Aristote, le but de la vie humaine est le ___, qu'on atteint en agissant selon la vertu.",
+      "choix": [
+        "bonheur",
+        "plaisir",
+        "pouvoir",
+        "savoir"
+      ],
+      "reponse": 0,
+      "explication": "Il invente aussi la première logique formelle, le syllogisme."
+    }
+  ],
   "glossaire": [
     {
       "mot": "Lycée",

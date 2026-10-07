@@ -77,6 +77,41 @@
       "explication": "Faux : la maxime existait déjà à Delphes ; Socrate en a fait une règle de vie."
     }
   ],
+  "complete": [
+    {
+      "phrase": "« Connais-toi toi-même » était inscrit dans le temple d'___ à Delphes, où les Grecs venaient consulter l'oracle.",
+      "choix": [
+        "Apollon",
+        "Athéna",
+        "Zeus",
+        "Dionysos"
+      ],
+      "reponse": 0,
+      "explication": "Selon la tradition, ce sont les Sept Sages de la Grèce qui l'y auraient fait graver."
+    },
+    {
+      "phrase": "La maxime était accompagnée d'une autre, tout aussi courte : « Rien de ___ ».",
+      "choix": [
+        "trop",
+        "nouveau",
+        "caché",
+        "facile"
+      ],
+      "reponse": 0,
+      "explication": "Ces mots ne viennent donc pas de Socrate, même si on les lui prête souvent."
+    },
+    {
+      "phrase": "Se connaître, c'est d'abord reconnaître ses limites : savoir ce qu'on ___.",
+      "choix": [
+        "ignore",
+        "possède",
+        "désire",
+        "craint"
+      ],
+      "reponse": 0,
+      "explication": "Socrate en a fait une règle de vie : il disait n'avoir pas le temps d'étudier les vieilles légendes, car il essayait encore de se connaître lui-même."
+    }
+  ],
   "glossaire": [
     {
       "mot": "gnôthi seauton",

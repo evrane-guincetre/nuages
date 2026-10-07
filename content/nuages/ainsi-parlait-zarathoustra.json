@@ -79,6 +79,41 @@
       "explication": "Sur chacune de ses écailles brille une valeur ancienne : « Tu dois ! »"
     }
   ],
+  "complete": [
+    {
+      "phrase": "Zarathoustra annonce : « Je vous enseigne le ___. L'homme est quelque chose qui doit être surmonté. »",
+      "choix": [
+        "Surhumain",
+        "dernier homme",
+        "bonheur tranquille",
+        "retour à Dieu"
+      ],
+      "reponse": 0,
+      "explication": "Le Surhumain est un idéal : un être capable de créer lui-même ses valeurs, maintenant que Dieu n'est plus là pour les garantir."
+    },
+    {
+      "phrase": "La foule préfère le « ___ », qui ne désire plus rien de grand et se contente d'un petit bonheur tranquille.",
+      "choix": [
+        "dernier homme",
+        "Surhumain",
+        "vieil ermite",
+        "lion"
+      ],
+      "reponse": 0,
+      "explication": "Au lieu d'être horrifiée, la foule réclame même : « Donne-nous ce dernier homme ! » Zarathoustra comprend qu'il n'est pas « la bouche qu'il faut à ces oreilles »."
+    },
+    {
+      "phrase": "Avant de redescendre parmi les hommes, Zarathoustra a passé ___ ans seul dans la montagne, avec son aigle et son serpent.",
+      "choix": [
+        "dix",
+        "trois",
+        "quarante",
+        "vingt"
+      ],
+      "reponse": 0,
+      "explication": "En redescendant, il s'étonne qu'un vieil ermite n'ait pas encore appris que « Dieu est mort »."
+    }
+  ],
   "glossaire": [],
   "date_debut": 1883,
   "date_fin": 1885,

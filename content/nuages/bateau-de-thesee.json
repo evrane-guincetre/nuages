@@ -92,6 +92,41 @@
       "explication": "Non : pour cette position, un objet ne survit pas à la perte d'une seule de ses parties."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Pour entretenir le navire de Thésée, les Athéniens retiraient les vieilles ___ et les remplaçaient par des neuves.",
+      "choix": [
+        "planches",
+        "voiles",
+        "rames",
+        "statues"
+      ],
+      "reponse": 0,
+      "explication": "L'écrivain grec Plutarque raconte que ce bateau devint un exemple célèbre chez les philosophes : était-il toujours le même ?"
+    },
+    {
+      "phrase": "Au XVIIe siècle, ___ complique l'énigme : et si l'on remontait le navire d'origine avec toutes les vieilles planches ?",
+      "choix": [
+        "Thomas Hobbes",
+        "Plutarque",
+        "René Descartes",
+        "Démétrios de Phalère"
+      ],
+      "reponse": 0,
+      "explication": "Il y aurait alors deux bateaux, et il faudrait décider lequel des deux est le vrai."
+    },
+    {
+      "phrase": "Derrière ce casse-tête se cache une grande question : qu'est-ce qui fait qu'une chose reste la ___ au fil du temps ?",
+      "choix": [
+        "même",
+        "plus belle",
+        "plus utile",
+        "plus ancienne"
+      ],
+      "reponse": 0,
+      "explication": "Pour certains philosophes, tout dépendrait même de la façon dont nous choisissons d'employer le mot « même »."
+    }
+  ],
   "glossaire": [
     {
       "mot": "quadridimensionnalisme",

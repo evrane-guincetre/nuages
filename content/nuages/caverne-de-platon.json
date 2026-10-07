@@ -92,6 +92,41 @@
       "explication": "Faux : l'éducation est « l'art de tourner » le regard de l'âme vers ce qui est vrai."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Les prisonniers de la caverne ne voient que les ___ des objets sur la paroi, et les prennent pour la réalité.",
+      "choix": [
+        "ombres",
+        "reflets dans l'eau",
+        "dessins",
+        "statues"
+      ],
+      "reponse": 0,
+      "explication": "Derrière eux, des gens passent le long d'un petit mur en portant des figures d'hommes et d'animaux devant un feu."
+    },
+    {
+      "phrase": "Libéré, le prisonnier monte vers la sortie : la ___ lui fait mal aux yeux, puis il finit par voir le soleil lui-même.",
+      "choix": [
+        "lumière",
+        "fumée",
+        "pluie",
+        "poussière"
+      ],
+      "reponse": 0,
+      "explication": "Le récit illustre le passage, lent et pénible, de l'ignorance à la connaissance."
+    },
+    {
+      "phrase": "« Ils nous ressemblent », dit Socrate : nous aussi, nous prenons souvent des ___ pour la vérité.",
+      "choix": [
+        "apparences",
+        "rêves",
+        "promesses",
+        "souvenirs"
+      ],
+      "reponse": 0,
+      "explication": "Cette histoire ouvre le livre VII de La République de Platon."
+    }
+  ],
   "glossaire": [
     {
       "mot": "monde sensible",

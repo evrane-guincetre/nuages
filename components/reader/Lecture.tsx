@@ -19,6 +19,7 @@ import ImageNuage from "./ImageNuage";
 import { BarreMinute, TexteMinute, useMinuteur } from "./Minute";
 import PlusLoin from "./PlusLoin";
 import Quiz from "./Quiz";
+import CompleteLaSuite from "./CompleteLaSuite";
 import Video from "./Video";
 import MenuLecture from "./MenuLecture";
 import NotesLecture from "./NotesLecture";
@@ -32,8 +33,8 @@ const apparait = {
 
 // Page de lecture, dans l'ordre du guide de design :
 // barre du haut · image · badges et titre · barre de 60 s · texte 1 minute ·
-// Écouter / Aller plus loin · sections détaillées · vidéo · quiz · notes ·
-// nuages liés · sources · pied de page.
+// Écouter / Aller plus loin · sections détaillées · vidéo · quiz · « Complète la suite » ·
+// notes · nuages liés · sources · pied de page.
 export default function Lecture({
   nuage,
   lies,
@@ -204,6 +205,11 @@ export default function Lecture({
             {/* 9. Mini-quiz */}
             <motion.div {...apparait}>
               <Quiz questions={nuage.quiz} onTermine={quizFini} />
+            </motion.div>
+
+            {/* 9 bis. Mini-jeu « Complète la suite » (bouton « Passer » vers les sources) */}
+            <motion.div {...apparait}>
+              <CompleteLaSuite phrases={nuage.complete} />
             </motion.div>
 
             {/* 10. Ce que j'ai retenu */}

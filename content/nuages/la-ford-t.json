@@ -81,6 +81,41 @@
       "explication": "C'est alors la voiture la plus vendue au monde."
     }
   ],
+  "complete": [
+    {
+      "phrase": "En 1913, à Highland Park, Ford met en place une chaîne de montage ___ : c'est la voiture qui avance devant les ouvriers.",
+      "choix": [
+        "mobile",
+        "robotisée",
+        "verticale",
+        "manuelle"
+      ],
+      "reponse": 0,
+      "explication": "Chaque ouvrier reste à son poste et répète la même tâche."
+    },
+    {
+      "phrase": "Grâce à la chaîne, le temps de fabrication d'une Ford T passe de 12 heures 30 à ___ minutes.",
+      "choix": [
+        "93",
+        "30",
+        "240",
+        "15"
+      ],
+      "reponse": 0,
+      "explication": "Le prix chute : environ 850 dollars en 1908, 490 dollars en 1914, 260 dollars dans les années 1920."
+    },
+    {
+      "phrase": "Avec la Ford T, l'automobile, objet de luxe, devient un produit de ___.",
+      "choix": [
+        "masse",
+        "collection",
+        "prestige",
+        "course"
+      ],
+      "reponse": 0,
+      "explication": "Elle devient accessible même aux ouvriers qui la fabriquent : en mai 1927, plus de 15 millions de Ford T ont été vendues."
+    }
+  ],
   "glossaire": [
     {
       "mot": "chaîne de montage",

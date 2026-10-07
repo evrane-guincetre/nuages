@@ -79,6 +79,41 @@
       "explication": "Heureux parce qu'il assume son sort sans illusion."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Pour Camus, l'absurde n'est ni dans l'homme seul, ni dans le monde seul : il naît de leur ___.",
+      "choix": [
+        "rencontre",
+        "séparation",
+        "ressemblance",
+        "création"
+      ],
+      "reponse": 0,
+      "explication": "Nous voulons comprendre le monde et trouver un sens à notre vie, mais le monde reste silencieux."
+    },
+    {
+      "phrase": "Face à l'absurde, Camus dit non au suicide et non aux fausses consolations : il propose de vivre lucidement, dans la « ___ ».",
+      "choix": [
+        "révolte",
+        "résignation",
+        "prière",
+        "fuite"
+      ],
+      "reponse": 0,
+      "explication": "Il refuse par exemple l'espoir d'une autre vie : vivre sans rien s'inventer."
+    },
+    {
+      "phrase": "« Il faut imaginer Sisyphe ___ », conclut Camus.",
+      "choix": [
+        "heureux",
+        "libre",
+        "puni",
+        "vaincu"
+      ],
+      "reponse": 0,
+      "explication": "Sisyphe pousse éternellement son rocher, mais il est heureux parce qu'il assume son sort sans illusion."
+    }
+  ],
   "glossaire": [
     {
       "mot": "absurde",

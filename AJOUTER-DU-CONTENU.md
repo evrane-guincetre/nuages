@@ -27,6 +27,7 @@ Chaque nuage est un fichier JSON dans `content/nuages/<id>.json`. Le format exac
 | `approfondissement` | « Aller plus loin » : **400 à 800 mots** en tout, en 3 ou 4 sections (`intertitre`, `texte`, et en option `image`, `citation`, `saviez_vous`) |
 | `video` | facultatif : `youtube_id`, `titre`, `chaine`, `duree`, `url`, `verifie_le` |
 | `quiz` | 2 ou 3 questions : `question`, `choix` (2 à 4), `reponse` (numéro du bon choix, en commençant à 0), `explication` |
+| `complete` | mini-jeu « Complète la suite », 2 ou 3 phrases tirées du texte : `phrase` (avec un trou `___`), `choix` (3 ou 4 propositions crédibles et liées au sujet), `reponse` (numéro du bon choix, en commençant à 0 : on met la bonne réponse en premier, le site mélange les boutons), `explication` (1 ou 2 phrases qui prolongent le texte). Plusieurs trous possibles : chaque choix remplit alors tous les trous, mots séparés par `\|` (ex. `"Platon \| Aristote"`). La bonne réponse doit se trouver telle quelle dans le texte du nuage |
 | `glossaire` | mots-clés et leur définition |
 | `date_debut`, `date_fin` | années pour placer le nuage sur la frise (négatives avant J.-C., pas d'année 0). `date_fin` est facultative. Vies d'un philosophe, parution d'un livre, période d'un courant, date d'un événement |
 | `date_affichee` | la date telle qu'on l'écrit : `"v. 470 – 399 av. J.-C."`, `"1843"`, `"XVIIIe siècle"`. Les nombres doivent correspondre à `date_debut` / `date_fin` |
@@ -60,6 +61,23 @@ Dans les textes (Markdown) :
 
 Chaque repère est vérifié dans une source fiable (pas Wikipédia), réellement ouverte. Les sources des repères sont listées en bas de la frise.
 
+## Publier une mise à jour (« Quoi de neuf ? »)
+
+Toutes les mises à jour sont dans `content/changelog.json`, la plus récente **en premier**. Pour en publier une, ajoute une entrée en tête du fichier :
+
+```json
+{
+  "version": "1.2.0",
+  "date": "2026-10-20",
+  "titre": "Titre court",
+  "changements": ["2 à 4 phrases courtes, en mots simples, qui disent ce que ça apporte."]
+}
+```
+
+- La première entrée est la version actuelle : la pop-up « Quoi de neuf ? » l'affiche une fois à chaque visiteur (mémorisé dans son navigateur), et Réglages → « Historique des mises à jour » liste toutes les versions.
+- Reporte le même numéro dans `package.json` (`"version"`).
+- Le site vérifie le fichier au moment du build (version `1.2.3`, date `AAAA-MM-JJ`, 1 à 6 changements).
+
 ## Ajouter une image
 
 ```bash
@@ -75,7 +93,7 @@ npm run check-content              # tout, y compris les liens en ligne
 npm run check-content -- --rapide  # sans les vérifications réseau
 ```
 
-Le script contrôle : le format, les longueurs de texte, les 2 sources minimum (hors Wikipédia), les liens qui répondent, les images et leurs crédits, les vidéos, le quiz, le glossaire, les nuages liés, les doublons, les dates (pas d'année 0, fin après début, `date_affichee` cohérente, « av. J.-C. » au bon endroit) et les repères historiques (format, source, liens). Il faut **0 erreur** avant de publier. Les avertissements sont à relire à la main (par exemple un site qui refuse les robots).
+Le script contrôle : le format, les longueurs de texte, les 2 sources minimum (hors Wikipédia), les liens qui répondent, les images et leurs crédits, les vidéos, le quiz, le mini-jeu « Complète la suite » (réponse présente dans le texte), le glossaire, les nuages liés, les doublons, les dates (pas d'année 0, fin après début, `date_affichee` cohérente, « av. J.-C. » au bon endroit) et les repères historiques (format, source, liens). Il faut **0 erreur** avant de publier. Les avertissements sont à relire à la main (par exemple un site qui refuse les robots).
 
 Ensuite : `npm run build` puis un commit sur `main`.
 
@@ -103,6 +121,8 @@ Pour chaque nuage :
 - texte « 1 minute » de 150 à 180 mots, « Aller plus loin » de 400 à 800 mots en sections,
   un encadré « Le saviez-vous ? » vérifié, des mots du glossaire, une ou deux phrases
   surlignées, un quiz de 2 ou 3 questions dont les réponses sont dans le texte ;
+- un mini-jeu « Complète la suite » (champ complete) : 2 ou 3 phrases à trou tirées du
+  texte, 3 ou 4 propositions crédibles, la bonne en premier, une courte explication ;
 - au moins une image Wikimedia Commons avec npm run image ;
 - une vidéo YouTube seulement si elle est fiable et en français (vérifie qu'elle existe) ;
 - 2 à 4 nuages liés existants, les sources à la fin avec ce que chacune a vérifié ;

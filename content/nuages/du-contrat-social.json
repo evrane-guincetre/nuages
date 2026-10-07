@@ -79,6 +79,41 @@
       "explication": "Sitôt les députés élus, il redevient « esclave » : la souveraineté ne se représente pas."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Du contrat social s'ouvre sur une phrase célèbre : « L'homme est né ___, et partout il est dans les fers. »",
+      "choix": [
+        "libre",
+        "bon",
+        "égal",
+        "seul"
+      ],
+      "reponse": 0,
+      "explication": "Rousseau ne cherche pas comment on en est arrivé là : il cherche ce qui peut rendre le pouvoir légitime."
+    },
+    {
+      "phrase": "Pour Rousseau, céder à la ___, c'est une nécessité, pas un devoir.",
+      "choix": [
+        "force",
+        "loi",
+        "majorité",
+        "raison"
+      ],
+      "reponse": 0,
+      "explication": "Le seul pouvoir légitime naît d'un accord, le contrat social : chacun s'unit à tous, et le peuple entier devient souverain."
+    },
+    {
+      "phrase": "Dans le contrat social, les lois expriment la « volonté ___ », celle qui vise l'intérêt commun.",
+      "choix": [
+        "générale",
+        "de tous",
+        "du roi",
+        "de la majorité"
+      ],
+      "reponse": 0,
+      "explication": "En obéissant à des lois qu'il a lui-même contribué à faire, chaque citoyen n'obéit qu'à lui-même."
+    }
+  ],
   "glossaire": [
     {
       "mot": "légitime",

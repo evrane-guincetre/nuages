@@ -79,6 +79,41 @@
       "explication": "En transformant son environnement, il se réalise lui-même."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Chez Platon, la dialectique permet de s'élever, par la discussion et le raisonnement, jusqu'au ___.",
+      "choix": [
+        "Bien",
+        "pouvoir",
+        "plaisir",
+        "silence"
+      ],
+      "reponse": 0,
+      "explication": "Les œuvres de Platon sont des dialogues : la discussion y est la voie vers les idées les plus hautes."
+    },
+    {
+      "phrase": "Le mot allemand aufheben, cher à Hegel, signifie à la fois « supprimer » et « ___ ».",
+      "choix": [
+        "conserver",
+        "détruire",
+        "oublier",
+        "répéter"
+      ],
+      "reponse": 0,
+      "explication": "On dépasse une opposition tout en gardant ce qu'elle avait de vrai."
+    },
+    {
+      "phrase": "Le schéma « thèse, antithèse, synthèse » n'est pas de Hegel : il vient du philosophe ___.",
+      "choix": [
+        "Fichte",
+        "Kant",
+        "Marx",
+        "Platon"
+      ],
+      "reponse": 0,
+      "explication": "Pour Hegel, la contradiction n'est pas une erreur à éviter : c'est ce qui fait avancer la pensée."
+    }
+  ],
   "glossaire": [],
   "epoque": "XIXe siècle",
   "date_debut": 1770,

@@ -79,6 +79,41 @@
       "explication": "À la définition « bipède sans plumes », il répond en apportant un poulet plumé : « Voici l'homme de Platon ! »"
     }
   ],
+  "complete": [
+    {
+      "phrase": "À Athènes, Diogène mène une vie volontairement pauvre : il dort dans une grande ___.",
+      "choix": [
+        "jarre",
+        "grotte",
+        "barque",
+        "tente"
+      ],
+      "reponse": 0,
+      "explication": "Il mange ce qu'on lui donne et se moque de toutes les conventions : on le surnomme « le chien »."
+    },
+    {
+      "phrase": "En plein jour, Diogène se promène avec une ___ allumée et dit : « Je cherche un homme. »",
+      "choix": [
+        "lanterne",
+        "torche",
+        "bougie",
+        "lampe à huile d'or"
+      ],
+      "reponse": 0,
+      "explication": "Diogène n'a pas laissé de système : il a fait de sa propre vie, et de ses provocations, une leçon de philosophie."
+    },
+    {
+      "phrase": "Quand Alexandre le Grand lui propose ce qu'il veut, Diogène répond : « Ôte-toi de mon ___. »",
+      "choix": [
+        "soleil",
+        "chemin",
+        "tonneau",
+        "regard"
+      ],
+      "reponse": 0,
+      "explication": "Son idée : vivre selon la nature et la raison, pas selon les usages de la société, ni selon les honneurs des puissants."
+    }
+  ],
   "glossaire": [
     {
       "mot": "cynique",

@@ -79,6 +79,41 @@
       "explication": "Selon le musée des Arts et Métiers, c'est une légende tenace."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Le fardier de Cugnot devait remplacer les ___ qui tiraient les canons de l'artillerie.",
+      "choix": [
+        "chevaux",
+        "bœufs",
+        "soldats",
+        "mulets"
+      ],
+      "reponse": 0,
+      "explication": "En 1769, le duc de Choiseul, ministre de la Guerre de Louis XV, lui commande ce véhicule."
+    },
+    {
+      "phrase": "Une chaudière à ___, placée tout à l'avant, alimente deux cylindres qui font tourner l'unique roue avant.",
+      "choix": [
+        "vapeur",
+        "essence",
+        "charbon de bois",
+        "gaz"
+      ],
+      "reponse": 0,
+      "explication": "C'est le premier véhicule capable de se passer de la traction animale : on le considère comme la plus ancienne automobile de l'histoire."
+    },
+    {
+      "phrase": "Le projet est abandonné en 1771, mais le fardier existe toujours : on peut le voir au musée des ___, à Paris.",
+      "choix": [
+        "Arts et Métiers",
+        "Invalides",
+        "Louvre",
+        "Sciences naturelles"
+      ],
+      "reponse": 0,
+      "explication": "Cugnot s'appuyait sur plus d'un siècle de recherches sur la vapeur, menées notamment par Denis Papin."
+    }
+  ],
   "glossaire": [
     {
       "mot": "roue à rochet",

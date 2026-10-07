@@ -71,6 +71,41 @@
       "explication": "Rien ne nous dispense de choisir : ni Dieu, ni une morale absolue, ni les excuses."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Pour Spinoza, les hommes se croient libres parce qu'ils ont conscience de leurs actions, mais ignorent les ___ qui les déterminent.",
+      "choix": [
+        "causes",
+        "conséquences",
+        "règles",
+        "témoins"
+      ],
+      "reponse": 0,
+      "explication": "Un petit enfant croit vouloir librement le lait ; un homme ivre croit parler librement."
+    },
+    {
+      "phrase": "Le chercheur Benjamin Libet a observé une activité du ___ qui semblait précéder la décision consciente.",
+      "choix": [
+        "cerveau",
+        "cœur",
+        "regard",
+        "corps entier"
+      ],
+      "reponse": 0,
+      "explication": "Le sens de ces résultats est aujourd'hui très discuté : ils ne tranchent pas la question."
+    },
+    {
+      "phrase": "Pour Sartre, nous sommes « ___ à être libres » : aucune excuse ne peut nous décharger de nos choix.",
+      "choix": [
+        "condamnés",
+        "invités",
+        "destinés",
+        "forcés de renoncer"
+      ],
+      "reponse": 0,
+      "explication": "Entre illusion et responsabilité totale, la question reste ouverte : et si la liberté se conquérait ?"
+    }
+  ],
   "glossaire": [
     {
       "mot": "potentiel de préparation",

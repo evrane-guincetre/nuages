@@ -10,6 +10,8 @@ import { telecharger } from "@/lib/fichier";
 import { annoncer } from "@/components/ui/Annonce";
 import Logo from "@/components/ui/Logo";
 import ReglagesHorsLigne from "./ReglagesHorsLigne";
+import { CarteMiseAJour } from "@/components/ui/QuoiDeNeuf";
+import { MISES_A_JOUR, VERSION_ACTUELLE } from "@/lib/changelog";
 
 function Section({ titre, children }: { titre: string; children: React.ReactNode }) {
   return (
@@ -320,6 +322,18 @@ export default function Reglages({ nuages }: { nuages: NuageResume[] }) {
           </p>
         </div>
       </Section>
+
+      <Section titre="Historique des mises à jour">
+        <ol className="flex flex-col gap-6">
+          {MISES_A_JOUR.map((m, i) => (
+            <li key={m.version} className={i > 0 ? "border-t pt-5" : ""} style={i > 0 ? { borderColor: "var(--carte-bord)" } : undefined}>
+              <CarteMiseAJour maj={m} actuelle={m.version === VERSION_ACTUELLE} />
+            </li>
+          ))}
+        </ol>
+      </Section>
+
+      <p className="pb-2 text-center text-[12px] text-[var(--encre-douce)] tabular-nums">Nuages · version {VERSION_ACTUELLE}</p>
     </div>
   );
 }

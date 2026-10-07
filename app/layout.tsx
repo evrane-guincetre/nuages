@@ -9,6 +9,7 @@ import FinDemarrage from "@/components/ui/FinDemarrage";
 import HorlogeCiel from "@/components/ui/HorlogeCiel";
 import Confettis from "@/components/ui/Confettis";
 import Annonce from "@/components/ui/Annonce";
+import QuoiDeNeuf from "@/components/ui/QuoiDeNeuf";
 import Navigation from "@/components/ui/Navigation";
 import ServiceWorker from "@/components/ui/ServiceWorker";
 import HorsLigne from "@/components/ui/HorsLigne";
@@ -90,6 +91,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <HorsLigne />
         <Confettis />
         <Annonce />
+        <QuoiDeNeuf />
       </body>
     </html>
   );

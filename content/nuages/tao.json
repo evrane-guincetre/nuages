@@ -72,6 +72,41 @@
       "explication": "« L'homme d'une vertu supérieure est comme l'eau » : elle fait du bien aux êtres et ne lutte point."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Le mot Tao (ou Dao) signifie « la ___ ».",
+      "choix": [
+        "Voie",
+        "Lumière",
+        "Montagne",
+        "Sagesse"
+      ],
+      "reponse": 0,
+      "explication": "C'est l'idée centrale du Tao Te King, un court livre d'environ 5 000 caractères en 81 chapitres, attribué à Lao-tseu."
+    },
+    {
+      "phrase": "« La voie qui peut être exprimée par la ___ n'est pas la Voie éternelle. »",
+      "choix": [
+        "parole",
+        "raison",
+        "loi",
+        "peinture"
+      ],
+      "reponse": 0,
+      "explication": "C'est la première phrase du livre : le Tao est le principe de toutes choses, mais il échappe aux sens et aux mots."
+    },
+    {
+      "phrase": "Le sage pratique le wu wei, le « non-agir », et prend pour modèle l'___, qui fait du bien à tous sans lutter.",
+      "choix": [
+        "eau",
+        "arbre",
+        "vent",
+        "montagne"
+      ],
+      "reponse": 0,
+      "explication": "Le non-agir n'est pas l'inaction : c'est agir sans forcer et sans calcul égoïste."
+    }
+  ],
   "glossaire": [
     {
       "mot": "wu wei",

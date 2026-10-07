@@ -79,6 +79,41 @@
       "explication": "Faux : les dieux existent mais ne s'occupent pas des affaires humaines."
     }
   ],
+  "complete": [
+    {
+      "phrase": "Vers 306 av. J.-C., Épicure achète à Athènes une propriété, le ___, où il vit et enseigne avec ses amis.",
+      "choix": [
+        "Jardin",
+        "Portique",
+        "Lycée",
+        "Temple"
+      ],
+      "reponse": 0,
+      "explication": "Il y vivra jusqu'à sa mort, vers 270 av. J.-C. : son école est aussi une école de l'amitié."
+    },
+    {
+      "phrase": "Ne pas être troublé dans son esprit : ce calme intérieur s'appelle l'___.",
+      "choix": [
+        "ataraxie",
+        "apathie",
+        "euphorie",
+        "extase"
+      ],
+      "reponse": 0,
+      "explication": "Pour Épicure, le vrai plaisir, c'est de ne pas souffrir dans son corps et de ne pas être troublé dans son esprit."
+    },
+    {
+      "phrase": "La richesse, la gloire ou le rêve de ne jamais mourir sont, pour Épicure, des désirs ___ qui rendent malheureux.",
+      "choix": [
+        "vides",
+        "naturels",
+        "nécessaires",
+        "nobles"
+      ],
+      "reponse": 0,
+      "explication": "Manger, boire, avoir un toit et des amis : voilà l'essentiel. Il faut aussi se libérer de la peur des dieux et de celle de la mort."
+    }
+  ],
   "glossaire": [
     {
       "mot": "Jardin",
