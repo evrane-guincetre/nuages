@@ -31,8 +31,8 @@
       "saviez_vous": "Le texte original est en latin. La traduction française de 1647, faite par le duc de Luynes, a été revue et corrigée par Descartes lui-même."
     },
     {
-      "intertitre": "Le morceau de cire, titres des six méditations et « ces jours passés » (quatrième), objections recueillies par Mersenne, de Hobbes, d'Arnauld et de Gassendi",
-      "texte": "Dans la deuxième méditation, Descartes prend un morceau de cire, titres des six méditations et « ces jours passés » (quatrième), objections recueillies par Mersenne, de Hobbes, d'Arnauld et de Gassendi tout juste sorti de la ruche. Il a encore le goût du miel, l'odeur des fleurs, une couleur, une forme ; il est dur, froid, et sonne quand on le frappe.\n\nOn l'approche du feu : le goût s'évapore, l'odeur disparaît, la couleur change, il devient liquide et chaud. Tout ce que les sens en percevaient a changé. Pourtant, c'est la même cire. Ce n'est donc pas par les sens, conclut Descartes, mais par l'esprit seul que nous la connaissons vraiment."
+      "intertitre": "Le morceau de cire",
+      "texte": "Dans la deuxième méditation, Descartes prend un morceau de cire tout juste sorti de la ruche. Il a encore le goût du miel, l'odeur des fleurs, une couleur, une forme ; il est dur, froid, et sonne quand on le frappe.\n\nOn l'approche du feu : le goût s'évapore, l'odeur disparaît, la couleur change, il devient liquide et chaud. Tout ce que les sens en percevaient a changé. Pourtant, c'est la même cire. Ce n'est donc pas par les sens, conclut Descartes, mais par l'esprit seul que nous la connaissons vraiment."
     },
     {
       "intertitre": "Objections et réponses",
@@ -59,7 +59,7 @@
       "explication": "Elles paraissent en latin en 1641 ; la traduction française date de 1647."
     },
     {
-      "question": "Que montre l'exemple du morceau de cire, titres des six méditations et « ces jours passés » (quatrième), objections recueillies par Mersenne, de Hobbes, d'Arnauld et de Gassendi ?",
+      "question": "Que montre l'exemple du morceau de cire ?",
       "choix": [
         "Que la cire fond au soleil",
         "Que nous connaissons la cire par l'esprit et non par les sens",
