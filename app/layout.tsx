@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Outfit } from "next/font/google";
 import { scriptCiel } from "@/lib/ciel";
+import { SITE } from "@/lib/site";
 import { cssTheme } from "@/theme/css";
 import { CIELS } from "@/theme/theme";
 import { ECRANS_IPHONE } from "@/theme/logo";
@@ -25,16 +26,20 @@ const cormorant = Cormorant_Garamond({
 
 const outfit = Outfit({ variable: "--font-outfit", subsets: ["latin"], weight: ["300", "400", "500", "600"] });
 
-// Sur Vercel, l'adresse publique du site est fournie au moment du build
-const site = process.env.VERCEL_PROJECT_PRODUCTION_URL
-  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-  : "http://localhost:3000";
-
 export const metadata: Metadata = {
-  metadataBase: new URL(site),
-  title: { default: "Nuages", template: "%s · Nuages" },
-  description: "Chaque jour, un nuage de culture générale et de philosophie à explorer.",
+  metadataBase: new URL(SITE),
+  title: { default: "Nuages — culture générale et philosophie, un nuage par jour", template: "%s · Nuages" },
+  description:
+    "Nuages : chaque jour, un nuage de culture générale et de philosophie à explorer — penseurs, œuvres, époques et idées, expliqués simplement.",
   applicationName: "Nuages",
+  authors: [{ name: "Evrane Guincetre" }],
+  openGraph: {
+    type: "website",
+    locale: "fr_FR",
+    siteName: "Nuages",
+    title: "Nuages — culture générale et philosophie, un nuage par jour",
+    description: "Chaque jour, un nuage de culture générale et de philosophie à explorer.",
+  },
   appleWebApp: {
     capable: true,
     title: "Nuages",

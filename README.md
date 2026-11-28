@@ -1,4 +1,22 @@
-# Nuages
+<div align="center">
+
+# ☁️ Nuages
+
+**Chaque jour, un nuage de culture générale et de philosophie à explorer.**
+
+[![Voir le site](https://img.shields.io/badge/Voir_le_site-nuages--six.vercel.app-f5c865?style=for-the-badge)](https://nuages-six.vercel.app/)
+
+![Next.js](https://img.shields.io/badge/Next.js_16-000?logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React_19-20232a?logo=react&logoColor=61dafb)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000?logo=threedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-06b6d4?logo=tailwindcss&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000?logo=vercel&logoColor=white)
+
+<img src="docs/apercu.png" alt="Accueil de Nuages : un ciel en 3D avec le nuage du jour au centre et des suggestions autour" width="100%">
+
+</div>
+
 
 Une application web de culture générale et de philosophie. Chaque jour, un ciel en 3D propose un « nuage du jour » et plusieurs suggestions. Chaque nuage s'ouvre sur une page de lecture : lecture d'une minute, approfondissement, vidéo, mini-quiz, notes personnelles, nuages liés et sources.
 

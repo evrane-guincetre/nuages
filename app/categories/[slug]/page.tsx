@@ -15,7 +15,11 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/categories/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const c = toutesCategories(getResumes()).find((x) => x.slug === slug);
-  return { title: c?.label ?? "Catégorie" };
+  return {
+    title: c?.label ?? "Catégorie",
+    description: c ? `Tous les nuages de la catégorie « ${c.label} » : culture générale et philosophie, expliquées simplement.` : undefined,
+    alternates: { canonical: `/categories/${slug}/` },
+  };
 }
 
 export default async function PageCategorie({ params }: PageProps<"/categories/[slug]">) {

@@ -18,6 +18,7 @@ export async function generateMetadata({ params }: PageProps<"/nuage/[id]">): Pr
   return {
     title: n.titre,
     description: n.accroche,
+    alternates: { canonical: `/nuage/${n.id}/` },
     openGraph: { title: n.titre, description: n.accroche, images: [`${n.image.src}-960.webp`] },
   };
 }
