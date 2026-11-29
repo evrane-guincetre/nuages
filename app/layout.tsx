@@ -33,6 +33,8 @@ export const metadata: Metadata = {
     "Nuages : chaque jour, un nuage de culture générale et de philosophie à explorer — penseurs, œuvres, époques et idées, expliqués simplement.",
   applicationName: "Nuages",
   authors: [{ name: "Evrane Guincetre" }],
+  // Validation de la propriété dans Google Search Console
+  verification: { google: "ljX6QuK9LTjcQOiA7SdEOYogEoRtorfhET1GhWsyIPc" },
   openGraph: {
     type: "website",
     locale: "fr_FR",
