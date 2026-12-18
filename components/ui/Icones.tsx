@@ -69,6 +69,26 @@ export const IconeReglages = (p: P) => (
     <circle cx="8" cy="17" r="2" />
   </svg>
 );
+export const IconeAgrandir = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="M14 5h5v5M19 5l-6 6M10 19H5v-5M5 19l6-6" />
+  </svg>
+);
+export const IconeFermer = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="m6 6 12 12M18 6 6 18" />
+  </svg>
+);
+export const IconeZoomPlus = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="M12 5v14M5 12h14" />
+  </svg>
+);
+export const IconeZoomMoins = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="M5 12h14" />
+  </svg>
+);
 export const IconePlus = (p: P) => (
   <svg {...base} {...p}>
     <circle cx="6" cy="12" r="1.3" />

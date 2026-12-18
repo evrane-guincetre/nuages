@@ -51,6 +51,7 @@ Les sources de chaque lot sont rassemblées dans `content/sources-lots/`. Pour �
 
 **Page de lecture**
 - Ordre des sections (guide de design) : barre du haut (retour, favori, « ⋯ »), image avec crédit, badges, titre, barre de 60 s, texte « 1 minute », boutons « Écouter » et « Aller plus loin », sections détaillées (encadrés « Le saviez-vous ? », mots-clés qui ouvrent leur définition sous le paragraphe), vidéo, mini-quiz (une question à la fois), « Ce que j'ai retenu », nuages liés, **sources toujours à la fin**, puis « Lu le … · 1re lecture · prochaine révision dans X jours ».
+- Images et schémas : un toucher (ou un clic) les ouvre en plein écran. Un autre toucher zoome à cet endroit ; on peut aussi pincer, utiliser la molette ou les boutons − et +, et déplacer l'image.
 - « ⋯ » : partager, taille du texte, écouter le texte (voix du navigateur, en français), aller aux sources.
 - Zone « Ce que j'ai retenu » lignée comme un cahier, enregistrée automatiquement pendant la frappe.
 - Statut « lu » manuel : la case « J'ai lu ce nuage » (sous le texte « 1 minute », rappelée avant les sources), le menu « ⋯ » de lecture ou le menu d'un nuage du ciel (clic droit / appui long). Le chronomètre de 60 s n'est qu'un repère : à la fin, la barre s'illumine et propose « Marquer comme lu ? » sans rien cocher.

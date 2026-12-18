@@ -416,6 +416,33 @@ mark.surligne {
   box-shadow: var(--ombre);
 }
 
+/* Image agrandie en plein écran (page de lecture) */
+.visionneuse {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgb(14 14 20);
+  animation: visionneuse-ouvre 0.2s ease-out;
+}
+
+.visionneuse::backdrop {
+  background: transparent;
+}
+
+@keyframes visionneuse-ouvre {
+  from {
+    opacity: 0;
+  }
+}
+
 /* Pas de soleil ni de lune derrière la page de lecture */
 body:has(.page-lecture) .lune,
 body:has(.page-lecture) .astre {

@@ -3,7 +3,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import type { Nuage } from "@/content/schema";
 import { TexteRiche } from "./Glossaire";
-import ImageNuage from "./ImageNuage";
+import ImageAgrandissable from "./ImageAgrandissable";
 
 // « Aller plus loin » : intertitres, encadré « Le saviez-vous ? », images, citations
 export default function PlusLoin({ sections, ouvert }: { sections: Nuage["approfondissement"]; ouvert: boolean }) {
@@ -51,8 +51,13 @@ export default function PlusLoin({ sections, ouvert }: { sections: Nuage["approf
                   )}
                   {s.image && (
                     <figure className="mt-5">
-                      <ImageNuage image={s.image} className="max-h-[26rem] w-full rounded-[var(--rayon-carte)] object-cover" />
-                      <figcaption className="mt-1.5 text-[11.5px] text-[var(--encre-douce)]">
+                      {/* Icône sous l'image, au bout de la légende : elle ne cache rien des schémas */}
+                      <ImageAgrandissable
+                        image={s.image}
+                        className="max-h-[26rem] w-full rounded-[var(--rayon-carte)] object-cover"
+                        classeRepere="right-0 -bottom-[34px] border border-[var(--bouton-sec-bord)] bg-[var(--bouton-sec-fond)] text-[var(--encre)]"
+                      />
+                      <figcaption className="mt-1.5 min-h-7 pr-10 text-[11.5px] text-[var(--encre-douce)]">
                         {s.image.legende ?? s.image.alt} — {s.image.credit}, {s.image.licence}
                       </figcaption>
                     </figure>

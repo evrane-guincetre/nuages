@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.2.1",
+    "date": "2026-12-18",
+    "titre": "Images en grand",
+    "changements": [
+      "Touche une image ou un schéma pendant la lecture pour l'ouvrir en plein écran.",
+      "Touche-la encore pour zoomer, ou pince avec deux doigts, puis déplace-la pour lire les détails.",
+      "Arrivés aussi aujourd'hui : 25 nouveaux nuages sur le montage, la colorimétrie, l'informatique, les caméras et l'automobile."
+    ]
+  },
+  {
     "version": "1.2.0",
     "date": "2026-12-18",
     "titre": "25 nouveaux nuages",

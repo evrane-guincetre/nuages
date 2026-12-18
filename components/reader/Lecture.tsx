@@ -15,7 +15,7 @@ import CaseLu, { basculerLu } from "./CaseLu";
 import FondBrume from "@/components/ui/FondBrume";
 import { IconeChevron, IconeCoeur, IconeHautParleur, IconeNuagePetit, IconeRetour } from "@/components/ui/Icones";
 import { GlossaireProvider } from "./Glossaire";
-import ImageNuage from "./ImageNuage";
+import ImageAgrandissable from "./ImageAgrandissable";
 import { BarreMinute, TexteMinute, useMinuteur } from "./Minute";
 import PlusLoin from "./PlusLoin";
 import Quiz from "./Quiz";
@@ -137,13 +137,14 @@ export default function Lecture({
           transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
           className="relative overflow-hidden md:rounded-t-[var(--rayon-grand)]"
         >
-          <ImageNuage
+          <ImageAgrandissable
             image={nuage.image}
             prioritaire
             sizes="(min-width: 768px) 760px, 100vw"
             className="h-[42vh] max-h-[460px] min-h-[260px] w-full object-cover"
+            classeRepere="right-3 bottom-9 bg-black/55 text-white/90"
           />
-          <figcaption className="absolute bottom-9 left-3 max-w-[85%] truncate rounded-full bg-black/55 px-2.5 py-1 text-[10.5px] text-white/90 backdrop-blur">
+          <figcaption className="pointer-events-none absolute bottom-9 left-3 max-w-[80%] truncate rounded-full bg-black/55 px-2.5 py-1 text-[10.5px] text-white/90 backdrop-blur">
             {nuage.image.credit} · {nuage.image.licence}
             {nuage.image.url_source.includes("wikimedia.org") ? " · Wikimedia Commons" : ""}
           </figcaption>
