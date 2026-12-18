@@ -322,33 +322,35 @@ export default function Accueil({ nuages }: { nuages: NuageResume[] }) {
       </div>
 
       <header
-        className={`pointer-events-none absolute top-0 left-0 px-5 pt-[max(1.1rem,env(safe-area-inset-top))] transition-opacity duration-500 sm:px-8 sm:pt-7 ${envol ? "opacity-0" : ""}`}
+        className={`pointer-events-none absolute inset-x-0 top-0 px-5 pt-[max(1.1rem,env(safe-area-inset-top))] transition-opacity duration-500 sm:px-8 sm:pt-7 ${envol ? "opacity-0" : ""}`}
       >
         <h1>
           <Logo mot anime className="h-[52px] w-auto sm:h-[60px]" />
         </h1>
-        <p className="mt-1.5 text-[13px] text-[var(--encre)]">
-          {dateTexte}
-          {pret && (
-            <span className="font-semibold" style={{ color: ciel.nuit ? "var(--or)" : "var(--encre)" }}>
-              {" · "}
-              {serieJours > 0
-                ? `${serieJours} ${ciel.nuit ? "nuit" : "jour"}${serieJours > 1 ? "s" : ""} d'affilée`
-                : `${aLire} nuage${aLire > 1 ? "s" : ""} t'attend${aLire > 1 ? "ent" : ""}`}
-            </span>
-          )}
-        </p>
+        {/* Le bouton est à la hauteur de la date, sous la barre d'état du téléphone, et passe devant les nuages (z 20 à 30) */}
+        <div className="mt-0.5 flex items-center justify-between gap-3">
+          <p className="text-[13px] text-[var(--encre)]">
+            {dateTexte}
+            {pret && (
+              <span className="font-semibold" style={{ color: ciel.nuit ? "var(--or)" : "var(--encre)" }}>
+                {" · "}
+                {serieJours > 0
+                  ? `${serieJours} ${ciel.nuit ? "nuit" : "jour"}${serieJours > 1 ? "s" : ""} d'affilée`
+                  : `${aLire} nuage${aLire > 1 ? "s" : ""} t'attend${aLire > 1 ? "ent" : ""}`}
+              </span>
+            )}
+          </p>
+          <button
+            type="button"
+            onClick={partagerApp}
+            className={`bouton-rond relative z-[35] -my-2 shrink-0 ${envol ? "" : "pointer-events-auto"}`}
+            title="Partager Nuages"
+            aria-label="Partager l'application Nuages"
+          >
+            <IconePartager />
+          </button>
+        </div>
       </header>
-
-      <button
-        type="button"
-        onClick={partagerApp}
-        className={`bouton-rond absolute top-[max(1.1rem,env(safe-area-inset-top))] right-5 transition-opacity duration-500 sm:top-7 sm:right-8 ${envol ? "pointer-events-none opacity-0" : ""}`}
-        title="Partager Nuages"
-        aria-label="Partager l'application Nuages"
-      >
-        <IconePartager />
-      </button>
 
       <div
         className={`pointer-events-none absolute inset-x-0 mx-auto flex max-w-md items-center justify-between gap-3 px-4 transition-opacity duration-500 sm:max-w-xl ${envol ? "opacity-0" : ""}`}

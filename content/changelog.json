@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.2.2",
+    "date": "2026-12-18",
+    "titre": "Partager plus facilement",
+    "changements": [
+      "Le bouton « Partager » de l'accueil est descendu à la hauteur de la date : il n'est plus bloqué par le haut de l'écran du téléphone.",
+      "Toujours nouveau : touche une image ou un schéma pour l'agrandir, et découvre 25 nuages sur le montage, la colorimétrie, l'informatique, les caméras et l'automobile.",
+      "Deux phrases et une source corrigées dans les nuages automobiles."
+    ]
+  },
+  {
     "version": "1.2.1",
     "date": "2026-12-18",
     "titre": "Images en grand",

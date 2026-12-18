@@ -46,7 +46,7 @@ Les sources de chaque lot sont rassemblées dans `content/sources-lots/`. Pour �
 - « Nouveau ciel » : les suggestions s'éloignent et d'autres arrivent. Le nuage du jour reste. « Ciel précédent » revient au ciel d'avant. Sur téléphone, on peut aussi tirer le ciel vers le bas depuis le haut de l'écran.
 - Chaque nuage est une étiquette en forme de nuage (HTML) posée sur un nuage 3D. « Lu » s'affiche à côté du type ; un nuage à réviser porte « À revoir · vu le [date] » (contour corail le jour, pointillés dorés la nuit).
 - En haut : date du jour et série de jours d'affilée. En bas : « Nouveau ciel » et « Prochain nuage dans X h ».
-- Bouton « Partager » en haut à droite (aussi dans Réglages) : envoie ou copie le lien du site, pratique quand l'application est installée et que la barre d'adresse n'est pas visible.
+- Bouton « Partager » à droite, à la hauteur de la date (aussi dans Réglages) : envoie ou copie le lien du site, pratique quand l'application est installée et que la barre d'adresse n'est pas visible.
 - Version 2D automatique si l'appareil n'a pas WebGL ou s'il est trop lent.
 
 **Page de lecture**

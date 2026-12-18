@@ -120,7 +120,8 @@ body {
 
 .lune {
   position: fixed;
-  top: calc(env(safe-area-inset-top) + 20px);
+  /* Au-dessus du bouton « Partager » de l'accueil, sans le toucher */
+  top: max(8px, env(safe-area-inset-top));
   right: 22px;
   width: 44px;
   height: 44px;
@@ -150,7 +151,7 @@ body {
 
 @media (min-width: 768px) {
   .lune {
-    top: 90px;
+    top: 26px;
     right: 40px;
   }
 }

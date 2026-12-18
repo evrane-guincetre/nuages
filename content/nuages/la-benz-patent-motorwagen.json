@@ -19,16 +19,16 @@
   "approfondissement": [
     {
       "intertitre": "Un moteur de moins d'un cheval",
-      "texte": "Le moteur de la Patent-Motorwagen est un monocylindre horizontal à quatre temps, d'une cylindrée de 954 cm³. Il développe environ trois quarts de cheval à 400 tours par minute. Il est refroidi par eau et graissé par de simples burettes.\n\nL'essence passe par un carburateur à évaporation, et l'allumage est assuré par une bobine électrique. La force du moteur est transmise par une courroie de cuir à un arbre équipé d'un différentiel, puis aux roues par des chaînes.\n\nSelon les sources, sa vitesse maximale se situe entre 16 et 24 km/h. Le véhicule pèse environ 265 kg, dimensions, construction en 1885, pour 2,5 mètres de long. Il repose sur un cadre en acier et de grandes roues à rayons métalliques, garnies de caoutchouc plein. Benz l'avait construit dès 1885, avant même de déposer son brevet.",
+      "texte": "Le moteur de la Patent-Motorwagen est un monocylindre horizontal à quatre temps, d'une cylindrée de 954 cm³. Il développe environ trois quarts de cheval à 400 tours par minute. Il est refroidi par eau et graissé par de simples burettes.\n\nL'essence passe par un carburateur à évaporation, et l'allumage est assuré par une bobine électrique. La force du moteur est transmise par une courroie de cuir à un arbre équipé d'un différentiel, puis aux roues par des chaînes.\n\nSelon les sources, sa vitesse maximale se situe entre 16 et 24 km/h. Le véhicule pèse environ 265 kg pour 2,5 mètres de long. Il repose sur un cadre en acier et de grandes roues à rayons métalliques, garnies de caoutchouc plein. Benz l'avait construit dès 1885, avant même de déposer son brevet.",
       "saviez_vous": "Le brevet de Carl Benz est conservé dans les archives de l'entreprise Daimler, à Stuttgart."
     },
     {
       "intertitre": "Bertha Benz, pionnière",
-      "texte": "Née Cäcilie Bertha Ringer en 1849 à Pforzheim, dans une famille aisée, Bertha s'intéresse de près à la technique. Elle épouse Carl Benz et investit sa dot dans son entreprise encore fragile.\n\nLe 5 août 1888, sans prévenir son mari, elle part de Mannheim vers Pforzheim, sa ville natale, avec ses deux fils, au volant d'une version améliorée de la voiture. C'est le premier long voyage de l'histoire en automobile.\n\nLa légende raconte qu'elle aurait débouché une conduite de carburant avec son épingle à chapeau, et réparé l'allumage avec sa jarretière. Surtout, son expérience lui fait suggérer à Carl d'ajouter une troisième vitesse, une amélioration qui deviendra la norme."
+      "texte": "Née Cäcilie Bertha Ringer en 1849 à Pforzheim, dans une famille aisée, Bertha s'intéresse de près à la technique. Elle épouse Carl Benz et investit sa dot dans son entreprise encore fragile.\n\nLe 5 août 1888, sans prévenir son mari, elle part de Mannheim vers Pforzheim, sa ville natale, avec ses deux fils, au volant d'une version améliorée de la voiture. C'est le premier long voyage de l'histoire en automobile. En route, elle achète du carburant à la pharmacie de Wiesloch, devenue ainsi la première station-service du monde.\n\nLa légende raconte qu'elle aurait débouché une conduite de carburant avec son épingle à chapeau, et réparé l'allumage avec sa jarretière. Surtout, son expérience lui fait suggérer à Carl d'ajouter une troisième vitesse, une amélioration qui deviendra la norme."
     },
     {
       "intertitre": "De l'atelier à l'industrie",
-      "texte": "Après le voyage de Bertha, la voiture de Benz est produite en petite série à partir de 1888 et mise en vente. On estime qu'cadre en acier, roues à rayons et caoutchouc plein, environ 25 exemplaires du premier modèle ont été construits entre 1886 et 1894.\n\nL'entreprise grandit vite : en 1900, Benz est devenu la plus grande usine automobile du monde. Bertha Benz est honorée par l'université technique de Karlsruhe pour ses 95 ans, peu avant sa mort en 1944.\n\nAujourd'hui, des musées du monde entier exposent des répliques de la Patent-Motorwagen."
+      "texte": "Après le voyage de Bertha, la voiture de Benz est produite en petite série à partir de 1888 et mise en vente. On estime qu'environ 25 exemplaires du premier modèle ont été construits entre 1886 et 1894.\n\nL'entreprise grandit vite : en 1900, Benz est devenu la plus grande usine automobile du monde. Bertha Benz est honorée par l'université technique de Karlsruhe pour ses 95 ans, peu avant sa mort en 1944.\n\nAujourd'hui, des musées du monde entier exposent des répliques de la Patent-Motorwagen."
     },
     {
       "intertitre": "Un document du patrimoine mondial",
@@ -132,10 +132,10 @@
     },
     {
       "titre": "Bertha Benz (Ingenious women)",
-      "url": "https://www.dpma.de/english/our_office/publications/ingeniouswomen/berthabenz_1/index.html",
-      "site": "Office allemand des brevets et des marques (DPMA)",
-      "consulte_le": "2026-09-27",
-      "sert_a": "Bertha née Ringer en 1849 à Pforzheim, dot investie, voyage du 5 août 1888 avec ses deux fils sur une centaine de kilomètres, épingle à chapeau et jarretière, vitesse supplémentaire suggérée, plus grande usine automobile du monde en 1900, honneur à 95 ans, mort en 1944, Office impérial des brevets"
+      "url": "https://web.archive.org/web/20260313134100/https://dpma.de/english/our_office/publications/ingeniouswomen/berthabenz_1/index.html",
+      "site": "Office allemand des brevets et des marques (DPMA), copie archivée",
+      "consulte_le": "2026-12-18",
+      "sert_a": "Bertha née Ringer en 1849 à Pforzheim, dot investie, voyage du 5 août 1888 avec ses deux fils sur une centaine de kilomètres, carburant acheté à la pharmacie de Wiesloch, épingle à chapeau et jarretière, vitesse supplémentaire suggérée, plus grande usine automobile du monde en 1900, honneur à 95 ans, mort en 1944, Office impérial des brevets"
     },
     {
       "titre": "Benz, 1886, Motorwagen, Modell 1",
