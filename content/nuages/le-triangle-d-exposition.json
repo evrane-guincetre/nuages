@@ -1,0 +1,176 @@
+{
+  "id": "le-triangle-d-exposition",
+  "ordre": 82,
+  "type": "concept",
+  "titre": "Le triangle d'exposition",
+  "accroche": "Trois réglages suffisent à rendre une image plus claire ou plus sombre. Mais aucun des trois n'est gratuit.",
+  "image": {
+    "src": "/images/le-triangle-d-exposition/lamelles",
+    "alt": "Gros plan sur le diaphragme d'un appareil photo, dont les lamelles laissent une ouverture à plusieurs côtés",
+    "legende": "Les lamelles du diaphragme d'un Canon G12 : leur ouverture laisse passer plus ou moins de lumière",
+    "credit": "Mark Turnauckas",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Canon_G12_Aperture_Blades_(2013-02-02_19.47.15_by_Mark_Turnauckas_@_Flickr_8438851605).jpg",
+    "largeur": 960,
+    "hauteur": 640
+  },
+  "minute": "Exposer une image, c'est comme recueillir de la pluie dans un seau. On ne commande pas la pluie, mais on choisit la largeur du seau, le temps qu'il passe dehors et la quantité d'eau que l'on veut obtenir.\n\nSur une caméra, ces trois choix ont un nom. L'[[ouverture]] est la taille du trou par lequel entre la lumière. Le [[temps de pose]] est la durée pendant laquelle elle entre. Les [[ISO]] indiquent la quantité de lumière dont l'appareil a besoin.\n\nOn peut échanger l'un contre l'autre. Si l'on divise le temps de pose par deux, il suffit d'ouvrir davantage, ou de doubler les ISO, pour garder la même clarté.\n\nLa clarté reste la même, mais l'image change. ==Chaque réglage a un effet secondaire : l'ouverture agit sur la zone nette, le temps de pose sur le flou des mouvements, et les ISO sur le bruit.==\n\nVoilà pourquoi il n'y a pas une bonne exposition, mais plusieurs. Le choix dépend de ce que l'on veut montrer.",
+  "approfondissement": [
+    {
+      "intertitre": "Compter en diaphs",
+      "texte": "Pour comparer ces réglages, on utilise une unité commune : le diaph. Un diaph de plus, c'est deux fois plus de lumière. Un diaph de moins, c'est deux fois moins.\n\nPour le temps de pose, le calcul est simple : 1/50 de seconde laisse entrer deux fois plus de lumière que 1/100. Pour les ISO aussi : à 400, il faut deux fois moins de lumière qu'à 200.\n\nL'ouverture est plus déroutante. Elle s'écrit f/2,8, f/4, f/5,6 ou f/8, et ==plus le nombre est petit, plus le trou est grand.== De plus, diviser ce nombre par deux ne double pas la lumière, mais la multiplie par quatre, car c'est la surface du trou qui compte.\n\nPrenons un exemple : f/4, 1/50 et 400 ISO. Avec f/2,8, 1/100 et 400 ISO, la clarté est la même.",
+      "image": {
+        "src": "/images/le-triangle-d-exposition/reglages",
+        "alt": "Schéma en trois lignes : l'ouverture de f/8 à f/2,8, le temps de pose de 1/200 à 1/25 et les ISO de 200 à 1600, avec leurs effets sur la netteté, le flou et le bruit",
+        "legende": "Chaque pas vers la droite double la clarté, mais a son effet secondaire",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 576
+      }
+    },
+    {
+      "intertitre": "Le prix de chaque réglage",
+      "texte": "Une grande ouverture réduit la [[profondeur de champ]] : le visage est net, le décor devient flou. C'est beau pour un portrait, mais risqué si la personne avance vers la caméra. Pour un paysage, on ferme au contraire le diaphragme.\n\nUn temps de pose court fige le mouvement, comme pour une photo de sport. Un temps long l'étale : une cascade devient un voile soyeux. À main levée, il révèle aussi les tremblements.\n\nMonter les ISO fait apparaître du [[bruit]] : l'image se couvre de petits points. Au temps de la pellicule, on parlait de grain. C'est donc souvent le dernier réglage que l'on touche, quand les deux autres ne suffisent plus.\n\nLa plupart des appareils photo proposent des modes intermédiaires. En priorité à l'ouverture, on choisit le trou, et l'appareil calcule le temps de pose. En priorité à la vitesse, c'est l'inverse. On garde ainsi la main sur l'effet qui compte le plus, sans avoir à tout régler."
+    },
+    {
+      "intertitre": "En vidéo, un côté du triangle est presque bloqué",
+      "texte": "Un photographe peut choisir librement son temps de pose. Un vidéaste, beaucoup moins : l'usage veut que chaque image soit exposée pendant la moitié de sa durée environ, soit 1/48 ou 1/50 de seconde à 24 ou 25 images par seconde.\n\nIl reste alors deux réglages. Or, en plein soleil, même avec peu d'ISO, l'image est souvent trop claire. Fermer l'ouverture ferait perdre le flou du décor. La solution est un filtre gris, dit ND, placé devant l'objectif : il retire de la lumière sans toucher au triangle.\n\nC'est une des raisons pour lesquelles les vidéos de téléphone ont parfois un mouvement un peu haché. Leur ouverture est en général fixe. Au soleil, sans filtre, l'appareil n'a plus qu'à raccourcir le temps de pose.",
+      "saviez_vous": "Certains appareils dépassent aujourd'hui trois millions d'ISO. Dans l'usage courant, Nikon situe pourtant la plage normale entre 200 et 1600 environ."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que change l'ouverture, en plus de la clarté ?",
+      "choix": [
+        "La couleur de l'image",
+        "L'étendue de la zone nette",
+        "Le nombre d'images par seconde"
+      ],
+      "reponse": 1,
+      "explication": "Plus l'ouverture est grande, plus la profondeur de champ est faible."
+    },
+    {
+      "question": "Quelle ouverture laisse entrer le plus de lumière ?",
+      "choix": [
+        "f/2,8",
+        "f/5,6",
+        "f/8"
+      ],
+      "reponse": 0,
+      "explication": "Plus le nombre est petit, plus le trou est grand."
+    },
+    {
+      "question": "Pourquoi évite-t-on de trop monter les ISO ?",
+      "choix": [
+        "L'image devient floue",
+        "La batterie s'use",
+        "L'image se couvre de bruit"
+      ],
+      "reponse": 2,
+      "explication": "C'est l'équivalent du grain de la pellicule."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "Un diaph de plus, c'est ___ fois plus de lumière.",
+      "choix": [
+        "deux",
+        "dix",
+        "trois",
+        "cent"
+      ],
+      "reponse": 0,
+      "explication": "Cette unité permet de comparer les trois réglages."
+    },
+    {
+      "phrase": "Un temps de pose court ___ le mouvement.",
+      "choix": [
+        "fige",
+        "étale",
+        "colore",
+        "ralentit"
+      ],
+      "reponse": 0,
+      "explication": "Un temps long, au contraire, l'étale."
+    },
+    {
+      "phrase": "En plein soleil, un filtre gris, dit ___, retire de la lumière.",
+      "choix": [
+        "ND",
+        "ISO",
+        "LUT",
+        "HDR"
+      ],
+      "reponse": 0,
+      "explication": "Il évite de devoir fermer l'ouverture ou raccourcir le temps de pose."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "ouverture",
+      "definition": "Taille du trou formé par le diaphragme de l'objectif. Elle se note f/ suivi d'un nombre."
+    },
+    {
+      "mot": "temps de pose",
+      "definition": "Durée pendant laquelle la lumière atteint le capteur pour former une image. On dit aussi vitesse d'obturation."
+    },
+    {
+      "mot": "ISO",
+      "definition": "Échelle de sensibilité. Plus le nombre est élevé, moins il faut de lumière pour obtenir une image claire."
+    },
+    {
+      "mot": "bruit",
+      "definition": "Petits points parasites qui apparaissent dans l'image, surtout quand la lumière manque."
+    },
+    {
+      "mot": "profondeur de champ",
+      "definition": "Étendue de la zone qui paraît nette, devant et derrière le sujet."
+    }
+  ],
+  "afficher_date": false,
+  "region": "Monde",
+  "themes": [
+    "caméras"
+  ],
+  "tags": [
+    "exposition",
+    "ouverture",
+    "ISO",
+    "vitesse",
+    "profondeur de champ"
+  ],
+  "lies": [
+    "l-angle-d-obturation",
+    "la-plage-dynamique",
+    "la-taille-du-capteur",
+    "les-scopes"
+  ],
+  "sources": [
+    {
+      "titre": "Camera Exposure",
+      "url": "https://www.cambridgeincolour.com/tutorials/camera-exposure.htm",
+      "site": "Cambridge in Colour",
+      "consulte_le": "2026-12-18",
+      "sert_a": "image du seau sous la pluie, rôle des trois réglages, effets sur la zone nette, le mouvement et le bruit, nombre f et surface du trou, exemples (sport, cascade, paysage), modes priorité ouverture et priorité vitesse"
+    },
+    {
+      "titre": "Understanding ISO Sensitivity",
+      "url": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-iso-sensitivity",
+      "site": "Nikon",
+      "consulte_le": "2026-12-18",
+      "sert_a": "doubler les ISO divise par deux la lumière nécessaire, bruit et grain, plage normale de 200 à 1600, maximum de plus de trois millions"
+    },
+    {
+      "titre": "The “180° Shutter Angle Rule” is Broken",
+      "url": "https://www.provideocoalition.com/the-180-shutter-angle-rule-is-broken/",
+      "site": "ProVideo Coalition",
+      "consulte_le": "2026-12-18",
+      "sert_a": "temps de pose habituel en vidéo, ouverture fixe des téléphones, filtre ND et mouvement haché"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

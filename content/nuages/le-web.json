@@ -1,0 +1,184 @@
+{
+  "id": "le-web",
+  "ordre": 79,
+  "type": "culture",
+  "titre": "La naissance du Web",
+  "accroche": "« Vague, mais passionnant », note son chef en 1989. L'idée de Tim Berners-Lee pour ranger les documents du CERN va changer le monde.",
+  "image": {
+    "src": "/images/le-web/serveur",
+    "alt": "Ordinateur NeXT noir avec son écran, son clavier et une étiquette rouge et blanche collée sur le boîtier",
+    "legende": "L'ordinateur NeXT de Tim Berners-Lee, premier serveur du Web. L'étiquette demande de ne pas l'éteindre",
+    "credit": "Coolcaesar",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "url_source": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg",
+    "largeur": 960,
+    "hauteur": 720
+  },
+  "minute": "On les confond souvent, mais Internet et le Web sont deux choses différentes. Internet est un réseau : des ordinateurs, des câbles, des données qui circulent. Le Web est un ensemble de documents reliés entre eux, qui utilise ce réseau. Le courrier électronique, par exemple, existait bien avant lui.\n\nLe Web naît au CERN, le grand laboratoire européen de physique, près de Genève. Des milliers de chercheurs y travaillent, souvent pour deux ans seulement, et beaucoup d'informations se perdent à leur départ.\n\nEn mars 1989, l'informaticien britannique Tim Berners-Lee propose une solution : relier les documents par des liens, comme dans une toile. Il s'appuie sur une idée plus ancienne, l'[[hypertexte]].\n\nFin 1990, tout fonctionne sur son ordinateur : le premier [[navigateur]], le premier [[serveur]] et la première page.\n\n==Le 30 avril 1993, le CERN décide que le Web sera libre et gratuit pour tous.== Chacun peut alors créer un site ou un navigateur sans rien payer ni demander.",
+  "approfondissement": [
+    {
+      "intertitre": "Une toile, pas un arbre",
+      "texte": "Dans sa proposition, Berners-Lee part d'un constat. Sur le papier, le CERN est organisé en hiérarchie. Dans la réalité, les gens, les projets et les machines forment une toile, dont les fils changent sans cesse. Un classement rigide ne peut pas la décrire.\n\nIl a déjà essayé une première solution. En 1980, pendant un séjour au CERN, il avait écrit un petit programme, Enquire, pour noter les liens entre les personnes et les projets. Mais une version suivante enfermait ces liens dans un seul fichier, et ce défaut l'avait marqué.\n\nLe Web supprime cette barrière : ==n'importe quel document peut renvoyer à n'importe quel autre, où qu'il soit.== D'où son nom : dans une toile, il n'y a pas de centre, et tout peut être relié à tout.\n\nL'idée de l'hypertexte, elle, n'est pas de lui. Le mot a été inventé dans les années 1960 par l'Américain Ted Nelson.",
+      "saviez_vous": "Avant « World Wide Web », Berners-Lee avait pensé à « Information Mesh », trop proche de « mess », le désordre, et à « The Information Mine », dont les initiales donnaient TIM, son prénom."
+    },
+    {
+      "intertitre": "Trois inventions en une",
+      "texte": "Pour que tout cela marche, il faut trois choses. D'abord une adresse pour chaque document, l'[[URL]]. Ensuite un langage pour écrire les pages et leurs liens, le HTML. Enfin une façon de demander une page à un serveur et de la recevoir, le HTTP.\n\nLes deux barres obliques des adresses viennent d'un autre système, celui des ordinateurs Apollo, que Berners-Lee a simplement imité.\n\nEn septembre 1990, son responsable, Mike Sendall, l'autorise à acheter un ordinateur NeXT et à se lancer. Trois mois plus tard, une première version peut être montrée.\n\nLe premier navigateur permettait aussi de modifier les pages et d'en créer. Dans l'esprit de son auteur, le Web servait autant à écrire qu'à lire. En 2019, pour les trente ans du projet, une équipe réunie au CERN a reconstruit ce navigateur pour que chacun puisse l'essayer.",
+      "image": {
+        "src": "/images/le-web/adresse",
+        "alt": "Schéma d'une adresse Web découpée en trois : http indique le langage utilisé, info.cern.ch le nom du serveur, et la fin le document demandé",
+        "legende": "Les trois parties d'une adresse : ici, celle de la première page Web",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 360
+      }
+    },
+    {
+      "intertitre": "De 26 serveurs au monde entier",
+      "texte": "Presque personne ne possède d'ordinateur NeXT, la machine de Berners-Lee. Une étudiante, Nicola Pellow, travaille donc à un navigateur plus simple, qui fonctionne sur de nombreux appareils. En août 1991, les programmes sont mis à disposition sur Internet. Le 12 décembre, un premier serveur est installé hors d'Europe, au laboratoire américain SLAC.\n\nLes débuts sont lents. En novembre 1992, la liste du CERN ne compte que 26 serveurs fiables. Début 1993, ils sont une cinquantaine, et un nouveau navigateur, Mosaic, vient d'apparaître.\n\nLa gratuité fait alors la différence. La même année, l'université du Minnesota annonce qu'elle va faire payer son système concurrent, Gopher : beaucoup de gens l'abandonnent pour le Web. Obtenir l'accord du CERN avait demandé dix-huit mois d'efforts à Robert Cailliau, un collègue de Berners-Lee."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la différence entre Internet et le Web ?",
+      "choix": [
+        "Il n'y en a aucune",
+        "Internet est le réseau, le Web un ensemble de documents reliés qui l'utilise",
+        "Le Web est plus ancien"
+      ],
+      "reponse": 1,
+      "explication": "Le courrier électronique, par exemple, utilise Internet sans faire partie du Web."
+    },
+    {
+      "question": "Où le Web est-il né ?",
+      "choix": [
+        "Au CERN",
+        "À la NASA",
+        "À l'université du Minnesota"
+      ],
+      "reponse": 0,
+      "explication": "Tim Berners-Lee y travaillait comme informaticien."
+    },
+    {
+      "question": "Que décide le CERN le 30 avril 1993 ?",
+      "choix": [
+        "De fermer le Web",
+        "De vendre le Web",
+        "De laisser tout le monde utiliser le Web librement"
+      ],
+      "reponse": 2,
+      "explication": "Personne n'a de droits à payer au CERN pour créer un site ou un navigateur."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "Le Web est un ensemble de ___ reliés entre eux.",
+      "choix": [
+        "documents",
+        "câbles",
+        "satellites",
+        "téléphones"
+      ],
+      "reponse": 0,
+      "explication": "Internet, lui, est le réseau qui les transporte."
+    },
+    {
+      "phrase": "Le langage qui sert à écrire les pages et leurs liens s'appelle le ___.",
+      "choix": [
+        "HTML",
+        "HTTP",
+        "URL",
+        "DNS"
+      ],
+      "reponse": 0,
+      "explication": "L'URL donne l'adresse, et le HTTP sert à demander la page."
+    },
+    {
+      "phrase": "En novembre 1992, la liste du CERN ne compte que ___ serveurs fiables.",
+      "choix": [
+        "26",
+        "4",
+        "5 000",
+        "un million de"
+      ],
+      "reponse": 0,
+      "explication": "Ils sont une cinquantaine début 1993."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "hypertexte",
+      "definition": "Texte qui contient des liens vers d'autres textes, et que l'on peut lire sans suivre un ordre unique."
+    },
+    {
+      "mot": "navigateur",
+      "definition": "Programme qui demande des pages Web et les affiche, comme Firefox, Chrome ou Safari."
+    },
+    {
+      "mot": "serveur",
+      "definition": "Ordinateur ou programme qui garde des pages et les envoie à ceux qui les demandent."
+    },
+    {
+      "mot": "URL",
+      "definition": "Adresse d'un document sur le Web."
+    }
+  ],
+  "date_debut": 1989,
+  "date_fin": 1993,
+  "date_affichee": "1989 – 1993",
+  "afficher_date": true,
+  "region": "Suisse",
+  "themes": [
+    "informatique",
+    "histoire",
+    "société"
+  ],
+  "tags": [
+    "Web",
+    "Tim Berners-Lee",
+    "CERN",
+    "hypertexte",
+    "navigateur"
+  ],
+  "lies": [
+    "comment-marche-internet",
+    "l-encyclopedie",
+    "la-bibliotheque-d-alexandrie",
+    "le-chiffrement-a-cle-publique"
+  ],
+  "sources": [
+    {
+      "titre": "Information Management: A Proposal",
+      "url": "https://www.w3.org/History/1989/proposal.html",
+      "site": "W3C (Tim Berners-Lee)",
+      "consulte_le": "2026-12-18",
+      "sert_a": "proposition de mars 1989, pertes d'information au CERN, plusieurs milliers de personnes et séjours de deux ans, organisation réelle en forme de toile, hypertexte"
+    },
+    {
+      "titre": "A Little History of the World Wide Web",
+      "url": "https://www.w3.org/History.html",
+      "site": "W3C",
+      "consulte_le": "2026-12-18",
+      "sert_a": "Ted Nelson et l'hypertexte, Enquire en 1980, premier serveur et première page fin 1990, achat du NeXT autorisé en septembre 1990, premier serveur hors d'Europe le 12 décembre 1991, Nicola Pellow, diffusion en août 1991, 26 serveurs en novembre 1992, une cinquantaine début 1993, Mosaic, Gopher payant, déclaration du CERN du 30 avril 1993"
+    },
+    {
+      "titre": "Frequently asked questions by the Press",
+      "url": "https://www.w3.org/People/Berners-Lee/FAQ.html",
+      "site": "W3C (Tim Berners-Lee)",
+      "consulte_le": "2026-12-18",
+      "sert_a": "différence entre Internet et le Web, courrier électronique plus ancien, Enquire et ses limites, noms envisagés, barres obliques reprises d'Apollo, URL, HTML et HTTP, rôle de Robert Cailliau et dix-huit mois d'efforts"
+    },
+    {
+      "titre": "History: WorldWideWeb NeXT Application",
+      "url": "https://worldwideweb.cern.ch/history/",
+      "site": "CERN",
+      "consulte_le": "2026-12-18",
+      "sert_a": "« Vague, but exciting » de Mike Sendall, navigateur qui permettait aussi d'écrire, ordinateur NeXT peu répandu, navigateur en mode texte, reconstruction du premier navigateur en 2019"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

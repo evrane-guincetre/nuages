@@ -1,0 +1,200 @@
+{
+  "id": "le-binaire",
+  "ordre": 76,
+  "type": "concept",
+  "titre": "Le binaire",
+  "accroche": "Photos, chansons, messages : pour un ordinateur, tout n'est que 0 et 1. Comment deux chiffres suffisent-ils à tout écrire ?",
+  "image": {
+    "src": "/images/le-binaire/altair",
+    "alt": "Façade d'un ordinateur Altair 8800, avec ses rangées de voyants rouges et d'interrupteurs",
+    "legende": "Un ordinateur Altair 8800 : ses voyants et ses interrupteurs n'ont que deux positions",
+    "credit": "Maksym Kozlenko",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:2019-08-04_Altair_8800_computer.jpg",
+    "largeur": 960,
+    "hauteur": 465
+  },
+  "minute": "Nous comptons avec dix chiffres. Un ordinateur n'en utilise que deux : 0 et 1. Chacun de ces chiffres s'appelle un [[bit]].\n\nPourquoi si peu ? Parce que deux états sont faciles à fabriquer. Un levier est en haut ou en bas, un courant passe ou ne passe pas : on peut décider que l'un vaut 1 et l'autre 0.\n\nLe principe est le même que dans notre façon d'écrire les nombres. Chez nous, chaque position vaut dix fois plus que sa voisine de droite : 1, 10, 100. En [[binaire]], elle vaut deux fois plus : 1, 2, 4, 8, 16. Ainsi, 1011 se lit 8 + 2 + 1, soit 11.\n\nAvec des nombres, on peut ensuite tout représenter. Il suffit de se mettre d'accord sur un code : à chaque lettre, à chaque signe correspond un numéro. ==Un ordinateur ne connaît ni les mots ni les images : il ne manipule que des nombres.==\n\nLe binaire est pourtant bien plus vieux que l'informatique : un philosophe du XVIIe siècle l'avait déjà mis au point.",
+  "approfondissement": [
+    {
+      "intertitre": "De Leibniz aux circuits",
+      "texte": "Ce philosophe est l'Allemand Gottfried Wilhelm Leibniz, aussi mathématicien et inventeur d'une machine à calculer. Il met au point son arithmétique binaire dès 1679, mais attend 1701 pour envoyer un texte sur ce sujet à l'Académie des sciences de Paris.\n\nAu XIXe siècle, l'Anglais George Boole fait un autre pas : il transforme la logique en calcul. Trois opérations, ET, OU et NON, lui suffisent pour exprimer tous les raisonnements logiques. Pendant des décennies, personne ne voit à quoi cela pourrait servir.\n\nEn 1937, l'étudiant américain Claude Shannon fait le lien dans son mémoire au MIT. Des interrupteurs électriques, ouverts ou fermés, peuvent réaliser les opérations de Boole. ==Le raisonnement devient un circuit.==",
+      "saviez_vous": "Claude Shannon avait découvert les idées de George Boole dans un cours de philosophie, à l'université."
+    },
+    {
+      "intertitre": "Écrire une lettre avec des 0 et des 1",
+      "texte": "Pour échanger du texte, il faut que toutes les machines utilisent les mêmes numéros. C'est le rôle du code [[ASCII]], adopté en 1969 pour les échanges entre ordinateurs sur le réseau ancêtre d'Internet. Chaque caractère y occupe 7 bits. La lettre K, par exemple, s'écrit 1001011, c'est-à-dire 75. Les caractères sont rangés dans un tableau : les trois premiers bits donnent la colonne, les quatre suivants la ligne.\n\nAvec 7 bits, on ne dispose que de 128 combinaisons, car chaque bit ajouté double le nombre de possibilités. C'est assez pour l'anglais, mais pas pour les accents, le grec ou le chinois. Des centaines de codes différents sont alors apparus, parfois incompatibles entre eux : un même numéro pouvait désigner deux lettres différentes.\n\nLa norme Unicode a réglé le problème en donnant un numéro unique à chaque caractère. Dans sa forme la plus courante sur le Web, UTF-8, un caractère occupe de un à quatre [[octets]].",
+      "image": {
+        "src": "/images/le-binaire/bits",
+        "alt": "Schéma : sept interrupteurs affichent 1001011, avec leurs valeurs 64, 32, 16, 8, 4, 2 et 1 ; la somme des interrupteurs allumés donne 75, le numéro de la lettre K",
+        "legende": "La lettre K en binaire : on additionne la valeur des interrupteurs allumés",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 504
+      }
+    },
+    {
+      "intertitre": "Calculer avec des portes",
+      "texte": "Dans un ordinateur, les bits circulent à travers de petits circuits appelés [[portes logiques]]. Une porte ET donne 1 si ses deux entrées valent 1. Une porte OU donne 1 si l'une des deux au moins vaut 1. Une porte NON inverse ce qu'elle reçoit.\n\nEn combinant ces portes, on peut additionner, comparer, et même garder un bit en mémoire. Une seule sorte de porte, appelée NON-ET, suffit d'ailleurs à construire tous les circuits d'un ordinateur. Les machines modernes en contiennent l'équivalent de centaines de millions. Dans les années 1940 et 1950, les circuits étaient faits de tubes à vide, gros, chauds et gourmands en électricité : il fallait un tube double pour garder un seul bit.\n\nOn peut aussi compter en binaire sans machine, avec ses doigts. Un doigt levé vaut 1, un doigt plié vaut 0. Avec deux mains, on va ainsi de 0 à 1 023."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que vaut 1011 en binaire ?",
+      "choix": [
+        "11",
+        "1011",
+        "4"
+      ],
+      "reponse": 0,
+      "explication": "On additionne 8 + 2 + 1."
+    },
+    {
+      "question": "Qui a fait le lien entre les interrupteurs électriques et la logique de Boole ?",
+      "choix": [
+        "Leibniz",
+        "Claude Shannon",
+        "Alan Turing"
+      ],
+      "reponse": 1,
+      "explication": "C'était le sujet de son mémoire au MIT, en 1937."
+    },
+    {
+      "question": "Pourquoi le code ASCII ne suffisait-il plus ?",
+      "choix": [
+        "Il était trop lent",
+        "Il était secret",
+        "Il n'offrait que 128 combinaisons"
+      ],
+      "reponse": 2,
+      "explication": "Avec 7 bits, il n'y a pas de place pour tous les accents ni pour les autres écritures."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "En binaire, chaque position vaut ___ fois plus que sa voisine de droite.",
+      "choix": [
+        "deux",
+        "dix",
+        "huit",
+        "cent"
+      ],
+      "reponse": 0,
+      "explication": "Les positions valent 1, 2, 4, 8, 16, et ainsi de suite."
+    },
+    {
+      "phrase": "George Boole transforme la ___ en calcul.",
+      "choix": [
+        "logique",
+        "musique",
+        "physique",
+        "grammaire"
+      ],
+      "reponse": 0,
+      "explication": "Trois opérations lui suffisent : ET, OU et NON."
+    },
+    {
+      "phrase": "La norme ___ donne un numéro unique à chaque caractère.",
+      "choix": [
+        "Unicode",
+        "ASCII",
+        "NON-ET",
+        "MIT"
+      ],
+      "reponse": 0,
+      "explication": "Elle met fin à des centaines de codes parfois incompatibles."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "bit",
+      "definition": "Plus petite unité d'information en informatique : un chiffre qui vaut 0 ou 1."
+    },
+    {
+      "mot": "binaire",
+      "definition": "Système d'écriture des nombres qui n'utilise que deux chiffres, 0 et 1."
+    },
+    {
+      "mot": "ASCII",
+      "definition": "Code qui attribue un numéro, sur 7 bits, aux lettres de l'anglais, aux chiffres et à quelques signes."
+    },
+    {
+      "mot": "octets",
+      "definition": "Groupes de 8 bits. Un octet peut prendre 256 valeurs différentes."
+    },
+    {
+      "mot": "portes logiques",
+      "definition": "Petits circuits qui combinent des bits selon une règle de logique : ET, OU, NON."
+    }
+  ],
+  "date_debut": 1679,
+  "date_affichee": "1679",
+  "afficher_date": true,
+  "region": "Allemagne",
+  "themes": [
+    "informatique",
+    "sciences",
+    "logique"
+  ],
+  "tags": [
+    "binaire",
+    "bit",
+    "Leibniz",
+    "Shannon",
+    "Unicode"
+  ],
+  "lies": [
+    "la-machine-de-turing",
+    "comment-marche-internet",
+    "le-chiffrement-a-cle-publique"
+  ],
+  "sources": [
+    {
+      "titre": "How Do Digital Computers “Think”?",
+      "url": "https://www.computerhistory.org/revolution/digital-logic/12/269",
+      "site": "Computer History Museum",
+      "consulte_le": "2026-12-18",
+      "sert_a": "ordinateurs fondés sur les 0 et les 1, états mécaniques ou électriques, logique de Boole (ET, OU, NON) longtemps sans usage, mémoire de Shannon au MIT en 1937 et cours de philosophie, portes logiques, NON-ET suffisant pour tout circuit, centaines de millions de portes, tubes à vide"
+    },
+    {
+      "titre": "Binary",
+      "url": "https://mathworld.wolfram.com/Binary.html",
+      "site": "Wolfram MathWorld",
+      "consulte_le": "2026-12-18",
+      "sert_a": "système en base 2, compter de 0 à 1 023 sur ses doigts"
+    },
+    {
+      "titre": "Gottfried Wilhelm von Leibniz",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
+      "site": "MacTutor, université de St Andrews",
+      "consulte_le": "2026-12-18",
+      "sert_a": "arithmétique binaire au point en 1679, texte envoyé à l'Académie de Paris en 1701, machine à calculer"
+    },
+    {
+      "titre": "RFC 20 : ASCII format for Network Interchange",
+      "url": "https://www.rfc-editor.org/rfc/rfc20.txt",
+      "site": "RFC Editor",
+      "consulte_le": "2026-12-18",
+      "sert_a": "code ASCII sur 7 bits pour les échanges sur le réseau, octobre 1969, code de la lettre K (1001011)"
+    },
+    {
+      "titre": "What is Unicode?",
+      "url": "https://www.unicode.org/standard/WhatIsUnicode.html",
+      "site": "Unicode",
+      "consulte_le": "2026-12-18",
+      "sert_a": "les ordinateurs ne manipulent que des nombres, centaines de codes différents et incompatibles avant Unicode"
+    },
+    {
+      "titre": "UTF-8, UTF-16, UTF-32 & BOM",
+      "url": "https://www.unicode.org/faq/utf_bom.html",
+      "site": "Unicode",
+      "consulte_le": "2026-12-18",
+      "sert_a": "UTF-8 : un à quatre octets de 8 bits par caractère"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

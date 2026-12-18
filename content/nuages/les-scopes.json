@@ -1,0 +1,170 @@
+{
+  "id": "les-scopes",
+  "ordre": 73,
+  "type": "concept",
+  "titre": "Les scopes : mesurer une image",
+  "accroche": "L'œil s'habitue, l'écran peut mentir. Pour juger une image, les étalonneurs lisent aussi deux instruments : la forme d'onde et le vectorscope.",
+  "image": {
+    "src": "/images/les-scopes/wfm",
+    "alt": "Appareil de mesure vidéo Tektronix WFM 5200, dont l'écran affiche une forme d'onde verte graduée",
+    "legende": "Une forme d'onde sur un appareil de mesure Tektronix",
+    "credit": "Erreja",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Tektronix_WFM5200.jpg",
+    "largeur": 960,
+    "hauteur": 609
+  },
+  "minute": "L'œil s'habitue à ce qu'il regarde, et un écran peut être mal réglé. Pour juger une image, monteurs et étalonneurs s'appuient donc sur des instruments de mesure : les [[scopes]]. Les deux plus utiles se complètent.\n\nLa [[forme d'onde]] montre la luminosité. En bas, le noir, à 0 ; en haut, le blanc, à 100. De gauche à droite, elle suit l'image : un ciel clair à droite du cadre donne une trace haute à droite. Mais elle ne dit rien des couleurs.\n\nLe [[vectorscope]] fait l'inverse. Sur ce cercle, l'angle indique la teinte, et la distance au centre indique la [[saturation]]. Le noir, les gris et le blanc, qui n'ont pas de couleur, tombent tous sur le même point, au centre. ==Si un mur gris s'en écarte, c'est que l'image tire vers une couleur.==\n\nUne ligne oblique traverse ce cercle : celle des tons chair. Les visages bien équilibrés s'en approchent, quelle que soit la couleur de peau.\n\nLes scopes ne disent pas si une image est belle. Ils disent ce qu'elle contient.",
+  "approfondissement": [
+    {
+      "intertitre": "Lire une forme d'onde",
+      "texte": "Le piège le plus courant est de croire que le haut de la forme d'onde correspond au haut de l'image. Il n'en est rien. L'appareil prend chaque colonne de pixels et range ses points du plus sombre, en bas, au plus clair, en haut. La gauche reste la gauche, mais le haut veut seulement dire « lumineux ».\n\nDans un plan sous-exposé, la trace plafonne par exemple vers 80 : les nuages ne seront pas vraiment blancs. En relevant les hautes lumières et les tons moyens, on étale la trace, et des détails cachés dans l'ombre réapparaissent. Toutes les images n'ont pas à remplir l'échelle pour autant : c'est aussi une question de goût.\n\nEn vidéo classique, ce qui passe sous 0 ou au-dessus de 100 est coupé, et une chaîne de télévision peut refuser le programme.",
+      "saviez_vous": "L'œil est très sensible aux ombres : un écart de 1 à 2 % s'y voit nettement, alors que les hautes lumières peuvent varier d'environ 10 % sans que l'image semble changer."
+    },
+    {
+      "intertitre": "Séparer le rouge, le vert et le bleu",
+      "texte": "La parade RVB affiche trois formes d'onde côte à côte, une par couleur primaire. Elle sert à trouver une [[dominante]]. Sur un mur blanc, les trois traces devraient monter à la même hauteur. Si le rouge dépasse et que le bleu reste en bas, le mur tire vers l'orange : il suffit de corriger les courbes jusqu'à ce que les traces s'alignent.\n\nL'histogramme, lui, compte les pixels sombres et les pixels clairs, mais il ne dit pas où ils se trouvent. Il est donc moins utile pour corriger un plan."
+    },
+    {
+      "intertitre": "La ligne des tons chair",
+      "texte": "Sur le vectorscope, le rouge se trouve en haut, un peu à gauche, le bleu à droite et le vert en bas à gauche. La ligne des tons chair passe entre le rouge et le jaune, vers 10 h 30 sur un cadran de montre. Des lignes relient aussi les cibles des couleurs : une trace qui les dépasse est trop saturée pour la diffusion.\n\nPourquoi une seule ligne pour tout le monde ? Selon le formateur Larry Jordan, la teinte de notre peau vient surtout du sang rouge qui circule dessous. ==La peau change la luminosité, le sang donne la teinte.== Trois visages de carnations différentes se placent à trois hauteurs sur la forme d'onde, vers 35, 50 et 70 %, mais presque au même endroit sur le vectorscope.\n\nPour vérifier un visage, une astuce consiste à recadrer l'image un instant, afin de ne garder que la peau : le reste du décor ne brouille plus la mesure. La même méthode marche avec une blouse blanche ou un mur gris, qui doivent revenir au centre. C'est un repère pour obtenir une peau naturelle, pas une obligation.",
+      "saviez_vous": "Le vectorscope ne dit jamais où se trouve une couleur dans l'image : il montre seulement qu'elle y est, et à quel point elle est saturée.",
+      "image": {
+        "src": "/images/les-scopes/vectorscope",
+        "alt": "Schéma d'un vectorscope : un cercle avec les cibles rouge, magenta, bleu, cyan, vert et jaune, et un nuage de points le long de la ligne des tons chair",
+        "legende": "Un visage sur le vectorscope : les points suivent la ligne des tons chair",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 600
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que montre la forme d'onde ?",
+      "choix": [
+        "La luminosité de l'image",
+        "La teinte des couleurs",
+        "Le volume du son"
+      ],
+      "reponse": 0,
+      "explication": "Le noir est en bas, à 0, et le blanc en haut, à 100."
+    },
+    {
+      "question": "Où se place un gris parfaitement neutre sur le vectorscope ?",
+      "choix": [
+        "Sur le bord du cercle",
+        "Au centre",
+        "Sur la ligne des tons chair"
+      ],
+      "reponse": 1,
+      "explication": "Le noir, les gris et le blanc n'ont pas de couleur : ils tombent au centre."
+    },
+    {
+      "question": "À quoi sert la parade RVB ?",
+      "choix": [
+        "À compter les images par seconde",
+        "À flouter les visages",
+        "À repérer une dominante de couleur"
+      ],
+      "reponse": 2,
+      "explication": "Elle affiche trois formes d'onde côte à côte, une par couleur primaire."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "Sur le vectorscope, la distance au centre indique la ___.",
+      "choix": [
+        "saturation",
+        "teinte",
+        "luminosité",
+        "netteté"
+      ],
+      "reponse": 0,
+      "explication": "L'angle, lui, donne la teinte."
+    },
+    {
+      "phrase": "La peau change la ___, le sang donne la teinte.",
+      "choix": [
+        "luminosité",
+        "netteté",
+        "distance",
+        "texture"
+      ],
+      "reponse": 0,
+      "explication": "Trois carnations donnent trois hauteurs sur la forme d'onde, mais la même direction sur le vectorscope."
+    },
+    {
+      "phrase": "L'___ compte les pixels sombres et les pixels clairs, mais ne dit pas où ils se trouvent.",
+      "choix": [
+        "histogramme",
+        "objectif",
+        "étalonnage",
+        "écran"
+      ],
+      "reponse": 0,
+      "explication": "La forme d'onde, elle, suit l'image de gauche à droite."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "scopes",
+      "definition": "Instruments de mesure d'un signal vidéo, autrefois des appareils, aujourd'hui souvent intégrés aux logiciels de montage."
+    },
+    {
+      "mot": "forme d'onde",
+      "definition": "Graphique de la luminosité d'une image, colonne par colonne, du noir (en bas) au blanc (en haut)."
+    },
+    {
+      "mot": "vectorscope",
+      "definition": "Cercle qui indique la teinte (angle) et la saturation (distance au centre) des couleurs d'une image."
+    },
+    {
+      "mot": "saturation",
+      "definition": "Intensité d'une couleur : un gris n'est pas saturé du tout, un rouge vif l'est beaucoup."
+    },
+    {
+      "mot": "dominante",
+      "definition": "Couleur qui teinte toute une image sans qu'on l'ait voulu, par exemple un excès d'orange."
+    }
+  ],
+  "afficher_date": false,
+  "region": "Monde",
+  "themes": [
+    "colorimétrie",
+    "montage"
+  ],
+  "tags": [
+    "scopes",
+    "forme d'onde",
+    "vectorscope",
+    "tons chair",
+    "Premiere Pro"
+  ],
+  "lies": [
+    "le-log-et-les-lut",
+    "les-espaces-colorimetriques",
+    "le-hdr"
+  ],
+  "sources": [
+    {
+      "titre": "Learn How to Read Video Scopes",
+      "url": "https://larryjordan.com/articles/learn-how-to-read-video-scopes/",
+      "site": "Larry Jordan",
+      "consulte_le": "2026-12-18",
+      "sert_a": "les deux scopes essentiels, échelle de la forme d'onde, gris au centre du vectorscope, angle et distance, position des couleurs, ligne des tons chair vers 10 h 30, rôle du sang et de la peau, trois carnations à 35, 50 et 70 %, sensibilité aux ombres et aux hautes lumières, pas de position dans l'image"
+    },
+    {
+      "titre": "How to Use and Read Lumetri's Four Primary Video Scopes",
+      "url": "https://blog.frame.io/2017/09/27/introduction-to-video-scopes/",
+      "site": "Frame.io (Jarle Leirpoll)",
+      "consulte_le": "2026-12-18",
+      "sert_a": "écran mal réglé et œil qui s'adapte, lecture de la forme d'onde de gauche à droite, exemple du plan sous-exposé à 80, niveaux entre 0 et 100 et refus des chaînes, parade RVB et neutralité, histogramme, recadrage pour mesurer une zone (blouse blanche), tons chair"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

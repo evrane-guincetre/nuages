@@ -1,0 +1,181 @@
+{
+  "id": "le-carrossage",
+  "ordre": 86,
+  "type": "concept",
+  "titre": "Le carrossage",
+  "accroche": "Les roues d'une voiture ont l'air bien droites. Elles penchent pourtant souvent un peu, et c'est voulu.",
+  "image": {
+    "src": "/images/le-carrossage/rb7",
+    "alt": "Formule 1 Red Bull RB7 vue de face, avec ses larges pneus avant et son aileron",
+    "legende": "La Red Bull RB7 de 2011 : le réglage de ses roues avant a fait parler de lui à Spa",
+    "credit": "Calreyn88",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:2011_Red_Bull_RB7_(41921).jpg",
+    "largeur": 960,
+    "hauteur": 729
+  },
+  "minute": "Regardez une voiture de face. Ses roues semblent droites. En réalité, elles penchent souvent un peu : cet angle s'appelle le [[carrossage]].\n\nSi le haut de la roue penche vers la voiture, le carrossage est négatif. S'il penche vers l'extérieur, il est positif. Sur la plupart des voitures, il se situe entre 0 et -1 degré.\n\nPourquoi incliner une roue exprès ? À cause des virages. La caisse se penche vers l'extérieur et entraîne ses roues avec elle. La roue extérieure, la plus chargée, tend alors à se coucher sur un bord. ==Une roue penchée d'avance vers l'intérieur se redresse dans le virage et pose mieux son pneu au sol.==\n\nCe réglage a un prix. En ligne droite, la roue reste inclinée. Le bord intérieur du pneu appuie davantage, et s'use plus vite que le reste.\n\nLe carrossage est donc un compromis entre l'adhérence en virage et l'usure en ligne droite. Une voiture familiale et une Formule 1 ne choisissent pas le même.",
+  "approfondissement": [
+    {
+      "intertitre": "Lire un angle dans l'usure",
+      "texte": "Un degré, cela ne se voit presque pas. Pour mesurer le carrossage, on place la voiture sur un banc de géométrie, où des capteurs optiques ou laser relèvent l'angle de chaque roue. On compare ensuite les chiffres aux valeurs prévues par le constructeur, car chaque modèle a les siennes.\n\nLe pneu, lui, garde la trace du réglage. ==Un carrossage trop négatif use le bord intérieur, un carrossage positif use le bord extérieur.== Une usure d'un seul côté est donc un signal à ne pas négliger : elle raccourcit la vie du pneu.\n\nLe dérèglement vient souvent d'un choc, contre un trottoir ou dans un nid-de-poule, ou d'une pièce de suspension fatiguée. Changer la hauteur de la voiture modifie aussi l'angle.",
+      "image": {
+        "src": "/images/le-carrossage/angles",
+        "alt": "Schéma de trois voitures vues de face : carrossage négatif avec le haut des roues vers la voiture, carrossage nul et carrossage positif, avec le bord du pneu le plus appuyé",
+        "legende": "Trois réglages, et le bord du pneu que chacun use",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 516
+      }
+    },
+    {
+      "intertitre": "Une roue penchée tire de côté",
+      "texte": "Le carrossage n'agit pas seulement sur la surface de contact. Une roue penchée pousse aussi la voiture du côté où elle penche : c'est la poussée de carrossage.\n\nCette force est faible. Pour un même angle, incliner une roue produit dix à vingt fois moins de force que l'orienter avec le volant. Mais elle compte.\n\nEn ligne droite, les deux roues d'un essieu penchent l'une vers l'autre, et leurs poussées s'annulent. En virage, la roue extérieure porte plus de charge que l'autre, à cause du transfert de charge. ==Sa poussée l'emporte, et elle est dirigée vers l'intérieur du virage.== C'est une raison de plus de choisir un carrossage négatif, souvent utilisé à l'arrière des voitures de série.\n\nLa moto pousse cette idée jusqu'au bout. Alors qu'une voiture penche un peu vers l'extérieur du virage, une moto s'incline franchement vers l'intérieur.",
+      "saviez_vous": "Le carrossage positif existe aussi. Il est rare sur les voitures de tourisme, mais on le trouve parfois sur des utilitaires lourds, où il compense le poids du chargement."
+    },
+    {
+      "intertitre": "Spa 2011 : quelques dixièmes de trop",
+      "texte": "En course, les forces de côté sont si grandes qu'elles écrasent la gomme du pneu extérieur. On compense en inclinant davantage la roue, surtout quand les pneus sont peu gonflés pour mieux adhérer.\n\nMais on peut aller trop loin. Au Grand Prix de Belgique 2011, Pirelli, qui fournit les pneus, demande aux équipes de Formule 1 de ne pas dépasser 4 degrés de carrossage à l'avant. Selon la presse, Red Bull va jusqu'à environ 4,3 degrés.\n\nDans les longues lignes droites de Spa, la charge se concentre sur le côté intérieur du pneu. La gomme surchauffe et se couvre de cloques pendant les qualifications.\n\nPour la course suivante, à Monza, Pirelli abaisse sa recommandation à 3,25 degrés. La marque refuse toutefois d'aller plus bas : avec trop peu de carrossage, c'est en virage que le pneu travaillerait mal. Même en Formule 1, le bon angle reste un compromis."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que veut dire « carrossage négatif » ?",
+      "choix": [
+        "La roue tourne à l'envers",
+        "Le haut de la roue penche vers la voiture",
+        "La roue penche vers l'avant"
+      ],
+      "reponse": 1,
+      "explication": "On le voit en regardant la voiture de face."
+    },
+    {
+      "question": "Quel est le défaut d'un carrossage trop négatif ?",
+      "choix": [
+        "Il use le bord intérieur du pneu",
+        "Il durcit le volant à l'arrêt",
+        "Il allonge la voiture"
+      ],
+      "reponse": 0,
+      "explication": "En ligne droite, ce bord appuie davantage au sol."
+    },
+    {
+      "question": "Pourquoi pencher les roues vers l'intérieur ?",
+      "choix": [
+        "Pour consommer moins",
+        "Pour rouler plus vite en ligne droite",
+        "Pour que le pneu extérieur se pose mieux en virage"
+      ],
+      "reponse": 2,
+      "explication": "Quand la caisse penche, la roue extérieure se redresse."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "Le carrossage se voit en regardant la voiture de ___.",
+      "choix": [
+        "face",
+        "dessus",
+        "dessous",
+        "profil"
+      ],
+      "reponse": 0,
+      "explication": "C'est l'inclinaison de la roue par rapport à la verticale."
+    },
+    {
+      "phrase": "Un carrossage positif use le bord ___ du pneu.",
+      "choix": [
+        "extérieur",
+        "intérieur",
+        "avant",
+        "central"
+      ],
+      "reponse": 0,
+      "explication": "Un carrossage trop négatif use au contraire le bord intérieur."
+    },
+    {
+      "phrase": "À Spa, en 2011, des pneus trop inclinés se sont couverts de ___.",
+      "choix": [
+        "cloques",
+        "clous",
+        "givre",
+        "boue"
+      ],
+      "reponse": 0,
+      "explication": "La gomme avait surchauffé dans les lignes droites."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "carrossage",
+      "definition": "Angle entre la roue et la verticale, quand on regarde la voiture de face. Il est négatif si le haut de la roue penche vers la voiture."
+    }
+  ],
+  "afficher_date": false,
+  "region": "Monde",
+  "themes": [
+    "automobile",
+    "sciences"
+  ],
+  "tags": [
+    "carrossage",
+    "pneu",
+    "géométrie",
+    "Formule 1",
+    "adhérence"
+  ],
+  "lies": [
+    "le-pincement-et-la-chasse",
+    "la-barre-antiroulis",
+    "le-transfert-de-charge"
+  ],
+  "sources": [
+    {
+      "titre": "Vehicle Dynamics Compendium (Bengt Jacobson et al.)",
+      "url": "https://research.chalmers.se/publication/513850/file/513850_Fulltext.pdf",
+      "site": "Université de technologie Chalmers",
+      "consulte_le": "2026-12-18",
+      "sert_a": "définition de l'angle, caisse et roues qui penchent vers l'extérieur en virage, moto qui s'incline vers l'intérieur, poussée de carrossage (5 à 10 % de la rigidité de dérive), effet dominant de la roue extérieure, usage à l'arrière, usure"
+    },
+    {
+      "titre": "Wheel Alignment Basics Explained and Why You Need One",
+      "url": "https://us.haynes.com/blogs/tips-tutorials/what-wheel-alignment-and-what-does-it-do",
+      "site": "Haynes",
+      "consulte_le": "2026-12-18",
+      "sert_a": "carrossage négatif et positif, valeurs courantes entre 0 et -1 degré, réglage propre à chaque modèle, mesure au laser"
+    },
+    {
+      "titre": "Carrossage et pincement : impact sur votre tenue de route",
+      "url": "https://blog.piecesetpneus.com/?p=159797",
+      "site": "Pièces et Pneus",
+      "consulte_le": "2026-12-18",
+      "sert_a": "redressement de la roue en virage, usure du bord intérieur ou extérieur, carrossage positif des utilitaires lourds, banc de géométrie et capteurs"
+    },
+    {
+      "titre": "Wheel Alignment",
+      "url": "https://www.continental-tires.com/tire-knowledge/wheel-alignment/",
+      "site": "Continental",
+      "consulte_le": "2026-12-18",
+      "sert_a": "causes du dérèglement : chocs, pièces usées, modification de la hauteur"
+    },
+    {
+      "titre": "Why Red Bull pushed its cambers to the limit",
+      "url": "https://www.autosport.com/f1/news/why-red-bull-pushed-its-cambers-to-the-limit-5091256/5091256/",
+      "site": "Autosport",
+      "consulte_le": "2026-12-18",
+      "sert_a": "cloques en qualifications à Spa en 2011, charge sur le flanc intérieur en ligne droite, déformation du pneu compensée par le carrossage, lien avec la pression, limite conseillée de 4 degrés à l'avant"
+    },
+    {
+      "titre": "Formula 1 teams get reduced camber limit for the Italian Grand Prix at Monza",
+      "url": "https://www.autosport.com/f1/news/formula-1-teams-get-reduced-camber-limit-for-the-italian-grand-prix-at-monza-4449264/4449264/",
+      "site": "Autosport",
+      "consulte_le": "2026-12-18",
+      "sert_a": "4,3 degrés environ pour Red Bull à Spa, 3,25 degrés recommandés à Monza, refus d'aller plus bas"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

@@ -1,0 +1,194 @@
+{
+  "id": "les-espaces-colorimetriques",
+  "ordre": 71,
+  "type": "concept",
+  "titre": "Les espaces colorimétriques",
+  "accroche": "Rec. 709, DCI-P3, Rec. 2020 : trois triangles posés sur la même carte des couleurs, et aucun écran ne la remplit en entier.",
+  "image": {
+    "src": "/images/les-espaces-colorimetriques/entete",
+    "alt": "Trois triangles emboîtés : le Rec. 709 à l'intérieur, puis le DCI-P3, puis le Rec. 2020 qui les entoure",
+    "legende": "Du plus petit au plus grand : Rec. 709, DCI-P3 et Rec. 2020",
+    "credit": "Schéma original de Nuages",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "url_source": "https://nuages-six.vercel.app/",
+    "largeur": 960,
+    "hauteur": 540
+  },
+  "minute": "Un écran fabrique ses couleurs en mélangeant trois lumières : une rouge, une verte et une bleue. Ce sont ses [[primaires]]. Tout ce qu'il affiche est un dosage de ces trois-là.\n\nEn 1931, la Commission internationale de l'éclairage (CIE) a donné aux couleurs une définition par des nombres. On peut depuis les placer sur une carte, le [[diagramme CIE]]. Les couleurs visibles par l'œil y dessinent une forme de fer à cheval.\n\nPlaçons sur cette carte les trois primaires d'un écran, puis relions-les. ==Le triangle obtenu contient toutes les couleurs que l'écran peut montrer.== On l'appelle son [[gamut]].\n\nLa vidéo utilise surtout trois triangles. Le Rec. 709, le plus petit, est celui de la télévision HD. Le DCI-P3, celui du cinéma, va plus loin dans les verts et les rouges. Le Rec. 2020, le plus grand, a été défini pour l'ultra haute définition.\n\nUn [[espace colorimétrique]] précise ces primaires, le blanc de référence et la façon de coder la lumière : c'est lui qui dit à quelle couleur correspondent les nombres d'un fichier.",
+  "approfondissement": [
+    {
+      "intertitre": "Trois triangles, trois usages",
+      "texte": "La recommandation BT.709 de l'Union internationale des télécommunications (UIT) date de 1990. Elle a été écrite pour la télévision haute définition, avec son image au format 16:9 de 1920 × 1080 pixels. C'est encore l'espace le plus utilisé.\n\nLe DCI-P3 est la norme du cinéma numérique. Son bleu est exactement celui du Rec. 709, mais son rouge est plus vif et son vert s'éloigne nettement vers le bord de la carte.\n\nLe Rec. 2020 a été publié en 2012 pour des images de 3840 × 2160 et de 7680 × 4320 pixels, codées sur 10 ou 12 bits. Ses trois primaires sont placées à l'extrême bord du fer à cheval, là où se trouvent les couleurs les plus pures que l'œil puisse voir.",
+      "saviez_vous": "Le Rec. 709 et le DCI-P3 partagent exactement la même primaire bleue (x = 0,150 et y = 0,060 sur la carte). Toute la différence se joue sur le rouge et le vert.",
+      "image": {
+        "src": "/images/les-espaces-colorimetriques/schema",
+        "alt": "Carte CIE 1931 : le fer à cheval des couleurs visibles, avec les triangles du Rec. 709, du DCI-P3 et du Rec. 2020 et le blanc D65 au centre",
+        "legende": "Les trois gamuts placés sur la carte de 1931, d'après leurs coordonnées officielles",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 600
+      }
+    },
+    {
+      "intertitre": "Que vaut chaque triangle ?",
+      "texte": "Les coordonnées officielles des primaires permettent de comparer les surfaces. Sur la carte de 1931, le triangle du DCI-P3 est environ 1,4 fois plus grand que celui du Rec. 709. Celui du Rec. 2020 l'est presque 1,9 fois.\n\n==Même le plus grand des trois laisse pourtant de côté une bonne partie de la carte.== La raison est géométrique : avec trois primaires, on dessine un triangle, et un triangle ne peut pas épouser la courbe du fer à cheval. Aucun écran ne montre toutes les couleurs que l'œil peut voir.\n\nEncore faut-il savoir fabriquer ces primaires très pures. Selon Christie, la projection au laser rouge, vert et bleu atteint environ 98 % du Rec. 2020."
+    },
+    {
+      "intertitre": "Le conteneur et son contenu",
+      "texte": "Un film annoncé en Rec. 2020 ne contient pas forcément des couleurs aussi vives. Presque tous les films sont étalonnés sur des moniteurs P3, puis placés dans un « conteneur » Rec. 2020, qui n'est alors rempli qu'en partie. L'étiquette dit quelles couleurs sont possibles, pas lesquelles sont présentes.\n\nCette étiquette reste pourtant indispensable. Prenez un fichier qui demande « le rouge au maximum ». En Rec. 709, cela désigne la primaire rouge du Rec. 709 ; en Rec. 2020, une primaire plus vive. Les nombres sont identiques, la couleur ne l'est pas. Pour passer d'un espace à l'autre sans changer l'image, il faut donc convertir les nombres.\n\nLe blanc compte aussi. Le Rec. 709 et le Rec. 2020 partagent le même blanc de référence, appelé D65. Sur la carte, il se place vers l'intérieur des trois triangles, à x = 0,3127 et y = 0,3290. Le P3 des salles de cinéma utilise un blanc un peu différent, et il existe une variante du P3 réglée sur le D65."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce que le gamut d'un écran ?",
+      "choix": [
+        "L'ensemble des couleurs qu'il peut montrer",
+        "Sa luminosité maximale",
+        "Le nombre de ses pixels"
+      ],
+      "reponse": 0,
+      "explication": "Sur la carte CIE, c'est le triangle qui relie ses trois primaires."
+    },
+    {
+      "question": "Quel espace est la norme du cinéma numérique ?",
+      "choix": [
+        "Le Rec. 709",
+        "Le DCI-P3",
+        "Le Rec. 2020"
+      ],
+      "reponse": 1,
+      "explication": "Le DCI-P3 va plus loin que le Rec. 709 dans les verts et les rouges."
+    },
+    {
+      "question": "Pourquoi un film en « Rec. 2020 » n'a-t-il pas toujours des couleurs plus vives ?",
+      "choix": [
+        "Parce que le Rec. 2020 est plus petit que le P3",
+        "Parce que le Rec. 2020 est en noir et blanc",
+        "Parce que le conteneur n'est souvent rempli qu'en partie"
+      ],
+      "reponse": 2,
+      "explication": "Presque tous les films sont étalonnés sur des moniteurs P3, puis placés dans un conteneur Rec. 2020."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "Les couleurs visibles par l'œil dessinent sur la carte CIE une forme de ___.",
+      "choix": [
+        "fer à cheval",
+        "triangle",
+        "cercle",
+        "étoile"
+      ],
+      "reponse": 0,
+      "explication": "Le triangle, lui, est le gamut d'un écran : il tient à l'intérieur du fer à cheval."
+    },
+    {
+      "phrase": "Le Rec. 709 et le DCI-P3 partagent la même primaire ___.",
+      "choix": [
+        "bleue",
+        "rouge",
+        "verte",
+        "blanche"
+      ],
+      "reponse": 0,
+      "explication": "Le P3 se distingue du Rec. 709 par un rouge plus vif et un vert plus éloigné."
+    },
+    {
+      "phrase": "Le Rec. 709 et le Rec. 2020 partagent le même blanc de référence, appelé ___.",
+      "choix": [
+        "D65",
+        "P3",
+        "BT.709",
+        "CIE 1931"
+      ],
+      "reponse": 0,
+      "explication": "Le P3 des salles de cinéma utilise un blanc un peu différent."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "primaires",
+      "definition": "Les trois lumières (rouge, verte, bleue) dont un écran fait varier le mélange pour fabriquer toutes ses couleurs."
+    },
+    {
+      "mot": "diagramme CIE",
+      "definition": "Carte des couleurs visibles, tirée des travaux publiés en 1931 par la Commission internationale de l'éclairage."
+    },
+    {
+      "mot": "gamut",
+      "definition": "Ensemble des couleurs qu'un écran ou un espace colorimétrique peut représenter."
+    },
+    {
+      "mot": "espace colorimétrique",
+      "definition": "Règle qui relie des nombres à des couleurs : elle fixe les primaires, le blanc de référence et le codage de la lumière."
+    }
+  ],
+  "afficher_date": false,
+  "region": "Monde",
+  "themes": [
+    "colorimétrie",
+    "sciences"
+  ],
+  "tags": [
+    "Rec. 709",
+    "DCI-P3",
+    "Rec. 2020",
+    "gamut",
+    "écran"
+  ],
+  "lies": [
+    "le-log-et-les-lut",
+    "aces",
+    "le-hdr",
+    "les-scopes"
+  ],
+  "sources": [
+    {
+      "titre": "What's Rec. 2020?",
+      "url": "https://christiedigital.com/spotlight/whats-rec-2020",
+      "site": "Christie",
+      "consulte_le": "2026-12-18",
+      "sert_a": "Rec. 709 le plus utilisé et fait pour la télévision HD, DCI-P3 norme du cinéma avec plus de verts et de rouges, Rec. 2020 publié en 2012 par l'UIT pour l'ultra haute définition, primaires au bord extrême des couleurs visibles, projection laser RVB à environ 98 % du Rec. 2020"
+    },
+    {
+      "titre": "Rec. 2020 tech brief",
+      "url": "https://www.christiedigital.com/globalassets/help-center/whitepapers/documents/rec-2020-techbrief.pdf",
+      "site": "Christie",
+      "consulte_le": "2026-12-18",
+      "sert_a": "définition numérique des couleurs par la CIE en 1931, gamut comme triangle reliant les trois primaires"
+    },
+    {
+      "titre": "Recommandation UIT-R BT.709-6",
+      "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.709-6-201506-I!!PDF-E.pdf",
+      "site": "Union internationale des télécommunications",
+      "consulte_le": "2026-12-18",
+      "sert_a": "première version en 1990, télévision HD, coordonnées des primaires et blanc D65"
+    },
+    {
+      "titre": "Recommandation UIT-R BT.2020-2",
+      "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2020-2-201510-I!!PDF-E.pdf",
+      "site": "Union internationale des télécommunications",
+      "consulte_le": "2026-12-18",
+      "sert_a": "2012, coordonnées des primaires, blanc D65, 10 ou 12 bits, 3840 × 2160 et 7680 × 4320"
+    },
+    {
+      "titre": "DCI-P3",
+      "url": "https://www.color.org/chardata/rgb/DCIP3.xalter",
+      "site": "International Color Consortium",
+      "consulte_le": "2026-12-18",
+      "sert_a": "coordonnées des primaires du P3 (même bleu que le Rec. 709, surfaces comparées à partir de ces nombres), blanc DCI différent du D65 et variante P3 D65"
+    },
+    {
+      "titre": "What's a Color Space?",
+      "url": "https://www.soundandvision.com/content/colors-space",
+      "site": "Sound & Vision",
+      "consulte_le": "2026-12-18",
+      "sert_a": "fer à cheval des couleurs visibles, aucun écran ne les couvre toutes, films étalonnés sur des moniteurs P3 puis placés dans un conteneur Rec. 2020 rempli en partie"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

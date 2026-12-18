@@ -7,7 +7,9 @@ import { ECHELLES_TEXTE } from "@/lib/ciel";
 import { REGLAGES_DEFAUT, useHydrate, useNuages, type Donnees, type Reglages as TReglages } from "@/lib/store";
 import { aujourdhui, indexDuJour } from "@/lib/jour";
 import { telecharger } from "@/lib/fichier";
+import { partagerApp } from "@/lib/partage";
 import { annoncer } from "@/components/ui/Annonce";
+import { IconePartager } from "@/components/ui/Icones";
 import Logo from "@/components/ui/Logo";
 import ReglagesHorsLigne from "./ReglagesHorsLigne";
 import { CarteMiseAJour } from "@/components/ui/QuoiDeNeuf";
@@ -304,6 +306,9 @@ export default function Reglages({ nuages }: { nuages: NuageResume[] }) {
 
       <Section titre="À propos">
         <Logo mot anime className="h-16 w-auto self-start" />
+        <button type="button" onClick={partagerApp} className="bouton bouton-secondaire w-max">
+          <IconePartager /> Partager Nuages
+        </button>
         <div className="lecture flex flex-col gap-3 !text-[17px]">
           <p>
             <strong>Nuages</strong> t&apos;apprend chaque jour quelque chose en culture générale, surtout en philosophie :
@@ -317,7 +322,8 @@ export default function Reglages({ nuages }: { nuages: NuageResume[] }) {
             nuage, avec la date de vérification.
           </p>
           <p>
-            Les images viennent de Wikimedia Commons, sous licence libre ou du domaine public, avec leurs crédits. Les
+            Les images viennent de Wikimedia Commons, sous licence libre ou du domaine public, avec leurs crédits ; quelques
+            schémas sont dessinés pour Nuages. Les
             vidéos sont intégrées depuis YouTube en mode sans cookies et ne se chargent que si tu les lances.
           </p>
         </div>

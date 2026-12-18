@@ -38,6 +38,10 @@ export const THEMES = [
   "histoire",
   "sagesse",
   "automobile",
+  "montage",
+  "colorimétrie",
+  "caméras",
+  "informatique",
 ] as const;
 
 const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "date au format AAAA-MM-JJ");

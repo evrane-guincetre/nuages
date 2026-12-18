@@ -1,0 +1,175 @@
+{
+  "id": "le-log-et-les-lut",
+  "ordre": 72,
+  "type": "concept",
+  "titre": "Le log et les LUT",
+  "accroche": "Pourquoi les images des caméras de cinéma sortent-elles grises et plates ? Parce qu'elles gardent tout, en attendant la bonne transformation.",
+  "image": {
+    "src": "/images/le-log-et-les-lut/alexa",
+    "alt": "Caméra de cinéma numérique ARRI ALEXA montée sur un trépied, dans un parc",
+    "legende": "Une ARRI ALEXA, caméra de cinéma qui enregistre en Log C",
+    "credit": "Sean P. Anderson",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Arri_Alexa_camera.jpg",
+    "largeur": 960,
+    "hauteur": 640
+  },
+  "minute": "Une caméra moderne capte des écarts de lumière bien plus grands que ce qu'un signal vidéo classique peut transporter. Pour en perdre le moins possible, elle peut enregistrer en [[log]].\n\nDans un signal log, chaque [[diaph]] supplémentaire, c'est-à-dire chaque doublement de la lumière, fait monter le signal du même pas. Les hautes lumières ne sont plus coupées aussi vite : elles gardent leurs détails.\n\nÀ l'écran, l'image paraît grise, plate, presque sans couleur. Ce n'est pas un défaut, car elle n'est pas faite pour être regardée telle quelle. ==Le log sert à garder de l'information, pas à faire joli.==\n\nIl faut donc la transformer pour l'écran. C'est souvent le travail d'une [[LUT]], une table de valeurs qui donne, pour chaque couleur reçue, la couleur à afficher. Une LUT de conversion fait passer du log à l'espace de l'écran, par exemple le Rec. 709. Une LUT créative, elle, ajoute un style. Les deux se ressemblent, mais elles n'ont pas le même rôle, et les confondre abîme l'image.",
+  "approfondissement": [
+    {
+      "intertitre": "L'héritage de la pellicule",
+      "texte": "Le Log C du fabricant ARRI doit sa lettre au Cineon, un format dont la courbe log était fondée sur la densité du négatif couleur. Dans ses gris, une image en Log C se comporte donc un peu comme le scan d'un négatif. Ni le noir ni le blanc n'y atteignent les extrémités du signal, ce qui explique son aspect délavé.\n\nC'est un codage lié à la scène : il décrit la lumière reçue par la caméra, et non celle qu'un écran doit émettre. Une image en Rec. 709 est au contraire prête à être montrée. Elle est plus contrastée, mais elle garde moins de détails dans les hautes lumières et laisse moins de marge à l'étalonnage.\n\nIl n'existe pas un seul log. Chaque marque a le sien, et une marque peut en changer : ARRI a introduit le LogC4 avec l'ALEXA 35.",
+      "image": {
+        "src": "/images/le-log-et-les-lut/courbes",
+        "alt": "Courbes du niveau du signal selon l'exposition : le Rec. 709 atteint 100 % environ deux diaphs et demi au-dessus du gris moyen, le LogC3 monte presque en ligne droite jusqu'à huit diaphs",
+        "legende": "Le LogC3 d'ARRI (à 800 ISO) et la courbe du Rec. 709, tracés d'après leurs formules",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 576
+      }
+    },
+    {
+      "intertitre": "Comment marche une LUT",
+      "texte": "LUT vient de l'anglais *look-up table*, « table de correspondance ». Une LUT 1D agit le long d'une seule échelle, celle des gris, du noir au blanc. Une LUT 3D travaille dans un cube dont les trois axes sont le rouge, le vert et le bleu.\n\nCe cube ne contient pas toutes les couleurs possibles. Avec 17 points par côté, il n'en compte que 4 913. Entre deux points, le logiciel calcule une valeur intermédiaire : c'est l'interpolation.",
+      "saviez_vous": "Une LUT 3D de 33 points par côté ne contient que 35 937 couleurs. Toutes les autres sont calculées par le logiciel, à partir des points voisins."
+    },
+    {
+      "intertitre": "Convertir, styliser, ou les deux",
+      "texte": "Le coloriste Cullen Kelly distingue trois familles. Les LUT techniques convertissent d'un espace à un autre. Les LUT créatives donnent un style, comme l'imitation du traitement sans blanchiment de la pellicule. Les LUT hybrides font les deux : celle d'ARRI, qui passe du LogC au Rec. 709, convertit l'image, mais adoucit aussi les hautes lumières et règle la saturation.\n\n==Une LUT ne sait pas ce qu'on lui donne.== Elle attend un log et un gamut précis. Appliquez une LUT d'ARRI à un plan log filmé avec une caméra Sony ou Canon, sans conversion préalable : les teintes deviennent étranges, les ombres ou les hautes lumières sont coupées.\n\nUne LUT peut aussi détruire de l'information. Ce qui sort de la plage prévue est coupé, et les corrections faites ensuite ne peuvent plus le récupérer. C'est pourquoi la LUT de style d'un coloriste se place à la fin de la chaîne, après les corrections.\n\nLes LUT servent aussi pendant le montage. On les incruste dans des fichiers légers, pour que le monteur travaille sur des images proches du rendu final, et non sur du log tout gris."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que se passe-t-il, en log, quand la lumière double ?",
+      "choix": [
+        "Le signal double lui aussi",
+        "Le signal monte toujours du même pas",
+        "Le signal reste identique"
+      ],
+      "reponse": 1,
+      "explication": "Chaque diaph supplémentaire ajoute la même hauteur au signal."
+    },
+    {
+      "question": "Pourquoi une image en log paraît-elle grise et plate ?",
+      "choix": [
+        "Parce qu'elle n'est pas faite pour être regardée sans transformation",
+        "Parce que la caméra est mal réglée",
+        "Parce qu'elle a été filmée en noir et blanc"
+      ],
+      "reponse": 0,
+      "explication": "Le log décrit la lumière de la scène ; il faut ensuite la transformer pour l'écran."
+    },
+    {
+      "question": "Que fait une LUT prévue pour un autre log que celui du plan ?",
+      "choix": [
+        "Elle s'adapte toute seule",
+        "Elle refuse de s'appliquer",
+        "Elle donne des teintes étranges et coupe des valeurs"
+      ],
+      "reponse": 2,
+      "explication": "Une LUT ne sait pas ce qu'on lui donne : elle attend un log et un gamut précis."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "Une LUT de ___ fait passer du log à l'espace de l'écran.",
+      "choix": [
+        "conversion",
+        "style",
+        "compression",
+        "saturation"
+      ],
+      "reponse": 0,
+      "explication": "La LUT créative, elle, ajoute un style à une image déjà correcte."
+    },
+    {
+      "phrase": "Le Log C d'ARRI doit sa lettre au ___.",
+      "choix": [
+        "Cineon",
+        "cinéma",
+        "contraste",
+        "capteur"
+      ],
+      "reponse": 0,
+      "explication": "La courbe log du Cineon était fondée sur la densité du négatif couleur."
+    },
+    {
+      "phrase": "Entre deux points du cube, le logiciel calcule une valeur intermédiaire : c'est ___.",
+      "choix": [
+        "l'interpolation",
+        "l'étalonnage",
+        "l'exposition",
+        "la diffusion"
+      ],
+      "reponse": 0,
+      "explication": "Une LUT 3D ne contient que quelques milliers de couleurs ; le reste est calculé."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "log",
+      "definition": "Façon d'enregistrer la lumière où chaque diaph occupe à peu près la même place dans le signal."
+    },
+    {
+      "mot": "diaph",
+      "definition": "Unité d'exposition : un diaph de plus correspond à deux fois plus de lumière."
+    },
+    {
+      "mot": "LUT",
+      "definition": "Table de correspondance (look-up table) qui remplace chaque couleur reçue par une autre."
+    }
+  ],
+  "afficher_date": false,
+  "region": "Monde",
+  "themes": [
+    "colorimétrie"
+  ],
+  "tags": [
+    "log",
+    "LUT",
+    "ARRI",
+    "étalonnage",
+    "Rec. 709"
+  ],
+  "lies": [
+    "les-espaces-colorimetriques",
+    "aces",
+    "les-scopes",
+    "le-hdr"
+  ],
+  "sources": [
+    {
+      "titre": "ARRI Log C",
+      "url": "https://www.arri.com/en/learn-help/learn-help-camera-system/image-science/log-c",
+      "site": "ARRI",
+      "consulte_le": "2026-12-18",
+      "sert_a": "Log C pour Cineon, courbe fondée sur la densité du négatif couleur, image plate et désaturée, même hausse du signal à chaque diaph, codage lié à la scène, transformation par une LUT 3D, Rec. 709 plus contrasté avec moins de détails dans les hautes lumières et moins de marge, LogC4 avec l'ALEXA 35"
+    },
+    {
+      "titre": "ALEXA Log C Curve: Usage in VFX",
+      "url": "https://www.arri.com/resource/blob/31918/66f56e6abb6e5b6553929edf9aa7483e/2017-03-alexa-logc-curve-in-vfx-data.pdf",
+      "site": "ARRI",
+      "consulte_le": "2026-12-18",
+      "sert_a": "formule du LogC3 à 800 ISO, utilisée pour tracer la courbe"
+    },
+    {
+      "titre": "LUTs 101",
+      "url": "https://blog.frame.io/2019/08/12/luts-101/",
+      "site": "Frame.io (Cullen Kelly)",
+      "consulte_le": "2026-12-18",
+      "sert_a": "définition, LUT 1D et 3D, 17 à 33 points par côté (4 913 à 35 937 échantillons), interpolation, familles technique, créative et hybride, mauvaise entrée et ses effets, LUT destructrice, LUT de style en fin de chaîne, LUT incrustées pour le montage"
+    },
+    {
+      "titre": "Rapport UIT-R BT.2390-9",
+      "url": "https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BT.2390-9-2021-PDF-E.pdf",
+      "site": "Union internationale des télécommunications",
+      "consulte_le": "2026-12-18",
+      "sert_a": "plage dynamique des caméras modernes bien plus grande que celle d'un signal vidéo à courbe gamma classique"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

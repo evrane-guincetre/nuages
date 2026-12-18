@@ -1,0 +1,172 @@
+{
+  "id": "le-ressort-et-l-amortisseur",
+  "ordre": 88,
+  "type": "concept",
+  "titre": "Le ressort et l'amortisseur",
+  "accroche": "L'un absorbe la bosse, l'autre empêche la voiture de rebondir. Et l'amortisseur porte mal son nom anglais.",
+  "image": {
+    "src": "/images/le-ressort-et-l-amortisseur/combine",
+    "alt": "Gros plan sur un combiné de suspension noir et rouge, un ressort enroulé autour d'un amortisseur, sous la carrosserie bleue d'une voiture de sport",
+    "legende": "Sur cette Wiesmann, le ressort entoure l'amortisseur",
+    "credit": "Dietmar Rabich",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Wiesmann_Sports_Cars,_Wiesmann_Spyder_Concept_--_2018_--_9574.jpg",
+    "largeur": 960,
+    "hauteur": 640
+  },
+  "minute": "Une roue passe sur une bosse. Si elle était fixée directement à la voiture, tout le monde décollerait de son siège. Entre les deux, il y a un ressort : il s'écrase, et la caisse bouge à peine.\n\nMais un ressort a un défaut. Il rend ce qu'il a reçu. Après la bosse, il se détend, dépasse sa position de repos, se comprime encore, et ainsi de suite. La voiture se balancerait longtemps.\n\nC'est là qu'intervient l'[[amortisseur]]. C'est un tube rempli d'huile, dans lequel coulisse un [[piston]] percé de petits trous. Pour bouger, le piston doit forcer l'huile à passer par ces trous. Cela le freine, et l'énergie du rebond se transforme en chaleur.\n\n==Le ressort absorbe le choc, l'amortisseur calme le mouvement.==\n\nOn peut le vérifier soi-même. Appuyez fort sur un coin de la voiture, puis lâchez. Si elle remonte et s'arrête, tout va bien. Si elle se balance, les amortisseurs sont fatigués.",
+  "approfondissement": [
+    {
+      "intertitre": "Un battement par seconde",
+      "texte": "Une voiture sur ses ressorts a un rythme naturel, comme une balançoire. Pour une voiture de tourisme, la caisse monte et descend environ une fois par seconde. Ce rythme dépend de deux choses : la raideur des ressorts et la masse posée dessus. Pour le confort, on préfère un rythme lent, donc des ressorts souples.\n\nLes roues ont aussi leur rythme, beaucoup plus rapide : environ dix battements par seconde. La roue, coincée entre le ressort et le pneu, sautille alors que la caisse ne bouge presque pas.\n\nOr ==une roue qui sautille appuie mal au sol.== L'amortisseur ne sert donc pas qu'au confort : il aide aussi le pneu à garder le contact avec la route. L'autre solution est d'alléger tout ce qui bouge avec la roue. Sur une voiture, ces pièces pèsent environ un dixième de la masse que portent les ressorts.",
+      "image": {
+        "src": "/images/le-ressort-et-l-amortisseur/oscillation",
+        "alt": "Schéma de deux courbes après une bosse : avec un ressort presque seul, la caisse oscille pendant plus de cinq secondes ; avec un amortisseur, elle se calme en une ou deux secondes",
+        "legende": "Le même ressort, sans puis avec un bon amortisseur (courbes calculées)",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 516
+      }
+    },
+    {
+      "intertitre": "Freiner plus dans un sens que dans l'autre",
+      "texte": "Un amortisseur ne freine pas autant dans les deux sens. En général, il résiste environ trois fois plus quand la suspension se détend que lorsqu'elle se comprime.\n\nLa raison est simple. Sur une bosse, une forte résistance transmettrait le choc à la caisse. Il faut laisser la roue monter. Au retour, au contraire, on peut retenir le ressort sans secouer les passagers.\n\nTout est affaire de dosage. ==Trop peu d'amortissement, et la voiture flotte ; trop, et chaque défaut de la route se fait sentir.== C'est pourquoi certains modèles haut de gamme ont des amortisseurs pilotés, qui changent de fermeté en roulant. Certains contiennent même un fluide qui s'épaissit quand un courant électrique le traverse.\n\nAvec le temps, l'huile peut fuir. L'amortisseur freine alors de moins en moins, la tenue de route se dégrade et les pneus s'usent plus vite. Comme cela arrive peu à peu, on s'y habitue facilement sans le remarquer.",
+      "saviez_vous": "En anglais, l'amortisseur s'appelle *shock absorber*, « absorbeur de chocs ». Des ingénieurs jugent ce nom trompeur : ce sont les pneus et les ressorts qui absorbent le choc. Les Britanniques disent plutôt *damper*."
+    },
+    {
+      "intertitre": "Du cuir huilé au tube d'huile",
+      "texte": "Les premières suspensions utilisaient des lames d'acier empilées. En frottant l'une contre l'autre, ces lames s'amortissaient un peu toutes seules, mais ce frottement était difficile à contrôler.\n\nAvant 1900, un inventeur nommé Truffault imagine un système séparé : des disques de bronze et de cuir huilé, serrés l'un contre l'autre, qui freinent le mouvement. L'Américain Hartford le fabrique en série à partir de 1904.\n\nL'huile arrive vite. Un brevet de 1901 décrit déjà un amortisseur en forme de tube, et Maurice Houdaille développe le sien à partir de 1906. Le frottement résiste pourtant longtemps, car il coûte moins cher. C'est seulement à la fin des années 1950 que le tube d'huile s'impose sur presque toutes les voitures."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "À quoi sert l'amortisseur ?",
+      "choix": [
+        "À calmer les oscillations du ressort",
+        "À porter le poids de la voiture",
+        "À gonfler les pneus"
+      ],
+      "reponse": 0,
+      "explication": "Le ressort absorbe le choc, l'amortisseur freine le rebond."
+    },
+    {
+      "question": "Que devient l'énergie du rebond ?",
+      "choix": [
+        "Elle recharge la batterie",
+        "Elle se transforme en chaleur",
+        "Elle fait avancer la voiture"
+      ],
+      "reponse": 1,
+      "explication": "L'huile freine le piston en passant par de petits trous."
+    },
+    {
+      "question": "Dans quel sens l'amortisseur freine-t-il le plus ?",
+      "choix": [
+        "Quand la suspension se comprime",
+        "Toujours autant dans les deux sens",
+        "Quand la suspension se détend"
+      ],
+      "reponse": 2,
+      "explication": "Environ trois fois plus, pour ne pas transmettre le choc des bosses."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "Dans l'amortisseur, le piston se déplace dans de l'___.",
+      "choix": [
+        "huile",
+        "essence",
+        "air",
+        "eau"
+      ],
+      "reponse": 0,
+      "explication": "Elle doit passer par de petits trous, ce qui freine le piston."
+    },
+    {
+      "phrase": "La caisse d'une voiture oscille environ une fois par ___.",
+      "choix": [
+        "seconde",
+        "minute",
+        "heure",
+        "kilomètre"
+      ],
+      "reponse": 0,
+      "explication": "Les roues, elles, battent environ dix fois plus vite."
+    },
+    {
+      "phrase": "Les premiers amortisseurs fonctionnaient par ___.",
+      "choix": [
+        "frottement",
+        "aimantation",
+        "gravité",
+        "magnétisme"
+      ],
+      "reponse": 0,
+      "explication": "Des disques de bronze et de cuir huilé étaient serrés l'un contre l'autre."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "amortisseur",
+      "definition": "Pièce de la suspension qui freine les mouvements du ressort pour empêcher la voiture de rebondir."
+    },
+    {
+      "mot": "piston",
+      "definition": "Pièce qui coulisse dans un tube. Dans un amortisseur, elle est percée de petits trous par lesquels passe l'huile."
+    }
+  ],
+  "afficher_date": false,
+  "region": "Monde",
+  "themes": [
+    "automobile",
+    "sciences",
+    "histoire"
+  ],
+  "tags": [
+    "suspension",
+    "ressort",
+    "amortisseur",
+    "Houdaille",
+    "confort"
+  ],
+  "lies": [
+    "la-barre-antiroulis",
+    "le-transfert-de-charge",
+    "de-quoi-est-fait-un-moteur"
+  ],
+  "sources": [
+    {
+      "titre": "Vehicle Dynamics Compendium (Bengt Jacobson et al.)",
+      "url": "https://research.chalmers.se/publication/513850/file/513850_Fulltext.pdf",
+      "site": "Université de technologie Chalmers",
+      "consulte_le": "2026-12-18",
+      "sert_a": "rythme d'environ 1 Hz pour la caisse et 10 Hz pour les roues, rôle de la raideur et de la masse, confort des fréquences basses, masse des roues d'environ 10 %, amortissement environ trois fois plus fort à la détente, amortisseurs semi-actifs, nom anglais trompeur"
+    },
+    {
+      "titre": "The Shock Absorber Handbook (John C. Dixon), chapitre 1",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9780470510209.excerpt.pdf",
+      "site": "Wiley",
+      "consulte_le": "2026-12-18",
+      "sert_a": "histoire : lames empilées, disques de Truffault, Hartford en 1904, brevet de 1901, Houdaille à partir de 1906, généralisation du tube à la fin des années 1950 ; nom trompeur"
+    },
+    {
+      "titre": "Innovations in Driving: Shock Absorbers",
+      "url": "https://www.popsci.com/cars/article/2012-09/innovations-driving-shock-absorbers/",
+      "site": "Popular Science",
+      "consulte_le": "2026-12-18",
+      "sert_a": "oscillation du ressort seul, énergie transformée en chaleur, essai à la main, terme britannique"
+    },
+    {
+      "titre": "Simple Guide to Automotive Suspension",
+      "url": "https://us.haynes.com/blogs/tips-tutorials/how-does-car-suspension-work",
+      "site": "Haynes",
+      "consulte_le": "2026-12-18",
+      "sert_a": "piston percé de petits trous, rôle du ressort et de l'amortisseur, fuite d'huile et usure des pneus, fluide dont l'épaisseur change avec un courant électrique"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

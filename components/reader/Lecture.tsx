@@ -144,7 +144,8 @@ export default function Lecture({
             className="h-[42vh] max-h-[460px] min-h-[260px] w-full object-cover"
           />
           <figcaption className="absolute bottom-9 left-3 max-w-[85%] truncate rounded-full bg-black/55 px-2.5 py-1 text-[10.5px] text-white/90 backdrop-blur">
-            {nuage.image.credit} · {nuage.image.licence} · Wikimedia Commons
+            {nuage.image.credit} · {nuage.image.licence}
+            {nuage.image.url_source.includes("wikimedia.org") ? " · Wikimedia Commons" : ""}
           </figcaption>
         </motion.figure>
 

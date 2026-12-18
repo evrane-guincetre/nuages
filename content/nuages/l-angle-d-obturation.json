@@ -1,0 +1,166 @@
+{
+  "id": "l-angle-d-obturation",
+  "ordre": 83,
+  "type": "concept",
+  "titre": "L'angle d'obturation",
+  "accroche": "Pourquoi les mouvements du cinéma paraissent-ils si naturels ? La réponse tient à un disque qui tourne et à un demi-cercle.",
+  "image": {
+    "src": "/images/l-angle-d-obturation/arri",
+    "alt": "Caméra de cinéma Arriflex 35 mm noire, avec son pare-soleil, son viseur et son magasin de pellicule",
+    "legende": "Une caméra Arriflex 35 mm : dans les caméras à pellicule, un disque tournant laisse passer puis coupe la lumière",
+    "credit": "Biswarup Ganguly",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Arriflex_-_35mm_Movie_Camera_-_Kolkata_2012-10-09_1590.JPG",
+    "largeur": 960,
+    "hauteur": 749
+  },
+  "minute": "Un film est une suite d'images fixes, le plus souvent 24 par seconde. Mais chacune n'est pas prise en un éclair : la lumière entre pendant un court instant, et tout ce qui bouge pendant ce temps laisse une traînée. C'est le [[flou de mouvement]].\n\nDans les caméras à pellicule, un disque percé d'une ouverture tourne devant le film. À chaque tour, il laisse passer la lumière, puis la coupe. ==La taille de cette ouverture se mesure en degrés : c'est l'angle d'obturation.==\n\nAvec 180 degrés, la moitié du disque est ouverte. Chaque image est donc exposée pendant la moitié de sa durée. À 24 images par seconde, cela fait 1/48 de seconde.\n\nC'est de loin le réglage le plus courant au cinéma, au point d'être devenu une règle. Avec un angle plus grand, le mouvement paraît étalé. Avec un angle plus petit, il devient sec, presque saccadé.\n\nLes caméras numériques n'ont généralement plus de disque, mais elles ont gardé le mot.",
+  "approfondissement": [
+    {
+      "intertitre": "Pourquoi un disque ?",
+      "texte": "La pellicule ne défile pas sans arrêt. Elle s'immobilise, reçoit une image, puis avance d'un cran. Si la lumière entrait pendant ce déplacement, tout serait brouillé. Le disque cache donc le film pendant qu'il avance.\n\nLe calcul est simple : on divise l'angle par 360, puis par le nombre d'images par seconde. Pour 180 degrés à 24 images par seconde, on obtient 1/48 de seconde. À 25 images par seconde, on obtient 1/50.\n\nL'angle a un avantage sur le temps de pose : ==il reste valable quand on change de cadence.== À 100 images par seconde, pour un ralenti, 180 degrés donnent 1/200 de seconde. Chaque image reçoit donc quatre fois moins de lumière qu'à 1/50, et il faut compenser.",
+      "image": {
+        "src": "/images/l-angle-d-obturation/disques",
+        "alt": "Schéma : trois disques ouverts à 45, 90 et 180 degrés, avec les temps de pose 1/192, 1/96 et 1/48 de seconde et un flou de mouvement de plus en plus long",
+        "legende": "À 24 images par seconde, l'angle fixe la longueur du flou",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 540
+      }
+    },
+    {
+      "intertitre": "Briser la règle exprès",
+      "texte": "En 1998, dans *Il faut sauver le soldat Ryan*, le directeur de la photographie Janusz Kamiński filme une grande partie du film à 45 ou 90 degrés. Le flou disparaît presque. Dans les explosions du débarquement, on distingue les grains de sable qui retombent. L'effet est dur, nerveux, proche des images des reporters de guerre.\n\nÀ l'inverse, un angle plus grand que 180 degrés adoucit les gestes et laisse entrer plus de lumière, ce qui peut aider dans une scène sombre. La limite est de 360 degrés : la lumière entre alors pendant toute la durée de l'image.\n\nL'angle peut aussi évoquer une époque. Les actualités filmées des années 1950 utilisaient souvent un angle bien plus petit que 180 degrés. Reproduire ce réglage suffit à donner un air d'archive à une scène, avant même de toucher aux couleurs. Le spectateur ne sait pas toujours dire ce qui a changé, mais il le ressent.",
+      "saviez_vous": "Pour ce film, l'équipe a aussi fait dérégler volontairement l'obturateur d'une caméra. La lumière entrait pendant que la pellicule bougeait encore, ce qui dessinait des traînées sur les casques et les flammes."
+    },
+    {
+      "intertitre": "Une règle, pas une loi",
+      "texte": "Le réglage à 180 degrés convient à des gens qui marchent et parlent, filmés à 24 ou 30 images par seconde. Ce n'est pas une loi de la physique. Le flou dépend surtout de deux choses : la vitesse du sujet et la durée de la pose. Une bagarre ou une course peut gagner à être filmée avec un angle plus petit.\n\nIl y a aussi un piège pratique. Certaines lampes et certains écrans clignotent, trop vite pour que l'œil le remarque. Si la durée de pose ne s'accorde pas avec ce rythme, l'image scintille. On choisit alors la durée selon la lumière, et non selon la règle.\n\nAttention enfin au nom. Cette règle n'a rien à voir avec l'autre « règle des 180 degrés », qui concerne la place de la caméra par rapport aux personnages."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que donne un angle de 180° à 24 images par seconde ?",
+      "choix": [
+        "1/24 de seconde",
+        "1/48 de seconde",
+        "1/180 de seconde"
+      ],
+      "reponse": 1,
+      "explication": "La lumière entre pendant la moitié de la durée de chaque image."
+    },
+    {
+      "question": "À quoi servait le disque tournant ?",
+      "choix": [
+        "À cacher la pellicule pendant qu'elle avance",
+        "À colorer l'image",
+        "À enregistrer le son"
+      ],
+      "reponse": 0,
+      "explication": "Sans lui, le déplacement du film brouillerait l'image."
+    },
+    {
+      "question": "Quel effet produit un angle de 45° ?",
+      "choix": [
+        "Un mouvement très étalé",
+        "Une image plus lumineuse",
+        "Un mouvement sec et nerveux"
+      ],
+      "reponse": 2,
+      "explication": "C'est l'effet recherché dans Il faut sauver le soldat Ryan."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "Tout ce qui bouge pendant la pose laisse une traînée : c'est le ___ de mouvement.",
+      "choix": [
+        "flou",
+        "bruit",
+        "grain",
+        "fondu"
+      ],
+      "reponse": 0,
+      "explication": "Sa longueur dépend de la durée de la pose."
+    },
+    {
+      "phrase": "Avec 180 degrés, la ___ du disque est ouverte.",
+      "choix": [
+        "moitié",
+        "totalité",
+        "bordure",
+        "face arrière"
+      ],
+      "reponse": 0,
+      "explication": "Chaque image est exposée pendant la moitié de sa durée."
+    },
+    {
+      "phrase": "Si la durée de pose ne s'accorde pas avec le rythme des lampes, l'image ___.",
+      "choix": [
+        "scintille",
+        "se renverse",
+        "s'agrandit",
+        "se fige"
+      ],
+      "reponse": 0,
+      "explication": "On choisit alors la durée selon la lumière, et non selon la règle."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "flou de mouvement",
+      "definition": "Traînée laissée dans l'image par un sujet qui se déplace pendant que la lumière entre."
+    }
+  ],
+  "afficher_date": false,
+  "region": "Monde",
+  "themes": [
+    "caméras"
+  ],
+  "tags": [
+    "obturateur",
+    "flou de mouvement",
+    "24 images par seconde",
+    "ralenti",
+    "cinéma"
+  ],
+  "lies": [
+    "le-triangle-d-exposition",
+    "la-regle-des-180-degres",
+    "les-raccords"
+  ],
+  "sources": [
+    {
+      "titre": "Shutter Angles & Creative Control",
+      "url": "https://www.red.com/red-101/shutter-angle-tutorial",
+      "site": "RED",
+      "consulte_le": "2026-12-18",
+      "sert_a": "origine du mot (disque tournant), réglage courant de 180° soit 1/48 s à 24 images par seconde, effets d'un angle plus grand ou plus petit, limite de 360°, usage en basse lumière, actualités des années 1950, effet ressenti sans être identifié"
+    },
+    {
+      "titre": "The “180° Shutter Angle Rule” is Broken",
+      "url": "https://www.provideocoalition.com/the-180-shutter-angle-rule-is-broken/",
+      "site": "ProVideo Coalition",
+      "consulte_le": "2026-12-18",
+      "sert_a": "calcul de la durée, 1/200 s à 100 images par seconde, limites de la règle, rôle de la vitesse du sujet, scintillement des écrans et des lampes"
+    },
+    {
+      "titre": "The Last Great War: Saving Private Ryan",
+      "url": "https://theasc.com/articles/saving-private-ryan-the-last-great-war",
+      "site": "American Cinematographer",
+      "consulte_le": "2026-12-18",
+      "sert_a": "obturateur à 45 ou 90 degrés, grains de sable visibles, inspiration des reporters de guerre, caméra à l'obturateur déréglé"
+    },
+    {
+      "titre": "US5539488A : Rotary shutter",
+      "url": "https://patents.google.com/patent/US5539488A/en",
+      "site": "Google Patents",
+      "consulte_le": "2026-12-18",
+      "sert_a": "disque tournant des caméras de cinéma, film avancé pendant que la lumière est coupée"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

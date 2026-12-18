@@ -1,0 +1,196 @@
+{
+  "id": "le-chiffrement-a-cle-publique",
+  "ordre": 80,
+  "type": "concept",
+  "titre": "Le chiffrement à clé publique",
+  "accroche": "Comment partager un secret avec un inconnu quand tout le monde écoute ? En donnant un cadenas ouvert, et en gardant la clé.",
+  "image": {
+    "src": "/images/le-chiffrement-a-cle-publique/entete",
+    "alt": "Un cadenas ouvert à gauche et une clé à droite, chacun dans un cercle clair",
+    "legende": "Le cadenas peut être donné à tous, la clé ne se partage pas",
+    "credit": "Schéma original de Nuages",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "url_source": "https://nuages-six.vercel.app/",
+    "largeur": 960,
+    "hauteur": 540
+  },
+  "minute": "Pendant des siècles, les messages secrets ont eu le même défaut. Pour chiffrer et pour lire, il fallait la même clé. On devait donc d'abord se la transmettre sans se la faire voler.\n\nImaginez maintenant un cadenas. Bob en distribue des exemplaires ouverts à qui en veut. Alice enferme son message dans une boîte et referme le cadenas. Plus personne ne peut l'ouvrir, pas même elle. Seul Bob possède la clé.\n\nC'est l'idée du [[chiffrement]] à clé publique. ==Chacun possède deux clés liées entre elles : l'une publique, que l'on donne à tous, l'autre privée, que l'on garde pour soi.== Ce que la première a chiffré, seule la seconde peut le lire.\n\nLes Américains Whitfield Diffie et Martin Hellman publient cette idée en 1976. Deux ans plus tard, la méthode RSA la rend utilisable.\n\nVous vous en servez chaque jour. Quand l'adresse d'un site commence par « https », votre navigateur et le site utilisent ce principe pour se mettre d'accord sur un secret, au milieu d'un réseau que tout le monde peut écouter.",
+  "approfondissement": [
+    {
+      "intertitre": "Une multiplication facile à faire, difficile à défaire",
+      "texte": "La méthode RSA porte les initiales de ses auteurs : Ronald Rivest, Adi Shamir et Leonard Adleman. Elle repose sur une opération à sens unique.\n\nMultiplier deux grands [[nombres premiers]] est facile. Faire le chemin inverse, c'est-à-dire retrouver ces deux nombres à partir du résultat, devient vite interminable. On parle de fonction « à trappe » : facile dans un sens, presque impossible dans l'autre, sauf pour celui qui connaît le secret. Le résultat peut donc être rendu public, tandis que les deux nombres de départ restent secrets.\n\nEssayez avec de petits nombres : 61 × 53 se calcule en un instant. Retrouver 61 et 53 à partir de 3 233 demande déjà de la patience. En 1978, les auteurs conseillent un résultat d'environ 200 chiffres. D'après leur estimation, il aurait fallu des milliards d'années pour le décomposer.",
+      "saviez_vous": "Alice et Bob sont devenus les personnages habituels des livres sur le chiffrement. On les trouve déjà dans l'article de RSA, en 1978, où ils remplacent « A » et « B ».",
+      "image": {
+        "src": "/images/le-chiffrement-a-cle-publique/schema",
+        "alt": "Schéma en trois étapes : Bob publie un cadenas ouvert, Alice ferme son message avec ce cadenas, Bob l'ouvre avec sa clé",
+        "legende": "Le secret passe, la clé reste chez Bob",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 516
+      }
+    },
+    {
+      "intertitre": "Signer sans stylo",
+      "texte": "Le système marche aussi dans l'autre sens. Avec sa clé privée, Bob peut produire une [[signature numérique]]. N'importe qui peut la vérifier avec sa clé publique, mais personne d'autre ne peut la fabriquer.\n\nCette signature est liée au message. On ne peut pas la découper pour la coller sur un autre texte, comme on le ferait avec une signature sur papier. C'est elle qui permet à votre navigateur de savoir qu'il parle bien à votre banque.\n\nEn pratique, ces calculs ne servent qu'au début de la conversation. ==Les deux machines s'en servent pour se mettre d'accord sur une clé partagée==, propre à cette visite, puis elles reviennent à un chiffrement classique à une seule clé."
+    },
+    {
+      "intertitre": "Un secret bien gardé",
+      "texte": "Diffie et Hellman n'étaient pas les premiers. Au Royaume-Uni, James Ellis, qui travaillait pour les services du chiffre, avait prouvé dès 1970 que la chose était possible. L'idée lui était venue une nuit, dans son lit. En 1973, son collègue Clifford Cocks avait trouvé une méthode presque identique à RSA. Leurs travaux, classés secrets, n'ont été rendus publics qu'en décembre 1997.\n\nDiffie et Hellman ont reçu le prix Turing 2015, souvent appelé le « Nobel de l'informatique ». Leur article n'avait pourtant pas plu à tout le monde. L'agence américaine NSA avait tenté de limiter la diffusion de leurs travaux, et l'un de ses employés avait même écrit aux éditeurs que les auteurs risquaient la prison.\n\nL'histoire continue. Un [[ordinateur quantique]] assez puissant pourrait résoudre les problèmes de mathématiques sur lesquels reposent les méthodes actuelles. En août 2024, l'institut américain NIST a donc publié trois premières normes conçues pour lui résister."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que peut-on faire de sa clé publique ?",
+      "choix": [
+        "La donner à tout le monde",
+        "La cacher dans un coffre",
+        "La changer à chaque lettre"
+      ],
+      "reponse": 0,
+      "explication": "Elle ne sert qu'à chiffrer ; seule la clé privée permet de lire."
+    },
+    {
+      "question": "Sur quoi repose la méthode RSA ?",
+      "choix": [
+        "Sur un code secret connu de tous",
+        "Sur la difficulté de retrouver deux nombres premiers à partir de leur produit",
+        "Sur la vitesse des câbles"
+      ],
+      "reponse": 1,
+      "explication": "Multiplier est facile, faire le chemin inverse est interminable."
+    },
+    {
+      "question": "Pourquoi a-t-on ignoré les travaux d'Ellis et de Cocks ?",
+      "choix": [
+        "Ils étaient faux",
+        "Ils avaient été perdus",
+        "Ils étaient classés secrets"
+      ],
+      "reponse": 2,
+      "explication": "Ils n'ont été rendus publics qu'en 1997."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "Ce que la clé publique a chiffré, seule la clé ___ peut le lire.",
+      "choix": [
+        "privée",
+        "partagée",
+        "quantique",
+        "maîtresse"
+      ],
+      "reponse": 0,
+      "explication": "C'est comme un cadenas que tout le monde peut fermer, mais qu'une seule clé ouvre."
+    },
+    {
+      "phrase": "Diffie et Hellman publient cette idée en ___.",
+      "choix": [
+        "1976",
+        "1936",
+        "1989",
+        "2015"
+      ],
+      "reponse": 0,
+      "explication": "La méthode RSA la rend utilisable deux ans plus tard."
+    },
+    {
+      "phrase": "Avec sa clé privée, Bob peut produire une ___ numérique.",
+      "choix": [
+        "signature",
+        "image",
+        "monnaie",
+        "adresse"
+      ],
+      "reponse": 0,
+      "explication": "Tout le monde peut la vérifier avec sa clé publique."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "chiffrement",
+      "definition": "Transformation d'un message pour le rendre illisible à ceux qui n'ont pas la bonne clé."
+    },
+    {
+      "mot": "nombres premiers",
+      "definition": "Nombres plus grands que 1 qui ne se divisent que par 1 et par eux-mêmes, comme 2, 3, 5 ou 53."
+    },
+    {
+      "mot": "signature numérique",
+      "definition": "Marque calculée avec une clé privée, qui prouve l'origine d'un message et montre qu'il n'a pas été modifié."
+    },
+    {
+      "mot": "ordinateur quantique",
+      "definition": "Machine qui calcule en utilisant les lois de la physique quantique, très différente d'un ordinateur ordinaire."
+    }
+  ],
+  "date_debut": 1976,
+  "date_affichee": "1976",
+  "afficher_date": true,
+  "region": "États-Unis",
+  "themes": [
+    "informatique",
+    "sciences"
+  ],
+  "tags": [
+    "chiffrement",
+    "RSA",
+    "HTTPS",
+    "secret",
+    "nombres premiers"
+  ],
+  "lies": [
+    "comment-marche-internet",
+    "le-web",
+    "la-machine-de-turing",
+    "le-binaire"
+  ],
+  "sources": [
+    {
+      "titre": "New Directions in Cryptography",
+      "url": "https://ee.stanford.edu/~hellman/publications/24.pdf",
+      "site": "IEEE Transactions on Information Theory (Diffie et Hellman)",
+      "consulte_le": "2026-12-18",
+      "sert_a": "article de novembre 1976, problème de la transmission des clés, équivalent d'une signature écrite"
+    },
+    {
+      "titre": "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems",
+      "url": "https://people.csail.mit.edu/rivest/Rsapaper.pdf",
+      "site": "MIT (Rivest, Shamir et Adleman)",
+      "consulte_le": "2026-12-18",
+      "sert_a": "méthode RSA, difficulté de retrouver les deux nombres premiers, nombre conseillé de 200 chiffres et durée estimée, signatures, Alice et Bob"
+    },
+    {
+      "titre": "How does public key encryption work?",
+      "url": "https://www.cloudflare.com/learning/ssl/how-does-public-key-encryption-work/",
+      "site": "Cloudflare",
+      "consulte_le": "2026-12-18",
+      "sert_a": "clé publique et clé privée, HTTPS, clés de session puis chiffrement à une seule clé"
+    },
+    {
+      "titre": "Stanford cryptography pioneers win 2015 Turing Award",
+      "url": "https://news.stanford.edu/stories/2016/03/turing-hellman-diffie-030116",
+      "site": "Stanford Report",
+      "consulte_le": "2026-12-18",
+      "sert_a": "prix Turing 2015 et surnom de « Nobel de l'informatique », signature liée au message, banque reconnue par le navigateur, conflit avec la NSA"
+    },
+    {
+      "titre": "The Story of Non-Secret Encryption",
+      "url": "https://cryptome.org/jya/ellisdoc.htm",
+      "site": "CESG (James Ellis), copie Cryptome",
+      "consulte_le": "2026-12-18",
+      "sert_a": "preuve d'Ellis publiée en interne en 1970 et naissance de l'idée, article RSA de février 1978, méthode de Cocks en 1973 proche de RSA, publication le 16 décembre 1997"
+    },
+    {
+      "titre": "NIST Releases First 3 Finalized Post-Quantum Encryption Standards",
+      "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+      "site": "NIST",
+      "consulte_le": "2026-12-18",
+      "sert_a": "menace des ordinateurs quantiques, trois premières normes publiées en août 2024"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

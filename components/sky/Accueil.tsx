@@ -7,10 +7,11 @@ import { AnimatePresence, motion } from "framer-motion";
 import type { NuageResume } from "@/content/schema";
 import { nuageDuJour, suggestions } from "@/lib/daily";
 import { aReviser, serie, useHydrate, useNuages, useSession } from "@/lib/store";
-import { IconeActualiser } from "@/components/ui/Icones";
+import { IconeActualiser, IconePartager } from "@/components/ui/Icones";
 import Logo from "@/components/ui/Logo";
 import { aujourdhui, indexDuJour, msAvantMinuit } from "@/lib/jour";
 import { useCapacites, useMouvementReduit } from "@/lib/perf";
+import { partagerApp } from "@/lib/partage";
 import { useCiel } from "@/lib/useCiel";
 import { useMinute } from "@/lib/useMinute";
 import Ciel2D from "./Ciel2D";
@@ -338,6 +339,16 @@ export default function Accueil({ nuages }: { nuages: NuageResume[] }) {
           )}
         </p>
       </header>
+
+      <button
+        type="button"
+        onClick={partagerApp}
+        className={`bouton-rond absolute top-[max(1.1rem,env(safe-area-inset-top))] right-5 transition-opacity duration-500 sm:top-7 sm:right-8 ${envol ? "pointer-events-none opacity-0" : ""}`}
+        title="Partager Nuages"
+        aria-label="Partager l'application Nuages"
+      >
+        <IconePartager />
+      </button>
 
       <div
         className={`pointer-events-none absolute inset-x-0 mx-auto flex max-w-md items-center justify-between gap-3 px-4 transition-opacity duration-500 sm:max-w-xl ${envol ? "opacity-0" : ""}`}

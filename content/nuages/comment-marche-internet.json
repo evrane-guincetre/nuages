@@ -1,0 +1,203 @@
+{
+  "id": "comment-marche-internet",
+  "ordre": 78,
+  "type": "culture",
+  "titre": "Comment marche Internet ?",
+  "accroche": "Une photo traverse le monde en un clin d'œil, sans centre de contrôle ni chemin réservé. Le secret : la découper en morceaux.",
+  "image": {
+    "src": "/images/comment-marche-internet/imp",
+    "alt": "Panneau avant d'un Interface Message Processor, avec ses rangées de voyants, ses interrupteurs et l'étiquette du constructeur BBN",
+    "legende": "Un Interface Message Processor, la machine qui aiguillait les paquets du réseau ARPANET",
+    "credit": "FastLizard4",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Interface_Message_Processor_Front_Panel.jpg",
+    "largeur": 960,
+    "hauteur": 643
+  },
+  "minute": "Internet n'est pas un réseau, mais un réseau de réseaux. Des milliards d'appareils y échangent des données, sans aucun centre de contrôle.\n\nQuand vous ouvrez une photo, elle ne voyage pas d'un bloc. Elle est découpée en petits morceaux, les [[paquets]]. Chacun porte une étiquette : l'adresse de départ, l'adresse d'arrivée et de quoi retrouver sa place.\n\nDes machines appelées [[routeurs]] lisent cette étiquette et font suivre le paquet de réseau en réseau. Deux paquets d'une même photo peuvent prendre des chemins différents. À l'arrivée, votre appareil les remet dans l'ordre.\n\n==Grâce à ce découpage, tout le monde partage les mêmes câbles en même temps.== Sans lui, deux ordinateurs en pleine conversation bloqueraient la ligne pour tous les autres.\n\nEncore faut-il que des machines très différentes se comprennent. C'est le rôle des [[protocoles]], des règles communes. Les deux plus connus, TCP et IP, ont été conçus dans les années 1970 et servent toujours. Si un paquet se perd, par exemple, ces règles prévoient qu'il soit renvoyé.",
+  "approfondissement": [
+    {
+      "intertitre": "IP transporte, TCP vérifie",
+      "texte": "Le travail est partagé entre deux protocoles. IP s'occupe des adresses et du transport : il fait avancer chaque paquet vers sa destination. Mais il ne promet rien. Un paquet peut se perdre, ou arriver après un autre parti plus tard.\n\nTCP, installé aux deux bouts du trajet, rattrape ces défauts. Il numérote les données, les remet en ordre et fait renvoyer ce qui manque. ==Le réseau reste simple, et les ordinateurs font le travail délicat.==\n\nLa statue de la Liberté a voyagé un peu de la même façon. Construite en France, elle était trop grande pour un bateau. On l'a donc envoyée en pièces détachées, avec des indications pour placer chacune, puis remontée à New York. Les paquets font la même chose, mais en quelques millièmes de seconde.\n\nQuand la vitesse compte plus que la perfection, on peut se passer de TCP : la vidéo en continu utilise souvent un autre protocole, appelé UDP.",
+      "image": {
+        "src": "/images/comment-marche-internet/paquets",
+        "alt": "Schéma : un serveur envoie trois paquets numérotés, qui passent par des routeurs et des chemins différents avant d'arriver à l'écran",
+        "legende": "Des chemins différents, un seul message à l'arrivée",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 516
+      }
+    },
+    {
+      "intertitre": "De quatre ordinateurs au monde entier",
+      "texte": "Dans les années 1960, trois équipes, au MIT, à la RAND et au laboratoire britannique NPL, travaillent sur l'idée des paquets sans se connaître. Le mot « paquet » vient des Britanniques.\n\nEn septembre 1969, la première machine du réseau ARPANET, financé par la défense américaine, est installée à l'université UCLA. À la fin de l'année, le réseau relie quatre ordinateurs. Le courrier électronique arrive en 1972 et devient l'application la plus utilisée pendant plus de dix ans.\n\nD'autres réseaux naissent ensuite, mais ils ne savent pas se parler. En 1973, Bob Kahn et Vint Cerf conçoivent des règles pour les relier tous : ce sera TCP/IP. Le 1er janvier 1983, tous les ordinateurs d'ARPANET doivent adopter ces règles le même jour.",
+      "saviez_vous": "Le passage à TCP/IP, le 1er janvier 1983, s'est si bien passé qu'on a distribué des badges disant « J'ai survécu à la transition TCP/IP »."
+    },
+    {
+      "intertitre": "Des noms, des adresses et des câbles",
+      "texte": "Les machines se reconnaissent par des nombres, les adresses IP. Comme ils sont difficiles à retenir, un annuaire mondial, le [[DNS]], traduit les noms que nous tapons en adresses.\n\nInternet paraît immatériel, mais il repose sur des objets bien réels. D'un continent à l'autre, l'essentiel passe par des câbles posés au fond des mers : plus de 1,5 million de kilomètres début 2026. En pleine mer, un câble n'est souvent pas plus large qu'un tuyau d'arrosage. À l'intérieur, des lasers envoient la lumière dans des fibres de verre fines comme des cheveux. Les satellites, eux, ne portent qu'une toute petite part du trafic international.\n\nL'absence de centre rend l'ensemble solide : si un serveur, ou même une région entière de centres de données, tombe en panne, le reste continue de fonctionner."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que devient une photo envoyée sur Internet ?",
+      "choix": [
+        "Elle est découpée en paquets",
+        "Elle voyage d'un seul bloc",
+        "Elle passe par un centre de contrôle"
+      ],
+      "reponse": 0,
+      "explication": "Les paquets sont remis dans l'ordre à l'arrivée."
+    },
+    {
+      "question": "Que fait TCP quand un paquet se perd ?",
+      "choix": [
+        "Il abandonne le message",
+        "Il le fait renvoyer",
+        "Il prévient l'utilisateur par courrier"
+      ],
+      "reponse": 1,
+      "explication": "IP transporte sans rien promettre ; TCP vérifie et fait renvoyer ce qui manque."
+    },
+    {
+      "question": "À quoi sert le DNS ?",
+      "choix": [
+        "À accélérer les câbles",
+        "À découper les images",
+        "À traduire les noms de sites en adresses"
+      ],
+      "reponse": 2,
+      "explication": "Les machines se reconnaissent par des nombres, les adresses IP."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "Les ___ lisent l'étiquette des paquets et les font suivre de réseau en réseau.",
+      "choix": [
+        "routeurs",
+        "lasers",
+        "écrans",
+        "claviers"
+      ],
+      "reponse": 0,
+      "explication": "Deux paquets d'un même message peuvent prendre des chemins différents."
+    },
+    {
+      "phrase": "À la fin de l'année 1969, le réseau ARPANET relie ___ ordinateurs.",
+      "choix": [
+        "quatre",
+        "cent",
+        "deux mille",
+        "un million de"
+      ],
+      "reponse": 0,
+      "explication": "Le premier est celui de l'université UCLA."
+    },
+    {
+      "phrase": "En 1973, Bob Kahn et Vint ___ conçoivent des règles pour relier tous les réseaux.",
+      "choix": [
+        "Cerf",
+        "Turing",
+        "Shannon",
+        "Newman"
+      ],
+      "reponse": 0,
+      "explication": "Ces règles deviendront TCP/IP."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "paquets",
+      "definition": "Petits morceaux d'un message, munis d'une étiquette, qui voyagent séparément sur un réseau."
+    },
+    {
+      "mot": "routeurs",
+      "definition": "Machines qui relient des réseaux entre eux et aiguillent chaque paquet vers sa destination."
+    },
+    {
+      "mot": "protocoles",
+      "definition": "Règles communes qui permettent à des machines différentes d'échanger des données."
+    },
+    {
+      "mot": "DNS",
+      "definition": "Annuaire d'Internet (Domain Name System), qui associe les noms de sites à des adresses IP."
+    }
+  ],
+  "date_debut": 1969,
+  "date_fin": 1983,
+  "date_affichee": "1969 – 1983",
+  "afficher_date": true,
+  "region": "États-Unis",
+  "themes": [
+    "informatique",
+    "histoire"
+  ],
+  "tags": [
+    "Internet",
+    "réseau",
+    "TCP/IP",
+    "ARPANET",
+    "câbles sous-marins"
+  ],
+  "lies": [
+    "le-web",
+    "le-chiffrement-a-cle-publique",
+    "le-binaire"
+  ],
+  "sources": [
+    {
+      "titre": "How does the Internet work?",
+      "url": "https://www.cloudflare.com/learning/network-layer/how-does-the-internet-work/",
+      "site": "Cloudflare",
+      "consulte_le": "2026-12-18",
+      "sert_a": "réseau de réseaux sans centre de contrôle, paquets, routeurs, partage des câbles, protocoles, rôle d'IP et de TCP, UDP pour la vidéo en continu, comparaison avec la statue de la Liberté, résistance aux pannes"
+    },
+    {
+      "titre": "What is a packet?",
+      "url": "https://www.cloudflare.com/learning/network-layer/what-is-a-packet/",
+      "site": "Cloudflare",
+      "consulte_le": "2026-12-18",
+      "sert_a": "étiquette des paquets (adresses de départ et d'arrivée), exemple de la photo, chemins différents, remise en ordre, milliards d'appareils"
+    },
+    {
+      "titre": "What is DNS?",
+      "url": "https://www.cloudflare.com/learning/dns/what-is-dns/",
+      "site": "Cloudflare",
+      "consulte_le": "2026-12-18",
+      "sert_a": "DNS comme annuaire d'Internet, adresses IP"
+    },
+    {
+      "titre": "A Brief History of the Internet",
+      "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/",
+      "site": "Internet Society",
+      "consulte_le": "2026-12-18",
+      "sert_a": "travaux parallèles au MIT, à la RAND et au NPL, mot « paquet », première machine à UCLA en septembre 1969, quatre ordinateurs fin 1969, Kahn et Cerf en 1973, courrier électronique en 1972, passage à TCP/IP le 1er janvier 1983 et badges"
+    },
+    {
+      "titre": "RFC 791 : Internet Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc791.txt",
+      "site": "RFC Editor",
+      "consulte_le": "2026-12-18",
+      "sert_a": "IP transporte les paquets sans garantir leur arrivée ni leur ordre"
+    },
+    {
+      "titre": "RFC 9293 : Transmission Control Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc9293.txt",
+      "site": "RFC Editor",
+      "consulte_le": "2026-12-18",
+      "sert_a": "TCP : service fiable et ordonné, numéros de séquence, renvoi des données perdues"
+    },
+    {
+      "titre": "Submarine Cable FAQs",
+      "url": "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions",
+      "site": "TeleGeography",
+      "consulte_le": "2026-12-18",
+      "sert_a": "plus de 1,5 million de kilomètres de câbles début 2026, largeur d'un tuyau d'arrosage, fibres de verre et lasers, faible part des satellites"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

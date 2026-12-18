@@ -1,0 +1,154 @@
+{
+  "id": "l-effet-koulechov",
+  "ordre": 66,
+  "type": "experience",
+  "titre": "L'effet Koulechov",
+  "accroche": "Le même visage, sans aucune expression, semble affamé, triste ou heureux. Tout dépend de l'image qu'on place à côté.",
+  "image": {
+    "src": "/images/l-effet-koulechov/mosjoukine",
+    "alt": "Portrait ancien en noir et blanc de l'acteur Ivan Mosjoukine, le regard grave, dans un médaillon",
+    "legende": "Ivan Mosjoukine, l'acteur dont le visage a servi à l'expérience",
+    "credit": "Photographe inconnu (Internet Archive)",
+    "licence": "Public domain",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Ivan_Mosjoukine.png",
+    "largeur": 490,
+    "hauteur": 490
+  },
+  "minute": "Au début des années 1920, le cinéaste soviétique Lev Koulechov fait une expérience restée célèbre. Il prend un gros plan de l'acteur Ivan Mosjoukine, le visage neutre, sans expression particulière. Puis il monte ce même plan avec trois images différentes : une assiette de soupe, une femme morte dans un cercueil, une petite fille qui joue.\n\nLes spectateurs y voient trois émotions. Après la soupe, l'acteur semble avoir faim. Après le cercueil, il paraît triste. Après l'enfant, il a l'air heureux. Pourtant, c'est exactement le même visage.\n\n==Le sens d'une image ne vient pas seulement de ce qu'elle montre, mais aussi des images qui l'entourent.== C'est ce qu'on appelle l'[[effet Koulechov]].\n\nPour Koulechov et ses collègues, l'expérience prouve la puissance du [[montage]] : en assemblant des plans, on fait naître une émotion qu'aucun plan ne contient à lui seul. Un siècle plus tard, des chercheurs ont refait l'expérience pour vérifier si l'effet existe vraiment.",
+  "approfondissement": [
+    {
+      "intertitre": "Une expérience racontée plus que filmée",
+      "texte": "Lev Koulechov (1899-1970) est un jeune cinéaste soviétique quand il mène, au début des années 1920, une série d'expériences informelles avec ses élèves et ses collègues. Dans la plus célèbre, il utilise un plan d'une vedette de l'époque, l'acteur Ivan Mosjoukine. Ce n'est pas lui qui les a rendues célèbres : c'est son collègue Vsevolod Poudovkine qui les a décrites et a fait connaître leurs conclusions.\n\nLe problème, c'est que les témoignages ne concordent pas. Selon les récits, les plans associés au visage changent un peu : ici une petite fille qui joue avec une poupée, là avec un ours en peluche. Et la pellicule d'origine a été perdue. L'expérience la plus célèbre du montage est donc connue surtout par ce qu'on en a raconté.",
+      "saviez_vous": "Personne ne peut revoir l'expérience telle qu'elle a été montée : la pellicule d'origine est perdue, et les récits de Koulechov et de Poudovkine ne décrivent pas exactement les mêmes plans."
+    },
+    {
+      "intertitre": "Le cœur du montage soviétique",
+      "texte": "L'expérience voulait démontrer une idée : au cinéma, le montage n'est pas une simple étape technique. C'est lui qui donne aux images leur sens. Cette idée a nourri la théorie du montage soviétique, qui faisait de l'assemblage des plans la grande force du cinéma.\n\nDans l'expérience, le visage de Mosjoukine ne change pas. Ce qui change, c'est ce que le spectateur imagine. Il relie lui-même les deux plans : si un homme regarde une assiette de soupe, c'est sans doute qu'il a faim. Le spectateur complète ce qu'il voit avec ce qu'il comprend de la situation."
+    },
+    {
+      "intertitre": "Que dit la science ?",
+      "texte": "Un siècle plus tard, des chercheurs ont voulu vérifier si l'effet existe vraiment. En 2017, une équipe italienne a montré à 28 volontaires 18 courtes séquences de film. Chacune alternait un visage neutre avec une scène forte, joyeuse ou effrayante, ou avec une scène neutre pour comparer.\n\nLes participants devaient dire quelle émotion ils voyaient sur le visage, si elle leur semblait agréable ou désagréable (sa [[valence]]) et à quel point elle était intense. Résultat : l'effet est net, mais seulement avec les scènes effrayantes. Les participants associaient pourtant souvent le visage neutre à l'émotion de la scène qui l'entourait.\n\nMurray Smith, spécialiste de l'esthétique du cinéma, résume bien l'état des connaissances : les nouveaux tests suggèrent que l'effet est réel, mais on l'exagère souvent. Le montage oriente notre lecture d'un visage, sans pouvoir lui faire dire n'importe quoi."
+    },
+    {
+      "intertitre": "Le visage compte aussi",
+      "texte": "Pour Murray Smith, l'effet devient une erreur quand on en conclut que le jeu des acteurs ne compte pas. Il prend l'exemple de *Psychose* (Alfred Hitchcock, 1960). Marion Crane, jouée par Janet Leigh, roule de nuit avec l'argent qu'elle a volé à son patron, sur la musique tendue de Bernard Herrmann.\n\nOn pourrait croire que la musique fait tout. Pourtant, le visage de l'actrice montre son angoisse : elle se mord la lèvre, plisse les yeux quand les phares des voitures l'éblouissent, soupire, respire de façon irrégulière, tripote le volant. À un moment, un léger sourire apparaît même quand elle imagine son patron découvrir le vol. ==Le visage et le corps travaillent avec le montage et la musique, pas sous leurs ordres.=="
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dans l'expérience, qu'est-ce qui change d'une séquence à l'autre ?",
+      "choix": [
+        "L'expression du visage de l'acteur",
+        "L'image montée à côté du visage",
+        "L'acteur filmé"
+      ],
+      "reponse": 1,
+      "explication": "Le visage de Mosjoukine est exactement le même : seule l'image voisine change."
+    },
+    {
+      "question": "Qui a décrit ces expériences et fait connaître leurs conclusions ?",
+      "choix": [
+        "Ivan Mosjoukine",
+        "Alfred Hitchcock",
+        "Vsevolod Poudovkine"
+      ],
+      "reponse": 2,
+      "explication": "C'est Poudovkine, un collègue de Koulechov, qui les a rendues célèbres."
+    },
+    {
+      "question": "Dans l'étude italienne de 2017, avec quelles scènes l'effet était-il net ?",
+      "choix": [
+        "Les scènes joyeuses",
+        "Les scènes effrayantes",
+        "Les scènes neutres"
+      ],
+      "reponse": 1,
+      "explication": "L'effet était net seulement avec les scènes effrayantes."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "Koulechov monte le même gros plan avec une assiette de soupe, une femme morte dans un cercueil et une petite fille qui ___.",
+      "choix": [
+        "joue",
+        "pleure",
+        "dort",
+        "chante"
+      ],
+      "reponse": 0,
+      "explication": "Après l'enfant, les spectateurs trouvaient que l'acteur avait l'air heureux."
+    },
+    {
+      "phrase": "Pour Koulechov et ses collègues, l'expérience prouve la puissance du ___.",
+      "choix": [
+        "montage",
+        "son",
+        "décor",
+        "maquillage"
+      ],
+      "reponse": 0,
+      "explication": "Cette idée a nourri la théorie du montage soviétique."
+    },
+    {
+      "phrase": "L'expérience est connue surtout par des récits, car la ___ d'origine a été perdue.",
+      "choix": [
+        "pellicule",
+        "caméra",
+        "salle",
+        "musique"
+      ],
+      "reponse": 0,
+      "explication": "Les récits de Koulechov et de Poudovkine ne décrivent d'ailleurs pas exactement les mêmes plans."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "effet Koulechov",
+      "definition": "Effet de montage : le spectateur prête à un même plan un sens ou une émotion différents selon les plans qui l'entourent."
+    },
+    {
+      "mot": "montage",
+      "definition": "Étape où l'on choisit, coupe et assemble les plans d'un film dans un ordre précis."
+    },
+    {
+      "mot": "valence",
+      "definition": "En psychologie, le caractère agréable ou désagréable d'une émotion."
+    }
+  ],
+  "date_debut": 1920,
+  "date_affichee": "Début des années 1920",
+  "afficher_date": true,
+  "region": "Russie",
+  "themes": [
+    "montage",
+    "esprit"
+  ],
+  "tags": [
+    "montage",
+    "cinéma soviétique",
+    "émotion",
+    "perception"
+  ],
+  "lies": [
+    "les-raccords",
+    "de-la-moviola-au-montage-virtuel",
+    "le-j-cut-et-le-l-cut"
+  ],
+  "sources": [
+    {
+      "titre": "The Kuleshov Fallacy (Murray Smith)",
+      "url": "https://blog.oup.com/?p=138573",
+      "site": "OUPblog (Oxford University Press)",
+      "consulte_le": "2026-12-18",
+      "sert_a": "expériences informelles de Koulechov avec ses élèves et collègues au début des années 1920, rôle de Poudovkine, plans associés au visage de Mosjoukine (soupe, femme dans un cercueil, petite fille et ours en peluche), émotions lues par les spectateurs, récits qui varient, pellicule perdue, lien avec la théorie du montage soviétique, effet réel selon les nouveaux tests mais souvent exagéré, erreur qui consiste à croire que le jeu des acteurs ne compte pas, exemple de Psychose (1960) : Marion Crane, Janet Leigh, musique de Bernard Herrmann, angoisse visible sur le visage et dans le corps, léger sourire, visage et corps qui travaillent avec le montage et la musique"
+    },
+    {
+      "titre": "How Context Influences Our Perception of Emotional Faces: A Behavioral Study on the Kuleshov Effect (Calbi et al., 2017)",
+      "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2017.01684/full",
+      "site": "Frontiers in Psychology",
+      "consulte_le": "2026-12-18",
+      "sert_a": "dates de Koulechov (1899-1970), deux gros plans du visage neutre de Mosjoukine, contextes (petite fille et poupée, femme morte dans un cercueil, assiette de soupe), étude de 2017 : 28 volontaires italiens, 18 séquences, scènes joyeuses, effrayantes ou neutres, mesures de la valence et de l'intensité, effet significatif seulement pour la peur, visages souvent associés à l'émotion du contexte"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

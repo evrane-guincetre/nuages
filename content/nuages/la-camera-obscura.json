@@ -1,0 +1,185 @@
+{
+  "id": "la-camera-obscura",
+  "ordre": 81,
+  "type": "culture",
+  "titre": "La camera obscura",
+  "accroche": "Une pièce noire, un petit trou dans le mur, et le monde extérieur apparaît à l'envers. Toutes les caméras viennent de là.",
+  "image": {
+    "src": "/images/la-camera-obscura/gravure",
+    "alt": "Gravure ancienne montrant une pièce sombre, un mur percé d'un trou et un jardin dont l'image renversée se forme sur un écran",
+    "legende": "Le principe de la camera obscura, sur une gravure ancienne",
+    "credit": "Wellcome Collection",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Optics;_the_principle_of_the_camera_obscura._Engraving._Wellcome_V0025358.jpg",
+    "largeur": 960,
+    "hauteur": 617
+  },
+  "minute": "Fermez tous les volets d'une pièce, en plein jour. Percez un petit trou dans l'un d'eux. Sur le mur d'en face apparaît alors une image du dehors, en couleurs, mais renversée. C'est une *camera obscura*, « chambre noire » en latin.\n\nIl n'y a aucun trucage. La lumière voyage en ligne droite. Celle qui vient du haut d'un arbre passe par le trou et arrive en bas du mur ; celle qui vient du bas arrive en haut. ==L'image se forme toute seule, sans aucune machine.==\n\nLe phénomène est connu depuis très longtemps. Vers 400 avant J.-C., le philosophe chinois Mozi décrit déjà cette image inversée.\n\nAu fil des siècles, la pièce devient une tente, puis une simple boîte. On y ajoute une [[lentille]] et un miroir, et des artistes s'en servent pour dessiner.\n\nIl ne manque plus qu'une chose : garder l'image. Quand on place au fond de la boîte une surface sensible à la lumière, la chambre noire devient un appareil photo. Le mot « caméra » vient d'ailleurs de là.",
+  "approfondissement": [
+    {
+      "intertitre": "Des éclipses aux bougies",
+      "texte": "Au IVe siècle avant J.-C., Aristote remarque un fait étrange. Pendant une éclipse partielle, le sol, sous les arbres, se couvre de petits croissants de soleil. Chaque espace entre les feuilles joue le rôle d'un trou et projette une image. Cela permet d'observer l'éclipse sans regarder le Soleil en face.\n\nAu XIe siècle, au Caire, le savant Ibn al-Haytham passe de l'observation à l'expérience. Il aligne des bougies devant un écran percé d'un trou. La lumière de la bougie de gauche arrive à droite, et inversement. Il en tire une preuve : la lumière se déplace en ligne droite. Son *Livre d'optique* parle déjà, en arabe, de « chambre noire ».",
+      "saviez_vous": "L'expression « camera obscura » a été employée pour la première fois en 1604 par l'astronome Johannes Kepler. Il en transportait une avec lui, sous la forme d'une tente, pour faire des relevés en Haute-Autriche.",
+      "image": {
+        "src": "/images/la-camera-obscura/rayons",
+        "alt": "Schéma : deux rayons partent du haut et du bas d'un arbre, se croisent dans un petit trou et forment dans une pièce sombre l'image renversée de l'arbre",
+        "legende": "Les rayons se croisent dans le trou, et l'image se retourne",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 516
+      }
+    },
+    {
+      "intertitre": "Plus net ou plus clair",
+      "texte": "Le petit trou a un défaut. S'il est large, l'image est lumineuse, mais floue. S'il est minuscule, elle devient nette, mais très sombre. ==Il faut choisir entre la netteté et la lumière.==\n\nAu XVIe siècle, en Italie, Giambattista della Porta place une lentille près de l'ouverture. Il conseille aussi l'appareil aux artistes, qui peuvent projeter une scène sur une feuille et en suivre les contours. Selon un récit souvent repris, ses invités, à Naples, auraient cru à de la sorcellerie en voyant des silhouettes bouger sur le mur.\n\nDans les années 1680, le moine allemand Johann Zahn en fait une boîte d'environ 60 centimètres de long. Un miroir incliné renvoie l'image vers le haut, sur un verre dépoli où l'on pose son papier. Canaletto a utilisé ce genre d'appareil. Pour Vermeer, on le suppose, mais rien ne le prouve.\n\nPlus tard, l'appareil devient aussi une attraction. À Édimbourg, une chambre noire ouverte au public en 1853 fonctionne encore : un miroir placé en haut d'une tour et trois lentilles projettent la ville sur une table blanche."
+    },
+    {
+      "intertitre": "Retenir l'image",
+      "texte": "En 1827, le Français Nicéphore Niépce enduit une plaque d'étain d'un bitume sensible à la lumière. Il la glisse dans une camera obscura, près de la fenêtre de son atelier, et attend plusieurs jours. La plaque garde l'empreinte de la cour et des toits. C'est la plus ancienne photographie prise avec une chambre noire que l'on ait conservée.\n\nUne caméra numérique fonctionne encore ainsi : une boîte sombre, une ouverture, une image à l'envers au fond. Seule la surface a changé, puisqu'un capteur a remplacé la plaque.\n\nDans son allégorie de la caverne, Platon imaginait des prisonniers qui prennent les ombres d'un mur pour la réalité. La chambre noire pose la question autrement : ==l'image sur le mur est fidèle, mais elle reste une image.=="
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Pourquoi l'image est-elle renversée ?",
+      "choix": [
+        "Parce que la lumière va tout droit et se croise dans le trou",
+        "Parce que le mur est courbe",
+        "Parce que l'œil se trompe"
+      ],
+      "reponse": 0,
+      "explication": "Ce qui part d'en haut arrive en bas, et inversement."
+    },
+    {
+      "question": "Que se passe-t-il si l'on agrandit le trou ?",
+      "choix": [
+        "L'image disparaît",
+        "L'image devient plus nette",
+        "L'image devient plus claire, mais plus floue"
+      ],
+      "reponse": 2,
+      "explication": "Sans lentille, il faut choisir entre la netteté et la lumière."
+    },
+    {
+      "question": "Qu'a réussi Nicéphore Niépce ?",
+      "choix": [
+        "Inventer la lentille",
+        "Garder l'image sur une plaque",
+        "Redresser l'image"
+      ],
+      "reponse": 1,
+      "explication": "Sa plaque de 1827 est la plus ancienne photographie prise avec une chambre noire encore conservée."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "La lumière voyage en ligne ___.",
+      "choix": [
+        "droite",
+        "courbe",
+        "brisée",
+        "fermée"
+      ],
+      "reponse": 0,
+      "explication": "C'est pour cela que les rayons se croisent dans le trou."
+    },
+    {
+      "phrase": "Pendant une éclipse partielle, le sol se couvre de petits ___ de soleil.",
+      "choix": [
+        "croissants",
+        "carrés",
+        "anneaux",
+        "rayons"
+      ],
+      "reponse": 0,
+      "explication": "Chaque espace entre les feuilles projette une image du soleil."
+    },
+    {
+      "phrase": "Dans une caméra numérique, un ___ a remplacé la plaque.",
+      "choix": [
+        "capteur",
+        "miroir",
+        "bitume",
+        "verre"
+      ],
+      "reponse": 0,
+      "explication": "Le principe de la boîte sombre, lui, n'a pas changé."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "lentille",
+      "definition": "Pièce de verre bombée ou creusée qui dévie la lumière. Elle permet d'obtenir une image à la fois claire et nette."
+    }
+  ],
+  "date_debut": -400,
+  "date_fin": 1827,
+  "date_affichee": "Vers 400 av. J.-C. – 1827",
+  "afficher_date": true,
+  "region": "Monde",
+  "themes": [
+    "caméras",
+    "sciences",
+    "histoire"
+  ],
+  "tags": [
+    "camera obscura",
+    "optique",
+    "Ibn al-Haytham",
+    "Niépce",
+    "photographie"
+  ],
+  "lies": [
+    "caverne-de-platon",
+    "le-triangle-d-exposition",
+    "la-taille-du-capteur"
+  ],
+  "sources": [
+    {
+      "titre": "What is a Camera Obscura?",
+      "url": "https://www.camera-obscura.co.uk/article/what-is-a-camera-obscura",
+      "site": "Camera Obscura & World of Illusions, Édimbourg",
+      "consulte_le": "2026-12-18",
+      "sert_a": "sens du mot, Mozi vers 400 av. J.-C., éclipse vue par Aristote sous les arbres, bougies d'Ibn al-Haytham, lentille de della Porta, Kepler en 1604 et sa tente, artistes, installation d'Édimbourg ouverte en 1853"
+    },
+    {
+      "titre": "Camera Obscura: Ancestor of Modern Photography",
+      "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/camera-obscura-ancestor-modern-photography",
+      "site": "Encyclopedia.com",
+      "consulte_le": "2026-12-18",
+      "sert_a": "expérience des bougies, image inversée, conseils de della Porta aux artistes, boîte de Johann Zahn avec miroir et verre dépoli, récit de la démonstration de Naples"
+    },
+    {
+      "titre": "Ibn al-Haytham Founds Experimental Physics, Optics, and the Science of Vision",
+      "url": "https://historyofinformation.com/detail.php?id=2049",
+      "site": "History of Information (Jeremy Norman)",
+      "consulte_le": "2026-12-18",
+      "sert_a": "Livre d'optique écrit au Caire au XIe siècle, expression arabe pour « chambre noire »"
+    },
+    {
+      "titre": "Digital Pinhole Camera",
+      "url": "https://physicslabs.colorado.edu/demos/optics/geometrical-optics/pinhole/digital-pinhole-camera/",
+      "site": "Université du Colorado à Boulder",
+      "consulte_le": "2026-12-18",
+      "sert_a": "compromis entre taille du trou, netteté et luminosité"
+    },
+    {
+      "titre": "Camera obscura",
+      "url": "https://www.nationalgallery.org.uk/paintings/glossary/camera-obscura",
+      "site": "National Gallery",
+      "consulte_le": "2026-12-18",
+      "sert_a": "usage par Canaletto, usage seulement possible par Vermeer"
+    },
+    {
+      "titre": "The Niépce Heliograph",
+      "url": "https://www.hrc.utexas.edu/niepce-heliograph/",
+      "site": "Harry Ransom Center, université du Texas",
+      "consulte_le": "2026-12-18",
+      "sert_a": "plaque d'étain et bitume, 1827, plusieurs jours de pose, plus ancienne photographie conservée prise avec une camera obscura"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

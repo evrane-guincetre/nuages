@@ -1,0 +1,178 @@
+{
+  "id": "la-taille-du-capteur",
+  "ordre": 84,
+  "type": "concept",
+  "titre": "La taille du capteur",
+  "accroche": "Plein format, Super 35, petit capteur de téléphone : avec le même objectif, chacun voit un monde différent.",
+  "image": {
+    "src": "/images/la-taille-du-capteur/canon",
+    "alt": "Appareil photo Canon EOS RP sans objectif, dont on voit le capteur rectangulaire aux reflets verts",
+    "legende": "Le capteur plein format d'un Canon EOS RP, visible sans l'objectif",
+    "credit": "Islander61",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:26.2_MP_CMOS_full-frame_sensor_of_Canon_mirrorless_RP_camera.jpg",
+    "largeur": 960,
+    "hauteur": 640
+  },
+  "minute": "Un objectif projette au fond de la caméra une image ronde. Le [[capteur]], lui, est un rectangle posé dans ce cercle. Il n'enregistre que ce qui tombe sur lui.\n\nS'il est grand, il garde une large part de l'image. S'il est petit, il ne garde que le centre, et la scène paraît plus serrée. ==L'objectif n'a pas changé : c'est le cadre qui a rétréci.==\n\nDeux tailles servent souvent de repères. Le [[plein format]] mesure 36 millimètres sur 24, comme la pellicule photo. Le [[Super 35]], héritier du cinéma, mesure environ 24 sur 18. Les téléphones ont des capteurs bien plus petits.\n\nOn résume la différence par un nombre, le [[facteur de recadrage]]. Entre ces deux formats, il vaut 1,5. Un objectif de 50 mm monté sur une caméra Super 35 donne donc le même cadre qu'un 75 mm en plein format.\n\nLa taille du capteur influence aussi le flou du décor et la qualité de l'image dans l'obscurité, mais pas toujours comme on le croit.",
+  "approfondissement": [
+    {
+      "intertitre": "D'où viennent ces tailles ?",
+      "texte": "Le cinéma et la photo ont longtemps partagé la même pellicule, large de 35 millimètres. Au cinéma, elle défile verticalement, et l'image occupe la largeur du film. Au début des années 1920, chez Leica, Oskar Barnack la fait passer à l'horizontale dans un appareil photo. L'image peut alors s'étendre le long du film : c'est le format 24 sur 36.\n\nLe plein format n'est pas nouveau au cinéma. En 1954, la Paramount lance VistaVision, qui utilise cette même surface. Alfred Hitchcock l'adopte pour cinq films, dont *Sueurs froides* et *La Mort aux trousses*.\n\nAujourd'hui, on parle souvent de « grand format » pour tout ce qui dépasse le Super 35. Pour les photographes, ce nom désigne pourtant des plaques bien plus grandes.",
+      "image": {
+        "src": "/images/la-taille-du-capteur/cercle",
+        "alt": "Schéma : dans le cercle projeté par l'objectif, un grand rectangle plein format contient un rectangle Super 35 plus petit qui ne garde que le centre du personnage",
+        "legende": "Le petit capteur découpe le centre de la même image",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 540
+      }
+    },
+    {
+      "intertitre": "Le flou du décor",
+      "texte": "On entend souvent qu'un grand capteur donne plus de flou. C'est vrai, mais de façon indirecte. Avec le même objectif, à la même distance, un grand capteur montre surtout un champ plus large.\n\nPour retrouver le même cadre qu'avec un petit capteur, il faut s'approcher ou choisir une focale plus longue. C'est cela qui réduit la zone nette. ==Le grand capteur ne crée pas le flou : il oblige à des choix qui en donnent davantage.==\n\nDu Super 35 au plein format, l'écart équivaut à fermer l'ouverture d'un ou deux diaphs. C'est pour la même raison que les petits appareils ont du mal à flouter le fond d'un portrait.\n\nAutre idée fausse : une longue focale « écraserait » les distances entre le sujet et le décor. En réalité, cet effet dépend seulement de la place de la caméra. Si deux caméras sont au même endroit et cadrent la même chose, la perspective est identique, quelle que soit la taille de leur capteur.",
+      "saviez_vous": "Une focale ne change jamais. « Un 50 est un 50 est un 50 », disent les opticiens : le même objectif garde sa focale sur toutes les caméras, seul l'angle de vue est différent."
+    },
+    {
+      "intertitre": "Plus grand, donc meilleur ?",
+      "texte": "Un grand capteur reçoit plus de lumière au total. Dans une même gamme, il donne donc souvent une image plus propre dans l'obscurité. Mais la génération du capteur et son électronique comptent aussi.\n\nIl a également un prix. Ses objectifs doivent couvrir un cercle plus large : ils sont plus gros, plus lourds et plus chers. La mise au point devient plus délicate, car la zone nette est mince. Et si l'objectif a été conçu pour un format plus petit, les coins de l'image s'assombrissent.\n\nLe petit capteur a ses avantages. Son cadre plus serré aide à filmer de loin les animaux ou le sport. Il n'utilise en plus que le centre de l'objectif, qui est presque toujours la partie la plus nette."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que fait un petit capteur avec le même objectif ?",
+      "choix": [
+        "Il change la focale",
+        "Il ne garde que le centre de l'image",
+        "Il agrandit le champ de vision"
+      ],
+      "reponse": 1,
+      "explication": "L'objectif projette la même image ; le capteur en enregistre une part plus petite."
+    },
+    {
+      "question": "Quel cadre donne un 50 mm sur un capteur Super 35 ?",
+      "choix": [
+        "Celui d'un 25 mm en plein format",
+        "Celui d'un 50 mm en plein format",
+        "Celui d'un 75 mm en plein format"
+      ],
+      "reponse": 2,
+      "explication": "Le facteur de recadrage vaut 1,5, et 50 × 1,5 = 75."
+    },
+    {
+      "question": "Pourquoi un grand capteur donne-t-il plus de flou ?",
+      "choix": [
+        "Il oblige à s'approcher ou à choisir une focale plus longue",
+        "Il est moins précis",
+        "Il tourne plus vite"
+      ],
+      "reponse": 0,
+      "explication": "C'est ce changement qui réduit la zone nette, pas le capteur lui-même."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "Un objectif projette au fond de la caméra une image ___.",
+      "choix": [
+        "ronde",
+        "carrée",
+        "plate",
+        "transparente"
+      ],
+      "reponse": 0,
+      "explication": "Le capteur est un rectangle posé dans ce cercle."
+    },
+    {
+      "phrase": "Le plein format mesure ___ millimètres sur 24.",
+      "choix": [
+        "36",
+        "16",
+        "50",
+        "70"
+      ],
+      "reponse": 0,
+      "explication": "C'est la taille de l'image sur la pellicule photo."
+    },
+    {
+      "phrase": "En 1954, la Paramount lance ___, qui utilise la surface du plein format.",
+      "choix": [
+        "VistaVision",
+        "Super 35",
+        "Leica",
+        "Technicolor"
+      ],
+      "reponse": 0,
+      "explication": "Alfred Hitchcock l'adopte pour cinq films."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "capteur",
+      "definition": "Surface sensible qui transforme la lumière en signal électrique. Elle remplace la pellicule."
+    },
+    {
+      "mot": "plein format",
+      "definition": "Capteur de la taille de l'image sur la pellicule photo : 36 mm sur 24. On dit aussi full frame."
+    },
+    {
+      "mot": "Super 35",
+      "definition": "Format de cinéma d'environ 24 mm sur 18, très courant sur les caméras numériques professionnelles."
+    },
+    {
+      "mot": "facteur de recadrage",
+      "definition": "Nombre qui compare la taille d'un capteur à celle du plein format. En anglais : crop factor."
+    }
+  ],
+  "afficher_date": false,
+  "region": "Monde",
+  "themes": [
+    "caméras"
+  ],
+  "tags": [
+    "capteur",
+    "plein format",
+    "Super 35",
+    "focale",
+    "profondeur de champ"
+  ],
+  "lies": [
+    "le-triangle-d-exposition",
+    "la-plage-dynamique",
+    "la-camera-obscura"
+  ],
+  "sources": [
+    {
+      "titre": "Large-Format Cinematography: A Close-Up",
+      "url": "https://theasc.com/blog/shot-craft/shot-craft-large-format-cinematography",
+      "site": "American Cinematographer",
+      "consulte_le": "2026-12-18",
+      "sert_a": "dimensions du plein format et du Super 35, Oskar Barnack, VistaVision et Hitchcock, abus du terme « grand format », focale constante, perspective liée à la distance, bruit et cercle d'image"
+    },
+    {
+      "titre": "Understanding Sensor Crop Factors",
+      "url": "https://www.red.com/red-101/sensor-crop-factors",
+      "site": "RED",
+      "consulte_le": "2026-12-18",
+      "sert_a": "cercle d'image et capteur, facteur calculé sur la largeur, recul ou focale plus courte, coins sombres, poids des objectifs, intérêt pour filmer de loin"
+    },
+    {
+      "titre": "Digital Camera Sensor Sizes",
+      "url": "https://www.cambridgeincolour.com/tutorials/digital-camera-sensor-size.htm",
+      "site": "Cambridge in Colour",
+      "consulte_le": "2026-12-18",
+      "sert_a": "petits capteurs des téléphones, angle de vue équivalent, centre de l'objectif plus net, zone nette réduite à cadre égal, petits appareils et flou des portraits"
+    },
+    {
+      "titre": "Sensors and Lenses – Part 3",
+      "url": "https://thebroadcastbridge.com/content/entry/14560/sensors-and-lenses-part-3",
+      "site": "The Broadcast Bridge",
+      "consulte_le": "2026-12-18",
+      "sert_a": "flou accru seulement à cadre égal, écart d'un ou deux diaphs, objectifs plus gros et plus chers"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

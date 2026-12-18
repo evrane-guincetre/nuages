@@ -1,0 +1,161 @@
+{
+  "id": "aces",
+  "ordre": 74,
+  "type": "concept",
+  "titre": "ACES, une langue commune des couleurs",
+  "accroche": "Dix caméras, trois studios d'effets spéciaux, une sortie en salle et une en HDR : comment garder partout les mêmes couleurs ?",
+  "image": {
+    "src": "/images/aces/entete",
+    "alt": "Schéma : trois caméras envoient leurs images vers un cercle marqué ACES, qui les envoie à son tour vers trois écrans",
+    "legende": "Des caméras différentes, un espace commun, des écrans différents",
+    "credit": "Schéma original de Nuages",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "url_source": "https://nuages-six.vercel.app/",
+    "largeur": 960,
+    "hauteur": 540
+  },
+  "minute": "Un film peut être tourné avec plusieurs caméras, recevoir des images de synthèse, puis sortir au cinéma, à la télévision et en HDR. Or chaque appareil a sa propre façon de coder les couleurs. Comment garder une image cohérente ?\n\nACES, pour *Academy Color Encoding System*, répond à ce problème. Ce système gratuit et ouvert a été mis au point par l'Academy of Motion Picture Arts and Sciences, l'organisation américaine qui remet les Oscars.\n\nLe principe tient en trois temps. À l'entrée, une transformation propre à chaque caméra traduit ses images dans un espace commun. Au milieu, tout le monde travaille dans cette même langue. À la sortie, une autre transformation adapte l'image à chaque type d'écran.\n\n==Au centre, ACES décrit la lumière de la scène filmée, et non celle d'un écran.== On dit que ce codage est [[relatif à la scène]]. L'étalonnage n'est donc pas lié à un seul écran : pour une autre diffusion, on change la transformation de sortie. Le même fichier peut aussi être archivé, puis ressorti des années plus tard.",
+  "approfondissement": [
+    {
+      "intertitre": "Dix ans de travail",
+      "texte": "Au milieu des années 2000, l'industrie passe de la pellicule au numérique. Les caméras et les formats se multiplient, et les films se fabriquent de plus en plus entre plusieurs entreprises, parfois dans plusieurs pays, qui s'échangent des fichiers. L'Academy décide alors qu'il faut des règles communes.\n\nDes centaines de scientifiques, d'ingénieurs et de cinéastes participent aux recherches et aux essais. Le lancement d'ACES 1.0, première version prête pour la production, est annoncé le 1er avril 2015. Vingt-deux entreprises rejoignent aussitôt le programme, dont ARRI, Canon, RED, Sony et Autodesk. Aujourd'hui, de nombreuses parties d'ACES sont normalisées par la SMPTE, l'organisme qui fixe les standards techniques du cinéma et de la télévision.",
+      "saviez_vous": "*La Grande Aventure Lego*, *Oblivion* et *Elysium* avaient déjà utilisé ACES avant le lancement officiel de la version 1.0."
+    },
+    {
+      "intertitre": "Trois transformations",
+      "texte": "Les transformations d'entrée, ou IDT, convertissent les données de chaque caméra. Deux caméras de marques différentes, qui n'ont ni le même log ni le même gamut, arrivent ainsi dans le même espace. Les images peuvent alors être montées, truquées et étalonnées ensemble, sans que chaque logiciel ait à connaître chaque appareil.\n\nLes transformations de sortie, ou ODT, préparent l'image pour une destination : la salle de cinéma, la télévision classique ou le HDR. Elles travaillent en deux étapes : décider d'abord de l'aspect de l'image, puis coder le signal pour que l'écran l'affiche correctement.\n\nEntre les deux, on peut placer une transformation de style, ou LMT, qui donne un rendu à tout le film. ==Le style reste ainsi séparé de la technique.== Un petit fichier de métadonnées, l'AMF, garde la trace des transformations utilisées, pour que chaque équipe voie la même image.\n\nCertaines images contiennent aussi des couleurs qui débordent du gamut. Depuis la version 1.3, ACES propose une transformation qui aide à les ramener à l'intérieur.",
+      "image": {
+        "src": "/images/aces/schema",
+        "alt": "Schéma : caméra 1, caméra 2 et images de synthèse passent par une transformation d'entrée vers l'espace ACES2065-1, puis par une transformation de sortie vers le cinéma, la télévision SDR et la vidéo HDR",
+        "legende": "Le trajet d'une image, de la caméra à l'écran",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 576
+      }
+    },
+    {
+      "intertitre": "Un espace pour chaque métier",
+      "texte": "ACES n'est pas un seul espace, mais une petite famille. Chaque membre a un rôle.\n\nL'ACES2065-1 sert à échanger et à archiver les images. Il est linéaire : si la lumière double, la valeur double aussi. Son gamut, appelé AP0, est très large, et ses images sont enregistrées dans des fichiers OpenEXR.\n\nL'ACEScg est destiné aux images de synthèse. Il est linéaire lui aussi, mais utilise un gamut plus resserré, l'AP1.\n\nL'ACEScct est destiné à l'étalonnage. Il reprend le gamut AP1, mais avec un codage log : les outils de l'étalonneur réagissent alors comme avec les images log d'une caméra.\n\nPasser de l'un à l'autre est une simple conversion. Chacun travaille dans l'espace adapté à son métier, sans quitter la même famille."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle organisation a mis au point ACES ?",
+      "choix": [
+        "L'Union internationale des télécommunications",
+        "L'Academy of Motion Picture Arts and Sciences",
+        "La BBC"
+      ],
+      "reponse": 1,
+      "explication": "C'est l'organisation américaine qui remet les Oscars."
+    },
+    {
+      "question": "À quoi sert la transformation d'entrée ?",
+      "choix": [
+        "À traduire les images d'une caméra dans l'espace commun",
+        "À adapter l'image à un écran",
+        "À ajouter la musique"
+      ],
+      "reponse": 0,
+      "explication": "Chaque caméra a la sienne ; la transformation de sortie, elle, dépend de l'écran."
+    },
+    {
+      "question": "Quel espace de la famille ACES est destiné à l'étalonnage ?",
+      "choix": [
+        "L'ACES2065-1",
+        "L'ACEScg",
+        "L'ACEScct"
+      ],
+      "reponse": 2,
+      "explication": "L'ACEScct utilise un codage log, comme les images d'une caméra."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "Au centre, ACES décrit la lumière de la ___ filmée, et non celle d'un écran.",
+      "choix": [
+        "scène",
+        "caméra",
+        "salle",
+        "pellicule"
+      ],
+      "reponse": 0,
+      "explication": "On dit que ce codage est relatif à la scène."
+    },
+    {
+      "phrase": "Le lancement d'ACES 1.0 est annoncé en avril ___.",
+      "choix": [
+        "2015",
+        "1990",
+        "2005",
+        "2022"
+      ],
+      "reponse": 0,
+      "explication": "Il a fallu environ dix ans de recherches et d'essais."
+    },
+    {
+      "phrase": "L'ACES2065-1 sert à échanger et à ___ les images.",
+      "choix": [
+        "archiver",
+        "projeter",
+        "sonoriser",
+        "imprimer"
+      ],
+      "reponse": 0,
+      "explication": "Ses images sont enregistrées dans des fichiers OpenEXR."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "relatif à la scène",
+      "definition": "Se dit d'un codage qui décrit la lumière présente devant la caméra, et non celle qu'un écran doit produire."
+    }
+  ],
+  "date_debut": 2015,
+  "date_affichee": "2015",
+  "afficher_date": true,
+  "region": "États-Unis",
+  "themes": [
+    "colorimétrie"
+  ],
+  "tags": [
+    "ACES",
+    "Oscars",
+    "étalonnage",
+    "effets spéciaux",
+    "archivage"
+  ],
+  "lies": [
+    "les-espaces-colorimetriques",
+    "le-log-et-les-lut",
+    "le-hdr"
+  ],
+  "sources": [
+    {
+      "titre": "ACES Overview",
+      "url": "https://docs.acescentral.com/background/overview/",
+      "site": "ACES Central",
+      "consulte_le": "2026-12-18",
+      "sert_a": "codage relatif à la scène, transformations d'entrée, de style et de sortie (IDT, LMT, ODT), ACES2065-1 (linéaire, AP0, échange et archivage), ACEScg (linéaire, AP1, images de synthèse), ACEScct (log, AP1, étalonnage), OpenEXR, AMF, sortie en deux étapes, compression de gamut depuis la version 1.3, parties normalisées par la SMPTE"
+    },
+    {
+      "titre": "What is ACES?",
+      "url": "https://acescentral.com/what-is-academy-aces/",
+      "site": "ACES Central",
+      "consulte_le": "2026-12-18",
+      "sert_a": "système gratuit, ouvert et indépendant des appareils, développé par des centaines de personnes sous l'égide de l'Academy, plus de dix ans de recherches et d'essais"
+    },
+    {
+      "titre": "Academy launches ACES as global digital production and archiving standard",
+      "url": "https://www.oscars.org/news/academy-launches-aces-global-digital-production-and-archiving-standard",
+      "site": "Oscars.org",
+      "consulte_le": "2026-12-18",
+      "sert_a": "annonce du 1er avril 2015, besoin reconnu dix ans plus tôt avec le passage de la pellicule au numérique, variété des caméras et collaboration mondiale, archivage et nouvelles sorties, 22 entreprises du programme, films déjà réalisés avec ACES"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

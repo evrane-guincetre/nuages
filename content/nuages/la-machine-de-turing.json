@@ -1,0 +1,171 @@
+{
+  "id": "la-machine-de-turing",
+  "ordre": 77,
+  "type": "experience",
+  "titre": "La machine de Turing",
+  "accroche": "Un ruban, une tête de lecture et quelques règles : en 1936, une machine imaginaire fixe les limites de tous les ordinateurs à venir.",
+  "image": {
+    "src": "/images/la-machine-de-turing/davey",
+    "alt": "Maquette d'une machine de Turing : un long ruban de papier passe d'une bobine à l'autre sous une tête de lecture",
+    "legende": "Une machine de Turing construite par Mike Davey, exposée à l'université Harvard",
+    "credit": "Rocky Acosta",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Turing_Machine_Model_Davey_2012.jpg",
+    "largeur": 960,
+    "hauteur": 640
+  },
+  "minute": "Imaginez un ruban sans fin, divisé en cases. Dans chaque case, un symbole, ou rien. Au-dessus du ruban, une tête lit une seule case à la fois.\n\nÀ chaque étape, la machine regarde deux choses : le symbole qu'elle lit et l'[[état]] dans lequel elle se trouve. Une table de règles lui dit alors quoi écrire, dans quel sens avancer et quel état prendre ensuite. Rien de plus.\n\nCette machine a été imaginée en 1936 par le mathématicien britannique Alan Turing. Il ne cherchait pas à la construire. Il voulait répondre à une question : que veut dire exactement « calculer » ?\n\nSa réponse est audacieuse. ==Tout ce qui peut être calculé en suivant une méthode précise peut l'être par une machine de ce genre.== Les ordinateurs électroniques n'existent pas encore, mais leur principe est déjà là : des symboles, une mémoire et un programme.\n\nTuring montre aussi l'inverse : il existe des problèmes bien posés qu'aucune machine, si puissante soit-elle, ne pourra jamais résoudre.",
+  "approfondissement": [
+    {
+      "intertitre": "Copier les gestes d'un calculateur",
+      "texte": "En 1935, à Cambridge, Turing suit les cours du mathématicien Max Newman. Il y découvre une question posée par David Hilbert : existe-t-il une méthode capable de décider, pour n'importe quelle affirmation mathématique, si elle peut être prouvée ?\n\nPour répondre, il faut d'abord définir ce qu'est une « méthode ». Turing part d'un être humain qui calcule, un crayon à la main, dans un cahier d'écolier à carreaux. Il réduit son travail à des gestes si simples que personne ne peut les contester : lire un symbole, en écrire un autre, passer à la case voisine.\n\nCe que nous appelons aujourd'hui un programme correspond à la table de règles. Une machine qui écrit 1, avance d'une case et recommence sans fin calcule ainsi le nombre 0,1111… Une autre, plus compliquée, peut écrire une à une les décimales de π.\n\nÀ la même époque, l'Américain Alonzo Church arrive par un autre chemin à une définition équivalente. L'idée que tout calcul possible peut être confié à une machine de Turing s'appelle aujourd'hui la thèse de Church-Turing, et la plupart des informaticiens l'acceptent.",
+      "saviez_vous": "Le nom « machine de Turing » ne vient pas de Turing, qui parlait de « machines automatiques ». Il a été donné par le logicien Alonzo Church, en 1937.",
+      "image": {
+        "src": "/images/la-machine-de-turing/etape",
+        "alt": "Schéma : un ruban de cases contenant des 0 et des 1, une tête placée sous une case qui contient 0, et la règle qu'elle applique : écrire 1, avancer à droite, passer à l'état B",
+        "legende": "Une étape : lire, écrire, se déplacer, changer d'état",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 516
+      }
+    },
+    {
+      "intertitre": "Une machine pour les imiter toutes",
+      "texte": "Chaque machine de Turing ne fait qu'une chose, celle que décrit sa table. Mais Turing remarque qu'une table peut elle-même être écrite avec des symboles, donc posée sur un ruban. Il imagine alors une [[machine universelle]] : elle lit la table d'une autre machine, puis fait exactement ce que celle-ci aurait fait.\n\n==Les programmes deviennent des données comme les autres.== C'est l'idée de l'ordinateur moderne : une seule machine, que l'on transforme en changeant son programme. Pendant la guerre, Turing est l'un des principaux décrypteurs de Bletchley Park. En 1945, il rejoint un laboratoire national pour concevoir un véritable ordinateur. Le premier ordinateur électronique à programme enregistré fonctionne à Manchester le 21 juin 1948, dans le laboratoire de Max Newman. Son premier programme ne compte que dix-sept instructions."
+    },
+    {
+      "intertitre": "Ce qu'aucune machine ne peut faire",
+      "texte": "Peut-on écrire un programme qui dise, pour n'importe quel autre programme, s'il finira par s'arrêter ou s'il tournera sans fin ? C'est le [[problème de l'arrêt]].\n\nSupposons qu'un tel programme existe. On pourrait alors en fabriquer un second, qui fait exprès le contraire de ce que le premier annonce. Appliqué à lui-même, il devrait s'arrêter s'il ne s'arrête pas, et ne pas s'arrêter s'il s'arrête. C'est une contradiction : le premier programme ne peut donc pas exister.\n\nPar un raisonnement du même genre, Turing répond non à la question de Hilbert. Cette limite ne dépend ni de la vitesse ni de la mémoire. Elle vaut pour toutes les machines, celles d'hier comme celles de demain."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Pourquoi Turing imagine-t-il sa machine ?",
+      "choix": [
+        "Pour la vendre à des entreprises",
+        "Pour définir ce que veut dire « calculer »",
+        "Pour jouer aux échecs"
+      ],
+      "reponse": 1,
+      "explication": "Elle n'était pas faite pour être construite, mais pour répondre à une question de mathématiques."
+    },
+    {
+      "question": "Que fait une machine universelle ?",
+      "choix": [
+        "Elle imite n'importe quelle autre machine de Turing",
+        "Elle résout tous les problèmes",
+        "Elle fonctionne sans règles"
+      ],
+      "reponse": 0,
+      "explication": "Elle lit la table d'une autre machine et fait ce que celle-ci aurait fait."
+    },
+    {
+      "question": "Qu'est-ce que le problème de l'arrêt ?",
+      "choix": [
+        "Arrêter un ordinateur en panne",
+        "Trouver le bout du ruban",
+        "Savoir si un programme finira par s'arrêter"
+      ],
+      "reponse": 2,
+      "explication": "Aucun programme ne peut répondre à cette question pour tous les autres."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "La machine regarde le symbole qu'elle lit et l'___ dans lequel elle se trouve.",
+      "choix": [
+        "état",
+        "ordre",
+        "écran",
+        "endroit"
+      ],
+      "reponse": 0,
+      "explication": "Ces deux informations suffisent à choisir la règle à appliquer."
+    },
+    {
+      "phrase": "Turing part d'un être humain qui calcule dans un ___ à carreaux.",
+      "choix": [
+        "cahier",
+        "jeu",
+        "tissu",
+        "sol"
+      ],
+      "reponse": 0,
+      "explication": "Il réduit son travail à des gestes simples : lire, écrire, passer à la case voisine."
+    },
+    {
+      "phrase": "Le premier ordinateur électronique à programme enregistré fonctionne à ___ en 1948.",
+      "choix": [
+        "Manchester",
+        "Princeton",
+        "Paris",
+        "Berlin"
+      ],
+      "reponse": 0,
+      "explication": "Il tourne dans le laboratoire de Max Newman, l'ancien professeur de Turing."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "état",
+      "definition": "Situation interne de la machine à un instant donné. Avec le symbole lu, il détermine ce qu'elle fait ensuite."
+    },
+    {
+      "mot": "machine universelle",
+      "definition": "Machine de Turing capable d'imiter toutes les autres, à partir de leur table de règles."
+    },
+    {
+      "mot": "problème de l'arrêt",
+      "definition": "Question de savoir si un programme donné finira par s'arrêter. Aucune méthode générale ne peut y répondre."
+    }
+  ],
+  "date_debut": 1936,
+  "date_affichee": "1936",
+  "afficher_date": true,
+  "region": "Royaume-Uni",
+  "themes": [
+    "informatique",
+    "logique",
+    "connaissance"
+  ],
+  "tags": [
+    "Turing",
+    "algorithme",
+    "programme",
+    "calcul",
+    "problème de l'arrêt"
+  ],
+  "lies": [
+    "peut-on-tout-connaitre",
+    "le-binaire",
+    "le-chiffrement-a-cle-publique"
+  ],
+  "sources": [
+    {
+      "titre": "Turing Machines",
+      "url": "https://plato.stanford.edu/entries/turing-machine/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-12-18",
+      "sert_a": "définition (ruban, cases, états, règles), « machines automatiques » et nom donné par Church en 1937, thèse de Church-Turing, machine universelle, problème de l'arrêt et sa preuve par contradiction"
+    },
+    {
+      "titre": "Alan Turing",
+      "url": "https://plato.stanford.edu/entries/turing/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-12-18",
+      "sert_a": "cours de Max Newman en 1935, question de Hilbert, cahier d'écolier à carreaux, exemples de nombres calculables, définition équivalente de Church, machine théorique qui n'est pas faite pour être construite, table équivalente à un programme, programmes qui deviennent des données, réponse négative à Hilbert"
+    },
+    {
+      "titre": "The Modern History of Computing",
+      "url": "https://plato.stanford.edu/entries/computing-history/",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "consulte_le": "2026-12-18",
+      "sert_a": "principe de l'ordinateur moderne décrit en 1936, rôle de Turing à Bletchley Park, projet d'ordinateur en 1945, ordinateur de Manchester, 21 juin 1948, programme de dix-sept instructions, laboratoire de Newman"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

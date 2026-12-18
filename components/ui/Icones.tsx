@@ -82,6 +82,12 @@ export const IconeActualiser = (p: P) => (
     <path d="M20 4v4.5h-4.5" />
   </svg>
 );
+export const IconePartager = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="M12 15V4M8 7.5 12 3.5l4 4" />
+    <path d="M7.5 11H6v9h12v-9h-1.5" />
+  </svg>
+);
 export const IconeCoeur = ({ plein, ...p }: P & { plein?: boolean }) => (
   <svg {...base} {...p} fill={plein ? "currentColor" : "none"}>
     <path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z" />

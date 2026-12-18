@@ -1,0 +1,159 @@
+{
+  "id": "le-j-cut-et-le-l-cut",
+  "ordre": 69,
+  "type": "concept",
+  "titre": "Le J-cut et le L-cut",
+  "accroche": "Entendre la scène suivante avant de la voir, ou garder la voix d'un personnage quand on voit déjà l'autre : deux coupes qui tiennent dans une lettre.",
+  "image": {
+    "src": "/images/le-j-cut-et-le-l-cut/entete",
+    "alt": "Schéma de deux timelines avec une piste image et une piste son : dans le J-cut, le son B commence avant l'image B ; dans le L-cut, le son A continue sous l'image B",
+    "legende": "Sur la timeline, la coupe décalée du son dessine un J ou un L",
+    "credit": "Schéma original de Nuages",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "url_source": "https://nuages-six.vercel.app/",
+    "largeur": 960,
+    "hauteur": 540
+  },
+  "minute": "Dans un montage simple, l'image et le son changent en même temps : on coupe, et l'on passe à la fois au plan suivant et à son son. Mais on peut aussi les décaler. On parle alors de [[coupe décalée]].\n\nIl en existe deux grandes formes. Dans un [[J-cut]], on entend le plan suivant avant de le voir : une voix, une musique ou un bruit arrive, puis l'image suit. Dans un [[L-cut]], c'est l'inverse : l'image change, mais on entend encore le son du plan précédent pendant quelques instants.\n\n==Leurs noms viennent de la forme qu'ils dessinent sur la timeline d'un logiciel de montage.== Le son qui arrive en avance trace un J sous l'image ; le son qui déborde après la coupe trace un L.\n\nCes coupes servent surtout à l'intérieur d'une scène, à la place d'un fondu. Elles rendent les dialogues plus fluides, laissent voir la réaction d'un personnage et font passer le spectateur d'un moment à l'autre sans qu'il sente la coupe.",
+  "approfondissement": [
+    {
+      "intertitre": "Le L-cut, roi des dialogues",
+      "texte": "Le L-cut est le plus courant dans les scènes de dialogue. Un personnage parle ; on coupe sur l'autre personnage alors que la première voix continue. Le spectateur voit ainsi la réaction de celui qui écoute avant qu'il ne réponde. La conversation coule naturellement, au lieu de sauter d'un visage à l'autre à chaque réplique.\n\nLe L-cut sert aussi à prolonger une émotion à la fin d'une scène, à faire durer une voix off sur une suite d'images, ou à entrer dans un rêve ou un souvenir en gardant un pied dans le présent. Il peut aussi transformer une narration en montage : la voix continue pendant qu'une suite d'images montre le temps qui passe."
+    },
+    {
+      "intertitre": "Le J-cut, le son qui annonce",
+      "texte": "Le J-cut fait entendre ce qui va arriver. Il crée de l'attente, du suspense ou de la curiosité : on entend une voix ou une musique, et l'on veut voir d'où elle vient. Il peut aussi donner une impression d'urgence, comme si la scène en cours était coupée trop tôt. Placé avant même le premier plan, il intrigue dès le début. Dans une conversation, il permet de faire entrer un troisième personnage, dont on entend la voix avant de le découvrir.\n\n*Le Loup de Wall Street* en donne un exemple : la musique de fond de la scène suivante commence avant que l'image ne change.\n\nSur la timeline, le chevauchement d'un J-cut part vers la gauche : le son du plan suivant glisse sous la fin du plan en cours. Celui d'un L-cut s'étend au contraire vers la droite, sous le début du plan suivant.",
+      "saviez_vous": "Dans un entretien filmé, le L-cut permet de montrer la réaction de la personne interrogée pendant qu'on entend encore la question, avant qu'elle ne réponde."
+    },
+    {
+      "intertitre": "Dans Premiere Pro",
+      "texte": "Dans un logiciel comme Premiere Pro, l'image et le son d'un même plan sont liés : quand on déplace l'un, l'autre suit. La première étape consiste donc à pouvoir travailler sur le son et l'image séparément.\n\nAdobe propose une méthode en quelques étapes. On place sur la timeline le plan principal et le plan de coupe, avec leur son. L'outil Modification par propagation (Ripple Edit) supprime l'espace vide entre les plans. Ensuite, l'outil Modification compensée (Rolling Edit), utilisé en maintenant la touche Alt (Option sur Mac), permet de déplacer la coupe de l'image seule ou du son seul. ==On décale ainsi le point de coupe d'une seule piste, et la lettre apparaît.==\n\nPour finir, une transition audio, choisie dans le panneau Effets, adoucit le passage d'un son à l'autre. L'outil Trim aide à peaufiner la coupe, et le panneau Son essentiel permet de nettoyer et synchroniser les sons, d'ajouter des effets sonores ou de baisser la musique pendant les dialogues.",
+      "image": {
+        "src": "/images/le-j-cut-et-le-l-cut/schema",
+        "alt": "Schéma de deux timelines avec une piste image et une piste son : dans le J-cut, le son B commence avant l'image B ; dans le L-cut, le son A continue sous l'image B",
+        "legende": "Sur la timeline, la coupe décalée du son dessine un J ou un L",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 600
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dans un J-cut, que se passe-t-il ?",
+      "choix": [
+        "On entend le plan suivant avant de le voir",
+        "On entend encore le plan précédent après la coupe",
+        "L'image et le son changent en même temps"
+      ],
+      "reponse": 0,
+      "explication": "Le son arrive en avance et trace un J sous l'image."
+    },
+    {
+      "question": "D'où viennent les noms J-cut et L-cut ?",
+      "choix": [
+        "Des initiales de leurs inventeurs",
+        "De la forme qu'ils dessinent sur la timeline",
+        "Des touches du clavier"
+      ],
+      "reponse": 1,
+      "explication": "Le son décalé dessine un J ou un L sous la piste image."
+    },
+    {
+      "question": "Quelle coupe est la plus courante dans les scènes de dialogue ?",
+      "choix": [
+        "Le J-cut",
+        "Le L-cut",
+        "Le fondu enchaîné"
+      ],
+      "reponse": 1,
+      "explication": "Le L-cut permet de voir la réaction de celui qui écoute."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "Dans un ___, l'image change, mais on entend encore le son du plan précédent.",
+      "choix": [
+        "L-cut",
+        "J-cut",
+        "fondu",
+        "jump cut"
+      ],
+      "reponse": 0,
+      "explication": "Le son qui déborde après la coupe trace un L sur la timeline."
+    },
+    {
+      "phrase": "Ces coupes servent surtout à l'intérieur d'une scène, à la place d'un ___.",
+      "choix": [
+        "fondu",
+        "générique",
+        "zoom",
+        "ralenti"
+      ],
+      "reponse": 0,
+      "explication": "Elles gardent la continuité sans effet visible de transition."
+    },
+    {
+      "phrase": "Dans Premiere Pro, l'outil Modification ___ permet de déplacer la coupe de l'image seule ou du son seul.",
+      "choix": [
+        "compensée",
+        "par propagation",
+        "par glissement",
+        "rapide"
+      ],
+      "reponse": 0,
+      "explication": "On l'utilise en maintenant la touche Alt (Option sur Mac)."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "coupe décalée",
+      "definition": "Passage d'un plan à un autre où l'image et le son ne changent pas au même moment (en anglais, split edit)."
+    },
+    {
+      "mot": "J-cut",
+      "definition": "Coupe décalée où le son du plan suivant commence avant son image."
+    },
+    {
+      "mot": "L-cut",
+      "definition": "Coupe décalée où le son du plan précédent continue après le changement d'image."
+    }
+  ],
+  "afficher_date": false,
+  "region": "Monde",
+  "themes": [
+    "montage"
+  ],
+  "tags": [
+    "montage",
+    "son",
+    "dialogue",
+    "Premiere Pro"
+  ],
+  "lies": [
+    "les-raccords",
+    "la-regle-des-180-degres",
+    "de-la-moviola-au-montage-virtuel"
+  ],
+  "sources": [
+    {
+      "titre": "L cut: What is an L cut and J cut in film?",
+      "url": "https://www.adobe.com/creativecloud/video/discover/j-cut-and-l-cut.html",
+      "site": "Adobe",
+      "consulte_le": "2026-12-18",
+      "sert_a": "définition de la coupe décalée, J-cut et L-cut, noms tirés de la forme sur la timeline, usage à l'intérieur des scènes à la place d'un fondu, L-cut plus courant dans les dialogues et plans de réaction, J-cut pour le suspense et l'urgence, L-cut pour les rêves, souvenirs et voix off, exemple du Loup de Wall Street, étapes dans Premiere Pro (Ripple Edit, Rolling Edit avec Alt ou Option, transition audio du panneau Effets), J-cut avant le premier plan, narration transformée en montage montrant le temps qui passe, outil Trim, panneau Son essentiel (synchroniser, effets sonores, baisser la musique pendant les dialogues)"
+    },
+    {
+      "titre": "How to use J-cuts vs. L-cuts in video editing for engaging transitions",
+      "url": "https://vimeo.com/blog/post/j-cuts-l-cuts",
+      "site": "Vimeo",
+      "consulte_le": "2026-12-18",
+      "sert_a": "définitions du J-cut et du L-cut, forme des lettres (chevauchement vers la gauche ou vers la droite), voir la réaction avant la réponse, faire entrer un troisième interlocuteur, J-cut qui crée l'attente, L-cut qui prolonge une émotion ou une voix off, entretiens filmés, séparer d'abord le son de l'image"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

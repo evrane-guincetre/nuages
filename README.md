@@ -18,9 +18,24 @@
 </div>
 
 
-Une application web de culture générale et de philosophie. Chaque jour, un ciel en 3D propose un « nuage du jour » et plusieurs suggestions. Chaque nuage s'ouvre sur une page de lecture : lecture d'une minute, approfondissement, vidéo, mini-quiz, notes personnelles, nuages liés et sources.
+Une application web de culture générale et de philosophie, qui s'intéresse aussi à l'automobile, au montage vidéo, à la colorimétrie, à l'informatique et aux caméras. Chaque jour, un ciel en 3D propose un « nuage du jour » et plusieurs suggestions. Chaque nuage s'ouvre sur une page de lecture : lecture d'une minute, approfondissement, vidéo, mini-quiz, notes personnelles, nuages liés et sources.
 
 Le site est entièrement statique : pas de serveur, pas de base de données, pas d'API d'IA. Tout le contenu est écrit à l'avance dans `content/nuages/`. Toutes les données personnelles (historique, notes, favoris, réglages) restent sur l'appareil.
+
+## Contenu
+
+Le site compte **90 nuages**, tous vérifiés avec au moins deux sources.
+
+| Sujet | Nuages | Exemples |
+|---|---|---|
+| Philosophie et culture générale | 55 | Platon, le bateau de Thésée, les Lumières |
+| Automobile | 15 | le moteur à quatre temps, le carrossage, la barre antiroulis |
+| Montage vidéo | 5 | l'effet Koulechov, les raccords, le J-cut et le L-cut |
+| Colorimétrie | 5 | les scopes, le log et les LUT, le HDR |
+| Informatique | 5 | le binaire, la machine de Turing, le Web |
+| Caméras | 5 | le triangle d'exposition, la taille du capteur |
+
+Les sources de chaque lot sont rassemblées dans `content/sources-lots/`. Pour écrire un nouveau nuage, suivre `AJOUTER-DU-CONTENU.md`.
 
 ## Fonctions
 
@@ -31,6 +46,7 @@ Le site est entièrement statique : pas de serveur, pas de base de données, pas
 - « Nouveau ciel » : les suggestions s'éloignent et d'autres arrivent. Le nuage du jour reste. « Ciel précédent » revient au ciel d'avant. Sur téléphone, on peut aussi tirer le ciel vers le bas depuis le haut de l'écran.
 - Chaque nuage est une étiquette en forme de nuage (HTML) posée sur un nuage 3D. « Lu » s'affiche à côté du type ; un nuage à réviser porte « À revoir · vu le [date] » (contour corail le jour, pointillés dorés la nuit).
 - En haut : date du jour et série de jours d'affilée. En bas : « Nouveau ciel » et « Prochain nuage dans X h ».
+- Bouton « Partager » en haut à droite (aussi dans Réglages) : envoie ou copie le lien du site, pratique quand l'application est installée et que la barre d'adresse n'est pas visible.
 - Version 2D automatique si l'appareil n'a pas WebGL ou s'il est trop lent.
 
 **Page de lecture**
@@ -124,6 +140,7 @@ lib/                  jour (heure de Paris), tirage du ciel, mémoire locale, ci
 theme/                thème jour / nuit (theme.ts) et génération des variables CSS (css.ts)
 public/images/<id>/   images WebP en 480, 960 et 1600 px
 scripts/image.ts      téléchargement d'une image libre depuis Wikimedia Commons
+scripts/schemas.mjs   dessin des schémas originaux (montage, couleurs, informatique, caméras, voitures)
 scripts/sw.ts         génération du service worker (hors ligne)
 scripts/logo.ts       génération du logo, des icônes et des écrans de démarrage
 ```
@@ -138,4 +155,11 @@ Le script vérifie que la licence est libre, crée les trois tailles WebP et aff
 
 ## Mise en ligne
 
-Le site est hébergé sur Vercel. Un guide pas à pas complet (GitHub + déploiement automatique) sera ajouté à la fin du projet.
+Le site est hébergé sur Vercel, relié au dépôt GitHub. Chaque envoi (`git push`) sur la branche `main` publie automatiquement la nouvelle version.
+
+Avant d'envoyer, vérifier que tout passe :
+
+```bash
+npm run check-content    # textes, images, sources et liens
+npm run build            # construction du site
+```

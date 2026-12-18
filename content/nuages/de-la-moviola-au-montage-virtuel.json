@@ -1,0 +1,181 @@
+{
+  "id": "de-la-moviola-au-montage-virtuel",
+  "ordre": 70,
+  "type": "culture",
+  "titre": "De la Moviola au montage virtuel",
+  "accroche": "Avant Premiere Pro, on montait les films à la main, bobine par bobine. Comment est-on passé de la pellicule à la timeline ?",
+  "image": {
+    "src": "/images/de-la-moviola-au-montage-virtuel/steenbeck",
+    "alt": "Vue de dessus d'une table de montage Steenbeck : grands plateaux pour les bobines et rouleaux qui guident la pellicule et la bande son",
+    "legende": "Une table de montage Steenbeck, sur laquelle on faisait défiler la pellicule et le son",
+    "credit": "Filmtechniker",
+    "licence": "Public domain",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Blick_auf_einen_Steenbeck_6000.JPG",
+    "largeur": 960,
+    "hauteur": 720
+  },
+  "minute": "Pendant la majeure partie du XXe siècle, monter un film voulait dire manipuler de la pellicule. En 1924, Iwan Serrurier invente la [[Moviola]], la première machine conçue pour le montage : elle permet au monteur de regarder le film pendant qu'il le monte. Plus tard, les longs métrages se montent presque tous sur des tables comme la Steenbeck.\n\nAvec la vidéo arrivent les premiers ordinateurs de montage. En 1971, le CMX 600 enregistre des images sur des disques d'ordinateur, mais il coûte si cher que seuls six exemplaires sont vendus.\n\n==La vraie révolution arrive en 1989 : avec Avid, le montage ne se fait plus seulement avec l'aide d'un ordinateur, mais dans l'ordinateur.== C'est le [[montage virtuel]], ou non linéaire : on peut accéder directement à n'importe quel plan, le déplacer, l'essayer ailleurs, sans rien abîmer.\n\nÀ la fin de 1991, Adobe sort la première version de Premiere, sur Macintosh. Elle deviendra Premiere Pro en 2003.",
+  "approfondissement": [
+    {
+      "intertitre": "Un projecteur devenu machine de montage",
+      "texte": "La Moviola n'a pas été pensée pour le montage. Iwan Serrurier l'imagine en 1917 comme un projecteur de films pour la maison. Fabriquée à partir de 1923, elle coûte trop cher et se vend très mal.\n\nC'est un monteur des studios de Douglas Fairbanks qui suggère à Serrurier d'adapter l'appareil pour les monteurs de cinéma. Serrurier le fait en 1924 : la Moviola devient la première machine de montage de l'histoire du cinéma. Son fils, Mark Serrurier, reprend l'entreprise en 1946.\n\nPlus tard, les grandes tables de montage à plat, comme la Steenbeck, s'imposent : pendant des décennies, les longs métrages sont montés presque exclusivement sur ces machines.",
+      "saviez_vous": "La Moviola était d'abord un projecteur pour films de famille. Trop chère, elle se vendait mal : c'est un monteur des studios de Douglas Fairbanks qui a eu l'idée d'en faire un outil de montage."
+    },
+    {
+      "intertitre": "Le temps des bandes vidéo",
+      "texte": "La télévision a ses propres outils. Le montage électronique pratique commence en 1963 avec l'Ampex Editec, qui utilise des signaux sonores enregistrés sur la bande pour repérer les coupes. Auparavant, on coupait la bande et on la recollait à l'aide de blocs de collage et d'un ruban adhésif spécial.\n\nEn 1971 apparaît le montage piloté par le [[code temporel]]. Le premier système, le CMX 600, enregistre des images en noir et blanc sur des disques d'ordinateur. Chaque exemplaire coûte 250 000 dollars de l'époque, et seuls six sont vendus. À la fin des années 1970 et au début des années 1980, d'autres machines, comme l'EditDroid de Lucasfilm, explorent à leur tour l'accès direct aux images."
+    },
+    {
+      "intertitre": "1989 : l'ordinateur devient la table de montage",
+      "texte": "En 1989, au salon professionnel NAB, Avid présente son système Media Composer et en vend cinq exemplaires sur place. La même année sort Lightworks, l'un des tout premiers systèmes non linéaires vendus dans le commerce, dont les commandes imitent celles d'une table Steenbeck. La qualité d'image reste faible : Lightworks, qui fonctionne sous MS-DOS, travaille en 352 sur 240 pixels, avec une vidéo très compressée. Avid vend alors des systèmes complets, ordinateur et cartes compris ; une version purement logicielle n'arrivera qu'en 2006. En 1993, Avid lance le premier système de montage non linéaire pour l'information télévisée, et Media 100 sort sur Mac.\n\n==Le montage non linéaire change la façon de travailler : rien n'est coupé pour de vrai, chaque essai peut être défait.==\n\nÀ la fin de 1991, Adobe sort la première version de Premiere, sur Macintosh. Elle est née d'un logiciel de l'entreprise SuperMac, qu'Adobe a racheté. Cette première version ne gère que de petites images de 160 sur 120 pixels. La version Windows arrive en 1993, et le logiciel prend le nom de Premiere Pro en 2003. En 1999, Apple lance à son tour Final Cut Pro."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "À quoi servait la Moviola quand Iwan Serrurier l'a imaginée en 1917 ?",
+      "choix": [
+        "À projeter des films à la maison",
+        "À enregistrer du son",
+        "À filmer en couleur"
+      ],
+      "reponse": 0,
+      "explication": "C'était un projecteur pour la maison, qui s'est mal vendu avant d'être adapté au montage en 1924."
+    },
+    {
+      "question": "Combien d'exemplaires du CMX 600 ont été vendus ?",
+      "choix": [
+        "Six",
+        "Six cents",
+        "Six mille"
+      ],
+      "reponse": 0,
+      "explication": "Il coûtait 250 000 dollars de l'époque."
+    },
+    {
+      "question": "En quelle année sort la première version d'Adobe Premiere ?",
+      "choix": [
+        "1971",
+        "1991",
+        "2003"
+      ],
+      "reponse": 1,
+      "explication": "Premiere sort à la fin de 1991 sur Macintosh ; elle devient Premiere Pro en 2003."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "En 1924, Iwan Serrurier invente la ___, la première machine conçue pour le montage.",
+      "choix": [
+        "Moviola",
+        "Steenbeck",
+        "Lightworks",
+        "Editec"
+      ],
+      "reponse": 0,
+      "explication": "Elle permet au monteur de regarder le film pendant qu'il le monte."
+    },
+    {
+      "phrase": "En 1989, avec Avid, le montage ne se fait plus seulement avec l'aide d'un ordinateur, mais dans l'___.",
+      "choix": [
+        "ordinateur",
+        "atelier",
+        "studio",
+        "écran"
+      ],
+      "reponse": 0,
+      "explication": "C'est le début du montage non linéaire dans les métiers de l'image."
+    },
+    {
+      "phrase": "Adobe Premiere prend le nom de Premiere Pro en ___.",
+      "choix": [
+        "2003",
+        "1991",
+        "1999",
+        "2010"
+      ],
+      "reponse": 0,
+      "explication": "La première version était sortie à la fin de 1991, sur Macintosh."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "Moviola",
+      "definition": "Machine inventée en 1924 par Iwan Serrurier pour regarder la pellicule pendant le montage ; la première machine de montage."
+    },
+    {
+      "mot": "montage virtuel",
+      "definition": "Montage fait dans un ordinateur, où l'on accède directement à n'importe quel plan et où chaque coupe peut être défaite (on dit aussi non linéaire)."
+    },
+    {
+      "mot": "code temporel",
+      "definition": "Numéro attribué à chaque image d'une bande (heures, minutes, secondes, images) pour la retrouver avec précision."
+    }
+  ],
+  "date_debut": 1924,
+  "date_fin": 2003,
+  "date_affichee": "1924 – 2003",
+  "afficher_date": true,
+  "region": "États-Unis",
+  "themes": [
+    "montage",
+    "histoire",
+    "informatique"
+  ],
+  "tags": [
+    "montage",
+    "Premiere Pro",
+    "Avid",
+    "pellicule",
+    "logiciels"
+  ],
+  "lies": [
+    "le-j-cut-et-le-l-cut",
+    "l-effet-koulechov",
+    "les-raccords"
+  ],
+  "sources": [
+    {
+      "titre": "Moviola film editor",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8247745/moviola-film-editor",
+      "site": "Science Museum Group Collection",
+      "consulte_le": "2026-12-18",
+      "sert_a": "la Moviola permet au monteur de regarder le film pendant le montage, première machine de montage, inventée par Iwan Serrurier en 1924"
+    },
+    {
+      "titre": "Moviola (fiche de l'entreprise)",
+      "url": "https://collection.sciencemuseumgroup.org.uk/people/cp3676",
+      "site": "Science Museum Group Collection",
+      "consulte_le": "2026-12-18",
+      "sert_a": "projecteur pour la maison imaginé en 1917, fabriqué en 1923, trop cher et peu vendu, idée d'un monteur des studios Douglas Fairbanks, adaptation au montage en 1924, reprise par Mark Serrurier en 1946"
+    },
+    {
+      "titre": "Post-production evolution (John Luff, 2005)",
+      "url": "https://www.tvtechnology.com/miscellaneous/postproduction-evolution",
+      "site": "TV Tech",
+      "consulte_le": "2026-12-18",
+      "sert_a": "Ampex Editec en 1963 et signaux sur la bande, collage de la bande avec blocs et ruban adhésif, montage au code temporel en 1971, CMX 600 et images en noir et blanc sur disques d'ordinateur, six exemplaires vendus à 250 000 dollars, EditDroid et accès direct à la fin des années 1970, montage « dans » l'ordinateur en 1989, cinq systèmes Avid vendus au NAB 1989, premier système non linéaire d'Avid pour l'information en 1993"
+    },
+    {
+      "titre": "Inventing the non-linear edit suite (Chris Zwar, 2014)",
+      "url": "https://www.provideocoalition.com/inventing-the-non-linear-edit-suite/",
+      "site": "ProVideo Coalition",
+      "consulte_le": "2026-12-18",
+      "sert_a": "longs métrages montés presque exclusivement sur des tables Steenbeck, Lightworks sorti en 1989 et commandes inspirées de la Steenbeck, vidéo très compressée, premier système Avid en 1989, première version de Premiere limitée à 160 sur 120 pixels, Final Cut Pro lancé en 1999, Lightworks sous MS-DOS en 352 sur 240 pixels, systèmes Avid complets puis version logicielle en 2006, Media 100 sur Mac en 1993"
+    },
+    {
+      "titre": "A brief history of Adobe's apps",
+      "url": "https://eclecticlight.co/2025/09/06/a-brief-history-of-adobes-apps/",
+      "site": "The Eclectic Light Company",
+      "consulte_le": "2026-12-18",
+      "sert_a": "logiciel de SuperMac racheté par Adobe, première version de Premiere à la fin de 1991, sur Mac seulement jusqu'à la version Windows, nouveau nom Premiere Pro en 2003"
+    },
+    {
+      "titre": "Adobe Creative Suite: The history (Serdar Yegulalp, 2010)",
+      "url": "https://www.networkworld.com/article/728042/applications-adobe-creative-suite-the-history.html",
+      "site": "Network World",
+      "consulte_le": "2026-12-18",
+      "sert_a": "Premiere 1.0 pour Mac en 1991, Premiere pour Windows en septembre 1993"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

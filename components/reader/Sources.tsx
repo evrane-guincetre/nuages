@@ -43,8 +43,8 @@ export default function Sources({ nuage }: { nuage: Nuage }) {
                 </a>
               ) : (
                 img.licence
-              )}{" "}
-              · Wikimedia Commons
+              )}
+              {img.url_source.includes("wikimedia.org") ? " · Wikimedia Commons" : ""}
             </span>
           </li>
         ))}

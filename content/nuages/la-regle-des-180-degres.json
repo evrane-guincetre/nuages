@@ -1,0 +1,173 @@
+{
+  "id": "la-regle-des-180-degres",
+  "ordre": 67,
+  "type": "concept",
+  "titre": "La règle des 180 degrés",
+  "accroche": "Une ligne invisible relie deux personnages qui se parlent. Si la caméra la franchit, ils semblent soudain échanger leur place.",
+  "image": {
+    "src": "/images/la-regle-des-180-degres/entete",
+    "alt": "Schéma vu de dessus : deux personnages A et B sur une ligne en pointillés, trois caméras du même côté de la ligne, et une caméra barrée de l'autre côté",
+    "legende": "Les caméras 1, 2 et 3 restent du même côté de l'axe : A reste à gauche, B à droite",
+    "credit": "Schéma original de Nuages",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "url_source": "https://nuages-six.vercel.app/",
+    "largeur": 960,
+    "hauteur": 540
+  },
+  "minute": "Imaginez deux personnages assis face à face qui discutent. Tracez une ligne imaginaire qui passe par leurs deux têtes : c'est l'[[axe d'action]].\n\nLa règle des 180 degrés demande de garder la caméra d'un seul côté de cette ligne pendant toute la scène. On peut filmer de loin, de près, par-dessus l'épaule de l'un ou de l'autre : tant qu'on reste du même côté, le personnage A apparaît toujours à gauche de l'écran et le personnage B toujours à droite.\n\nSi la caméra passe de l'autre côté, tout s'inverse : A se retrouve à droite et B à gauche. ==Le spectateur a alors l'impression que les personnages ont échangé leur place.== Il perd un instant ses repères.\n\nCette règle permet aussi de suivre les regards. Quand un seul personnage est à l'écran, il regarde toujours dans la même direction, vers l'autre, resté hors du cadre. C'est l'une des bases du [[montage continu]], celui qui rend les coupes presque invisibles.",
+  "approfondissement": [
+    {
+      "intertitre": "Une ligne pour garder la carte de la scène",
+      "texte": "Pour placer cette ligne, on imagine la scène vue d'en haut : l'axe va du sommet de la tête d'un acteur à celui de l'autre. Tout l'espace situé d'un côté de cette ligne, un demi-tour autour des acteurs, reste permis à la caméra.\n\nLe but est de garder une géographie de la scène cohérente. Le spectateur se construit une petite carte : qui est où, qui regarde qui. Tant que la caméra respecte l'axe, chaque nouveau plan s'ajoute à cette carte sans la contredire. Un plan de coupe pris de l'autre côté de la ligne, au contraire, casse la continuité.\n\nLa règle a un autre effet, plus discret : elle agrandit l'image. Comme les regards restent orientés de la même façon, on devine où se trouve le personnage absent du cadre. L'espace continue au-delà de l'écran.",
+      "image": {
+        "src": "/images/la-regle-des-180-degres/schema",
+        "alt": "Schéma vu de dessus : deux personnages A et B sur une ligne en pointillés, trois caméras du même côté de la ligne, et une caméra barrée de l'autre côté",
+        "legende": "Les caméras 1, 2 et 3 restent du même côté de l'axe : A reste à gauche, B à droite",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 600
+      }
+    },
+    {
+      "intertitre": "Dans les conversations",
+      "texte": "La règle compte surtout dans les scènes de dialogue. Le montage classique alterne souvent des plans filmés par-dessus l'épaule de chaque personnage. Pour que ces plans s'enchaînent bien, la caméra reste du même côté de l'axe pour les deux personnages.\n\nLa ligne n'est pas figée pour autant. A reste à gauche et B à droite dans chaque plan, sauf si l'un d'eux se déplace vers une autre partie du décor : les positions changent alors à la vue du spectateur, qui garde ses repères.\n\nPour montrer la règle à ses étudiants, le glossaire de cinéma de l'université Columbia s'appuie sur un duel du film japonais *Harakiri* (Masaki Kobayashi, 1962) : même dans une scène d'action, la caméra reste du même côté des deux adversaires."
+    },
+    {
+      "intertitre": "Pour s'entraîner",
+      "texte": "Les conseils donnés aux jeunes vidéastes sont simples. D'abord, regarder des films en observant où se trouve la caméra dans les scènes de dialogue : on repère vite la ligne que personne ne franchit. Ensuite, s'exercer soi-même. Le chef opérateur Joshua Martin conseille de commencer avec très peu de matériel, un simple trépied, avant de chercher des mouvements de caméra plus complexes."
+    },
+    {
+      "intertitre": "Quand les maîtres la brisent",
+      "texte": "La règle des 180 degrés est une convention, pas une loi. Certains cinéastes la brisent volontairement, et l'effet devient un outil d'expression.\n\nLe réalisateur japonais Yasujirō Ozu, par exemple, franchit souvent l'axe avec aisance et inverse les angles de caméra, comme dans *Voyage à Tokyo* (1953). La continuité de la scène tient toujours, mais ce petit désordre rend le spectateur à la fois mal à l'aise et plus attentif.\n\nDans *Shining*, Stanley Kubrick casse lui aussi la règle dans plusieurs scènes, avec des coupes qui passent d'un côté de la ligne à l'autre. ==Briser la règle n'a de sens que si l'on sait pourquoi on la brise.==",
+      "saviez_vous": "Chez Ozu, franchir l'axe est presque une signature : la scène reste compréhensible, mais le spectateur, légèrement désorienté, regarde plus attentivement."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Où passe l'axe d'action dans une conversation à deux ?",
+      "choix": [
+        "Entre la caméra et le décor",
+        "Par les têtes des deux personnages",
+        "Au bord du cadre"
+      ],
+      "reponse": 1,
+      "explication": "Vu d'en haut, l'axe va de la tête d'un acteur à celle de l'autre."
+    },
+    {
+      "question": "Que se passe-t-il si la caméra franchit l'axe ?",
+      "choix": [
+        "Les personnages semblent échanger leur place",
+        "L'image devient floue",
+        "Le son se décale"
+      ],
+      "reponse": 0,
+      "explication": "A, qui était à gauche, apparaît à droite : le spectateur perd ses repères."
+    },
+    {
+      "question": "Quel réalisateur japonais franchit souvent l'axe avec aisance ?",
+      "choix": [
+        "Akira Kurosawa",
+        "Yasujirō Ozu",
+        "Hayao Miyazaki"
+      ],
+      "reponse": 1,
+      "explication": "Ozu inverse les angles de caméra, par exemple dans Voyage à Tokyo."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "La règle des 180 degrés demande de garder la caméra d'un seul ___ de cette ligne pendant toute la scène.",
+      "choix": [
+        "côté",
+        "bout",
+        "point",
+        "angle"
+      ],
+      "reponse": 0,
+      "explication": "On peut changer de valeur de plan, tant qu'on reste du même côté de l'axe."
+    },
+    {
+      "phrase": "Tant qu'on reste du même côté, le personnage A apparaît toujours à ___ de l'écran.",
+      "choix": [
+        "gauche",
+        "droite",
+        "l'arrière",
+        "l'extérieur"
+      ],
+      "reponse": 0,
+      "explication": "Et B toujours à droite, ce qui garde la géographie de la scène cohérente."
+    },
+    {
+      "phrase": "Dans ___, Stanley Kubrick casse lui aussi la règle dans plusieurs scènes.",
+      "choix": [
+        "Shining",
+        "Psychose",
+        "Voyage à Tokyo",
+        "Le Parrain"
+      ],
+      "reponse": 0,
+      "explication": "Ses coupes passent d'un côté de la ligne à l'autre pour créer un malaise."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "axe d'action",
+      "definition": "Ligne imaginaire qui relie deux personnages (ou suit un mouvement) et que la caméra ne doit pas franchir pendant une scène."
+    },
+    {
+      "mot": "montage continu",
+      "definition": "Façon de monter qui cherche à rendre les coupes presque invisibles, pour que le spectateur suive l'action sans se perdre dans le temps ni dans l'espace."
+    }
+  ],
+  "afficher_date": false,
+  "region": "Monde",
+  "themes": [
+    "montage"
+  ],
+  "tags": [
+    "montage",
+    "tournage",
+    "dialogue",
+    "continuité"
+  ],
+  "lies": [
+    "les-raccords",
+    "l-effet-koulechov",
+    "le-j-cut-et-le-l-cut"
+  ],
+  "sources": [
+    {
+      "titre": "Term: 180-Degree Rule",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/180-degree-rule",
+      "site": "Columbia Film Language Glossary (Université Columbia)",
+      "consulte_le": "2026-12-18",
+      "sert_a": "définition (la caméra reste d'un côté de l'action), axe d'action, personnages gardés du même côté de l'écran et qui se regardent même seuls à l'écran, espace hors champ, positions qui semblent inversées si l'on franchit l'axe, Ozu qui franchit l'axe et inverse les angles, Voyage à Tokyo (1953), spectateur mal à l'aise et attentif, extrait de Harakiri (1962) pour illustrer la règle"
+    },
+    {
+      "titre": "What is the 180-degree rule in filmmaking",
+      "url": "https://www.adobe.com/creativecloud/video/discover/what-is-the-180-degree-rule",
+      "site": "Adobe",
+      "consulte_le": "2026-12-18",
+      "sert_a": "ligne vue d'en haut, du sommet de la tête d'un acteur à l'autre, caméra d'un seul côté pendant toute la scène, scènes de dialogue et plans par-dessus l'épaule, plan de coupe de l'autre côté qui casse la continuité, Shining de Kubrick qui brise la règle dans plusieurs scènes, conseils : regarder des films en observant la règle puis s'exercer, commencer avec un simple trépied (Joshua Martin)"
+    },
+    {
+      "titre": "What is continuity editing in film?",
+      "url": "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film",
+      "site": "Adobe",
+      "consulte_le": "2026-12-18",
+      "sert_a": "règle des 180 degrés comme principe de base du montage continu, géographie de la scène cohérente"
+    },
+    {
+      "titre": "Graphic content ahead (Kristin Thompson)",
+      "url": "https://www.davidbordwell.net/blog/2011/05/25/graphic-content-ahead/",
+      "site": "Observations on film art (blog de David Bordwell et Kristin Thompson)",
+      "consulte_le": "2026-12-18",
+      "sert_a": "axe d'action, personnage A à gauche et B à droite dans chaque plan sauf s'il se déplace dans le décor, direction cohérente à l'écran"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

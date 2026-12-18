@@ -1,0 +1,192 @@
+{
+  "id": "le-pincement-et-la-chasse",
+  "ordre": 87,
+  "type": "concept",
+  "titre": "Le pincement et la chasse",
+  "accroche": "Pourquoi le volant revient-il tout seul après un virage ? La réponse tient dans un angle que l'on ne voit pas.",
+  "image": {
+    "src": "/images/le-pincement-et-la-chasse/geometrie",
+    "alt": "Voiture noire vue de face sur un banc de géométrie, avec des cibles fixées aux roues et des caméras devant elle",
+    "legende": "Une voiture sur un banc de géométrie : les cibles fixées aux roues servent à mesurer leurs angles",
+    "credit": "Dmitry Racer",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:LADA_Vesta_Sport,_Wheel_alignment_2.jpg",
+    "largeur": 960,
+    "hauteur": 548
+  },
+  "minute": "Oubliez un instant l'idée que les roues d'une voiture sont parallèles et bien d'aplomb. Deux petits angles, réglés au garage, changent toute la conduite.\n\nLe premier se voit du dessus : c'est le [[pincement]]. L'avant des deux roues d'un même essieu se rapproche un peu, comme des pieds tournés vers l'intérieur. Si l'avant s'écarte, on parle d'ouverture.\n\nLe second se cherche de profil : c'est la [[chasse]]. L'axe autour duquel la roue pivote n'est pas vertical. Il penche vers l'arrière, comme la fourche d'une moto. Si on le prolonge, il touche la route un peu devant le pneu.\n\nLe pneu traîne donc derrière son axe, comme la roulette d'un chariot de supermarché. ==Dès que la voiture avance, il se remet de lui-même dans le sens de la marche.==\n\nVoilà pourquoi le volant revient vers le centre à la sortie d'un virage. Sans cet angle, il faudrait sans cesse corriger la trajectoire pour rouler droit.",
+  "approfondissement": [
+    {
+      "intertitre": "La chasse, ou le volant qui revient",
+      "texte": "Imaginez une ligne qui suit l'axe de pivot jusqu'au sol. La distance entre ce point et le centre du pneu s'appelle la chasse au sol. C'est un petit bras de levier. En virage, la route pousse le pneu de côté, derrière l'axe, et cette poussée tend à ramener la roue tout droit.\n\nLa chasse a deux effets liés. Plus elle est grande, plus la voiture tient son cap, et plus la direction devient lourde. C'est l'une des raisons d'être de la direction assistée.\n\nElle informe aussi le conducteur. ==L'effort dans le volant augmente avec la force que supportent les pneus avant.== Près de la limite d'adhérence, il diminue légèrement : le volant s'allège, et c'est un avertissement.",
+      "image": {
+        "src": "/images/le-pincement-et-la-chasse/angles",
+        "alt": "Schéma : à gauche, deux voitures vues de dessus, l'une avec du pincement, l'autre avec de l'ouverture ; à droite, une roue de profil dont l'axe de pivot penché touche le sol devant le pneu",
+        "legende": "Le pincement se voit du dessus, la chasse de profil",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 516
+      }
+    },
+    {
+      "intertitre": "Le pincement, une affaire de millimètres",
+      "texte": "Le pincement total ne dépasse généralement pas 3 millimètres. Pourquoi ne pas mettre les roues parfaitement parallèles ? Parce que les articulations de la suspension contiennent du caoutchouc et bougent un peu en roulant. Un léger pincement à l'arrêt permet aux roues de se retrouver à peu près parallèles sur la route.\n\nIl y a une autre raison. Avec du pincement, chaque pneu pousse un peu vers l'intérieur, même en ligne droite. Les deux forces s'annulent, mais les articulations sont déjà tendues, et la direction paraît plus précise autour du point milieu.\n\nEn échange, les pneus frottent légèrement de travers. ==Trop de pincement use le bord extérieur, trop d'ouverture use le bord intérieur.== Dans les deux cas, la voiture consomme davantage."
+    },
+    {
+      "intertitre": "Stable ou vive : il faut choisir",
+      "texte": "Ces angles règlent aussi le caractère de la voiture. Du pincement à l'arrière la rend plus stable. À l'avant, il la rend plus vive. La plupart des voitures de série en ont un peu sur les deux essieux, car le constructeur cherche un équilibre entre ces deux qualités.\n\nSur une voiture ordinaire, la chasse est souvent fixée par le dessin du châssis et ne se règle presque pas. En course, au contraire, on l'ajuste selon le circuit, et des angles de plus de 10 degrés sont courants. Ils ont un autre avantage : quand les roues braquent, l'axe penché modifie aussi leur carrossage, ce qui aide le pneu extérieur à bien se poser.\n\nUn nid-de-poule, un trottoir ou l'usure des pièces suffisent à dérégler ces angles. Pour le conducteur, les signes sont simples : une voiture qui tire d'un côté, un volant de travers en ligne droite, des pneus usés d'un seul bord. Un fabricant de pneus conseille un contrôle par an, ou tous les 20 000 kilomètres.",
+      "saviez_vous": "Le pneu se redresse aussi tout seul. Dans un virage, la poussée de la route s'applique un peu en arrière de son centre. Cet effet, appelé « chasse pneumatique », s'ajoute à celui de l'axe penché."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Pourquoi le volant revient-il vers le centre ?",
+      "choix": [
+        "Parce qu'un ressort le tire",
+        "Parce que la roue est plus légère à l'avant",
+        "Parce que le pneu traîne derrière son axe de pivot"
+      ],
+      "reponse": 2,
+      "explication": "L'axe penché touche le sol un peu devant le pneu."
+    },
+    {
+      "question": "Qu'est-ce que le pincement ?",
+      "choix": [
+        "L'avant des roues d'un essieu se rapproche",
+        "Le pneu est trop gonflé",
+        "La roue penche vers l'extérieur"
+      ],
+      "reponse": 0,
+      "explication": "Il se voit en regardant la voiture du dessus."
+    },
+    {
+      "question": "Que se passe-t-il si la chasse est très grande ?",
+      "choix": [
+        "La voiture freine moins bien",
+        "La direction devient lourde",
+        "Le moteur chauffe"
+      ],
+      "reponse": 1,
+      "explication": "La voiture tient mieux son cap, mais le volant demande plus d'effort."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "L'axe de pivot d'une roue penche vers l'___.",
+      "choix": [
+        "arrière",
+        "avant",
+        "intérieur",
+        "extérieur"
+      ],
+      "reponse": 0,
+      "explication": "Comme la fourche d'une moto."
+    },
+    {
+      "phrase": "Le contraire du pincement s'appelle l'___.",
+      "choix": [
+        "ouverture",
+        "adhérence",
+        "empattement",
+        "embrayage"
+      ],
+      "reponse": 0,
+      "explication": "L'avant des roues s'écarte au lieu de se rapprocher."
+    },
+    {
+      "phrase": "Trop de pincement use le bord ___ des pneus.",
+      "choix": [
+        "extérieur",
+        "intérieur",
+        "avant",
+        "arrière"
+      ],
+      "reponse": 0,
+      "explication": "Trop d'ouverture use au contraire le bord intérieur."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "pincement",
+      "definition": "Réglage dans lequel l'avant des deux roues d'un essieu est un peu plus rapproché que l'arrière, vu de dessus."
+    },
+    {
+      "mot": "chasse",
+      "definition": "Inclinaison de l'axe de pivot d'une roue directrice, vue de profil. Elle ramène la roue dans le sens de la marche."
+    }
+  ],
+  "afficher_date": false,
+  "region": "Monde",
+  "themes": [
+    "automobile",
+    "sciences"
+  ],
+  "tags": [
+    "pincement",
+    "ouverture",
+    "chasse",
+    "direction",
+    "géométrie"
+  ],
+  "lies": [
+    "le-carrossage",
+    "l-angle-de-derive",
+    "sous-virage-et-survirage"
+  ],
+  "sources": [
+    {
+      "titre": "Vehicle Dynamics Compendium (Bengt Jacobson et al.)",
+      "url": "https://research.chalmers.se/publication/513850/file/513850_Fulltext.pdf",
+      "site": "Université de technologie Chalmers",
+      "consulte_le": "2026-12-18",
+      "sert_a": "définitions de la chasse et du pincement, chasse au sol et chasse pneumatique, effort au volant qui croît avec la force latérale puis baisse près de la limite, effets du pincement sur la stabilité, l'usure et les articulations, réglage habituel des voitures de série"
+    },
+    {
+      "titre": "Wheel Alignment Basics Explained and Why You Need One",
+      "url": "https://us.haynes.com/blogs/tips-tutorials/what-wheel-alignment-and-what-does-it-do",
+      "site": "Haynes",
+      "consulte_le": "2026-12-18",
+      "sert_a": "comparaison avec la fourche d'une moto, chasse toujours positive et peu réglable, direction plus lourde, léger pincement à l'arrêt"
+    },
+    {
+      "titre": "Here's Why The Front Wheels Automatically Return To Center",
+      "url": "https://www.motor1.com/news/299470/why-front-wheels-return-center/",
+      "site": "Motor1",
+      "consulte_le": "2026-12-18",
+      "sert_a": "axe penché qui touche le sol devant le pneu, retour des roues, réglage de la chasse en course"
+    },
+    {
+      "titre": "Caster",
+      "url": "https://cyclechaos.com/wiki/Caster",
+      "site": "CycleChaos",
+      "consulte_le": "2026-12-18",
+      "sert_a": "roue qui traîne derrière l'axe, comparaison avec le chariot de supermarché, direction assistée, angles de plus de 10 degrés en course et gain de carrossage"
+    },
+    {
+      "titre": "Wheel Alignment & Why It Matters",
+      "url": "https://www.toyota.com/car-tips/wheel-alignment",
+      "site": "Toyota",
+      "consulte_le": "2026-12-18",
+      "sert_a": "causes du dérèglement (nids-de-poule, trottoirs, usure) et difficulté à garder le cap"
+    },
+    {
+      "titre": "Géométrie",
+      "url": "https://www.hankooktire.com/fr/fr/help-support/care-guide/wheel-alignment.html",
+      "site": "Hankook",
+      "consulte_le": "2026-12-18",
+      "sert_a": "usure du bord extérieur ou intérieur, consommation, contrôle annuel ou tous les 20 000 km"
+    },
+    {
+      "titre": "Carrossage et pincement : impact sur votre tenue de route",
+      "url": "https://blog.piecesetpneus.com/?p=159797",
+      "site": "Pièces et Pneus",
+      "consulte_le": "2026-12-18",
+      "sert_a": "pincement total de 0 à 3 millimètres, frottement de travers"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

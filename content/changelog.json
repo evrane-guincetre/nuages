@@ -1,5 +1,16 @@
 [
   {
+    "version": "1.2.0",
+    "date": "2026-12-18",
+    "titre": "25 nouveaux nuages",
+    "changements": [
+      "25 nouveaux nuages : montage vidéo, colorimétrie, informatique, caméras et technique automobile. Le ciel en compte maintenant 90.",
+      "Quatre nouveaux thèmes dans Catégories : montage, colorimétrie, informatique et caméras.",
+      "Des schémas dessinés pour Nuages expliquent les notions les plus visuelles.",
+      "Nouveau bouton « Partager » en haut de l'accueil et dans Réglages, pour envoyer le lien du site même en mode application."
+    ]
+  },
+  {
     "version": "1.1.0",
     "date": "2026-10-07",
     "titre": "Complète la suite",

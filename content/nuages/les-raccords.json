@@ -1,0 +1,181 @@
+{
+  "id": "les-raccords",
+  "ordre": 68,
+  "type": "concept",
+  "titre": "Les raccords",
+  "accroche": "Un film est fait de centaines de coupes, et pourtant on ne les voit presque jamais. Le secret : les raccords.",
+  "image": {
+    "src": "/images/les-raccords/entete",
+    "alt": "Schéma d'un raccord regard : dans le premier cadre, un personnage regarde hors du cadre ; dans le second, on voit l'objet regardé",
+    "legende": "Le raccord regard : un personnage regarde, puis on voit ce qu'il regarde",
+    "credit": "Schéma original de Nuages",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "url_source": "https://nuages-six.vercel.app/",
+    "largeur": 960,
+    "hauteur": 540
+  },
+  "minute": "Dans un film, l'image change sans cesse : un plan large, puis un gros plan, puis le visage d'un autre personnage. Pourtant, la plupart des spectateurs ne remarquent pas ces coupes. Ils suivent l'histoire comme si elle se déroulait d'un seul tenant.\n\nCe tour de magie repose sur les [[raccords]] : des façons de relier deux plans pour que le passage de l'un à l'autre paraisse naturel. Le principe est simple. ==D'un plan à l'autre, ce qui doit rester pareil reste pareil.==\n\nUn personnage qui porte un chapeau bleu ne doit pas porter un chapeau rouge après la coupe. Un geste commencé dans un plan se termine dans le suivant. Un regard dirigé vers la droite nous fait attendre ce que le personnage regarde.\n\nCes règles ont été mises au point surtout dans les années 1910 par les cinéastes américains. Elles forment ce qu'on appelle le [[montage continu]] : une manière de monter qui rend l'action claire dans le temps et dans l'espace.",
+  "approfondissement": [
+    {
+      "intertitre": "Quatre choses à raccorder",
+      "texte": "Les raccords les plus simples portent sur quatre choses : l'apparence, la position, l'action et les regards.\n\nL'apparence, ce sont les costumes, la coiffure, les objets. La position, c'est la posture des acteurs : un personnage qui pose la joue sur sa main dans un plan ne doit pas avoir les deux mains à plat sur la table dans le suivant. L'action, c'est le mouvement : un personnage qui marche ne doit pas se mettre soudain à courir ou s'arrêter net d'un plan à l'autre.\n\nQuand l'un de ces éléments ne correspond pas d'un plan à l'autre, on parle de faux raccord : une erreur de continuité."
+    },
+    {
+      "intertitre": "Le raccord regard",
+      "texte": "Le [[raccord regard]] est l'un des plus fréquents. Un personnage regarde quelque chose hors du cadre. On coupe, et l'on montre un autre endroit ou un objet. Le spectateur suppose aussitôt que c'est ce que le personnage regarde.\n\nPour que cela fonctionne, le premier plan doit établir la direction du regard. Si un personnage s'apprête à ramasser un ballon, on le montre d'abord en train de regarder dans cette direction. La direction à l'écran compte : un regard tourné vers la droite doit mener à un objet placé dans le bon sens. C'est pourquoi le raccord regard va de pair avec la règle des 180 degrés."
+    },
+    {
+      "intertitre": "Le raccord dans le mouvement",
+      "texte": "Le [[raccord dans le mouvement]] coupe pendant un geste. Une main se pose sur la poignée d'une porte : on coupe, et dans le plan suivant, pris d'un autre point de vue, la porte s'ouvre. Le geste continue, et l'œil suit le mouvement au lieu de remarquer la coupe. On l'appelle parfois « montage invisible ».\n\nTraditionnellement, les monteurs font se chevaucher le geste sur 2 à 4 images : la fin du mouvement dans le premier plan est reprise un tout petit peu au début du second. Le plus surprenant est qu'on ne remarque souvent rien même quand le chevauchement est bien plus long.",
+      "saviez_vous": "Dans *Soupçons*, Hitchcock coupe dans l'axe pendant qu'un personnage sert le thé : le geste est répété sur environ quatre secondes, au lieu des 2 à 4 images habituelles, et presque personne ne le remarque.",
+      "image": {
+        "src": "/images/les-raccords/mouvement",
+        "alt": "Schéma : une main se pose sur la poignée d'une porte, puis, dans le plan suivant, la porte est ouverte et le personnage passe",
+        "legende": "Le geste commence dans un plan et continue dans l'autre",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 336
+      }
+    },
+    {
+      "intertitre": "Le raccord dans l'axe",
+      "texte": "Le raccord dans l'axe rapproche ou éloigne la caméra sans changer de direction : on passe d'un plan large à un plan plus serré, pris dans le même axe. Le spectateur garde ses repères, et l'image se concentre sur un détail ou une émotion.\n\n==Tous ces raccords servent un même but : que le spectateur oublie le montage pour ne voir que l'histoire.==\n\nLes cinéastes peuvent aussi jouer avec ces règles. Le célèbre passage de *2001, l'Odyssée de l'espace*, où un os lancé en l'air devient un vaisseau spatial, relie deux plans par leur ressemblance de forme. On parle alors de raccord graphique.",
+      "image": {
+        "src": "/images/les-raccords/axe",
+        "alt": "Schéma : un personnage en plan large, puis le même personnage filmé de plus près dans le même axe",
+        "legende": "Raccord dans l'axe : même direction, plus près",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 336
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dans quelle décennie les cinéastes américains ont-ils surtout mis au point les règles du montage continu ?",
+      "choix": [
+        "Les années 1890",
+        "Les années 1910",
+        "Les années 1950"
+      ],
+      "reponse": 1,
+      "explication": "Ces règles ont été mises au point surtout dans les années 1910."
+    },
+    {
+      "question": "Quel est le principe du raccord regard ?",
+      "choix": [
+        "Le personnage regarde hors du cadre, puis on montre ce qu'il regarde",
+        "Le personnage regarde la caméra",
+        "On montre deux fois le même regard"
+      ],
+      "reponse": 0,
+      "explication": "Le spectateur suppose que le second plan montre ce que le personnage regarde."
+    },
+    {
+      "question": "Sur combien d'images les monteurs font-ils traditionnellement chevaucher un geste ?",
+      "choix": [
+        "2 à 4 images",
+        "20 à 40 images",
+        "Aucune"
+      ],
+      "reponse": 0,
+      "explication": "La fin du mouvement est reprise un tout petit peu au début du plan suivant."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "Un personnage qui porte un chapeau bleu ne doit pas porter un chapeau ___ après la coupe.",
+      "choix": [
+        "rouge",
+        "bleu",
+        "de paille",
+        "melon"
+      ],
+      "reponse": 0,
+      "explication": "C'est un raccord d'apparence : costumes, coiffure et objets doivent rester les mêmes."
+    },
+    {
+      "phrase": "Une main se pose sur la poignée d'une porte : on coupe, et dans le plan suivant, la porte ___.",
+      "choix": [
+        "s'ouvre",
+        "disparaît",
+        "se ferme",
+        "change de couleur"
+      ],
+      "reponse": 0,
+      "explication": "Le geste continue d'un plan à l'autre : c'est le raccord dans le mouvement."
+    },
+    {
+      "phrase": "Le raccord dans l'axe rapproche ou éloigne la caméra sans changer de ___.",
+      "choix": [
+        "direction",
+        "décor",
+        "acteur",
+        "lumière"
+      ],
+      "reponse": 0,
+      "explication": "On passe d'un plan large à un plan plus serré, pris dans le même axe."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "raccords",
+      "definition": "Façons de relier deux plans pour que le passage de l'un à l'autre paraisse naturel (apparence, position, action, regard)."
+    },
+    {
+      "mot": "montage continu",
+      "definition": "Façon de monter qui cherche à rendre les coupes presque invisibles, pour que le spectateur suive l'action sans se perdre dans le temps ni dans l'espace."
+    },
+    {
+      "mot": "raccord regard",
+      "definition": "Un personnage regarde hors du cadre, puis le plan suivant montre ce qu'il est censé regarder."
+    },
+    {
+      "mot": "raccord dans le mouvement",
+      "definition": "Coupe faite pendant un geste, qui se poursuit dans le plan suivant pris d'un autre point de vue."
+    }
+  ],
+  "date_debut": 1910,
+  "date_fin": 1919,
+  "date_affichee": "Années 1910",
+  "afficher_date": true,
+  "region": "États-Unis",
+  "themes": [
+    "montage"
+  ],
+  "tags": [
+    "montage",
+    "continuité",
+    "faux raccord",
+    "Hitchcock"
+  ],
+  "lies": [
+    "la-regle-des-180-degres",
+    "l-effet-koulechov",
+    "le-j-cut-et-le-l-cut"
+  ],
+  "sources": [
+    {
+      "titre": "Graphic content ahead (Kristin Thompson)",
+      "url": "https://www.davidbordwell.net/blog/2011/05/25/graphic-content-ahead/",
+      "site": "Observations on film art (blog de David Bordwell et Kristin Thompson)",
+      "consulte_le": "2026-12-18",
+      "sert_a": "règles de la continuité mises au point par les cinéastes américains surtout dans les années 1910, clarté de l'action dans le temps et l'espace, spectateurs qui ne remarquent pas le montage, raccords d'apparence, de position, d'action et de regard (chapeau bleu puis rouge, joue sur la main, marcher puis courir), raccord regard, direction à l'écran, chevauchement traditionnel de 2 à 4 images, coupe dans l'axe (exemple de Soupçons) avec un chevauchement d'environ quatre secondes"
+    },
+    {
+      "titre": "What is continuity editing in film?",
+      "url": "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film",
+      "site": "Adobe",
+      "consulte_le": "2026-12-18",
+      "sert_a": "raccord regard (exemple du ballon, établir la direction du regard), raccord dans le mouvement appelé « montage invisible », exemple de la main sur la poignée puis la porte qui s'ouvre, second plan pris d'un autre point de vue, raccord graphique de l'os et du satellite dans 2001, l'Odyssée de l'espace"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

@@ -1,0 +1,186 @@
+{
+  "id": "la-plage-dynamique",
+  "ordre": 85,
+  "type": "concept",
+  "titre": "La plage dynamique",
+  "accroche": "Vous voyez le visage et le ciel derrière lui. La caméra, elle, doit parfois choisir entre un ciel tout blanc et un visage tout noir.",
+  "image": {
+    "src": "/images/la-plage-dynamique/kitum",
+    "alt": "Vue depuis l'intérieur d'une grotte : les parois sont très sombres tandis que l'entrée, en plein soleil, est toute blanche",
+    "legende": "Depuis la grotte de Kitum, au Kenya : les parois sont presque noires et le ciel est déjà blanc",
+    "credit": "Josep M. Gracia",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:KITUM_-_View_from_inside_Kitum_Cave_towards_the_entrance,_Kenya,_2012.jpg",
+    "largeur": 960,
+    "hauteur": 645
+  },
+  "minute": "Filmez quelqu'un devant une fenêtre, en plein jour. Si le visage est bien visible, le dehors devient une tache blanche. Si le dehors est bien visible, le visage devient une ombre.\n\nLa caméra ne peut enregistrer qu'un écart limité entre le plus sombre et le plus clair. Cet écart s'appelle la *plage dynamique*. On la mesure en [[diaphs]] : un diaph de plus signifie un écart deux fois plus grand.\n\nElle a deux limites. En haut, le capteur est plein : au-delà, tout est blanc. En bas, les détails se perdent dans le [[bruit]]. ==Entre les deux, la caméra voit. En dehors, elle ne garde rien.==\n\nUne scène par temps gris tient en trois diaphs environ. En plein soleil, avec des ombres profondes, elle peut dépasser douze diaphs. Les meilleures caméras de cinéma vont encore plus loin.\n\nUne grande plage dynamique ne rend pas l'image plus belle d'elle-même. Elle laisse le choix : on décidera plus tard ce que l'on montre et ce que l'on cache.",
+  "approfondissement": [
+    {
+      "intertitre": "Des seaux sous la pluie",
+      "texte": "Un capteur est couvert de millions de cellules sensibles. On peut imaginer chacune comme un petit seau qui recueille la lumière. Quand le seau est plein, il déborde : la cellule ne peut plus distinguer une lumière forte d'une lumière encore plus forte. On dit que l'image est écrêtée, ou « cramée ».\n\nÀ l'autre bout, un seau presque vide est difficile à mesurer. L'électronique ajoute toujours une petite erreur, le bruit. Quand la lumière est plus faible que cette erreur, le détail disparaît.\n\n==La plage dynamique, c'est donc la taille du seau comparée à l'erreur de mesure.== On peut l'augmenter des deux côtés : avec des cellules plus grandes, ou avec une électronique plus précise. Certains capteurs lisent même chaque cellule avec deux amplifications différentes, puis réunissent les deux résultats."
+    },
+    {
+      "intertitre": "L'œil, la caméra et l'écran",
+      "texte": "Notre œil semble bien meilleur. En s'adaptant, il couvre environ 24 diaphs, mais pas d'un seul coup : la pupille s'ouvre et se ferme, et le cerveau rassemble le tout. D'un seul regard, on l'estime plutôt entre 10 et 14 diaphs.\n\nLes caméras de cinéma ont rattrapé cet écart. ARRI annonce 17 diaphs pour son ALEXA 35, présentée en 2022. Un écran classique, lui, n'en montre qu'environ huit.\n\nIl faut donc faire entrer une grande plage dans une petite. C'est le rôle du log à l'enregistrement, puis de l'étalonnage. C'est aussi ce qui explique l'intérêt du HDR, dont les écrans montrent un écart plus large.",
+      "saviez_vous": "Dix-sept diaphs, cela veut dire dix-sept doublements. Entre le plus sombre et le plus clair, la lumière est alors multipliée par plus de 130 000.",
+      "image": {
+        "src": "/images/la-plage-dynamique/echelle",
+        "alt": "Diagramme en barres, en diaphs : environ 8 pour un écran classique, 10 à 14 pour l'œil d'un seul regard, 12 et plus pour une scène en plein soleil, 17 pour l'ALEXA 35 selon ARRI",
+        "legende": "Ce que la scène contient, ce que l'on capte et ce que l'on affiche",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 492
+      }
+    },
+    {
+      "intertitre": "Se méfier des chiffres",
+      "texte": "Deux caméras annoncées à « 14 diaphs » ne se valent pas forcément. Tout dépend du niveau de bruit que l'on accepte en bas. Si l'on compte les dernières nuances à peine visibles, on obtient un chiffre plus flatteur.\n\nLe site CineD a testé l'ALEXA 35 dans son laboratoire. Selon le niveau de bruit accepté, il a mesuré 15,1 ou 16,3 diaphs, et non 17. C'était malgré tout son record.\n\nSur un tournage, le chiffre compte moins que l'habitude. ==Une zone toute blanche est perdue pour de bon.== Des ombres trop sombres se rattrapent un peu, mais le bruit remonte avec elles. C'est pourquoi on surveille l'image avec des scopes ou des fausses couleurs, qui signalent les zones en danger.\n\nOn peut aussi agir sur la scène elle-même. Un filtre dégradé, sombre en haut et clair en bas, retient la lumière du ciel sans assombrir le sol. Devant une fenêtre, on peut éclairer le visage ou poser un filtre gris sur la vitre. Réduire l'écart au tournage vaut souvent mieux que d'essayer de le rattraper ensuite."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce qui limite la plage dynamique vers le bas ?",
+      "choix": [
+        "Le bruit",
+        "La taille de l'écran",
+        "La couleur du décor"
+      ],
+      "reponse": 0,
+      "explication": "Quand la lumière est plus faible que l'erreur de mesure, le détail disparaît."
+    },
+    {
+      "question": "Combien de diaphs un écran classique montre-t-il ?",
+      "choix": [
+        "Environ 24",
+        "Environ 17",
+        "Environ 8"
+      ],
+      "reponse": 2,
+      "explication": "Il faut donc faire entrer une grande plage dans une petite."
+    },
+    {
+      "question": "Pourquoi les chiffres des fabricants sont-ils difficiles à comparer ?",
+      "choix": [
+        "Ils sont secrets",
+        "Tout dépend du niveau de bruit accepté",
+        "Ils changent avec l'objectif"
+      ],
+      "reponse": 1,
+      "explication": "CineD a mesuré 15,1 ou 16,3 diaphs sur la même caméra, selon ce critère."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "Un diaph de plus signifie un écart ___ fois plus grand.",
+      "choix": [
+        "deux",
+        "dix",
+        "quatre",
+        "mille"
+      ],
+      "reponse": 0,
+      "explication": "Dix-sept diaphs représentent donc dix-sept doublements."
+    },
+    {
+      "phrase": "Quand le seau est plein, il ___.",
+      "choix": [
+        "déborde",
+        "se vide",
+        "gèle",
+        "rétrécit"
+      ],
+      "reponse": 0,
+      "explication": "La cellule ne distingue plus une lumière forte d'une lumière encore plus forte."
+    },
+    {
+      "phrase": "Une zone toute ___ est perdue pour de bon.",
+      "choix": [
+        "blanche",
+        "grise",
+        "rouge",
+        "floue"
+      ],
+      "reponse": 0,
+      "explication": "Les ombres se rattrapent un peu, mais avec du bruit."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "diaphs",
+      "definition": "Unité qui compte les doublements de lumière. Dix diaphs correspondent à un écart de 1 à 1 024."
+    },
+    {
+      "mot": "bruit",
+      "definition": "Petites variations parasites du signal, visibles comme des points, surtout dans les zones sombres."
+    }
+  ],
+  "afficher_date": false,
+  "region": "Monde",
+  "themes": [
+    "caméras",
+    "colorimétrie"
+  ],
+  "tags": [
+    "plage dynamique",
+    "diaph",
+    "bruit",
+    "hautes lumières",
+    "ALEXA 35"
+  ],
+  "lies": [
+    "le-log-et-les-lut",
+    "le-hdr",
+    "les-scopes",
+    "le-triangle-d-exposition"
+  ],
+  "sources": [
+    {
+      "titre": "Understanding Dynamic Range in Digital Photography",
+      "url": "https://www.cambridgeincolour.com/tutorials/dynamic-range.htm",
+      "site": "Cambridge in Colour",
+      "consulte_le": "2026-12-18",
+      "sert_a": "définition, image des seaux, limites (saturation et bruit), diaph et puissances de deux, 3 diaphs par temps gris et 12 ou plus au soleil, œil à 24 diaphs ou entre 10 et 14"
+    },
+    {
+      "titre": "ALEXA 35: High Dynamic Range",
+      "url": "https://www.arri.com/en/camera-systems/cameras/alexa-35/alexa-35-high-dynamic-range",
+      "site": "ARRI",
+      "consulte_le": "2026-12-18",
+      "sert_a": "17 diaphs annoncés, environ 8 pour un écran classique, fausses couleurs, liberté à l'étalonnage"
+    },
+    {
+      "titre": "ARRI Dynamic Range White Paper",
+      "url": "https://www.arri.com/resource/blob/295460/e10ff8a5b3abf26c33f8754379b57442/2022-09-28-arri-dynamic-range-whitepaper-data.pdf",
+      "site": "ARRI",
+      "consulte_le": "2026-12-18",
+      "sert_a": "méthode de mesure, rôle du seuil de bruit, risque de surestimer en comptant les nuances à peine visibles"
+    },
+    {
+      "titre": "ARRI ALEXA 35 Lab Test",
+      "url": "https://www.cined.com/arri-alexa-35-lab-test-rolling-shutter-dynamic-range-and-latitude-plus-video/",
+      "site": "CineD",
+      "consulte_le": "2026-12-18",
+      "sert_a": "mesure indépendante : 15,1 ou 16,3 diaphs selon le seuil, record du laboratoire, bruit des ombres remontées"
+    },
+    {
+      "titre": "How can the ALEXA 35 achieve 17 stops of dynamic range?",
+      "url": "https://www.redsharknews.com/how-can-the-alexa-35-achieve-17-stops-of-dynamic-range",
+      "site": "RedShark News",
+      "consulte_le": "2026-12-18",
+      "sert_a": "annonce de 2022, doublement de la lumière à chaque diaph, double lecture des cellules"
+    },
+    {
+      "titre": "High Dynamic Range Video with HDRx",
+      "url": "https://www.red.com/red-101/hdrx-high-dynamic-range-video",
+      "site": "RED",
+      "consulte_le": "2026-12-18",
+      "sert_a": "filtre dégradé pour le ciel, filtres gris sur les vitres, éclairage supplémentaire, intérêt de bien exposer dès le tournage"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

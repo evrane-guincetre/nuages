@@ -1,0 +1,193 @@
+{
+  "id": "le-hdr",
+  "ordre": 75,
+  "type": "concept",
+  "titre": "Le HDR : PQ et HLG",
+  "accroche": "Un reflet qui brille vraiment, une ombre qui garde ses détails : le HDR repose sur deux courbes rivales, l'une pour le cinéma, l'autre pour le direct.",
+  "image": {
+    "src": "/images/le-hdr/entete",
+    "alt": "Deux courbes montent de gauche à droite bien au-dessus d'une zone grisée qui représente la plage de la vidéo classique ; la courbe corail, le PQ, va le plus haut",
+    "legende": "Le PQ (corail) et le HLG (sombre) dépassent largement la plage de la vidéo classique (zone grisée)",
+    "credit": "Schéma original de Nuages",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "url_source": "https://nuages-six.vercel.app/",
+    "largeur": 960,
+    "hauteur": 540
+  },
+  "minute": "Le HDR, pour *high dynamic range*, élargit l'écart entre le noir et le blanc d'une image, tout en gardant les détails dans les ombres.\n\nLa vidéo classique, appelée SDR, dépend encore des limites des anciens écrans à tube cathodique. Pour aller plus loin, il a fallu inventer de nouvelles façons de relier le signal à la lumière : des [[fonctions de transfert]].\n\nDeux ont été normalisées. Le PQ, créé par Dolby, est absolu : chaque valeur du signal correspond à une [[luminance]] précise, jusqu'à 10 000 candelas par mètre carré. Le HLG, créé par la BBC et la NHK, la télévision publique japonaise, est relatif : la luminance dépend de l'écran qui affiche l'image.\n\n==Le PQ dit combien de lumière l'écran doit émettre ; le HLG dit quelle lumière la caméra a reçue.==\n\nLe PQ s'est imposé dans le streaming et les films, mais il passe mal sur un téléviseur classique. Le HLG y reste regardable, d'où son succès à la télévision et en direct. Un même programme peut ainsi viser des téléviseurs classiques et des téléviseurs HDR.",
+  "approfondissement": [
+    {
+      "intertitre": "Le PQ, calé sur l'œil",
+      "texte": "PQ signifie *perceptual quantizer* : un codage fondé sur la perception. L'œil ne voit pas tous les écarts de lumière de la même façon, et la courbe en tient compte. Elle réserve ses valeurs aux différences que l'on peut réellement distinguer.\n\nLes anciennes courbes, dites gamma, ne conviennent plus à une telle échelle. Elles gaspillent trop de valeurs dans les zones très claires et n'en gardent pas assez pour les zones sombres, où des [[bandes]] peuvent apparaître dans les dégradés. Avec 12 bits, le PQ va de moins de 0,001 à 10 000 candelas par mètre carré sans bandes visibles.\n\nReste une difficulté : un écran ne peut pas toujours montrer les noirs les plus profonds ni les reflets les plus vifs du signal. Il doit alors adapter l'image à ses propres limites.",
+      "saviez_vous": "Le plafond du PQ, 10 000 candelas par mètre carré, est cent fois plus haut que les 100 candelas qui servent de référence en vidéo classique."
+    },
+    {
+      "intertitre": "Le HLG, hybride par nature",
+      "texte": "HLG signifie *hybrid log-gamma*. Son nom décrit sa courbe : dans les ombres, elle suit une loi gamma, comme la vidéo classique ; dans les hautes lumières, elle devient logarithmique, un peu comme le [[log]] d'une caméra. Ce mélange suit lui aussi l'œil : dans les zones claires, le plus petit écart visible reste à peu près proportionnel à la lumière, ce que traduit bien une courbe logarithmique.\n\nC'est ce qui le rend compatible. Sur un téléviseur classique, la partie basse paraît normale, et la partie haute ressemble à ce que donnent une caméra ou une pellicule qui compriment en douceur les hautes lumières.\n\nLe HLG ne demande pas de [[métadonnées]], et il passe dans les installations 10 bits des chaînes. Il est aussi libre de droits. Pour du direct, où l'on mélange des caméras sans avoir le temps de tout vérifier, c'est un vrai avantage.",
+      "image": {
+        "src": "/images/le-hdr/courbes",
+        "alt": "Courbes de la luminance de l'écran selon le niveau du signal : le PQ monte jusqu'à 10 000 nits, le HLG jusqu'à 1 000 sur cet écran ; le blanc de référence, 203 nits, tombe à 58 % en PQ et à 75 % en HLG",
+        "legende": "Le même blanc de référence, à deux niveaux de signal différents",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 576
+      }
+    },
+    {
+      "intertitre": "Une norme et un blanc de référence",
+      "texte": "En juillet 2016, l'Union internationale des télécommunications réunit les deux courbes dans une même recommandation, la BT.2100. Elle prévoit des images HD, 4K et 8K, codées sur 10 ou 12 bits, avec le gamut du Rec. 2020. Plus de lumière et plus de couleurs vont donc ensemble.\n\nLe HDR ne consiste pas pour autant à tout éclaircir. Un rapport de l'UIT fixe un blanc de référence, celui d'une carte blanche bien éclairée au centre de la scène : 203 candelas par mètre carré. En PQ, il correspond à 58 % du signal ; en HLG, à 75 %, sur un écran capable d'atteindre 1 000 candelas.\n\n==Tout ce qui se trouve au-dessus est réservé à ce qui brille plus qu'une feuille blanche.== Sans cette marge, il n'y aurait pas de HDR, seulement une image plus claire."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que veut dire « le PQ est absolu » ?",
+      "choix": [
+        "Chaque valeur du signal correspond à une luminance précise",
+        "Il ne peut pas être modifié",
+        "Il fonctionne sur tous les téléviseurs"
+      ],
+      "reponse": 0,
+      "explication": "Le HLG, lui, est relatif : la luminance dépend de l'écran."
+    },
+    {
+      "question": "Qui a créé le HLG ?",
+      "choix": [
+        "Dolby",
+        "La BBC et la NHK",
+        "L'Academy des Oscars"
+      ],
+      "reponse": 1,
+      "explication": "Ce sont deux télévisions publiques, l'une britannique, l'autre japonaise."
+    },
+    {
+      "question": "Quel est le blanc de référence en HDR ?",
+      "choix": [
+        "100 candelas par mètre carré",
+        "10 000 candelas par mètre carré",
+        "203 candelas par mètre carré"
+      ],
+      "reponse": 2,
+      "explication": "C'est celui d'une carte blanche bien éclairée ; au-dessus, la place est réservée à ce qui brille davantage."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "Le ___ passe mal sur un téléviseur classique.",
+      "choix": [
+        "PQ",
+        "HLG",
+        "SDR",
+        "gamma"
+      ],
+      "reponse": 0,
+      "explication": "Le HLG y reste regardable, ce qui explique son succès à la télévision."
+    },
+    {
+      "phrase": "Dans les hautes lumières, la courbe du HLG devient ___.",
+      "choix": [
+        "logarithmique",
+        "horizontale",
+        "inversée",
+        "aléatoire"
+      ],
+      "reponse": 0,
+      "explication": "Dans les ombres, elle suit une loi gamma : elle est donc hybride."
+    },
+    {
+      "phrase": "La recommandation BT.2100 utilise le gamut du ___.",
+      "choix": [
+        "Rec. 2020",
+        "Rec. 709",
+        "DCI-P3",
+        "Cineon"
+      ],
+      "reponse": 0,
+      "explication": "Plus de lumière et plus de couleurs vont ensemble."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "fonctions de transfert",
+      "definition": "Formules qui relient la valeur d'un signal vidéo à une quantité de lumière."
+    },
+    {
+      "mot": "luminance",
+      "definition": "Lumière émise par une surface dans une direction, mesurée en candelas par mètre carré, aussi appelées nits."
+    },
+    {
+      "mot": "bandes",
+      "definition": "Marches visibles dans un dégradé, quand il n'y a pas assez de valeurs pour passer en douceur d'un ton à l'autre."
+    },
+    {
+      "mot": "log",
+      "definition": "Façon d'enregistrer la lumière où chaque diaph occupe à peu près la même place dans le signal."
+    },
+    {
+      "mot": "métadonnées",
+      "definition": "Informations jointes à un fichier ou à un signal pour décrire son contenu."
+    }
+  ],
+  "date_debut": 2016,
+  "date_affichee": "2016",
+  "afficher_date": true,
+  "region": "Monde",
+  "themes": [
+    "colorimétrie"
+  ],
+  "tags": [
+    "HDR",
+    "PQ",
+    "HLG",
+    "Dolby",
+    "BBC",
+    "télévision"
+  ],
+  "lies": [
+    "les-espaces-colorimetriques",
+    "les-scopes",
+    "le-log-et-les-lut",
+    "aces"
+  ],
+  "sources": [
+    {
+      "titre": "The Ins and Outs of HDR: Gamma Curves",
+      "url": "https://www.eizo.com/library/management/ins-and-outs-of-hdr/index2.html",
+      "site": "EIZO",
+      "consulte_le": "2026-12-18",
+      "sert_a": "BT.2100 fixée en juillet 2016, PQ de Dolby fondé sur la vision humaine, valeurs absolues jusqu'à 10 000 cd/m², usage pour le streaming et les films, mauvais rendu sur un téléviseur SDR, HLG de la BBC et de la NHK, relatif et compatible SDR, usage pour la télévision et le direct"
+    },
+    {
+      "titre": "High Dynamic Range",
+      "url": "https://www.bbc.co.uk/rd/projects/high-dynamic-range",
+      "site": "BBC R&D",
+      "consulte_le": "2026-12-18",
+      "sert_a": "écart plus grand entre le noir et le blanc avec les détails dans les ombres, HLG conçu avec la NHK, relatif à la scène, sans métadonnées, installations 10 bits, libre de droits"
+    },
+    {
+      "titre": "Recommandation UIT-R BT.2100-3",
+      "url": "https://www.itu.int/rec/R-REC-BT.2100",
+      "site": "Union internationale des télécommunications",
+      "consulte_le": "2026-12-18",
+      "sert_a": "limites héritées des tubes cathodiques, formules du PQ et du HLG utilisées pour tracer les courbes, formats d'image, 10 ou 12 bits, gamut large"
+    },
+    {
+      "titre": "Rapport UIT-R BT.2390-9",
+      "url": "https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BT.2390-9-2021-PDF-E.pdf",
+      "site": "Union internationale des télécommunications",
+      "consulte_le": "2026-12-18",
+      "sert_a": "PQ construit sur un modèle de la vision, inefficacité des courbes gamma, 0,001 à 10 000 cd/m² sans bandes visibles en 12 bits, adaptation à l'écran, référence SDR à 100 cd/m², HLG gamma dans les ombres et logarithmique dans les hautes lumières, compatibilité avec les écrans SDR, sans métadonnées"
+    },
+    {
+      "titre": "Rapport UIT-R BT.2408-7",
+      "url": "https://www.itu.int/pub/R-REP-BT.2408",
+      "site": "Union internationale des télécommunications",
+      "consulte_le": "2026-12-18",
+      "sert_a": "blanc de référence HDR de 203 cd/m², 58 % en PQ et 75 % en HLG sur un écran de 1 000 cd/m², blancs plus brillants possibles au-dessus"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

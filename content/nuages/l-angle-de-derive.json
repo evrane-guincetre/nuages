@@ -1,0 +1,160 @@
+{
+  "id": "l-angle-de-derive",
+  "ordre": 90,
+  "type": "concept",
+  "titre": "L'angle de dérive du pneu",
+  "accroche": "En virage, une voiture ne va jamais exactement là où pointent ses roues. C'est même grâce à cela qu'elle tourne.",
+  "image": {
+    "src": "/images/l-angle-de-derive/drift",
+    "alt": "Voiture de sport bleue qui glisse de travers sur une piste, dans un nuage de fumée blanche et rose",
+    "legende": "En drift, l'angle de dérive devient énorme",
+    "credit": "Pixabay",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url_source": "https://commons.wikimedia.org/wiki/File:DRIFT-0ae1a2ba-2d7b-4d51-b082-b698f2fbb2f1.jpg",
+    "largeur": 960,
+    "hauteur": 720
+  },
+  "minute": "Quand vous tournez le volant, les roues avant changent de direction. On pourrait croire que la voiture suit exactement cette direction. En réalité, elle va toujours un peu plus droit que ses roues.\n\nL'écart entre la direction où pointe la roue et celle où elle avance vraiment s'appelle l'[[angle de dérive]].\n\nLe pneu ne glisse pas pour autant. Il est souple : sa gomme s'accroche au sol et se déforme, pendant que la jante, elle, continue un peu de côté. Comme un élastique tendu, elle tire alors la voiture vers l'intérieur du virage. ==Sans cette déformation, il n'y aurait aucune force pour tourner.==\n\nPlus l'angle augmente, plus la force grandit, mais pas sans fin. Après quelques degrés, la gomme n'arrive plus à suivre. Elle lâche par endroits : la force cesse d'augmenter, puis diminue. La voiture commence à glisser.\n\nTout l'art du pilote est de rester juste avant ce point, là où le pneu donne le plus.",
+  "approfondissement": [
+    {
+      "intertitre": "Des poils de brosse sur la route",
+      "texte": "Pour comprendre, les ingénieurs imaginent le pneu comme une brosse. Chaque poil est un petit morceau de gomme. À l'avant de la zone de contact, il se pose sur la route, bien droit. Puis la roue avance un peu de travers, alors que la pointe du poil reste collée au sol. Le poil se courbe de plus en plus, jusqu'à ce qu'il quitte la route ou qu'il lâche.\n\nChaque poil courbé tire sur la roue, et la somme de ces forces fait tourner la voiture.\n\nQuand l'angle est petit, presque tous les poils tiennent : ==si l'angle double, la force double aussi.== Quand il grandit, les poils de l'arrière commencent à glisser. La courbe s'aplatit, atteint un sommet, puis redescend.\n\nCette force n'apparaît pas d'un coup. Le pneu doit d'abord rouler un peu, d'un quart à la moitié d'un tour environ, pour que sa déformation s'installe.",
+      "image": {
+        "src": "/images/l-angle-de-derive/courbe",
+        "alt": "Schéma : à gauche, une roue vue de dessus qui pointe à gauche de sa trajectoire, avec sa gomme déformée au sol ; à droite, la courbe de la force de côté, qui monte, atteint un maximum puis redescend",
+        "legende": "Un petit angle suffit à créer la force, un angle trop grand la fait baisser",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 540
+      }
+    },
+    {
+      "intertitre": "Quelques degrés, et pas plus",
+      "texte": "Le meilleur angle dépend du pneu. À titre d'ordre de grandeur, un chroniqueur automobile cite 3 ou 4 degrés pour un pneu de route, et jusqu'à 10 degrés pour un pneu de course. Sur sol mouillé, la marge se réduit nettement.\n\nC'est très peu. Avec 4 degrés de dérive, une roue qui avance d'un mètre ne s'écarte que de 7 centimètres de la direction qu'elle pointe. De l'extérieur, on ne voit rien.\n\nLe conducteur peut sentir ce sommet approcher. La force s'applique un peu en arrière du centre du pneu, ce qui tend à redresser la roue. ==Cet effort dans le volant atteint son maximum avant l'adhérence elle-même.== Quand la direction s'allège alors que l'on tourne encore, la limite est proche.\n\nTourner davantage le volant ne sert alors à rien. On augmente l'angle, on dépasse le sommet, et on perd de la force. Les roues braquent plus, mais la voiture, elle, tourne moins.",
+      "saviez_vous": "Pour faire du drift, les pilotes dépassent volontairement le sommet à l'arrière. Leurs pneus gardent une adhérence utilisable jusqu'à 40 degrés environ, même en patinant."
+    },
+    {
+      "intertitre": "Avant contre arrière",
+      "texte": "Cet angle éclaire beaucoup d'autres notions. Comparez la dérive des pneus avant et celle des pneus arrière. Si l'avant dérive davantage, la voiture élargit son virage : elle sous-vire. Si c'est l'arrière, elle pivote trop : elle survire. Une grande partie des réglages d'une voiture consiste à équilibrer ces deux angles.\n\nC'est aussi le cas du poids. Un pneu plus chargé donne plus de force, mais pas en proportion. ==Deux pneus également chargés tiennent mieux qu'un pneu surchargé et un pneu léger.== Voilà pourquoi le transfert de charge fait perdre de l'adhérence, et pourquoi une barre antiroulis peut changer le comportement d'une voiture."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce que l'angle de dérive ?",
+      "choix": [
+        "L'angle entre les roues avant et arrière",
+        "L'angle du volant",
+        "L'écart entre la direction de la roue et sa trajectoire"
+      ],
+      "reponse": 2,
+      "explication": "La roue avance toujours un peu plus droit qu'elle ne pointe."
+    },
+    {
+      "question": "D'où vient la force qui fait tourner la voiture ?",
+      "choix": [
+        "De la déformation de la gomme",
+        "Du poids du moteur",
+        "De l'air sous la voiture"
+      ],
+      "reponse": 0,
+      "explication": "La gomme accrochée au sol tire la voiture comme un élastique."
+    },
+    {
+      "question": "Que se passe-t-il au-delà du meilleur angle ?",
+      "choix": [
+        "La force continue de doubler",
+        "La force diminue et le pneu glisse",
+        "Le pneu se redresse"
+      ],
+      "reponse": 1,
+      "explication": "La gomme n'arrive plus à suivre et lâche par endroits."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "En virage, la voiture va un peu plus ___ que ses roues.",
+      "choix": [
+        "droit",
+        "vite",
+        "haut",
+        "bas"
+      ],
+      "reponse": 0,
+      "explication": "Cet écart est l'angle de dérive."
+    },
+    {
+      "phrase": "Les ingénieurs comparent le pneu à une ___.",
+      "choix": [
+        "brosse",
+        "éponge",
+        "ventouse",
+        "chaîne"
+      ],
+      "reponse": 0,
+      "explication": "Chaque poil représente un petit morceau de gomme."
+    },
+    {
+      "phrase": "Si les pneus avant dérivent plus que les autres, la voiture ___.",
+      "choix": [
+        "sous-vire",
+        "survire",
+        "accélère",
+        "recule"
+      ],
+      "reponse": 0,
+      "explication": "Elle élargit son virage."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "angle de dérive",
+      "definition": "Écart entre la direction dans laquelle pointe une roue et celle dans laquelle elle se déplace vraiment."
+    }
+  ],
+  "afficher_date": false,
+  "region": "Monde",
+  "themes": [
+    "automobile",
+    "sciences"
+  ],
+  "tags": [
+    "pneu",
+    "dérive",
+    "adhérence",
+    "virage",
+    "drift"
+  ],
+  "lies": [
+    "sous-virage-et-survirage",
+    "le-transfert-de-charge",
+    "la-barre-antiroulis"
+  ],
+  "sources": [
+    {
+      "titre": "Vehicle Dynamics Compendium (Bengt Jacobson et al.)",
+      "url": "https://research.chalmers.se/publication/513850/file/513850_Fulltext.pdf",
+      "site": "Université de technologie Chalmers",
+      "consulte_le": "2026-12-18",
+      "sert_a": "définition de l'angle, modèle de la brosse, force proportionnelle à l'angle puis maximum et baisse, force appliquée en arrière du centre, distance de roulement nécessaire pour établir la force (25 à 50 % de la circonférence), effort au volant maximal avant la limite d'adhérence, rigidité moins que proportionnelle à la charge"
+    },
+    {
+      "titre": "What is tyre slip angle, and when can it be a good thing?",
+      "url": "https://www.canberratimes.com.au/story/7148730/what-is-tyre-slip-angle-and-when-can-it-be-a-good-thing/",
+      "site": "The Canberra Times",
+      "consulte_le": "2026-12-18",
+      "sert_a": "élastiques accrochés au sol, ordres de grandeur de 3 ou 4 degrés sur route et 10 degrés en course, effet de la pluie, 40 degrés en drift"
+    },
+    {
+      "titre": "Slip angle",
+      "url": "https://en.wikipedia.org/wiki/Slip_angle",
+      "site": "Wikipédia (anglais)",
+      "consulte_le": "2026-12-18",
+      "sert_a": "déformation de la bande de roulement, comparaison des dérives avant et arrière, sous-virage et survirage"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}

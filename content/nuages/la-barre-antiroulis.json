@@ -1,0 +1,178 @@
+{
+  "id": "la-barre-antiroulis",
+  "ordre": 89,
+  "type": "concept",
+  "titre": "La barre antiroulis",
+  "accroche": "Une simple barre d'acier relie les deux roues d'un essieu. Elle ne fait rien en ligne droite, et change tout en virage.",
+  "image": {
+    "src": "/images/la-barre-antiroulis/porsche",
+    "alt": "Barre antiroulis noire et coudée, fixée par un collier à la suspension arrière d'une Porsche 911 Carrera",
+    "legende": "La barre antiroulis arrière d'une Porsche 911 de type 996 : c'est la tige noire coudée",
+    "credit": "Stahlkocher",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Stabilisator_(Porsche).jpg",
+    "largeur": 960,
+    "hauteur": 366
+  },
+  "minute": "En virage, une voiture se penche vers l'extérieur : c'est le [[roulis]]. Un côté s'écrase sur ses ressorts, l'autre se soulève.\n\nPour limiter ce mouvement, on pourrait monter des ressorts très durs. Mais la voiture deviendrait inconfortable sur la moindre bosse. Les ingénieurs ont trouvé une solution plus fine : la barre antiroulis.\n\nC'est une barre d'acier en forme de U. Sa partie longue traverse la voiture, et ses deux bouts sont reliés à la roue gauche et à la roue droite.\n\nSi les deux roues montent ensemble, la barre pivote et ne résiste pas. Mais en virage, une roue monte pendant que l'autre descend. La barre se tord alors, comme une serviette que l'on essore, et elle résiste. ==Elle n'agit que lorsque les deux roues font des mouvements différents.==\n\nOn peut ainsi garder des ressorts souples pour le confort, et une voiture qui reste presque à plat en virage.",
+  "approfondissement": [
+    {
+      "intertitre": "Un ressort caché dans une barre",
+      "texte": "Une barre que l'on tord est un ressort. On parle de ressort de torsion : dès qu'on la relâche, elle reprend sa forme.\n\nSa force dépend surtout de son épaisseur, et de façon spectaculaire. ==Si l'on double le diamètre, la barre devient seize fois plus raide.== Passer de 20 à 22 millimètres suffit déjà à la rendre presque une fois et demie plus raide. La longueur des deux bras compte aussi : plus ils sont courts, plus la barre est dure. C'est ainsi que l'on règle certaines barres de course, sans les changer.\n\nLa barre ne supprime pas le transfert de charge vers les roues extérieures. Il reste le même, car il dépend de la hauteur du centre de gravité et de la largeur de la voiture. Elle réduit seulement l'inclinaison.\n\nC'est déjà beaucoup. Quand la caisse penche trop, les roues s'inclinent avec elle, et les pneus se posent moins bien sur la route.",
+      "image": {
+        "src": "/images/la-barre-antiroulis/torsion",
+        "alt": "Schéma de deux barres en U : à gauche les deux extrémités montent et la barre pivote librement, à droite une extrémité monte et l'autre descend, et la barre se tord",
+        "legende": "La barre se tord seulement si les deux roues bougent différemment",
+        "credit": "Schéma original de Nuages",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url_source": "https://nuages-six.vercel.app/",
+        "largeur": 960,
+        "hauteur": 480
+      }
+    },
+    {
+      "intertitre": "Régler la voiture sans toucher au volant",
+      "texte": "La barre a un second rôle, moins connu. L'essieu le plus raide prend une plus grande part du transfert de charge. Or un pneu très chargé devient proportionnellement moins efficace.\n\nAvec une barre plus dure à l'avant, les pneus avant glissent donc plus tôt, et la voiture élargit sa trajectoire : c'est le sous-virage. Avec une barre plus dure à l'arrière, c'est l'arrière qui décroche plus tôt : c'est le survirage. ==En changeant une barre, on change le caractère de la voiture.== Les constructeurs rendent généralement l'avant plus raide, car une voiture sous-vireuse est plus facile à contrôler.\n\nEn course, certaines barres se règlent au stand, parfois même depuis le siège du pilote. Trop dure, la barre finit par soulever la roue intérieure dans les virages serrés. On le voit parfois à l'arrière de petites voitures à traction avant."
+    },
+    {
+      "intertitre": "Quand la barre devient intelligente",
+      "texte": "Une barre relie les roues, pour le meilleur et pour le pire. Si une seule roue passe dans un trou, la secousse se transmet à l'autre côté. Sur une route abîmée, la voiture se dandine. En tout-terrain, la barre empêche les roues de suivre le relief.\n\nD'où l'idée de barres pilotées. Au milieu des années 1990, la Citroën Xantia Activa utilise des vérins hydrauliques, commandés par des calculateurs, pour limiter le roulis à un demi-degré environ. Un magazine français aurait mesuré une meilleure tenue en virage que celle d'une Ferrari 512 TR.\n\nAujourd'hui, des moteurs électriques coupent la barre en deux en ligne droite, puis la raidissent en quelques millisecondes à l'entrée d'un virage.",
+      "saviez_vous": "Le premier brevet de barre antiroulis a été accordé le 22 avril 1919 à un Canadien, Stephen Coleman, de Fredericton, au Nouveau-Brunswick.",
+      "image": {
+        "src": "/images/la-barre-antiroulis/xantia",
+        "alt": "Citroën Xantia Activa rouge exposée dans un salon",
+        "legende": "Une Citroën Xantia Activa : une berline familiale presque sans roulis",
+        "credit": "Vauxford",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url_source": "https://commons.wikimedia.org/wiki/File:1996_Citroen_Xantia_Activa_Turbo_3.0.jpg",
+        "largeur": 960,
+        "hauteur": 535
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quand la barre antiroulis agit-elle ?",
+      "choix": [
+        "Quand la voiture roule tout droit",
+        "Quand les deux roues bougent différemment",
+        "Quand on freine"
+      ],
+      "reponse": 1,
+      "explication": "Si les deux roues montent ensemble, la barre pivote sans résister."
+    },
+    {
+      "question": "Que se passe-t-il si l'on durcit la barre avant ?",
+      "choix": [
+        "La voiture tend à sous-virer",
+        "La voiture devient plus légère",
+        "Le roulis augmente"
+      ],
+      "reponse": 0,
+      "explication": "Les pneus avant se chargent davantage et glissent plus tôt."
+    },
+    {
+      "question": "Quel est le défaut d'une barre classique ?",
+      "choix": [
+        "Elle s'use en quelques mois",
+        "Elle empêche de tourner",
+        "Elle transmet les secousses d'une roue à l'autre"
+      ],
+      "reponse": 2,
+      "explication": "Elle relie les deux côtés de la voiture, même sur une route abîmée."
+    }
+  ],
+  "complete": [
+    {
+      "phrase": "L'inclinaison de la voiture en virage s'appelle le ___.",
+      "choix": [
+        "roulis",
+        "tangage",
+        "dérapage",
+        "freinage"
+      ],
+      "reponse": 0,
+      "explication": "La caisse penche vers l'extérieur du virage."
+    },
+    {
+      "phrase": "La barre antiroulis est un ressort de ___.",
+      "choix": [
+        "torsion",
+        "compression",
+        "traction",
+        "flexion"
+      ],
+      "reponse": 0,
+      "explication": "Elle résiste quand on la tord, puis reprend sa forme."
+    },
+    {
+      "phrase": "Une barre de diamètre double est ___ fois plus raide.",
+      "choix": [
+        "seize",
+        "deux",
+        "quatre",
+        "trois"
+      ],
+      "reponse": 0,
+      "explication": "La raideur varie comme la puissance quatre du diamètre."
+    }
+  ],
+  "glossaire": [
+    {
+      "mot": "roulis",
+      "definition": "Mouvement par lequel une voiture se penche sur le côté, par exemple vers l'extérieur d'un virage."
+    }
+  ],
+  "afficher_date": false,
+  "region": "Monde",
+  "themes": [
+    "automobile",
+    "sciences"
+  ],
+  "tags": [
+    "antiroulis",
+    "roulis",
+    "suspension",
+    "Citroën Xantia Activa",
+    "virage"
+  ],
+  "lies": [
+    "le-transfert-de-charge",
+    "sous-virage-et-survirage",
+    "le-ressort-et-l-amortisseur"
+  ],
+  "sources": [
+    {
+      "titre": "Vehicle Dynamics Compendium (Bengt Jacobson et al.)",
+      "url": "https://research.chalmers.se/publication/513850/file/513850_Fulltext.pdf",
+      "site": "Université de technologie Chalmers",
+      "consulte_le": "2026-12-18",
+      "sert_a": "barre reliant les deux roues pour réduire le roulis, part du transfert de charge prise par l'essieu le plus raide, sous-virage ou survirage selon l'essieu, avant généralement plus raide"
+    },
+    {
+      "titre": "Under the skin: Why anti-roll bars still hold sway",
+      "url": "https://www.autocar.co.uk/car-news/technology/under-skin-why-anti-roll-bars-still-hold-sway",
+      "site": "Autocar",
+      "consulte_le": "2026-12-18",
+      "sert_a": "forme en U, torsion, ressorts souples conservés, effet sur l'équilibre de la voiture, barres actives à moteurs électriques"
+    },
+    {
+      "titre": "Anti-roll bar",
+      "url": "https://www.motor-car.net/innovation/suspension/item/14578-anti-roll-bar",
+      "site": "Motor Car History",
+      "consulte_le": "2026-12-18",
+      "sert_a": "barre qui pivote ou se tord, raideur selon la puissance quatre du rayon et la longueur des bras, transfert total inchangé, roues qui s'inclinent avec la caisse, roue intérieure soulevée, secousses transmises, réglage en course, brevet de Coleman en 1919"
+    },
+    {
+      "titre": "Vita Activa: Memories of a performance oddity",
+      "url": "https://www.hagerty.co.uk/articles/car-profiles/vita-activa-memories-of-a-performance-oddity/",
+      "site": "Hagerty",
+      "consulte_le": "2026-12-18",
+      "sert_a": "Xantia Activa : roulis limité à 0,5 degré, calculateurs et vérins, mesures du magazine L'Automobile"
+    }
+  ],
+  "verifie_le": "2026-12-18"
+}
